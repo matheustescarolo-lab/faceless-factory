@@ -34,6 +34,8 @@ jobs:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ vars.ELEVENLABS_VOICE_ID }}
       EDGE_TTS_VOICE: ${{ vars.EDGE_TTS_VOICE || 'es-MX-JorgeNeural' }}
+      EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+7%' }}
+      EDGE_TTS_PITCH: ${{ vars.EDGE_TTS_PITCH || '+6Hz' }}
       IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'none' }}
       VISION_QA: ${{ vars.VISION_QA || '1' }}
       PUBLISH_PLATFORMS: ${{ vars.PUBLISH_PLATFORMS }}

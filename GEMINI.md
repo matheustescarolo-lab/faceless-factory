@@ -53,3 +53,21 @@ start, duration, audio_start, audio_dur, camera_motion, overlay_type, overlay_da
 - Guion: **1 llamada** de texto por video (`2_ideate_script.py`), con caché en `work/cache/`. QA visual: 1 llamada (`VISION_QA=0` la apaga).
 - Imágenes IA: apagadas (`IMAGE_PROVIDER=none`) porque requieren facturación. Sin ellas se usan fondos 3D locales.
 - Si la cuota gratis se agota, el lote marca el tema como `pending`/`error` y **no** publica un video repetido.
+
+## Estado actual (26-nov-2026)
+| Área | Archivo(s) | Estado |
+|---|---|---|
+| Voz | `pipeline/3_tts_subs.py` | Edge-TTS `es-MX-JorgeNeural`, rate `+7%`, pitch `+6Hz` por defecto (env `EDGE_TTS_*` lo sobrescribe). Caché por texto+voz. |
+| Guion | `pipeline/2_ideate_script.py` | 1 llamada a Gemini; cifras vía marcadores `{d1.*}` sobre `pipeline/data/market_annual.json`; valida 12-15 escenas, 135-155 palabras, frases prohibidas. |
+| Imágenes | `pipeline/2_5_generate_visuals.py` | `IMAGE_PROVIDER=none` (fondos 3D locales gratis); `gemini` solo con facturación. |
+| Render | `renderer/src/*` | Gráfica sin choques (≤5 etiquetas X, ≥135 px; callouts por carriles), Ken Burns, subtítulos en zona segura, música con ducking, −14 LUFS. NO tocar `lib/chartLayout.ts` ni `scenes/LineChart.tsx`. |
+| Lote | `pipeline/run_batch.py`, `work/topics_queue.json` | Funciona; GitHub Actions 10:07 y 18:07 CDMX. |
+| Publicación | `pipeline/publishers.py`, `pipeline/4_qa_publish.py` | Directa gratis a YouTube + Instagram; Upload-Post si hay clave. `DRY_RUN=1` (no publica aún). |
+
+### Pendientes reales (en orden)
+1. Confirmar que la corrida programada de las 18:07 aparece en Actions (`gh run list`). Si no aparece, avisar al dueño.
+2. YouTube: el dueño pone `YT_CLIENT_ID`/`YT_CLIENT_SECRET` en `.env` → correr `.venv\Scripts\python scripts\youtube_auth.py` → el dueño copia `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` a GitHub Secrets.
+3. Instagram: el dueño pone `META_APP_ID`, `META_APP_SECRET`, `META_SHORT_TOKEN` en `.env` → correr `.venv\Scripts\python scripts\instagram_token.py` → el dueño copia `IG_USER_ID`, `IG_ACCESS_TOKEN` a GitHub Secrets.
+4. Probar publicación con `YT_PRIVACY=private` en una corrida manual; si sale bien, crear la variable de repo `DRY_RUN=0`.
+5. Opcional: correo de "video publicado" (Gmail + contraseña de aplicación) y aviso educativo en pantalla final.
+6. Opcional: subtítulos palabra por palabra estilo @unminutodeporques.

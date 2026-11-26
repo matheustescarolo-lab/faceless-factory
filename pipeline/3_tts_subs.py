@@ -47,18 +47,24 @@ def tts_elevenlabs(text: str, out: Path) -> None:
     out.write_bytes(r.content)
 
 
-async def _edge(text: str, out: Path, voice: str, rate: str) -> None:
+# Voz aprobada del canal (nov 2026): es-MX-JorgeNeural, rate +7 %, pitch +6 Hz
+DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-MX-JorgeNeural", "+7%", "+6Hz"
+
+
+async def _edge(text: str, out: Path, voice: str, rate: str, pitch: str) -> None:
     import edge_tts
 
-    await edge_tts.Communicate(text, voice, rate=rate).save(str(out))
+    await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(str(out))
 
 
-def tts_edge(text: str, out: Path, rate: str = "+12%") -> None:
-    voice = env("EDGE_TTS_VOICE", "es-MX-JorgeNeural")
+def tts_edge(text: str, out: Path) -> None:
+    voice = env("EDGE_TTS_VOICE", DEFAULT_VOICE)
+    rate = env("EDGE_TTS_RATE", DEFAULT_RATE)
+    pitch = env("EDGE_TTS_PITCH", DEFAULT_PITCH)
     last = None
     for attempt in range(3):
         try:
-            asyncio.run(_edge(text, out, voice, rate))
+            asyncio.run(_edge(text, out, voice, rate, pitch))
             if out.exists() and out.stat().st_size > 1000:
                 return
         except Exception as e:  # red inestable
@@ -203,7 +209,8 @@ def main() -> int:
 
     engine = None
     mp3s = []
-    voice_id = env("TTS_ENGINE", "auto") + env("EDGE_TTS_VOICE", "es-MX-JorgeNeural") + env("ELEVENLABS_VOICE_ID")
+    voice_id = "|".join([env("TTS_ENGINE", "auto"), env("EDGE_TTS_VOICE", DEFAULT_VOICE), env("EDGE_TTS_RATE", DEFAULT_RATE),
+                         env("EDGE_TTS_PITCH", DEFAULT_PITCH), env("ELEVENLABS_VOICE_ID")])
     for s in scenes:
         h = hashlib.md5((voice_id + "|" + s["narration"]).encode()).hexdigest()[:12]
         p = TTS_DIR / f"{h}.mp3"
