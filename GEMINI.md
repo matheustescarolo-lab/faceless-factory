@@ -21,7 +21,7 @@ Haz solo las tareas de abajo, una a la vez, y verifica cada una con su comando d
 | Reintentar errores | `.venv\Scripts\python pipeline\run_batch.py --retry-errors` | vuelven a `pending` |
 | Prueba completa | `.venv\Scripts\python run_local_test.py` | termina en `RESULTADO: OK ✅` |
 | QA visual rápido | `node renderer\stills.mjs` | cuadros en `work\qa\` |
-| Programar diario | `powershell -ExecutionPolicy Bypass -File scripts\schedule_windows.ps1` | tarea `FacelessFactoryBatch` |
+| Programar en la laptop (solo si se apaga la nube) | `powershell -ExecutionPolicy Bypass -File scripts\schedule_windows.ps1` | tarea `FacelessFactoryBatch` |
 
 ## Rutina semanal (lo que te toca hacer)
 1. `run_batch.py --status`: si hay menos de 5 `pending`, corre `--refill 8`.
@@ -34,7 +34,7 @@ Haz solo las tareas de abajo, una a la vez, y verifica cada una con su comando d
   música en `renderer/public/assets/music/`, temas en `work/topics_queue.json`, horarios con `scripts\schedule_windows.ps1 -Times ...`.
 - Después de CUALQUIER cambio: `.venv\Scripts\python run_local_test.py` debe terminar en `RESULTADO: OK ✅` y
   `work\qa\contact_sheet.jpg` debe verse limpio. Si no, revierte con `git checkout -- <archivo>`.
-- Tarea programada: `FacelessFactoryBatch` (10:00 y 18:00), log en `output\logs\scheduler.log`.
+- Producción automática: GitHub Actions (`.github/workflows/daily_video.yml`, 10:07 y 18:07 CDMX). Revisa la pestaña Actions del repo. El bot hace commits de la cola y el historial: corre `git pull` antes de editar.
 - Publicación: sigue en `DRY_RUN=1` hasta que el dueño agregue `UPLOAD_POST_API_KEY` y `UPLOAD_POST_USER` al `.env` y cambie a `DRY_RUN=0`.
 
 ## Revisión de un video (checklist)

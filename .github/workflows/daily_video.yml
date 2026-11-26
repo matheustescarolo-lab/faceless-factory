@@ -1,10 +1,10 @@
 name: daily-video
 
 on:
-  # La produccion diaria corre en la laptop (tarea FacelessFactoryBatch). Para pasarla a la nube,
-  # agrega los Secrets (GEMINI_API_KEY, UPLOAD_POST_*) y descomenta el schedule (y borra la tarea local).
-  # schedule:
-  #   - cron: "0 15 * * *"
+  # Produccion 100 % en la nube (la laptop puede estar apagada). Hora CDMX = UTC-6.
+  schedule:
+    - cron: "7 16 * * *"   # 10:07 CDMX
+    - cron: "7 0 * * *"    # 18:07 CDMX
   workflow_dispatch:
     inputs:
       limit:
@@ -12,9 +12,9 @@ on:
         required: false
         default: "1"
       dry_run:
-        description: "1 = no publicar"
+        description: "1 = no publicar (vacio = usa la variable DRY_RUN del repo)"
         required: false
-        default: "0"
+        default: ""
 
 permissions:
   contents: write
@@ -26,7 +26,7 @@ concurrency:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
@@ -42,7 +42,7 @@ jobs:
       UPLOAD_POST_USER: ${{ secrets.UPLOAD_POST_USER }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-      DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
+      DRY_RUN: ${{ github.event.inputs.dry_run || vars.DRY_RUN || '1' }}
       PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
@@ -86,6 +86,15 @@ jobs:
 
       - name: Produce batch (cola work/topics_queue.json)
         run: python pipeline/run_batch.py --limit ${{ github.event.inputs.limit || '1' }} --auto-refill 6
+
+      - name: Aviso por Telegram si algo falla
+        if: failure()
+        run: |
+          if [ -n "$TELEGRAM_BOT_TOKEN" ] && [ -n "$TELEGRAM_CHAT_ID" ]; then
+            curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
+              --data-urlencode "text=❌ faceless-factory fallo: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" > /dev/null
+          fi
 
       - name: Upload artifacts
         if: always()
