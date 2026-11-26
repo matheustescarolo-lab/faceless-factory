@@ -1,0 +1,132 @@
+{
+  "topics": [
+    {
+      "id": "seed01",
+      "topic": "El inversionista que compró el S&P 500 justo antes de cada crash y aun así le ganó al banco",
+      "angle_hint": "Compró en 1990, 2000, 2007 y 2020: el peor timing posible",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed02",
+      "topic": "Cuánto tendrías hoy si hubieras invertido 100 dólares al mes en el S&P 500 desde 1990",
+      "angle_hint": "La constancia aburrida contra el ahorro en el banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed03",
+      "topic": "Oro contra S&P 500 desde 1985: quién ganó de verdad",
+      "angle_hint": "El refugio que pasó 20 años perdiendo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed04",
+      "topic": "El que vendió todo después del crash de 2008 y volvió a entrar en 2013",
+      "angle_hint": "Esperar a sentirse seguro le costó la mitad de la recuperación",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed05",
+      "topic": "El ahorrador que dejó todo en el banco desde 2000",
+      "angle_hint": "Seguro, sin sustos y perdiendo contra la inflación",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed06",
+      "topic": "Invertir en el peor año de la historia reciente: 2008",
+      "angle_hint": "Comprar con miedo cuando todos venden",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed07",
+      "topic": "Por qué esperar a que la bolsa baje te hace perder dinero",
+      "angle_hint": "El inversionista que esperó la corrección perfecta",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed08",
+      "topic": "Diez años de oro sin ganar nada: 2011 a 2020",
+      "angle_hint": "El activo seguro también tiene décadas perdidas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed09",
+      "topic": "Dos hermanos: uno invierte a los 25 y otro a los 35",
+      "angle_hint": "Diez años de diferencia, el doble de dinero",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed10",
+      "topic": "La burbuja puntocom: cuánto tardó el S&P 500 en recuperarse",
+      "angle_hint": "Trece años para volver al punto de partida",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed11",
+      "topic": "El interés compuesto explicado con 10 mil dólares y 35 años",
+      "angle_hint": "Lo que pasa en los últimos 10 años lo cambia todo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed12",
+      "topic": "Bonos del Tesoro vs bolsa: el costo de no arriesgar nada",
+      "angle_hint": "Cero sustos, cero riqueza",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed13",
+      "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
+      "angle_hint": "El pánico de una semana que costó años",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed14",
+      "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
+      "angle_hint": "Banco vs bolsa en una sola cuenta mental",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed15",
+      "topic": "El peor día para invertir en la historia moderna de la bolsa",
+      "angle_hint": "Lunes Negro de 1987 y lo que vino después",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "seed16",
+      "topic": "Por qué 2022 asustó a todos y 2023 lo borró",
+      "angle_hint": "Inflación, tasas y la memoria corta del mercado",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-26T00:00:00+00:00"
+    }
+  ]
+}

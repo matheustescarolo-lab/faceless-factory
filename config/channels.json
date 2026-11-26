@@ -1,0 +1,33 @@
+{
+  "language": "es",
+  "outlier_threshold": 2.5,
+  "posts_per_channel": 20,
+  "max_post_age_days": 45,
+  "reference_channels": [
+    {"platform": "instagram", "username": "el_planeta_curioso"},
+    {"platform": "instagram", "username": "asifue.tv"},
+    {"platform": "instagram", "username": "zoy.curioso"},
+    {"platform": "instagram", "username": "fyp.engineer"},
+    {"platform": "instagram", "username": "kloprift"},
+    {"platform": "instagram", "username": "loquepasahoy.es"},
+    {"platform": "instagram", "username": "ingenioculto"}
+  ],
+  "fallback_topics": [
+    "Cuanto dinero tendrias hoy si hubieras invertido 100 euros al mes desde los 20 anos",
+    "Por que el interes compuesto es la octava maravilla del mundo",
+    "Cuanto tarda la inflacion en comerse la mitad de tus ahorros",
+    "Por que el 90 por ciento de los traders pierde dinero",
+    "Cuanto vale realmente un cafe diario en 30 anos"
+  ],
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "min_seconds": 45,
+    "max_seconds": 60,
+    "brand_handle": "@faceless.factory"
+  },
+  "publish": {
+    "platforms": ["instagram", "tiktok", "youtube"]
+  }
+}
