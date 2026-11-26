@@ -194,8 +194,13 @@ def main() -> int:
         return 2
 
     try:
-        upload = upload_post(video, sb, cfg)
-        log(STAGE, f"Upload-Post OK: {str(upload)[:300]}")
+        if env("UPLOAD_POST_API_KEY"):
+            upload = upload_post(video, sb, cfg)
+            log(STAGE, f"Upload-Post OK: {str(upload)[:300]}")
+        else:  # gratis: APIs oficiales de YouTube e Instagram
+            from publishers import publish_direct
+            upload = publish_direct(video, sb)
+            log(STAGE, f"Publicacion directa: {upload}")
         report["published"] = True
         save_json(WORK / "qa_report.json", report)
         append_history(sb, topic, report, True, upload)

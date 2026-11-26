@@ -1,0 +1,97 @@
+"""Publicacion directa y gratis (sin Upload-Post): YouTube Shorts + Instagram Reels por sus APIs oficiales.
+
+YouTube  (YouTube Data API v3): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN  -> scripts/youtube_auth.py los genera.
+Instagram (Graph API, cuenta Profesional ligada a una Pagina de Facebook): IG_USER_ID, IG_ACCESS_TOKEN (token de Pagina).
+TikTok: su API solo publica en privado hasta que TikTok audita tu app; por eso aqui no se incluye.
+"""
+from __future__ import annotations
+
+import time
+from pathlib import Path
+
+import requests
+
+from common import env, log
+
+STAGE = "publish"
+GRAPH = "https://graph.facebook.com/v23.0"
+DISCLAIMER = "Contenido educativo, no es recomendación de inversión."
+
+
+def youtube_ready() -> bool:
+    return all(env(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+
+
+def instagram_ready() -> bool:
+    return all(env(k) for k in ("IG_USER_ID", "IG_ACCESS_TOKEN"))
+
+
+def youtube_upload(video: Path, title: str, description: str, tags: list[str]) -> dict:
+    tok = requests.post("https://oauth2.googleapis.com/token", data={
+        "client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
+        "refresh_token": env("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}, timeout=60)
+    tok.raise_for_status()
+    headers = {"Authorization": f"Bearer {tok.json()['access_token']}"}
+    meta = {
+        "snippet": {"title": title[:95] + " #Shorts", "description": description[:4900],
+                    "tags": [t.lstrip("#") for t in tags][:15], "categoryId": "27", "defaultLanguage": "es",
+                    "defaultAudioLanguage": "es"},
+        "status": {"privacyStatus": env("YT_PRIVACY", "public"), "selfDeclaredMadeForKids": False,
+                   "containsSyntheticMedia": True},
+    }
+    init = requests.post("https://www.googleapis.com/upload/youtube/v3/videos",
+                         params={"uploadType": "resumable", "part": "snippet,status"},
+                         headers={**headers, "X-Upload-Content-Type": "video/mp4",
+                                  "X-Upload-Content-Length": str(video.stat().st_size)}, json=meta, timeout=60)
+    init.raise_for_status()
+    with open(video, "rb") as fh:
+        up = requests.put(init.headers["Location"], headers={**headers, "Content-Type": "video/mp4"}, data=fh, timeout=900)
+    up.raise_for_status()
+    vid = up.json()["id"]
+    log(STAGE, f"YouTube OK: https://youtube.com/shorts/{vid}")
+    return {"youtube": vid}
+
+
+def instagram_upload(video: Path, caption: str) -> dict:
+    uid, token = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
+    c = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "upload_type": "resumable",
+                                                    "caption": caption[:2200], "share_to_feed": "true",
+                                                    "access_token": token}, timeout=60)
+    c.raise_for_status()
+    cid = c.json()["id"]
+    with open(video, "rb") as fh:
+        up = requests.post(f"https://rupload.facebook.com/ig-api-upload/v23.0/{cid}",
+                           headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                    "file_size": str(video.stat().st_size)}, data=fh, timeout=900)
+    up.raise_for_status()
+    for _ in range(60):  # procesamiento en Instagram (hasta ~10 min)
+        st = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60).json()
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") == "ERROR":
+            raise RuntimeError(f"Instagram proceso con error: {st}")
+        time.sleep(10)
+    pub = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
+    pub.raise_for_status()
+    log(STAGE, f"Instagram OK: media {pub.json()['id']}")
+    return {"instagram": pub.json()["id"]}
+
+
+def publish_direct(video: Path, sb: dict) -> dict:
+    """Publica en las plataformas configuradas; falla solo si TODAS fallan."""
+    tags = sb.get("hashtags", [])
+    caption = f"{sb.get('caption', '')}\n\n{DISCLAIMER}\n\n{' '.join(tags)}".strip()
+    results, errors = {}, {}
+    if youtube_ready():
+        try:
+            results.update(youtube_upload(video, sb.get("title", ""), caption, tags))
+        except Exception as e:
+            errors["youtube"] = str(e)[:300]
+    if instagram_ready():
+        try:
+            results.update(instagram_upload(video, caption))
+        except Exception as e:
+            errors["instagram"] = str(e)[:300]
+    if not results:
+        raise RuntimeError(f"ninguna plataforma publico: {errors or 'sin credenciales'}")
+    return {"published": results, "errors": errors}
