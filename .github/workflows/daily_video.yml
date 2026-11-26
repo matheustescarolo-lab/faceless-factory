@@ -49,6 +49,7 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       DRY_RUN: ${{ github.event.inputs.dry_run || vars.DRY_RUN || '1' }}
       PYTHONIOENCODING: utf-8
+      RENDER_CONCURRENCY: "2"
     steps:
       - uses: actions/checkout@v4
 
@@ -125,6 +126,7 @@ jobs:
             echo "sin cambios"
           else
             git commit -m "chore: cola/history $(date -u +%F) [skip ci]"
+            git stash --include-untracked -q || true
             git pull --rebase origin "${GITHUB_REF_NAME}"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
