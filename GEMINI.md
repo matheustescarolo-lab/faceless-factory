@@ -1,5 +1,7 @@
 # GEMINI.md: operación de faceless-factory
 
+> Primero lee `HANDOFF_GEMINI.md` (contexto completo y tareas).
+
 Eres el operador de este proyecto. El código ya funciona: tu trabajo es **operarlo**, no rediseñarlo.
 Haz solo las tareas de abajo, una a la vez, y verifica cada una con su comando de comprobación.
 
