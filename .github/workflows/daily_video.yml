@@ -1,8 +1,10 @@
 name: daily-video
 
 on:
-  schedule:
-    - cron: "0 15 * * *"   # todos los dias 15:00 UTC
+  # La produccion diaria corre en la laptop (tarea FacelessFactoryBatch). Para pasarla a la nube,
+  # agrega los Secrets (GEMINI_API_KEY, UPLOAD_POST_*) y descomenta el schedule (y borra la tarea local).
+  # schedule:
+  #   - cron: "0 15 * * *"
   workflow_dispatch:
     inputs:
       limit:

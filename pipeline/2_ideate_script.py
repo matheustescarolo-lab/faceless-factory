@@ -180,7 +180,7 @@ Si el tema no encaja con esas series, usa "annual_rate" (supuesto) o kind "value
 Estructura: 0-3 s gancho con paradoja concreta; setup del personaje y la regla; escalada con 3-4 hitos (cada hito
 = una escena full_chart line_chart con "focus_year"); revelacion final vs banco; leccion seca de una frase.
 NUNCA escribas cifras de dinero ni porcentajes a mano: usa marcadores {{d1.CLAVE}} (claves: {metric_keys_help()}).
-Para cifras en pantalla (overlay/headline) usa {{d1.CLAVE|screen}}. Los años sueltos (2008) si puedes escribirlos.
+Para cifras en pantalla (overlay/headline) usa {{d1.CLAVE|screen}}. Los *_drop_pct son caidas: escribe "cayó un {{d1.m1_drop_pct}}", nunca "cayó a". Los años sueltos (2008) si puedes escribirlos.
 Estilo: frases cortas, directo, tuteo latino, cero relleno. PROHIBIDO: {", ".join(BANNED)}.
 
 Cada escena:

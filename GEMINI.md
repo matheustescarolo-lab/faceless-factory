@@ -23,6 +23,20 @@ Haz solo las tareas de abajo, una a la vez, y verifica cada una con su comando d
 | QA visual rápido | `node renderer\stills.mjs` | cuadros en `work\qa\` |
 | Programar diario | `powershell -ExecutionPolicy Bypass -File scripts\schedule_windows.ps1` | tarea `FacelessFactoryBatch` |
 
+## Rutina semanal (lo que te toca hacer)
+1. `run_batch.py --status`: si hay menos de 5 `pending`, corre `--refill 8`.
+2. Si hay temas en `error`, lee su log en `output\logs\` y reporta la causa. Solo si es cuota de Gemini (429), corre `--retry-errors` al día siguiente.
+3. Revisa los videos nuevos de `output\` con el checklist de abajo.
+4. Si cambiaste algo: `git add -A && git commit -m "..." && git push` (nunca agregues `.env`).
+
+## Cambios permitidos al template (y cómo validarlos)
+- Textos del prompt en `pipeline/2_ideate_script.py` (`prompt_all`, `BANNED`), colores y tamaños en `renderer/src/theme.ts`,
+  música en `renderer/public/assets/music/`, temas en `work/topics_queue.json`, horarios con `scripts\schedule_windows.ps1 -Times ...`.
+- Después de CUALQUIER cambio: `.venv\Scripts\python run_local_test.py` debe terminar en `RESULTADO: OK ✅` y
+  `work\qa\contact_sheet.jpg` debe verse limpio. Si no, revierte con `git checkout -- <archivo>`.
+- Tarea programada: `FacelessFactoryBatch` (10:00 y 18:00), log en `output\logs\scheduler.log`.
+- Publicación: sigue en `DRY_RUN=1` hasta que el dueño agregue `UPLOAD_POST_API_KEY` y `UPLOAD_POST_USER` al `.env` y cambie a `DRY_RUN=0`.
+
 ## Revisión de un video (checklist)
 1. Abre `output\<video>.json` y confirma `qa.technical.passed = true` y duración de 45 a 60 s.
 2. Revisa `work\qa\contact_sheet.jpg` (sale de `run_local_test.py`): sin texto encimado, gráficas legibles,
