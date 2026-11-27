@@ -20,12 +20,12 @@
       "id": "seed02",
       "topic": "Cuánto tendrías hoy si hubieras invertido 100 dólares al mes en el S&P 500 desde 1990",
       "angle_hint": "La constancia aburrida contra el ahorro en el banco",
-      "status": "pending",
-      "attempts": 1,
+      "status": "error",
+      "attempts": 2,
       "created_at": "2026-11-26T00:00:00+00:00",
-      "started_at": "2026-11-27T03:50:12+00:00",
+      "started_at": "2026-11-27T08:14:28+00:00",
       "error": "Gemini no genero guion (sin clave/cuota): no se produce un video de reserva repetido",
-      "finished_at": "2026-11-27T03:54:34+00:00"
+      "finished_at": "2026-11-27T08:16:33+00:00"
     },
     {
       "id": "seed03",
