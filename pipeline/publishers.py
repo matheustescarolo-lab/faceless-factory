@@ -15,7 +15,7 @@ from common import env as _env, log
 
 
 def env(name: str, default: str = "") -> str:
-    return (_env(name, default) or "").strip()  # los secrets pegados a veces traen espacios o saltos de linea
+    return (_env(name, default) or "").strip().strip("\"'").strip()  # secrets pegados con espacios o comillas
 
 STAGE = "publish"
 GRAPH = "https://graph.facebook.com/v23.0"
