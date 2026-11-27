@@ -2,9 +2,8 @@ name: daily-video
 
 on:
   # Produccion 100 % en la nube (la laptop puede estar apagada). Hora CDMX = UTC-6.
-  schedule:
-    - cron: "7 16 * * *"   # 10:07 CDMX
-    - cron: "7 0 * * *"    # 18:07 CDMX
+  # Horario: lo dispara cron-job.org (10:07 y 18:07 CDMX) via API workflow_dispatch,
+  # porque el schedule de GitHub se atrasaba horas.
   workflow_dispatch:
     inputs:
       limit:
