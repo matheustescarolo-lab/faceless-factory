@@ -296,16 +296,28 @@ def main() -> int:
 
     clips = [to_pcm(p) for p in mp3s]
     speech = sum(len(c) for c in clips) / SR
-    fixed = LEAD_IN + GAP * (len(clips) - 1) + TAIL
+    twist_indices = {
+        i for i in range(len(scenes) - 1)
+        if (i + 1 in (9, 10, 11) and scenes[i + 1].get("sfx") in ("impact", "riser", "ding")) or (i + 1 == 9)
+    }
+    twist_extra = max(0.0, TWIST_PAUSE - GAP) * len(twist_indices)
+    fixed = LEAD_IN + GAP * (len(clips) - 1) + twist_extra + TAIL
     tempo = 1.0
-    if speech + fixed > max_s - 0.5:
-        tempo = min(1.3, (speech) / (max_s - 0.5 - fixed))
+    if speech + fixed > max_s - 1.2:
+        tempo = min(1.3, speech / max(1.0, max_s - 1.4 - fixed))
         log(STAGE, f"Narracion de {speech:.1f}s demasiado larga: acelerando x{tempo:.3f}")
         clips = [to_pcm(p, tempo) for p in mp3s]
         speech = sum(len(c) for c in clips) / SR
 
     gap, tail = GAP, TAIL
-    total = speech + LEAD_IN + gap * (len(clips) - 1) + tail
+    total = speech + LEAD_IN + gap * (len(clips) - 1) + max(0.0, TWIST_PAUSE - gap) * len(twist_indices) + tail
+    if total > max_s - 0.8:
+        over = total - (max_s - 0.8)
+        trim_tail = min(max(0.0, tail - 0.65), over)
+        tail -= trim_tail
+        over -= trim_tail
+        if over > 0:
+            gap = max(0.18, gap - over / max(1, len(clips) - 1))
     if total < min_s + 0.5:  # demasiado corto: alargar pausas (holds visuales) y cola
         missing = min_s + 0.5 - total
         extra_gap = min(1.0, missing / max(1, len(clips) - 1))
@@ -321,9 +333,7 @@ def main() -> int:
         parts.append(c)
         t += len(c) / SR
         if i < len(clips) - 1:
-            nxt = scenes[i + 1]
-            is_twist = (i + 1 in (9, 10, 11) and nxt.get("sfx") in ("impact", "riser", "ding")) or (i + 1 == 9)
-            pause = max(gap, TWIST_PAUSE) if is_twist else gap
+            pause = max(gap, TWIST_PAUSE) if i in twist_indices else gap
         else:
             pause = tail
         parts.append(np.zeros(int(pause * SR), np.float32))

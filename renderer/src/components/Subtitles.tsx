@@ -67,8 +67,8 @@ export const Subtitles: React.FC<{words: Word[]}> = ({words}) => {
       display: 'flex', alignItems: 'center', justifyContent: 'center',
     }}>
       <div style={{
-        display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '8px 14px',
-        padding: '10px 22px', borderRadius: 22, background: palette.subtitleBg,
+        display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '10px 24px',
+        padding: '10px 24px', borderRadius: 22, background: palette.subtitleBg,
         transform: `scale(${0.86 + 0.14 * pop})`, opacity: Math.min(1, pop * 1.8),
       }}>
         {chunk.words.map((w, i) => {
@@ -90,7 +90,7 @@ export const Subtitles: React.FC<{words: Word[]}> = ({words}) => {
             <span key={i} style={{
               fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1.08, textTransform: 'uppercase',
               color: active ? palette.white : palette.muted,
-              WebkitTextStroke: `10px ${palette.ink}`, paintOrder: 'stroke fill',
+              WebkitTextStroke: `8px ${palette.ink}`, paintOrder: 'stroke fill',
               textShadow: '0 6px 0 rgba(0,0,0,0.45)',
               transform: `scale(${active ? 1.06 : 1})`, display: 'inline-block', whiteSpace: 'nowrap',
             }}>{w.text}</span>

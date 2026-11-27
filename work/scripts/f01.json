@@ -18,8 +18,8 @@
         "label": "S&P 500"
       },
       "b": {
-        "series": "gold",
-        "label": "Oro"
+        "series": "tbill_3m",
+        "label": "Bonos T-bills"
       },
       "contributions": [],
       "event_markers": [
@@ -42,13 +42,13 @@
   "scenes": [
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "ORO VS MERCADO",
+      "headline": "BONOS VS BOLSA",
       "sfx": "impact",
       "camera_motion": "zoom_in",
       "image_prompt": "Low poly 3D symbolic scene for El mito de guardar dinero seguro: T-bills vs S&P 500 con dividendos",
       "visual_tags": [
-        "oro",
-        "lingotes",
+        "banco",
+        "boveda",
         "balanza",
         "comparativa"
       ],
@@ -56,8 +56,8 @@
       "overlay_data": {
         "text": "DUELO REAL"
       },
-      "narration": "Muchos creen al oro imbatible, pero desde 1985 los datos dicen otra cosa.",
-      "_raw": "Muchos creen al oro imbatible, pero desde 1985 los datos dicen otra cosa."
+      "narration": "Guardar tu dinero en bonos parece seguro, pero desde 1985 sale carísimo.",
+      "_raw": "Guardar tu dinero en bonos parece seguro, pero desde 1985 sale carísimo."
     },
     {
       "visual_mode": "ai_3d_scene",
@@ -75,8 +75,8 @@
       "overlay_data": {
         "text": "1985"
       },
-      "narration": "Enfrentamos S&P 500 contra Oro desde 1985 hasta 2025.",
-      "_raw": "Enfrentamos S&P 500 contra Oro desde 1985 hasta 2025."
+      "narration": "Enfrentamos S&P 500 con dividendos contra Bonos T-bills desde 1985 hasta hoy.",
+      "_raw": "Enfrentamos S&P 500 con dividendos contra Bonos T-bills desde 1985 hasta hoy."
     },
     {
       "visual_mode": "full_chart",
@@ -142,29 +142,29 @@
       "type": "line_chart",
       "dataset": "d1",
       "sfx": "riser",
-      "headline": "HASTA 2025",
+      "headline": "RESULTADO FINAL",
       "narration": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}.",
       "_raw": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "MIENTRAS ORO",
+      "headline": "MIENTRAS BONOS",
       "sfx": "pop",
       "camera_motion": "pan_up",
       "image_prompt": "Minimalist low poly vault and piggy bank under cool slate light",
       "visual_tags": [
-        "oro",
-        "lingotes",
-        "balanza",
-        "metal"
+        "banco",
+        "alcancia",
+        "boveda",
+        "ahorro"
       ],
       "overlay_type": "stat",
       "overlay_data": {
         "metric": "d1.final_b|screen",
-        "label": "en oro"
+        "label": "en bonos"
       },
-      "narration": "Mismas fechas y mismo capital: Oro quedó en {d1.final_b}.",
-      "_raw": "Mismas fechas y mismo capital: Oro quedó en {d1.final_b}."
+      "narration": "Mismas fechas y mismo capital: Bonos T-bills quedó en {d1.final_b}.",
+      "_raw": "Mismas fechas y mismo capital: Bonos T-bills quedó en {d1.final_b}."
     },
     {
       "visual_mode": "full_chart",
@@ -172,8 +172,8 @@
       "dataset": "d1",
       "sfx": "pop",
       "headline": "MISMO DINERO",
-      "narration": "Compara {d1.invested} en S&P 500 frente a Oro.",
-      "_raw": "Compara {d1.invested} en S&P 500 frente a Oro."
+      "narration": "Compara {d1.invested} en S&P 500 frente a Bonos T-bills.",
+      "_raw": "Compara {d1.invested} en S&P 500 frente a Bonos T-bills."
     },
     {
       "visual_mode": "ai_3d_scene",
@@ -192,8 +192,8 @@
         "metric": "d1.diff_abs|screen",
         "label": "de diferencia"
       },
-      "narration": "Al cerrar 2025, la ventaja real de S&P 500 llegó a {d1.diff_abs}.",
-      "_raw": "Al cerrar 2025, la ventaja real de S&P 500 llegó a {d1.diff_abs}."
+      "narration": "Al cierre del periodo, la ventaja real de S&P 500 llegó a {d1.diff_abs}.",
+      "_raw": "Al cierre del periodo, la ventaja real de S&P 500 llegó a {d1.diff_abs}."
     },
     {
       "visual_mode": "full_chart",

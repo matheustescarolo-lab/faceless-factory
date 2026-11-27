@@ -18,8 +18,8 @@
         "label": "S&P 500"
       },
       "b": {
-        "series": "gold",
-        "label": "Oro"
+        "series": "tbill_3m",
+        "label": "Bonos T-bills"
       },
       "contributions": [],
       "event_markers": [
@@ -27,8 +27,8 @@
       ]
     }
   ],
-  "title": "Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió cont",
-  "caption": "Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió cont 📊 ¿Qué opción habrías elegido tú?",
+  "title": "Cuando el banco pagó 5% en 2023 y aun así perdió contra la bolsa",
+  "caption": "Cuando el banco pagó 5% en 2023 y aun así perdió contra la bolsa 📊 ¿Qué opción habrías elegido tú?",
   "hashtags": [
     "#finanzas",
     "#inversion",
@@ -39,13 +39,13 @@
   "scenes": [
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "ORO VS MERCADO",
+      "headline": "BONOS VS BOLSA",
       "sfx": "impact",
       "camera_motion": "zoom_in",
       "image_prompt": "Low poly 3D symbolic scene for Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió contra la bolsa",
       "visual_tags": [
-        "oro",
-        "lingotes",
+        "banco",
+        "boveda",
         "balanza",
         "comparativa"
       ],
@@ -53,8 +53,8 @@
       "overlay_data": {
         "text": "DUELO REAL"
       },
-      "narration": "Todos juran que la bolsa siempre gana, pero desde 2022 ganó el oro.",
-      "_raw": "Todos juran que la bolsa siempre gana, pero desde 2022 ganó el oro."
+      "narration": "Tras el golpe de tasas los bonos pagaron alto, pero igual perdieron contra acciones.",
+      "_raw": "Tras el golpe de tasas los bonos pagaron alto, pero igual perdieron contra acciones."
     },
     {
       "visual_mode": "ai_3d_scene",
@@ -72,8 +72,8 @@
       "overlay_data": {
         "text": "2022"
       },
-      "narration": "Comparamos {d1.invested} en S&P 500 frente a Oro desde 2022.",
-      "_raw": "Comparamos {d1.invested} en S&P 500 frente a Oro desde 2022."
+      "narration": "Comparamos {d1.invested} en S&P 500 frente a Bonos T-bills desde 2022.",
+      "_raw": "Comparamos {d1.invested} en S&P 500 frente a Bonos T-bills desde 2022."
     },
     {
       "visual_mode": "full_chart",
@@ -82,8 +82,8 @@
       "focus_year": 2023,
       "sfx": "whoosh",
       "headline": "DESDE 2022",
-      "narration": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden.",
-      "_raw": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden."
+      "narration": "Aunque los bonos subieron fuerte tras el golpe de tasas, las acciones aceleraron más.",
+      "_raw": "Aunque los bonos subieron fuerte tras el golpe de tasas, las acciones aceleraron más."
     },
     {
       "visual_mode": "ai_3d_scene",
@@ -102,8 +102,8 @@
         "metric": "d1.invested|screen",
         "label": "capital total"
       },
-      "narration": "Ambos arrancaron con {d1.invested} en 2022, pero el inicio cambió todo.",
-      "_raw": "Ambos arrancaron con {d1.invested} en 2022, pero el inicio cambió todo."
+      "narration": "Ambos arrancaron con {d1.invested} en 2022 atravesando la tormenta de tasas.",
+      "_raw": "Ambos arrancaron con {d1.invested} en 2022 atravesando la tormenta de tasas."
     },
     {
       "visual_mode": "full_chart",
@@ -112,8 +112,8 @@
       "focus_year": 2024,
       "sfx": "impact",
       "headline": "PUNTO CLAVE",
-      "narration": "Con los años, la distancia entre S&P 500 y Oro despega.",
-      "_raw": "Con los años, la distancia entre S&P 500 y Oro despega."
+      "narration": "Con los años, la distancia entre S&P 500 y Bonos T-bills despega.",
+      "_raw": "Con los años, la distancia entre S&P 500 y Bonos T-bills despega."
     },
     {
       "visual_mode": "ai_3d_scene",
@@ -139,13 +139,13 @@
       "type": "line_chart",
       "dataset": "d1",
       "sfx": "riser",
-      "headline": "HASTA 2025",
+      "headline": "RESULTADO FINAL",
       "narration": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}.",
       "_raw": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "MIENTRAS ORO",
+      "headline": "MIENTRAS BONOS",
       "sfx": "pop",
       "camera_motion": "pan_up",
       "image_prompt": "Minimalist low poly vault and piggy bank under cool slate light",
@@ -157,11 +157,11 @@
       ],
       "overlay_type": "stat",
       "overlay_data": {
-        "metric": "d1.final_a|screen",
-        "label": "en s&p 500"
+        "metric": "d1.final_b|screen",
+        "label": "en bonos"
       },
-      "narration": "Mismas fechas y mismo capital: S&P 500 quedó en {d1.final_a}.",
-      "_raw": "Mismas fechas y mismo capital: S&P 500 quedó en {d1.final_a}."
+      "narration": "Mismas fechas y mismo capital: Bonos T-bills quedó en {d1.final_b}.",
+      "_raw": "Mismas fechas y mismo capital: Bonos T-bills quedó en {d1.final_b}."
     },
     {
       "visual_mode": "full_chart",
@@ -169,8 +169,8 @@
       "dataset": "d1",
       "sfx": "pop",
       "headline": "MISMO DINERO",
-      "narration": "Compara {d1.invested} en S&P 500 frente a Oro.",
-      "_raw": "Compara {d1.invested} en S&P 500 frente a Oro."
+      "narration": "Compara {d1.invested} en S&P 500 frente a Bonos T-bills.",
+      "_raw": "Compara {d1.invested} en S&P 500 frente a Bonos T-bills."
     },
     {
       "visual_mode": "ai_3d_scene",
@@ -182,25 +182,25 @@
         "ganador",
         "balanza",
         "sorpresa",
-        "oro"
+        "bolsa"
       ],
       "overlay_type": "stat",
       "overlay_data": {
         "metric": "d1.diff_abs|screen",
         "label": "de diferencia"
       },
-      "narration": "Al cerrar 2025, la ventaja real de Oro llegó a {d1.diff_abs}.",
-      "_raw": "Al cerrar 2025, la ventaja real de Oro llegó a {d1.diff_abs}."
+      "narration": "Al cierre del periodo, la ventaja real de S&P 500 llegó a {d1.diff_abs}.",
+      "_raw": "Al cierre del periodo, la ventaja real de S&P 500 llegó a {d1.diff_abs}."
     },
     {
       "visual_mode": "full_chart",
       "type": "stat",
-      "metric": "d1.b_vs_a_pct",
-      "label": "ventaja de oro",
+      "metric": "d1.a_vs_b_pct",
+      "label": "ventaja de s&p 500",
       "sfx": "ding",
       "headline": "LA BRECHA",
-      "narration": "Oro ganó por {d1.b_vs_a_pct} según datos históricos.",
-      "_raw": "Oro ganó por {d1.b_vs_a_pct} según datos históricos."
+      "narration": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos.",
+      "_raw": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos."
     },
     {
       "visual_mode": "ai_3d_scene",
@@ -216,11 +216,11 @@
       ],
       "overlay_type": "stat",
       "overlay_data": {
-        "metric": "d1.multiple_b",
-        "label": "en oro"
+        "metric": "d1.multiple_a",
+        "label": "en s&p 500"
       },
-      "narration": "Tu capital en Oro creció {d1.multiple_b} sin adivinar nada.",
-      "_raw": "Tu capital en Oro creció {d1.multiple_b} sin adivinar nada."
+      "narration": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada.",
+      "_raw": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada."
     },
     {
       "visual_mode": "ai_3d_scene",
