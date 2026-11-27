@@ -1,0 +1,235 @@
+{
+  "id": "nf16",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "La paradoja del cumpleaños: por qué 23 personas bastan para coincidir",
+  "angle_hint": "Con 23 personas existen 253 pares posibles, elevando la probabilidad de coincidencia al 50.7%",
+  "title": "Paradoja del cumpleaños: por qué solo 23 personas bastan",
+  "caption": "23 personas forman 253 pares distintos y superan el 50.7% de probabilidad de coincidir 🎂🧮",
+  "hashtags": [
+    "#curiosidades",
+    "#matematicas",
+    "#probabilidad",
+    "#paradoja",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "En un grupo de 23 personas, la probabilidad de que al menos dos compartan cumpleaños es 50.7%",
+      "value": "23 personas = 50.7%",
+      "source_url": "https://www.britannica.com/science/birthday-problem"
+    },
+    {
+      "claim": "Entre 23 personas se forman 253 pares únicos (23 × 22 / 2)",
+      "value": "253 pares (23 × 22 / 2)",
+      "source_url": "https://www.britannica.com/science/birthday-problem"
+    },
+    {
+      "claim": "El año estándar tiene 365 días; la intuición suele pensar en 183 personas",
+      "value": "365 días, intuición 183",
+      "source_url": "https://www.britannica.com/science/birthday-problem"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INTUICIÓN ROTA",
+      "narration": "En una sala con solo 23 personas, es más probable que dos cumplan el mismo día.",
+      "image_prompt": "Low poly 3D symbolic visual for intuición rota",
+      "visual_tags": [
+        "paradoja",
+        "probabilidad",
+        "curiosidades"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 23,
+        "label": "personas bastan"
+      },
+      "_raw": "En una sala con solo 23 personas, es más probable que dos cumplan el mismo día."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ERROR MENTAL",
+      "narration": "Como el año tiene 365 días, tu mente suele imaginar que hacen falta 183.",
+      "image_prompt": "Low poly 3D symbolic visual for el error mental",
+      "visual_tags": [
+        "calendario",
+        "error",
+        "matematicas"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 365,
+        "label": "días del año"
+      },
+      "_raw": "Como el año tiene 365 días, tu mente suele imaginar que hacen falta 183."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA TRAMPA",
+      "narration": "Ese fallo ocurre porque piensas en alguien que coincida contigo, no entre cualquiera.",
+      "image_prompt": "Low poly 3D symbolic visual for la trampa",
+      "visual_tags": [
+        "sesgo",
+        "mente",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ese fallo ocurre porque piensas en alguien que coincida contigo, no entre cualquiera."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PARES REALES",
+      "narration": "Cada persona nueva se compara contra todas las que ya estaban en el cuarto.",
+      "image_prompt": "Low poly 3D symbolic visual for pares reales",
+      "visual_tags": [
+        "red_neuronal",
+        "matematicas",
+        "probabilidad"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada persona nueva se compara contra todas las que ya estaban en el cuarto."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "253 CONEXIONES",
+      "narration": "Con 23 personas no hay 22 comparaciones: existen 253 pares distintos buscando coincidir.",
+      "value": 253,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "pares posibles",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Con 23 personas no hay 22 comparaciones: existen 253 pares distintos buscando coincidir."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "INTUICIÓN VS REALIDAD",
+      "narration": "Compara las 183 personas que intuimos frente a las 23 que exige la matemática.",
+      "bars": [
+        {
+          "label": "Intuición",
+          "value": 183
+        },
+        {
+          "label": "Realidad",
+          "value": 23
+        }
+      ],
+      "prefix": "",
+      "suffix": "",
+      "sfx": "pop",
+      "_raw": "Compara las 183 personas que intuimos frente a las 23 que exige la matemática."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÁLCULO INVERSO",
+      "narration": "Es más fácil calcular la probabilidad de que nadie repita fecha al entrar.",
+      "image_prompt": "Low poly 3D symbolic visual for cálculo inverso",
+      "visual_tags": [
+        "logica",
+        "matematicas",
+        "datos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Es más fácil calcular la probabilidad de que nadie repita fecha al entrar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CADA PASO BAJA",
+      "narration": "Cada nuevo invitado reduce los días libres disponibles entre los 365 del calendario.",
+      "image_prompt": "Low poly 3D symbolic visual for cada paso baja",
+      "visual_tags": [
+        "calendario",
+        "probabilidad",
+        "curiosidades"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada nuevo invitado reduce los días libres disponibles entre los 365 del calendario."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MÁS DE LA MITAD",
+      "narration": "Al llegar a la persona número 23, la probabilidad de coincidencia alcanza 50.7%.",
+      "value": 50.7,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "label": "% de coincidencia",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Al llegar a la persona número 23, la probabilidad de coincidencia alcanza 50.7%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN CIBERSEGURIDAD",
+      "narration": "Esta misma matemática explica los llamados ataques de cumpleaños en criptografía digital.",
+      "image_prompt": "Low poly 3D symbolic visual for en ciberseguridad",
+      "visual_tags": [
+        "seguridad",
+        "criptografia",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esta misma matemática explica los llamados ataques de cumpleaños en criptografía digital."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CRECIMIENTO OCULTO",
+      "narration": "Las conexiones crecen mucho más rápido de lo que nuestro cerebro lineal calcula.",
+      "image_prompt": "Low poly 3D symbolic visual for crecimiento oculto",
+      "visual_tags": [
+        "espiral",
+        "matematicas",
+        "curiosidades"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las conexiones crecen mucho más rápido de lo que nuestro cerebro lineal calcula."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Cuando suben las combinaciones, lo raro se vuelve probable. Guárdalo y pruébalo en grupo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "paradoja",
+        "matematicas",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y PRUÉBALO"
+      },
+      "_raw": "Cuando suben las combinaciones, lo raro se vuelve probable. Guárdalo y pruébalo en grupo."
+    }
+  ]
+}

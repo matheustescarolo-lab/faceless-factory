@@ -1,0 +1,241 @@
+{
+  "id": "nf01",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "El mito del 10% del cerebro: cuánto consume realmente en reposo",
+  "angle_hint": "Pesa apenas 2% del cuerpo pero consume 20% de toda tu energía en reposo",
+  "title": "El mito del 10% del cerebro desmontado por la ciencia",
+  "caption": "Usas el 100% de tu cerebro, incluso durmiendo 🧠 ¿Aún creías el mito del 10%?",
+  "hashtags": [
+    "#ciencia",
+    "#cerebro",
+    "#neurociencia",
+    "#mitos",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "El mito popular afirma que solo usamos 10% del cerebro (dejando 90% inactivo), pero las neuroimágenes muestran uso del 100%",
+      "value": "10% mito (90% apagado) vs 100% real",
+      "source_url": "https://mcgovern.mit.edu/2019/05/07/ask-the-brain-do-we-only-use-10-percent-of-our-brains/"
+    },
+    {
+      "claim": "El cerebro adulto pesa aproximadamente 2% del peso corporal total (~1.4 kg)",
+      "value": "2% del peso (1.4 kg)",
+      "source_url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC124895/"
+    },
+    {
+      "claim": "En reposo el cerebro consume cerca del 20% del oxígeno y glucosa del cuerpo",
+      "value": "20% de la energía",
+      "source_url": "https://mcgovern.mit.edu/2019/05/07/ask-the-brain-do-we-only-use-10-percent-of-our-brains/"
+    },
+    {
+      "claim": "La cita distorsionada suele rastrearse a William James en 1907",
+      "value": "1907",
+      "source_url": "https://mcgovern.mit.edu/2019/05/07/ask-the-brain-do-we-only-use-10-percent-of-our-brains/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MITO DEL CEREBRO",
+      "narration": "Te repitieron que solo usas el 10% de tu cerebro. Es completamente falso.",
+      "image_prompt": "Low poly 3D symbolic visual for el mito del cerebro",
+      "visual_tags": [
+        "cerebro",
+        "ciencia",
+        "mito"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MITO DESMONTADO"
+      },
+      "_raw": "Te repitieron que solo usas el 10% de tu cerebro. Es completamente falso."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ORIGEN EN 1907",
+      "narration": "La frase nació al distorsionar un texto de William James publicado en 1907.",
+      "image_prompt": "Low poly 3D symbolic visual for origen en 1907",
+      "visual_tags": [
+        "historia",
+        "cerebro",
+        "libros"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1907"
+      },
+      "_raw": "La frase nació al distorsionar un texto de William James publicado en 1907."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO QUE DIJO",
+      "narration": "Él hablaba de potencial humano, jamás de neuronas apagadas esperando activarse.",
+      "image_prompt": "Low poly 3D symbolic visual for lo que dijo",
+      "visual_tags": [
+        "mente",
+        "pensamiento",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Él hablaba de potencial humano, jamás de neuronas apagadas esperando activarse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TU CEREBRO REAL",
+      "narration": "Tu cerebro adulto pesa apenas cerca de 1.4 kilogramos en promedio.",
+      "image_prompt": "Low poly 3D symbolic visual for tu cerebro real",
+      "visual_tags": [
+        "cerebro",
+        "ciencia",
+        "biologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 1.4,
+        "suffix": " kg",
+        "decimals": 1,
+        "label": "peso promedio"
+      },
+      "_raw": "Tu cerebro adulto pesa apenas cerca de 1.4 kilogramos en promedio."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PESO CORPORAL",
+      "narration": "Eso representa únicamente el 2% del peso total de tu cuerpo.",
+      "value": 2,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% de tu peso",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Eso representa únicamente el 2% del peso total de tu cuerpo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CONTRASTE",
+      "narration": "Si el 90% estuviera apagado, la evolución lo habría reducido hace milenios.",
+      "image_prompt": "Low poly 3D symbolic visual for el contraste",
+      "visual_tags": [
+        "evolucion",
+        "biologia",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si el 90% estuviera apagado, la evolución lo habría reducido hace milenios."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RESONANCIAS",
+      "narration": "Las resonancias funcionales muestran actividad en prácticamente todas las áreas cada día.",
+      "image_prompt": "Low poly 3D symbolic visual for resonancias",
+      "visual_tags": [
+        "cerebro",
+        "tecnologia",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las resonancias funcionales muestran actividad en prácticamente todas las áreas cada día."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INCLUSO DORMIDO",
+      "narration": "Ni siquiera al dormir se apaga: consolida recuerdos y limpia desechos celulares.",
+      "image_prompt": "Low poly 3D symbolic visual for incluso dormido",
+      "visual_tags": [
+        "sueno",
+        "cerebro",
+        "noche"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ni siquiera al dormir se apaga: consolida recuerdos y limpia desechos celulares."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "PESO VS ENERGÍA",
+      "narration": "Compara lo poco que pesa frente al enorme gasto metabólico que exige.",
+      "bars": [
+        {
+          "label": "Peso %",
+          "value": 2
+        },
+        {
+          "label": "Energía %",
+          "value": 20
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "Compara lo poco que pesa frente al enorme gasto metabólico que exige."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CONSUMO REAL",
+      "narration": "Con solo 2% del peso, consume alrededor del 20% de tu energía.",
+      "value": 20,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% de tu energía",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Con solo 2% del peso, consume alrededor del 20% de tu energía."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "USO TOTAL",
+      "narration": "La neurociencia confirma que usas el 100% de tu cerebro.",
+      "value": 100,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% activo",
+      "raw": false,
+      "sfx": "ding",
+      "_raw": "La neurociencia confirma que usas el 100% de tu cerebro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El límite no es espacio vacío, sino enfoque. Guárdalo y comenta qué mito creías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "enfoque",
+        "mente",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "El límite no es espacio vacío, sino enfoque. Guárdalo y comenta qué mito creías."
+    }
+  ]
+}

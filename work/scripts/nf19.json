@@ -1,0 +1,237 @@
+{
+  "id": "nf19",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El sesgo del costo hundido: por qué cuesta tanto abandonar algo malo",
+  "angle_hint": "Estudio Arkes y Blumer 1985: el 85% siguió un proyecto condenado solo por recordar el dinero ya gastado",
+  "title": "Costo hundido: por qué seguimos perdiendo por orgullo",
+  "caption": "85% siguió financiando un proyecto condenado solo por lo ya gastado 🧠💸 ¿Te ha pasado?",
+  "hashtags": [
+    "#psicologia",
+    "#sesgos",
+    "#decisiones",
+    "#economia",
+    "#mente"
+  ],
+  "facts": [
+    {
+      "claim": "Hal Arkes y Catherine Blumer publicaron el estudio clásico sobre costo hundido en 1985",
+      "value": "1985",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/0749597885900494"
+    },
+    {
+      "claim": "En el experimento de boletos de teatro ($15 vs $13 vs $8), quienes pagaron precio completo asistieron más pese a ser la misma obra",
+      "value": "$15 vs $8",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/0749597885900494"
+    },
+    {
+      "claim": "En el escenario del avión con 90% de $10 millones ya gastados, 85% decidió terminar el proyecto pese a saber que perdería",
+      "value": "85% eligió continuar (90% de $10M gastados)",
+      "source_url": "https://www.sciencedirect.com/science/article/abs/pii/0749597885900494"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEGUIR PERDIENDO",
+      "narration": "Sostienes un proyecto que ya no funciona solo porque invertiste demasiado en él.",
+      "image_prompt": "Low poly 3D symbolic visual for seguir perdiendo",
+      "visual_tags": [
+        "costo_hundido",
+        "psicologia",
+        "sesgo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "COSTO HUNDIDO"
+      },
+      "_raw": "Sostienes un proyecto que ya no funciona solo porque invertiste demasiado en él."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTUDIO 1985",
+      "narration": "En 1985, los psicólogos Arkes y Blumer demostraron cuán fuerte es esta trampa.",
+      "image_prompt": "Low poly 3D symbolic visual for estudio 1985",
+      "visual_tags": [
+        "psicologia",
+        "historia",
+        "datos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1985"
+      },
+      "_raw": "En 1985, los psicólogos Arkes y Blumer demostraron cuán fuerte es esta trampa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BOLETOS DE TEATRO",
+      "narration": "Vendieron abonos de teatro idénticos a distintos precios: unos pagaron 15 y otros 8 dólares.",
+      "image_prompt": "Low poly 3D symbolic visual for boletos de teatro",
+      "visual_tags": [
+        "precio",
+        "decision",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Vendieron abonos de teatro idénticos a distintos precios: unos pagaron 15 y otros 8 dólares."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RESULTADO",
+      "narration": "Quienes pagaron 15 fueron mucho más seguido, aunque la obra era exactamente igual.",
+      "image_prompt": "Low poly 3D symbolic visual for el resultado",
+      "visual_tags": [
+        "sesgo",
+        "dinero",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Quienes pagaron 15 fueron mucho más seguido, aunque la obra era exactamente igual."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL AVIÓN CONDENADO",
+      "narration": "Luego plantearon un dilema: una empresa gastó el 90% de 10 millones en un avión.",
+      "image_prompt": "Low poly 3D symbolic visual for el avión condenado",
+      "visual_tags": [
+        "avion",
+        "negocios",
+        "riesgo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 90,
+        "suffix": "%",
+        "label": "ya gastado"
+      },
+      "_raw": "Luego plantearon un dilema: una empresa gastó el 90% de 10 millones en un avión."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA MALA NOTICIA",
+      "narration": "De pronto un rival lanza un modelo mejor y más barato antes de terminar.",
+      "image_prompt": "Low poly 3D symbolic visual for la mala noticia",
+      "visual_tags": [
+        "competencia",
+        "crisis",
+        "negocios"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "De pronto un rival lanza un modelo mejor y más barato antes de terminar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO RACIONAL",
+      "narration": "Lo gastado no vuelve jamás; solo importa si el último millón generará retorno.",
+      "image_prompt": "Low poly 3D symbolic visual for lo racional",
+      "visual_tags": [
+        "logica",
+        "balanza",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Lo gastado no vuelve jamás; solo importa si el último millón generará retorno."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PERO EL 85% SIGUIÓ",
+      "narration": "Al recordar los 10 millones previos, el 85% decidió seguir tirando dinero.",
+      "value": 85,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% siguió perdiendo",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Al recordar los 10 millones previos, el 85% decidió seguir tirando dinero."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL EFECTO CONCORDE",
+      "narration": "En la vida real pasó igual con el avión Concorde: siguieron para no admitir derrota.",
+      "image_prompt": "Low poly 3D symbolic visual for el efecto concorde",
+      "visual_tags": [
+        "avion",
+        "historia",
+        "error"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En la vida real pasó igual con el avión Concorde: siguieron para no admitir derrota."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL VERDADERO MOTOR",
+      "narration": "No queremos parecernos a alguien que desperdició tiempo, dinero o reputación.",
+      "image_prompt": "Low poly 3D symbolic visual for el verdadero motor",
+      "visual_tags": [
+        "ego",
+        "mente",
+        "psicologia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No queremos parecernos a alguien que desperdició tiempo, dinero o reputación."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PREGUNTA CLAVE",
+      "narration": "Si hoy empezaras desde cero, ¿volverías a elegir exactamente lo mismo?",
+      "image_prompt": "Low poly 3D symbolic visual for la pregunta clave",
+      "visual_tags": [
+        "decision",
+        "eleccion",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "¿EMPEZARÍAS HOY?"
+      },
+      "_raw": "Si hoy empezaras desde cero, ¿volverías a elegir exactamente lo mismo?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Soltar a tiempo ahorra tu futuro. Guárdalo y comenta qué te costó dejar atrás.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "psicologia",
+        "decision"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Soltar a tiempo ahorra tu futuro. Guárdalo y comenta qué te costó dejar atrás."
+    }
+  ]
+}

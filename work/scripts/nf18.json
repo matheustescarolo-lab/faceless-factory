@@ -1,0 +1,235 @@
+{
+  "id": "nf18",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "El Imperio Romano y la devaluación silenciosa del denario de plata",
+  "angle_hint": "De 95% plata bajo Augusto a menos de 5% en el siglo III: inflación antigua y pérdida de confianza",
+  "title": "Cómo Roma destruyó su propia moneda de 95% a 5% plata",
+  "caption": "Sin imprimir billetes, Roma diluyó el denario de 95% plata a menos de 5% 🪙🏛️",
+  "hashtags": [
+    "#historia",
+    "#roma",
+    "#economia",
+    "#inflacion",
+    "#dinero"
+  ],
+  "facts": [
+    {
+      "claim": "Bajo el emperador Augusto, el denario romano tenía alrededor de 95% de pureza de plata (~3.9 gramos)",
+      "value": "95% plata (3.9 g)",
+      "source_url": "https://www.ngccoin.com/news/article/5245/"
+    },
+    {
+      "claim": "Hacia el año 194 bajo Septimio Severo el contenido de plata cayó cerca del 50%",
+      "value": "194 d.C. ~50% plata",
+      "source_url": "https://www.ngccoin.com/news/article/5245/"
+    },
+    {
+      "claim": "Durante la crisis del siglo III (235-284), el contenido de plata cayó por debajo del 5%",
+      "value": "5% plata (235-284)",
+      "source_url": "https://www.ngccoin.com/news/article/5245/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INFLACIÓN ANTIGUA",
+      "narration": "El Imperio Romano no imprimía papel, pero inventó su propia devaluación silenciosa.",
+      "image_prompt": "Low poly 3D symbolic visual for inflación antigua",
+      "visual_tags": [
+        "roma",
+        "moneda",
+        "historia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CAÍDA DEL DENARIO"
+      },
+      "_raw": "El Imperio Romano no imprimía papel, pero inventó su propia devaluación silenciosa."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "BAJO AUGUSTO",
+      "narration": "Bajo Augusto, el denario era una moneda confiable con casi 95% de plata pura.",
+      "value": 95,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% plata pura",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Bajo Augusto, el denario era una moneda confiable con casi 95% de plata pura."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PROBLEMA FISCAL",
+      "narration": "Pagar legiones, fronteras y obras exigía cada vez más dinero del que entraba.",
+      "image_prompt": "Low poly 3D symbolic visual for el problema fiscal",
+      "visual_tags": [
+        "imperio",
+        "roma",
+        "guerra"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pagar legiones, fronteras y obras exigía cada vez más dinero del que entraba."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ATAJO",
+      "narration": "Sin bancos modernos, varios emperadores fundieron monedas y mezclaron cobre más barato.",
+      "image_prompt": "Low poly 3D symbolic visual for el atajo",
+      "visual_tags": [
+        "moneda",
+        "metal",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin bancos modernos, varios emperadores fundieron monedas y mezclaron cobre más barato."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁS MONEDAS",
+      "narration": "Con la misma plata acuñaban más piezas, esperando que nadie notara la mezcla.",
+      "image_prompt": "Low poly 3D symbolic visual for más monedas",
+      "visual_tags": [
+        "dinero",
+        "trampa",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con la misma plata acuñaban más piezas, esperando que nadie notara la mezcla."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "AÑO 194",
+      "narration": "Para el año 194, bajo Septimio Severo, la plata ya había caído al 50%.",
+      "value": 50,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% plata en 194",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Para el año 194, bajo Septimio Severo, la plata ya había caído al 50%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIGLO III",
+      "narration": "Entre los años 235 y 284, guerras civiles aceleraron el recorte sin freno.",
+      "image_prompt": "Low poly 3D symbolic visual for siglo iii",
+      "visual_tags": [
+        "crisis",
+        "roma",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "235-284"
+      },
+      "_raw": "Entre los años 235 y 284, guerras civiles aceleraron el recorte sin freno."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "PUREZA DE PLATA",
+      "narration": "Mira cómo se evaporó el metal precioso del denario en dos siglos.",
+      "bars": [
+        {
+          "label": "Augusto",
+          "value": 95
+        },
+        {
+          "label": "194 d.C.",
+          "value": 50
+        },
+        {
+          "label": "Siglo III",
+          "value": 5
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "Mira cómo se evaporó el metal precioso del denario en dos siglos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CASI COBRE",
+      "narration": "El denario terminó con menos de 5% de plata, apenas un baño superficial.",
+      "value": 5,
+      "prefix": "<",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% o menos",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "El denario terminó con menos de 5% de plata, apenas un baño superficial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA REACCIÓN",
+      "narration": "La gente guardó las monedas viejas y los comerciantes dispararon todos los precios.",
+      "image_prompt": "Low poly 3D symbolic visual for la reacción",
+      "visual_tags": [
+        "inflacion",
+        "precios",
+        "economia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La gente guardó las monedas viejas y los comerciantes dispararon todos los precios."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RESULTADO",
+      "narration": "La confianza colapsó y amplias zonas regresaron al trueque y pagos en especie.",
+      "image_prompt": "Low poly 3D symbolic visual for el resultado",
+      "visual_tags": [
+        "caida",
+        "roma",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La confianza colapsó y amplias zonas regresaron al trueque y pagos en especie."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Diluir la moneda siempre termina en precios altos. Guárdalo y comenta qué opinas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "moneda",
+        "historia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Diluir la moneda siempre termina en precios altos. Guárdalo y comenta qué opinas."
+    }
+  ]
+}

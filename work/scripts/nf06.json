@@ -1,0 +1,231 @@
+{
+  "id": "nf06",
+  "category": "salud",
+  "script_type": "factual_verified",
+  "topic": "Qué ocurre en tu cerebro durante el sueño profundo",
+  "angle_hint": "Estudio de 2013 en Science (NIH): el espacio entre neuronas se expande 60% para limpiar desechos",
+  "title": "El sistema de limpieza nocturna de tu cerebro",
+  "caption": "Mientras duermes profundo, el espacio entre tus neuronas se abre hasta un 60% 🧠✨ ¿Lo conocías?",
+  "hashtags": [
+    "#salud",
+    "#sueno",
+    "#cerebro",
+    "#ciencia",
+    "#neurociencia"
+  ],
+  "facts": [
+    {
+      "claim": "En 2013 el equipo de Maiken Nedergaard publicó en Science el estudio financiado por NIH sobre el sistema glinfático",
+      "value": "2013",
+      "source_url": "https://www.nih.gov/news-events/news-releases/brain-may-flush-out-toxins-during-sleep"
+    },
+    {
+      "claim": "Durante el sueño profundo el espacio intersticial entre células cerebrales se expande cerca de 60%",
+      "value": "60% más espacio",
+      "source_url": "https://www.nih.gov/news-events/news-releases/brain-may-flush-out-toxins-during-sleep"
+    },
+    {
+      "claim": "El líquido cefalorraquídeo fluye y elimina desechos metabólicos como la proteína beta-amiloide",
+      "value": "líquido cefalorraquídeo y beta-amiloide",
+      "source_url": "https://www.nih.gov/news-events/news-releases/brain-may-flush-out-toxins-during-sleep"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LIMPIEZA NOCTURNA",
+      "narration": "Cuando duermes profundo, tu cerebro no descansa: activa su propio turno de limpieza.",
+      "image_prompt": "Low poly 3D symbolic visual for limpieza nocturna",
+      "visual_tags": [
+        "sueno",
+        "cerebro",
+        "salud"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SISTEMA GLINFÁTICO"
+      },
+      "_raw": "Cuando duermes profundo, tu cerebro no descansa: activa su propio turno de limpieza."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN ENIGMA",
+      "narration": "Por décadas nadie entendía cómo el cerebro eliminaba desechos sin sistema linfático clásico.",
+      "image_prompt": "Low poly 3D symbolic visual for un enigma",
+      "visual_tags": [
+        "cerebro",
+        "ciencia",
+        "salud"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por décadas nadie entendía cómo el cerebro eliminaba desechos sin sistema linfático clásico."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HALLAZGO 2013",
+      "narration": "En 2013, investigadores respaldados por el NIH publicaron la respuesta en Science.",
+      "image_prompt": "Low poly 3D symbolic visual for hallazgo 2013",
+      "visual_tags": [
+        "laboratorio",
+        "ciencia",
+        "salud"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2013"
+      },
+      "_raw": "En 2013, investigadores respaldados por el NIH publicaron la respuesta en Science."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DESECHO DIARIO",
+      "narration": "Mientras estás despierto y pensando, las neuronas producen residuos metabólicos sin parar.",
+      "image_prompt": "Low poly 3D symbolic visual for desecho diario",
+      "visual_tags": [
+        "cerebro",
+        "energia",
+        "biologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Mientras estás despierto y pensando, las neuronas producen residuos metabólicos sin parar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL OBSTÁCULO",
+      "narration": "Despierto, el cerebro está tan ocupado procesando información que apenas puede limpiarse.",
+      "image_prompt": "Low poly 3D symbolic visual for el obstáculo",
+      "visual_tags": [
+        "enfoque",
+        "mente",
+        "cerebro"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Despierto, el cerebro está tan ocupado procesando información que apenas puede limpiarse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CAMBIO DE MODO",
+      "narration": "Al entrar en sueño profundo, las células gliales se encogen temporalmente.",
+      "image_prompt": "Low poly 3D symbolic visual for cambio de modo",
+      "visual_tags": [
+        "sueno",
+        "noche",
+        "celula"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al entrar en sueño profundo, las células gliales se encogen temporalmente."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ESPACIO ABIERTO",
+      "narration": "Ese ajuste abre el espacio entre células cerebrales alrededor de un 60%.",
+      "value": 60,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% más espacio",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Ese ajuste abre el espacio entre células cerebrales alrededor de un 60%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL LAVADO",
+      "narration": "Por esos canales ampliados circula líquido cefalorraquídeo que arrastra los desechos.",
+      "image_prompt": "Low poly 3D symbolic visual for el lavado",
+      "visual_tags": [
+        "agua",
+        "cerebro",
+        "salud"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por esos canales ampliados circula líquido cefalorraquídeo que arrastra los desechos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PROTEÍNAS FUERA",
+      "narration": "Entre los residuos removidos figuran fragmentos proteicos acumulados durante la vigilia.",
+      "image_prompt": "Low poly 3D symbolic visual for proteínas fuera",
+      "visual_tags": [
+        "biologia",
+        "ciencia",
+        "salud"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Entre los residuos removidos figuran fragmentos proteicos acumulados durante la vigilia."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ DORMIMOS",
+      "narration": "Esto explica por qué casi toda especie animal necesita dormir pese a quedar vulnerable.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué dormimos",
+      "visual_tags": [
+        "naturaleza",
+        "sueno",
+        "evolucion"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esto explica por qué casi toda especie animal necesita dormir pese a quedar vulnerable."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS TURNOS",
+      "narration": "El cerebro alterna entre pensar de día y hacer mantenimiento estructural de noche.",
+      "image_prompt": "Low poly 3D symbolic visual for dos turnos",
+      "visual_tags": [
+        "ritmo_circadiano",
+        "sueno",
+        "equilibrio"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El cerebro alterna entre pensar de día y hacer mantenimiento estructural de noche."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Dormir no es tiempo perdido: es mantenimiento biológico vital. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "sueno",
+        "salud",
+        "calma"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Dormir no es tiempo perdido: es mantenimiento biológico vital. Guárdalo y comenta."
+    }
+  ]
+}

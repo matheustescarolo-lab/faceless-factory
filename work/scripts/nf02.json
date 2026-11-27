@@ -1,0 +1,247 @@
+{
+  "id": "nf02",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "La Biblioteca de Alejandría no desapareció en un solo incendio",
+  "angle_hint": "Sufrió siglos de declive: purga en 145 a.C., fuego en 48 a.C., guerra en 272 y cierre en 391",
+  "title": "La verdad sobre la Biblioteca de Alejandría",
+  "caption": "No se perdió en una sola noche de fuego 📜 ¿Conocías su verdadero final?",
+  "hashtags": [
+    "#historia",
+    "#alejandria",
+    "#mitos",
+    "#cultura",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Ptolomeo VIII expulsó a eruditos de Alejandría en 145 a.C., iniciando el declive",
+      "value": "145 a.C.",
+      "source_url": "https://www.britannica.com/topic/Library-of-Alexandria"
+    },
+    {
+      "claim": "En el año 48 a.C. el incendio de barcos de Julio César en el puerto quemó almacenes de rollos pero la biblioteca siguió existiendo",
+      "value": "48 a.C.",
+      "source_url": "https://www.britannica.com/topic/Library-of-Alexandria"
+    },
+    {
+      "claim": "Séneca mencionó alrededor de 40,000 rollos perdidos en el puerto",
+      "value": "40,000 rollos",
+      "source_url": "https://www.britannica.com/topic/Library-of-Alexandria"
+    },
+    {
+      "claim": "Durante las guerras bajo Aureliano cerca del año 272 d.C. fue devastado el barrio real",
+      "value": "272 d.C.",
+      "source_url": "https://www.britannica.com/topic/Library-of-Alexandria"
+    },
+    {
+      "claim": "En el año 391 d.C. el emperador Teodosio I ordenó destruir templos paganos como el Serapeo",
+      "value": "391 d.C.",
+      "source_url": "https://www.britannica.com/topic/Library-of-Alexandria"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO FUE UNA NOCHE",
+      "narration": "La Biblioteca de Alejandría no desapareció en un solo incendio apocalíptico.",
+      "image_prompt": "Low poly 3D symbolic visual for no fue una noche",
+      "visual_tags": [
+        "alejandria",
+        "historia",
+        "libros"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MITO HISTÓRICO"
+      },
+      "_raw": "La Biblioteca de Alejandría no desapareció en un solo incendio apocalíptico."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER GOLPE",
+      "narration": "El deterioro comenzó mucho antes: en 145 antes de Cristo expulsaron a sus sabios.",
+      "image_prompt": "Low poly 3D symbolic visual for primer golpe",
+      "visual_tags": [
+        "historia",
+        "roma",
+        "antiguo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "145 a.C."
+      },
+      "_raw": "El deterioro comenzó mucho antes: en 145 antes de Cristo expulsaron a sus sabios."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FUGA DE MENTES",
+      "narration": "Aquel conflicto dinástico dispersó a investigadores por todo el Mediterráneo.",
+      "image_prompt": "Low poly 3D symbolic visual for fuga de mentes",
+      "visual_tags": [
+        "historia",
+        "comercio",
+        "mapa"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aquel conflicto dinástico dispersó a investigadores por todo el Mediterráneo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL AÑO 48",
+      "narration": "En 48 antes de Cristo, Julio César incendió naves en el puerto egipcio.",
+      "image_prompt": "Low poly 3D symbolic visual for el año 48",
+      "visual_tags": [
+        "egipto",
+        "historia",
+        "guerra"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "48 a.C."
+      },
+      "_raw": "En 48 antes de Cristo, Julio César incendió naves en el puerto egipcio."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ROLLOS PERDIDOS",
+      "narration": "Séneca estimó unos 40,000 rollos quemados cerca de los muelles, no toda la colección.",
+      "value": 40000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "rollos en puerto",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Séneca estimó unos 40,000 rollos quemados cerca de los muelles, no toda la colección."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIGUIÓ EN PIE",
+      "narration": "Los registros prueban que eruditos siguieron trabajando en Alejandría décadas después.",
+      "image_prompt": "Low poly 3D symbolic visual for siguió en pie",
+      "visual_tags": [
+        "alejandria",
+        "sabiduria",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Los registros prueban que eruditos siguieron trabajando en Alejandría décadas después."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MENOS FONDOS",
+      "narration": "Con el poder moviéndose hacia Roma, perdió presupuesto y mantenimiento constante.",
+      "image_prompt": "Low poly 3D symbolic visual for menos fondos",
+      "visual_tags": [
+        "roma",
+        "imperio",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con el poder moviéndose hacia Roma, perdió presupuesto y mantenimiento constante."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GUERRA CIVIL",
+      "narration": "Cerca del año 272, combates bajo el emperador Aureliano arrasaron el barrio real.",
+      "image_prompt": "Low poly 3D symbolic visual for guerra civil",
+      "visual_tags": [
+        "guerra",
+        "historia",
+        "caida"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "272 d.C."
+      },
+      "_raw": "Cerca del año 272, combates bajo el emperador Aureliano arrasaron el barrio real."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA BIBLIOTECA HIJA",
+      "narration": "Aún sobrevivía una colección hermana dentro del templo conocido como Serapeo.",
+      "image_prompt": "Low poly 3D symbolic visual for la biblioteca hija",
+      "visual_tags": [
+        "templo",
+        "historia",
+        "antiguo"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aún sobrevivía una colección hermana dentro del templo conocido como Serapeo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GOLPE FINAL",
+      "narration": "En el año 391, un edicto imperial ordenó desmantelar templos paganos y aquel recinto cayó.",
+      "image_prompt": "Low poly 3D symbolic visual for el golpe final",
+      "visual_tags": [
+        "historia",
+        "caida",
+        "imperio"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "391 d.C."
+      },
+      "_raw": "En el año 391, un edicto imperial ordenó desmantelar templos paganos y aquel recinto cayó."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIGLOS DE DESGASTE",
+      "narration": "No la mató una chispa: la apagaron siglos de recortes, purgas y guerras.",
+      "image_prompt": "Low poly 3D symbolic visual for siglos de desgaste",
+      "visual_tags": [
+        "tiempo",
+        "reloj",
+        "historia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No la mató una chispa: la apagaron siglos de recortes, purgas y guerras."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El conocimiento rara vez arde de golpe; suele morir por abandono. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "libros",
+        "sabiduria",
+        "historia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "El conocimiento rara vez arde de golpe; suele morir por abandono. Guárdalo y comenta."
+    }
+  ]
+}

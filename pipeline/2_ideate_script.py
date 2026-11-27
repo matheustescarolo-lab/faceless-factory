@@ -601,24 +601,27 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
                             unverified.append(m)
                 od = s.get("overlay_data") or {}
                 if od.get("value") is not None:
-                    v_str = str(int(od["value"])) if float(od["value"]).is_integer() else str(od["value"])
+                    v_abs = abs(float(od["value"]))
+                    v_str = str(int(v_abs)) if v_abs.is_integer() else str(v_abs)
                     if v_str not in fact_nums:
-                        unverified.append(v_str)
+                        unverified.append(str(od["value"]))
                 if od.get("text"):
                     for m in re.findall(r"\d+(?:[.,]\d+)*", str(od["text"])):
                         if m.replace(",", "") not in fact_nums:
                             unverified.append(m)
                 d = s.get("data") or {}
                 if s.get("type") == "stat" and d.get("value") is not None:
-                    v_str = str(int(d["value"])) if float(d["value"]).is_integer() else str(d["value"])
+                    v_abs = abs(float(d["value"]))
+                    v_str = str(int(v_abs)) if v_abs.is_integer() else str(v_abs)
                     if v_str not in fact_nums:
-                        unverified.append(v_str)
+                        unverified.append(str(d["value"]))
                 for bar in d.get("bars") or []:
                     bv = bar.get("value")
                     if bv is not None:
-                        v_str = str(int(bv)) if float(bv).is_integer() else str(bv)
+                        v_abs = abs(float(bv))
+                        v_str = str(int(v_abs)) if v_abs.is_integer() else str(v_abs)
                         if v_str not in fact_nums:
-                            unverified.append(v_str)
+                            unverified.append(str(bv))
             if unverified:
                 problems.append(f"números no respaldados en facts: {sorted(set(unverified))}")
         return problems

@@ -1,0 +1,247 @@
+{
+  "id": "nf07",
+  "category": "negocios",
+  "script_type": "factual_verified",
+  "topic": "Cómo el contenedor metálico de 1956 cambió el comercio mundial",
+  "angle_hint": "Malcolm McLean bajó el costo portuario de $5.83 a $0.16 por tonelada (-95%)",
+  "title": "La caja de metal que bajó un 95% el costo del comercio",
+  "caption": "Antes de 1956 cargar un barco tomaba días; una simple caja estándar cambió el planeta 🚢",
+  "hashtags": [
+    "#negocios",
+    "#economia",
+    "#historia",
+    "#logistica",
+    "#comercio"
+  ],
+  "facts": [
+    {
+      "claim": "El 26 de abril de 1956 zarpó el barco Ideal X de Malcolm McLean con 58 contenedores",
+      "value": "1956, 58 contenedores",
+      "source_url": "https://transportgeography.org/contents/chapter5/maritime-transportation/containerization-history/"
+    },
+    {
+      "claim": "Cargar carga suelta costaba alrededor de $5.83 por tonelada en 1956",
+      "value": "$5.83 por tonelada",
+      "source_url": "https://transportgeography.org/contents/chapter5/maritime-transportation/containerization-history/"
+    },
+    {
+      "claim": "Con contenedores el costo cayó a menos de $0.16 por tonelada (reducción superior al 95%)",
+      "value": "$0.16 por tonelada (>95% menos)",
+      "source_url": "https://transportgeography.org/contents/chapter5/maritime-transportation/containerization-history/"
+    },
+    {
+      "claim": "El Ideal X se cargó en menos de 8 horas frente a días de estiba manual",
+      "value": "8 horas",
+      "source_url": "https://transportgeography.org/contents/chapter5/maritime-transportation/containerization-history/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CAJA INVISIBLE",
+      "narration": "La innovación que disparó la globalización no fue internet: fue una caja metálica.",
+      "image_prompt": "Low poly 3D symbolic visual for la caja invisible",
+      "visual_tags": [
+        "logistica",
+        "comercio",
+        "negocios"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REVOLUCIÓN 1956"
+      },
+      "_raw": "La innovación que disparó la globalización no fue internet: fue una caja metálica."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ANTES DE 1956",
+      "narration": "Antes de 1956, cada saco y barril se cargaba a mano en los puertos.",
+      "image_prompt": "Low poly 3D symbolic visual for antes de 1956",
+      "visual_tags": [
+        "historia",
+        "comercio",
+        "trabajo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1956"
+      },
+      "_raw": "Antes de 1956, cada saco y barril se cargaba a mano en los puertos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BARCOS PARADOS",
+      "narration": "Un buque pasaba días esperando en muelle y las pérdidas por robo eran enormes.",
+      "image_prompt": "Low poly 3D symbolic visual for barcos parados",
+      "visual_tags": [
+        "barco",
+        "tiempo",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un buque pasaba días esperando en muelle y las pérdidas por robo eran enormes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MALCOLM MCLEAN",
+      "narration": "Un transportista llamado Malcolm McLean propuso mover la caja entera sin abrirla.",
+      "image_prompt": "Low poly 3D symbolic visual for malcolm mclean",
+      "visual_tags": [
+        "idea",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un transportista llamado Malcolm McLean propuso mover la caja entera sin abrirla."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL IDEAL X",
+      "narration": "En abril de 1956 zarpó su barco Ideal X cargando 58 contenedores metálicos.",
+      "image_prompt": "Low poly 3D symbolic visual for el ideal x",
+      "visual_tags": [
+        "comercio",
+        "barco",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 58,
+        "label": "contenedores"
+      },
+      "_raw": "En abril de 1956 zarpó su barco Ideal X cargando 58 contenedores metálicos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VELOCIDAD",
+      "narration": "Cargar toda la nave tomó menos de 8 horas en lugar de días enteros.",
+      "image_prompt": "Low poly 3D symbolic visual for velocidad",
+      "visual_tags": [
+        "reloj",
+        "velocidad",
+        "logistica"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 8,
+        "suffix": " h",
+        "label": "de carga"
+      },
+      "_raw": "Cargar toda la nave tomó menos de 8 horas en lugar de días enteros."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "COSTO POR TONELADA",
+      "narration": "El cambio en el costo de carga portuaria rompió todos los esquemas.",
+      "bars": [
+        {
+          "label": "Manual",
+          "value": 5.83
+        },
+        {
+          "label": "Contenedor",
+          "value": 0.16
+        }
+      ],
+      "prefix": "$",
+      "suffix": "",
+      "sfx": "impact",
+      "_raw": "El cambio en el costo de carga portuaria rompió todos los esquemas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DESPLOME",
+      "narration": "Cargar pasó de 5.83 dólares por tonelada a menos de 0.16 dólares.",
+      "image_prompt": "Low poly 3D symbolic visual for el desplome",
+      "visual_tags": [
+        "precio",
+        "economia",
+        "negocios"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cargar pasó de 5.83 dólares por tonelada a menos de 0.16 dólares."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "AHORRO BRUTAL",
+      "narration": "El costo portuario se hundió más de 95% de un solo golpe.",
+      "value": 95,
+      "prefix": "-",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% más barato",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "El costo portuario se hundió más de 95% de un solo golpe."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTÁNDAR GLOBAL",
+      "narration": "Al estandarizarse las medidas, un mismo bloque saltaba de barco a tren y camión.",
+      "image_prompt": "Low poly 3D symbolic visual for estándar global",
+      "visual_tags": [
+        "global",
+        "comercio",
+        "mundo"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al estandarizarse las medidas, un mismo bloque saltaba de barco a tren y camión."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RESULTADO",
+      "narration": "Fabricar al otro lado del planeta se volvió viable y nació el comercio actual.",
+      "image_prompt": "Low poly 3D symbolic visual for el resultado",
+      "visual_tags": [
+        "economia",
+        "industria",
+        "mundo"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Fabricar al otro lado del planeta se volvió viable y nació el comercio actual."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "A veces estandarizar lo aburrido cambia el mundo entero. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "engranajes",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "A veces estandarizar lo aburrido cambia el mundo entero. Guárdalo y comenta."
+    }
+  ]
+}

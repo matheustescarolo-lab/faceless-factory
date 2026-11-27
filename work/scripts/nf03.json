@@ -1,0 +1,235 @@
+{
+  "id": "nf03",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El sesgo de supervivencia: la lección de los aviones de la Segunda Guerra",
+  "angle_hint": "En 1943 Abraham Wald demostró que el blindaje debía ir donde NO había agujeros de bala",
+  "title": "El sesgo de supervivencia que salvó a miles de pilotos",
+  "caption": "Los datos que NO ves suelen importar más que los que sí ves ✈️ ¿Dónde ves este sesgo hoy?",
+  "hashtags": [
+    "#psicologia",
+    "#sesgos",
+    "#datos",
+    "#historia",
+    "#pensamiento"
+  ],
+  "facts": [
+    {
+      "claim": "En 1943 el Grupo de Investigación Estadística de la Universidad de Columbia analizó daños en bombarderos",
+      "value": "1943",
+      "source_url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+    },
+    {
+      "claim": "Los bombarderos que regresaban mostraban impactos en alas y fuselaje, casi ninguno en motores",
+      "value": "alas y fuselaje vs motores",
+      "source_url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+    },
+    {
+      "claim": "El matemático Abraham Wald recomendó blindar los motores, precisamente las zonas sin impactos en aviones retornados",
+      "value": "blindar los motores",
+      "source_url": "https://en.wikipedia.org/wiki/Survivorship_bias"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA TRAMPA VISIBLE",
+      "narration": "Mirar solo a los ganadores puede llevarte a tomar exactamente la peor decisión.",
+      "image_prompt": "Low poly 3D symbolic visual for la trampa visible",
+      "visual_tags": [
+        "sesgo",
+        "avion",
+        "decision"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SESGO OCULTO"
+      },
+      "_raw": "Mirar solo a los ganadores puede llevarte a tomar exactamente la peor decisión."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AÑO 1943",
+      "narration": "En 1943, el ejército buscaba blindar sus bombarderos sin volverlos demasiado pesados.",
+      "image_prompt": "Low poly 3D symbolic visual for año 1943",
+      "visual_tags": [
+        "avion",
+        "historia",
+        "guerra"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1943"
+      },
+      "_raw": "En 1943, el ejército buscaba blindar sus bombarderos sin volverlos demasiado pesados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MAPA DE BALAS",
+      "narration": "Revisaron cada avión que volvió a la base y marcaron todos los impactos.",
+      "image_prompt": "Low poly 3D symbolic visual for el mapa de balas",
+      "visual_tags": [
+        "datos",
+        "analisis",
+        "avion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Revisaron cada avión que volvió a la base y marcaron todos los impactos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PATRÓN",
+      "narration": "Alas, cola y fuselaje regresaban acribillados, mientras los motores aparecían casi intactos.",
+      "image_prompt": "Low poly 3D symbolic visual for el patrón",
+      "visual_tags": [
+        "avion",
+        "ingenieria",
+        "datos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Alas, cola y fuselaje regresaban acribillados, mientras los motores aparecían casi intactos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA IDEA OBVIA",
+      "narration": "El mando concluyó lo intuitivo: reforzar las alas donde caían más disparos.",
+      "image_prompt": "Low poly 3D symbolic visual for la idea obvia",
+      "visual_tags": [
+        "error",
+        "sesgo",
+        "decision"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El mando concluyó lo intuitivo: reforzar las alas donde caían más disparos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ABRAHAM WALD",
+      "narration": "Entonces intervino Abraham Wald, matemático de la Universidad de Columbia, y frenó el plan.",
+      "image_prompt": "Low poly 3D symbolic visual for abraham wald",
+      "visual_tags": [
+        "pensamiento",
+        "logica",
+        "mente"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Entonces intervino Abraham Wald, matemático de la Universidad de Columbia, y frenó el plan."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO QUE FALTABA",
+      "narration": "Les señaló un detalle invisible: solo estudiaban a los aviones que habían sobrevivido.",
+      "image_prompt": "Low poly 3D symbolic visual for lo que faltaba",
+      "visual_tags": [
+        "iceberg",
+        "oculto",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Les señaló un detalle invisible: solo estudiaban a los aviones que habían sobrevivido."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CONTRAPUNTO",
+      "narration": "Un avión perforado en el ala lograba volver; uno herido en el motor caía.",
+      "image_prompt": "Low poly 3D symbolic visual for el contrapunto",
+      "visual_tags": [
+        "avion",
+        "riesgo",
+        "crisis"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un avión perforado en el ala lograba volver; uno herido en el motor caía."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA INVERSIÓN",
+      "narration": "Los agujeros en las alas eran prueba de resistencia, no de debilidad letal.",
+      "image_prompt": "Low poly 3D symbolic visual for la inversión",
+      "visual_tags": [
+        "escudo",
+        "fuerza",
+        "logica"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Los agujeros en las alas eran prueba de resistencia, no de debilidad letal."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GIRO",
+      "narration": "Wald ordenó blindar justo las zonas limpias: los motores y tanques de combustible.",
+      "image_prompt": "Low poly 3D symbolic visual for el giro",
+      "visual_tags": [
+        "escudo",
+        "estrategia",
+        "solucion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BLINDAR LO LIMPIO"
+      },
+      "_raw": "Wald ordenó blindar justo las zonas limpias: los motores y tanques de combustible."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN TU VIDA",
+      "narration": "Hoy pasa igual: solo ves startups exitosas y olvidas a las que quebraron.",
+      "image_prompt": "Low poly 3D symbolic visual for en tu vida",
+      "visual_tags": [
+        "negocios",
+        "sesgo",
+        "psicologia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hoy pasa igual: solo ves startups exitosas y olvidas a las que quebraron."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Antes de copiar un éxito, pregunta por los ausentes. Guárdalo y comenta un ejemplo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "pensamiento",
+        "psicologia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Antes de copiar un éxito, pregunta por los ausentes. Guárdalo y comenta un ejemplo."
+    }
+  ]
+}

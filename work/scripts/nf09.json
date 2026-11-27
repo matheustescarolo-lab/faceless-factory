@@ -1,0 +1,246 @@
+{
+  "id": "nf09",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "Cuántos árboles hay en la Tierra frente a las estrellas de la Vía Láctea",
+  "angle_hint": "Estudio de Nature 2015: ~3 billones de árboles en la Tierra vs 100 a 400 mil millones de estrellas en la Vía Láctea",
+  "title": "Hay más árboles en la Tierra que estrellas en la galaxia",
+  "caption": "3 billones de árboles frente a 400 mil millones de estrellas 🌳✨ Un dato que rompe la intuición.",
+  "hashtags": [
+    "#ciencia",
+    "#espacio",
+    "#naturaleza",
+    "#astronomia",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Un estudio de 2015 en Nature (Crowther et al.) estimó 3.04 billones (3.04 trillion) de árboles en la Tierra",
+      "value": "3.04 billones en 2015 (3,040 mil millones)",
+      "source_url": "https://www.nature.com/articles/nature14967"
+    },
+    {
+      "claim": "Antes de 2015 se estimaban unos 400 mil millones de árboles, usando más de 400,000 mediciones de campo",
+      "value": "400 mil millones previos y 400,000 mediciones",
+      "source_url": "https://www.nature.com/articles/nature14967"
+    },
+    {
+      "claim": "NASA estima entre 100 mil millones y 400 mil millones de estrellas en la Vía Láctea",
+      "value": "100 a 400 mil millones de estrellas",
+      "source_url": "https://science.nasa.gov/universe/galaxies/"
+    },
+    {
+      "claim": "Los árboles en la Tierra superan a las estrellas de la Vía Láctea en proporción aproximada de 7 a 1",
+      "value": "7 a 1",
+      "source_url": "https://www.nature.com/articles/nature14967"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DATO IMPOSIBLE",
+      "narration": "En la Tierra existen más árboles que estrellas en toda la Vía Láctea.",
+      "image_prompt": "Low poly 3D symbolic visual for dato imposible",
+      "visual_tags": [
+        "arbol",
+        "espacio",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "7 VECES MÁS"
+      },
+      "_raw": "En la Tierra existen más árboles que estrellas en toda la Vía Láctea."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NUESTRA GALAXIA",
+      "narration": "Según estimaciones de la NASA, la Vía Láctea alberga hasta 400 mil millones de estrellas.",
+      "image_prompt": "Low poly 3D symbolic visual for nuestra galaxia",
+      "visual_tags": [
+        "planeta",
+        "espacio",
+        "astronomia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 400,
+        "suffix": " mil M",
+        "label": "estrellas máximo"
+      },
+      "_raw": "Según estimaciones de la NASA, la Vía Láctea alberga hasta 400 mil millones de estrellas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO QUE CREÍAMOS",
+      "narration": "Antes de 2015, la ciencia calculaba una cifra similar de árboles en el planeta.",
+      "image_prompt": "Low poly 3D symbolic visual for lo que creíamos",
+      "visual_tags": [
+        "tierra",
+        "naturaleza",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2015"
+      },
+      "_raw": "Antes de 2015, la ciencia calculaba una cifra similar de árboles en el planeta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CENSO REAL",
+      "narration": "Pero un equipo publicado en Nature combinó satélites con 400,000 mediciones en terreno.",
+      "image_prompt": "Low poly 3D symbolic visual for el censo real",
+      "visual_tags": [
+        "satelite",
+        "ciencia",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero un equipo publicado en Nature combinó satélites con 400,000 mediciones en terreno."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SORPRESA GLOBAL",
+      "narration": "El conteo corrigió todo lo que creíamos saber sobre nuestros bosques.",
+      "image_prompt": "Low poly 3D symbolic visual for sorpresa global",
+      "visual_tags": [
+        "arbol",
+        "naturaleza",
+        "descubrimiento"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El conteo corrigió todo lo que creíamos saber sobre nuestros bosques."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ÁRBOLES REALES",
+      "narration": "El resultado alcanzó cerca de 3.04 billones de árboles en todo el planeta.",
+      "value": 3.04,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 2,
+      "label": "billones de árboles",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "El resultado alcanzó cerca de 3.04 billones de árboles en todo el planeta."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "TIERRA VS GALAXIA",
+      "narration": "En miles de millones, los árboles terrestres aplastan a las estrellas galácticas.",
+      "bars": [
+        {
+          "label": "Estrellas",
+          "value": 400
+        },
+        {
+          "label": "Árboles",
+          "value": 3040
+        }
+      ],
+      "prefix": "",
+      "suffix": " mil M",
+      "sfx": "pop",
+      "_raw": "En miles de millones, los árboles terrestres aplastan a las estrellas galácticas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PROPORCIÓN",
+      "narration": "Incluso tomando el cálculo máximo de 400 mil millones, los árboles ganan 7 a 1.",
+      "image_prompt": "Low poly 3D symbolic visual for la proporción",
+      "visual_tags": [
+        "balanza",
+        "comparativa",
+        "ciencia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PROPORCIÓN 7 A 1"
+      },
+      "_raw": "Incluso tomando el cálculo máximo de 400 mil millones, los árboles ganan 7 a 1."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN MATIZ CLAVE",
+      "narration": "Eso sí: si miramos el universo observable completo, las estrellas vuelven a arrasar.",
+      "image_prompt": "Low poly 3D symbolic visual for un matiz clave",
+      "visual_tags": [
+        "telescopio",
+        "universo",
+        "espacio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Eso sí: si miramos el universo observable completo, las estrellas vuelven a arrasar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NUESTRA ESCALA",
+      "narration": "Aun así, nuestra mente subestima casi siempre la escala viva de nuestro propio planeta.",
+      "image_prompt": "Low poly 3D symbolic visual for nuestra escala",
+      "visual_tags": [
+        "tierra",
+        "biologia",
+        "naturaleza"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aun así, nuestra mente subestima casi siempre la escala viva de nuestro propio planeta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERSPECTIVA",
+      "narration": "A veces lo más extraordinario no está a años luz, sino bajo nuestros pies.",
+      "image_prompt": "Low poly 3D symbolic visual for perspectiva",
+      "visual_tags": [
+        "planta",
+        "naturaleza",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "A veces lo más extraordinario no está a años luz, sino bajo nuestros pies."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Los datos reales siempre superan a la intuición. Guárdalo y comenta si lo esperabas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "ciencia",
+        "estrellas",
+        "arbol"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Los datos reales siempre superan a la intuición. Guárdalo y comenta si lo esperabas."
+    }
+  ]
+}

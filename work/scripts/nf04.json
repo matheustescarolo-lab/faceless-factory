@@ -1,0 +1,253 @@
+{
+  "id": "nf04",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "Por qué el GPS fallaría kilómetros al día sin la relatividad de Einstein",
+  "angle_hint": "Gravedad (+45 microsegundos) menos velocidad (-7) = +38 microsegundos diarios (~11 km de error)",
+  "title": "Por qué tu GPS necesita a Einstein cada segundo",
+  "caption": "Sin ajustar 38 microsegundos al día, tu mapa erraría más de 11 km 🛰️ ¿Lo sabías?",
+  "hashtags": [
+    "#tecnologia",
+    "#gps",
+    "#fisica",
+    "#einstein",
+    "#ciencia"
+  ],
+  "facts": [
+    {
+      "claim": "Los satélites GPS orbitan a unos 20,200 kilómetros de altura y ~14,000 km/h",
+      "value": "20,200 km de altura",
+      "source_url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html"
+    },
+    {
+      "claim": "Por relatividad especial (velocidad), sus relojes atrasan 7 microsegundos al día",
+      "value": "-7 microsegundos/día",
+      "source_url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html"
+    },
+    {
+      "claim": "Por relatividad general (menor gravedad), sus relojes adelantan 45 microsegundos al día",
+      "value": "+45 microsegundos/día",
+      "source_url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html"
+    },
+    {
+      "claim": "El desfase neto es de 38 microsegundos diarios, equivalente a ~11 kilómetros de error al día",
+      "value": "38 microsegundos = 11 km diarios",
+      "source_url": "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EINSTEIN EN TU BOLSILLO",
+      "narration": "Cada vez que abres el mapa en tu celular, usas la relatividad de Einstein.",
+      "image_prompt": "Low poly 3D symbolic visual for einstein en tu bolsillo",
+      "visual_tags": [
+        "gps",
+        "satelite",
+        "tecnologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FÍSICA EN VIVO"
+      },
+      "_raw": "Cada vez que abres el mapa en tu celular, usas la relatividad de Einstein."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÓMO FUNCIONA",
+      "narration": "El GPS calcula tu posición midiendo cuánto tarda una señal desde el espacio.",
+      "image_prompt": "Low poly 3D symbolic visual for cómo funciona",
+      "visual_tags": [
+        "satelite",
+        "senal",
+        "tecnologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El GPS calcula tu posición midiendo cuánto tarda una señal desde el espacio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN ÓRBITA",
+      "narration": "Esos satélites orbitan a unos 20,200 kilómetros de altura sobre la Tierra.",
+      "image_prompt": "Low poly 3D symbolic visual for en órbita",
+      "visual_tags": [
+        "satelite",
+        "espacio",
+        "orbita"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 20200,
+        "suffix": " km",
+        "label": "de altura"
+      },
+      "_raw": "Esos satélites orbitan a unos 20,200 kilómetros de altura sobre la Tierra."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RELOJES ATÓMICOS",
+      "narration": "Llevan relojes atómicos ultra precisos porque la luz recorre distancias enormes por microsegundo.",
+      "image_prompt": "Low poly 3D symbolic visual for relojes atómicos",
+      "visual_tags": [
+        "reloj",
+        "gps",
+        "precision"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Llevan relojes atómicos ultra precisos porque la luz recorre distancias enormes por microsegundo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER EFECTO",
+      "narration": "Al moverse tan rápido, la relatividad especial atrasa sus relojes 7 microsegundos diarios.",
+      "image_prompt": "Low poly 3D symbolic visual for primer efecto",
+      "visual_tags": [
+        "velocidad",
+        "satelite",
+        "fisica"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": -7,
+        "suffix": " µs",
+        "label": "por velocidad"
+      },
+      "_raw": "Al moverse tan rápido, la relatividad especial atrasa sus relojes 7 microsegundos diarios."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEGUNDO EFECTO",
+      "narration": "Pero allá arriba hay menos gravedad, y la relatividad general los adelanta 45 microsegundos.",
+      "image_prompt": "Low poly 3D symbolic visual for segundo efecto",
+      "visual_tags": [
+        "gravedad",
+        "einstein",
+        "fisica"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 45,
+        "prefix": "+",
+        "suffix": " µs",
+        "label": "por gravedad"
+      },
+      "_raw": "Pero allá arriba hay menos gravedad, y la relatividad general los adelanta 45 microsegundos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "EFECTO EN RELOJES",
+      "narration": "La gravedad gana a la velocidad y deja un adelanto neto diario.",
+      "bars": [
+        {
+          "label": "Velocidad",
+          "value": 7
+        },
+        {
+          "label": "Gravedad",
+          "value": 45
+        },
+        {
+          "label": "Neto",
+          "value": 38
+        }
+      ],
+      "prefix": "",
+      "suffix": " µs",
+      "sfx": "whoosh",
+      "_raw": "La gravedad gana a la velocidad y deja un adelanto neto diario."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DESFASE NETO",
+      "narration": "Cada día sus relojes corren 38 microsegundos más rápido que en la superficie.",
+      "value": 38,
+      "prefix": "+",
+      "suffix": " µs",
+      "decimals": 0,
+      "label": "microsegundos al día",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Cada día sus relojes corren 38 microsegundos más rápido que en la superficie."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PARECE NADA",
+      "narration": "Treinta y ocho millonésimas de segundo suenan diminutas, pero multiplicadas por la luz asustan.",
+      "image_prompt": "Low poly 3D symbolic visual for parece nada",
+      "visual_tags": [
+        "luz",
+        "ciencia",
+        "tecnologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Treinta y ocho millonésimas de segundo suenan diminutas, pero multiplicadas por la luz asustan."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ERROR DIARIO",
+      "narration": "Sin corregir ese desfase, tu GPS fallaría unos 11 kilómetros cada día.",
+      "value": 11,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km de error diario",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Sin corregir ese desfase, tu GPS fallaría unos 11 kilómetros cada día."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA SOLUCIÓN",
+      "narration": "Por eso los ingenieros ajustan los relojes antes del lanzamiento para compensar el tiempo.",
+      "image_prompt": "Low poly 3D symbolic visual for la solución",
+      "visual_tags": [
+        "ingenieria",
+        "reloj",
+        "satelite"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso los ingenieros ajustan los relojes antes del lanzamiento para compensar el tiempo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La teoría más abstracta guía tu ruta diaria. Guárdalo y comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "gps",
+        "ciencia",
+        "tecnologia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "La teoría más abstracta guía tu ruta diaria. Guárdalo y comenta si lo sabías."
+    }
+  ]
+}

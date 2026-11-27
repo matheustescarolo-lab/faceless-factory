@@ -1,0 +1,228 @@
+{
+  "id": "nf15",
+  "category": "negocios",
+  "script_type": "factual_verified",
+  "topic": "Por qué las aerolíneas venden más boletos que asientos disponibles",
+  "angle_hint": "Entre 5% y 15% de pasajeros no se presentan; la sobreventa optimiza ocupación y el DOT audita rechazos",
+  "title": "Por qué las aerolíneas sobrevenden vuelos a propósito",
+  "caption": "No es un error del sistema: es estadística pura sobre el 5% a 15% que no aborda ✈️📊",
+  "hashtags": [
+    "#negocios",
+    "#economia",
+    "#viajes",
+    "#estadistica",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Históricamente entre 5% y 15% de pasajeros con boleto no se presentan al vuelo (no-show)",
+      "value": "5% a 15%",
+      "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/bumping-oversales"
+    },
+    {
+      "claim": "El Departamento de Transporte de EE.UU. (DOT) reporta rechazos involuntarios por cada 10,000 pasajeros, promediando menos de 1 por cada 10,000",
+      "value": "menos de 1 por cada 10,000 pasajeros",
+      "source_url": "https://www.transportation.gov/individuals/aviation-consumer-protection/bumping-oversales"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES UN ERROR",
+      "narration": "Cuando una aerolínea vende más boletos que asientos, no falló su computadora.",
+      "image_prompt": "Low poly 3D symbolic visual for no es un error",
+      "visual_tags": [
+        "avion",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CÁLCULO DELIBERADO"
+      },
+      "_raw": "Cuando una aerolínea vende más boletos que asientos, no falló su computadora."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ASIENTO PERECEDERO",
+      "narration": "Cuando se cierra la puerta del avión, cada asiento vacío es ingreso perdido para siempre.",
+      "image_prompt": "Low poly 3D symbolic visual for asiento perecedero",
+      "visual_tags": [
+        "avion",
+        "dinero",
+        "negocios"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cuando se cierra la puerta del avión, cada asiento vacío es ingreso perdido para siempre."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LOS AUSENTES",
+      "narration": "Las aerolíneas descubrieron hace décadas un patrón: mucha gente nunca llega al embarque.",
+      "image_prompt": "Low poly 3D symbolic visual for los ausentes",
+      "visual_tags": [
+        "reloj",
+        "aeropuerto",
+        "datos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las aerolíneas descubrieron hace décadas un patrón: mucha gente nunca llega al embarque."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "TASA DE AUSENCIA",
+      "narration": "Según datos del sector, entre 5% y 15% de pasajeros no se presentan.",
+      "bars": [
+        {
+          "label": "Mínimo",
+          "value": 5
+        },
+        {
+          "label": "Máximo",
+          "value": 15
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "pop",
+      "_raw": "Según datos del sector, entre 5% y 15% de pasajeros no se presentan."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CONEXIONES",
+      "narration": "Tráfico, vuelos retrasados y cambios de agenda explican ese margen constante.",
+      "image_prompt": "Low poly 3D symbolic visual for conexiones",
+      "visual_tags": [
+        "avion",
+        "tiempo",
+        "logistica"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Tráfico, vuelos retrasados y cambios de agenda explican ese margen constante."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA FÓRMULA",
+      "narration": "Sus algoritmos estiman cuántos faltarán en cada ruta y venden boletos extra.",
+      "image_prompt": "Low poly 3D symbolic visual for la fórmula",
+      "visual_tags": [
+        "algoritmo",
+        "datos",
+        "negocios"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sus algoritmos estiman cuántos faltarán en cada ruta y venden boletos extra."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUANDO FALLA",
+      "narration": "Si llegan todos, el vuelo queda lleno y primero piden voluntarios con compensación.",
+      "image_prompt": "Low poly 3D symbolic visual for cuando falla",
+      "visual_tags": [
+        "balanza",
+        "negocios",
+        "decision"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si llegan todos, el vuelo queda lleno y primero piden voluntarios con compensación."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DATO DEL DOT",
+      "narration": "El Departamento de Transporte de Estados Unidos audita cada rechazo involuntario.",
+      "image_prompt": "Low poly 3D symbolic visual for el dato del dot",
+      "visual_tags": [
+        "datos",
+        "analisis",
+        "avion"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El Departamento de Transporte de Estados Unidos audita cada rechazo involuntario."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MUY POCO FRECUENTE",
+      "narration": "En promedio, menos de 1 de cada 10,000 pasajeros queda fuera sin quererlo.",
+      "value": 1,
+      "prefix": "<",
+      "suffix": "",
+      "decimals": 0,
+      "label": "de cada 10,000",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "En promedio, menos de 1 de cada 10,000 pasajeros queda fuera sin quererlo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL IMPACTO EN PRECIO",
+      "narration": "Sin sobreventa, volar con asientos vacíos obligaría a subir tarifas para todos.",
+      "image_prompt": "Low poly 3D symbolic visual for el impacto en precio",
+      "visual_tags": [
+        "precio",
+        "economia",
+        "avion"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin sobreventa, volar con asientos vacíos obligaría a subir tarifas para todos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MARGEN AJUSTADO",
+      "narration": "Es un equilibrio frío entre ocupación casi total y costo de compensar excepciones.",
+      "image_prompt": "Low poly 3D symbolic visual for margen ajustado",
+      "visual_tags": [
+        "equilibrio",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Es un equilibrio frío entre ocupación casi total y costo de compensar excepciones."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Detrás de cada boleto hay probabilidad pura. Guárdalo y comenta si te ofrecieron cambio.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "avion",
+        "negocios",
+        "datos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Detrás de cada boleto hay probabilidad pura. Guárdalo y comenta si te ofrecieron cambio."
+    }
+  ]
+}

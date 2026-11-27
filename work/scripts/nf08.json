@@ -1,0 +1,237 @@
+{
+  "id": "nf08",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "Por qué la miel natural de tumbas egipcias no se echa a perder",
+  "angle_hint": "Menos de 18% de humedad, pH ácido de 3 a 4.5 y peróxido enzimático conservan miel 3,000 años",
+  "title": "Por qué la miel puede durar 3,000 años intacta",
+  "caption": "Arqueólogos hallaron miel comestible de 3,000 años en Egipto 🍯 La química detrás es brillante.",
+  "hashtags": [
+    "#curiosidades",
+    "#ciencia",
+    "#historia",
+    "#egipto",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Se han hallado vasijas selladas con miel de alrededor de 3,000 años en tumbas del antiguo Egipto",
+      "value": "3,000 años",
+      "source_url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+    },
+    {
+      "claim": "La miel natural sellada tiene menos de 18% de agua, deshidratando bacterias por ósmosis",
+      "value": "18% de humedad máxima",
+      "source_url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+    },
+    {
+      "claim": "La miel es muy ácida, con un pH entre 3 y 4.5",
+      "value": "pH 3 a 4.5",
+      "source_url": "https://www.smithsonianmag.com/science-nature/the-science-behind-honeys-eternal-shelf-life-1218690/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ALIMENTO ETERNO",
+      "narration": "Se han encontrado vasijas de miel con 3,000 años en Egipto todavía intactas.",
+      "image_prompt": "Low poly 3D symbolic visual for alimento eterno",
+      "visual_tags": [
+        "miel",
+        "egipto",
+        "curiosidades"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 3000,
+        "suffix": " años",
+        "label": "conservada"
+      },
+      "_raw": "Se han encontrado vasijas de miel con 3,000 años en Egipto todavía intactas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES MAGIA",
+      "narration": "No tiene conservantes artificiales: su secreto es una triple barrera química natural.",
+      "image_prompt": "Low poly 3D symbolic visual for no es magia",
+      "visual_tags": [
+        "quimica",
+        "ciencia",
+        "miel"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No tiene conservantes artificiales: su secreto es una triple barrera química natural."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMERA BARRERA",
+      "narration": "La miel pura sellada contiene menos de 18% de agua en su composición.",
+      "image_prompt": "Low poly 3D symbolic visual for primera barrera",
+      "visual_tags": [
+        "agua",
+        "miel",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 18,
+        "suffix": "%",
+        "label": "humedad máxima"
+      },
+      "_raw": "La miel pura sellada contiene menos de 18% de agua en su composición."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ÓSMOSIS LETAL",
+      "narration": "Casi todo microbio necesita agua; al tocar la miel, el azúcar lo deshidrata.",
+      "image_prompt": "Low poly 3D symbolic visual for ósmosis letal",
+      "visual_tags": [
+        "biologia",
+        "quimica",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi todo microbio necesita agua; al tocar la miel, el azúcar lo deshidrata."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEGUNDA BARRERA",
+      "narration": "Además, su entorno es naturalmente ácido y hostil para la mayoría de bacterias.",
+      "image_prompt": "Low poly 3D symbolic visual for segunda barrera",
+      "visual_tags": [
+        "escudo",
+        "quimica",
+        "miel"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Además, su entorno es naturalmente ácido y hostil para la mayoría de bacterias."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ACIDEZ NATURAL",
+      "narration": "Su pH oscila entre 3 y 4.5, un nivel donde casi nada prolifera.",
+      "value": 4.5,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 1,
+      "label": "pH máximo",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Su pH oscila entre 3 y 4.5, un nivel donde casi nada prolifera."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TERCERA BARRERA",
+      "narration": "Al procesar el néctar, las abejas añaden una enzima muy particular.",
+      "image_prompt": "Low poly 3D symbolic visual for tercera barrera",
+      "visual_tags": [
+        "abeja",
+        "naturaleza",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al procesar el néctar, las abejas añaden una enzima muy particular."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ANTISÉPTICO",
+      "narration": "Esa enzima produce ácido glucónico y pequeñas trazas de peróxido de hidrógeno.",
+      "image_prompt": "Low poly 3D symbolic visual for antiséptico",
+      "visual_tags": [
+        "quimica",
+        "abeja",
+        "proteccion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa enzima produce ácido glucónico y pequeñas trazas de peróxido de hidrógeno."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DETALLE CLAVE",
+      "narration": "Pero hay una condición indispensable para durar milenios: mantenerse herméticamente sellada.",
+      "image_prompt": "Low poly 3D symbolic visual for el detalle clave",
+      "visual_tags": [
+        "candado",
+        "miel",
+        "seguridad"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FRASCO SELLADO"
+      },
+      "_raw": "Pero hay una condición indispensable para durar milenios: mantenerse herméticamente sellada."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI ENTRA AIRE",
+      "narration": "Si queda abierta en un lugar húmedo, absorbe agua del ambiente y fermenta.",
+      "image_prompt": "Low poly 3D symbolic visual for si entra aire",
+      "visual_tags": [
+        "agua",
+        "error",
+        "curiosidades"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si queda abierta en un lugar húmedo, absorbe agua del ambiente y fermenta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EGIPTO",
+      "narration": "Las ánforas selladas de barro bloquearon la humedad durante tres milenios completos.",
+      "image_prompt": "Low poly 3D symbolic visual for en egipto",
+      "visual_tags": [
+        "egipto",
+        "piramide",
+        "historia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las ánforas selladas de barro bloquearon la humedad durante tres milenios completos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La química más eficaz lleva millones de años en la naturaleza. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "miel",
+        "ciencia",
+        "curiosidades"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "La química más eficaz lleva millones de años en la naturaleza. Guárdalo y comenta."
+    }
+  ]
+}

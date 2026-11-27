@@ -1,0 +1,244 @@
+{
+  "id": "nf20",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "Cuánta potencia tenía la computadora del Apolo 11 frente a un celular actual",
+  "angle_hint": "En 1969 el AGC aterrizó en la Luna con apenas 4 KB de RAM y 72 KB de ROM a 2 MHz",
+  "title": "La computadora del Apolo 11 tenía apenas 4 KB de RAM",
+  "caption": "Llegaron a la Luna en 1969 con 4 KB de RAM y 72 KB de ROM tejida a mano 🚀📱",
+  "hashtags": [
+    "#tecnologia",
+    "#apolo11",
+    "#espacio",
+    "#historia",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "En 1969 el Apollo Guidance Computer (AGC) diseñado en el MIT guió el alunizaje del Apolo 11",
+      "value": "1969",
+      "source_url": "https://www.nasa.gov/history/alsj/a11/a11.html"
+    },
+    {
+      "claim": "El AGC contaba con 2,048 palabras de RAM (~4 KB) y 36,864 palabras de ROM (~72 KB)",
+      "value": "4 KB RAM y 72 KB ROM",
+      "source_url": "https://www.nasa.gov/history/alsj/a11/a11.html"
+    },
+    {
+      "claim": "Su reloj maestro corría a 2.048 MHz (alrededor de 40,000 instrucciones por segundo)",
+      "value": "2.048 MHz (~40,000 instrucciones/s)",
+      "source_url": "https://www.nasa.gov/history/alsj/a11/a11.html"
+    },
+    {
+      "claim": "Un celular actual de 8 GB de RAM tiene alrededor de 2 millones de veces más memoria RAM",
+      "value": "8 GB = 2 millones de veces más",
+      "source_url": "https://www.nasa.gov/history/alsj/a11/a11.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "4 KB A LA LUNA",
+      "narration": "La computadora que aterrizó en la Luna no podría abrir ni una foto tuya.",
+      "image_prompt": "Low poly 3D symbolic visual for 4 kb a la luna",
+      "visual_tags": [
+        "apolo",
+        "luna",
+        "tecnologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SOLO 4 KB RAM"
+      },
+      "_raw": "La computadora que aterrizó en la Luna no podría abrir ni una foto tuya."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "APOLO 11 EN 1969",
+      "narration": "En 1969, el MIT creó la computadora de guía que llevó humanos a la Luna.",
+      "image_prompt": "Low poly 3D symbolic visual for apolo 11 en 1969",
+      "visual_tags": [
+        "apolo",
+        "historia",
+        "espacio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1969"
+      },
+      "_raw": "En 1969, el MIT creó la computadora de guía que llevó humanos a la Luna."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MEMORIA RAM",
+      "narration": "Tenía únicamente 4 kilobytes de memoria RAM para todos sus cálculos en vuelo.",
+      "value": 4,
+      "prefix": "",
+      "suffix": " KB",
+      "decimals": 0,
+      "label": "KB de RAM",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Tenía únicamente 4 kilobytes de memoria RAM para todos sus cálculos en vuelo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ALMACENAMIENTO",
+      "narration": "Y su memoria fija de programa pesaba apenas 72 kilobytes, tejida a mano con cables.",
+      "value": 72,
+      "prefix": "",
+      "suffix": " KB",
+      "decimals": 0,
+      "label": "KB de ROM",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Y su memoria fija de programa pesaba apenas 72 kilobytes, tejida a mano con cables."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VELOCIDAD",
+      "narration": "Su reloj corría a 2.048 megahercios, ejecutando unas 40,000 instrucciones por segundo.",
+      "image_prompt": "Low poly 3D symbolic visual for velocidad",
+      "visual_tags": [
+        "chip",
+        "procesador",
+        "tecnologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Su reloj corría a 2.048 megahercios, ejecutando unas 40,000 instrucciones por segundo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TU CELULAR HOY",
+      "narration": "Un teléfono promedio con 8 gigabytes de RAM la supera 2 millones de veces.",
+      "image_prompt": "Low poly 3D symbolic visual for tu celular hoy",
+      "visual_tags": [
+        "celular",
+        "tecnologia",
+        "comparativa"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 8,
+        "suffix": " GB",
+        "label": "en tu bolsillo"
+      },
+      "_raw": "Un teléfono promedio con 8 gigabytes de RAM la supera 2 millones de veces."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "MEMORIA DE VUELO",
+      "narration": "Entre 4 kilobytes de RAM y 72 de ROM hicieron historia espacial.",
+      "bars": [
+        {
+          "label": "RAM",
+          "value": 4
+        },
+        {
+          "label": "ROM",
+          "value": 72
+        }
+      ],
+      "prefix": "",
+      "suffix": " KB",
+      "sfx": "whoosh",
+      "_raw": "Entre 4 kilobytes de RAM y 72 de ROM hicieron historia espacial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL SECRETO",
+      "narration": "¿Cómo lograron una misión lunar con menos memoria que un mensaje moderno?",
+      "image_prompt": "Low poly 3D symbolic visual for el secreto",
+      "visual_tags": [
+        "duda",
+        "ingenieria",
+        "espacio"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "¿Cómo lograron una misión lunar con menos memoria que un mensaje moderno?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERO DISTRACCIONES",
+      "narration": "No tenía gráficos ni aplicaciones: dedicaba cada ciclo a navegar y controlar propulsores.",
+      "image_prompt": "Low poly 3D symbolic visual for cero distracciones",
+      "visual_tags": [
+        "enfoque",
+        "codigo",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No tenía gráficos ni aplicaciones: dedicaba cada ciclo a navegar y controlar propulsores."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN PLENO DESCENSO",
+      "narration": "Cuando se saturó al bajar, priorizó automáticamente las tareas críticas y salvó el alunizaje.",
+      "image_prompt": "Low poly 3D symbolic visual for en pleno descenso",
+      "visual_tags": [
+        "apolo",
+        "escudo",
+        "exito"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_right",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PRIORIDAD PURA"
+      },
+      "_raw": "Cuando se saturó al bajar, priorizó automáticamente las tareas críticas y salvó el alunizaje."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PARADOJA",
+      "narration": "Hoy tenemos millones de veces más potencia y a menudo menos enfoque.",
+      "image_prompt": "Low poly 3D symbolic visual for la paradoja",
+      "visual_tags": [
+        "celular",
+        "atencion",
+        "tecnologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hoy tenemos millones de veces más potencia y a menudo menos enfoque."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Importa más el diseño que la potencia bruta. Guárdalo y comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "chip",
+        "apolo",
+        "tecnologia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Importa más el diseño que la potencia bruta. Guárdalo y comenta si lo sabías."
+    }
+  ]
+}

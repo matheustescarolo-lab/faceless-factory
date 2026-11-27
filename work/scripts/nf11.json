@@ -1,0 +1,248 @@
+{
+  "id": "nf11",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El efecto Dunning-Kruger: por qué quien sabe menos confía más",
+  "angle_hint": "Estudio original de Cornell 1999: quienes quedaron en percentil 12 creyeron estar en percentil 62",
+  "title": "Efecto Dunning-Kruger: el dato real del estudio de 1999",
+  "caption": "Quedaron en el percentil 12, pero creyeron estar en el 62 🧠 ¿Dónde ves más este sesgo?",
+  "hashtags": [
+    "#psicologia",
+    "#sesgos",
+    "#cerebro",
+    "#aprendizaje",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Justin Kruger y David Dunning publicaron su estudio original en la Universidad de Cornell en 1999",
+      "value": "1999",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10626367/"
+    },
+    {
+      "claim": "Evaluaron a participantes en cuatro pruebas de humor, lógica y gramática",
+      "value": "4 pruebas",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10626367/"
+    },
+    {
+      "claim": "El cuartil inferior puntuó cerca del percentil 12 pero se autoestimó en el percentil 62",
+      "value": "percentil 12 real vs percentil 62 estimado",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10626367/"
+    },
+    {
+      "claim": "Quienes superaron el percentil 86 tendieron a subestimar su ventaja relativa",
+      "value": "percentil 86",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/10626367/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EXCESO DE CONFIANZA",
+      "narration": "Las personas que menos dominan un tema suelen estar segurísimas de dominarlo.",
+      "image_prompt": "Low poly 3D symbolic visual for exceso de confianza",
+      "visual_tags": [
+        "ego",
+        "psicologia",
+        "sesgo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DUNNING-KRUGER"
+      },
+      "_raw": "Las personas que menos dominan un tema suelen estar segurísimas de dominarlo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CORNELL 1999",
+      "narration": "En 1999, Justin Kruger y David Dunning probaron este fenómeno en Cornell.",
+      "image_prompt": "Low poly 3D symbolic visual for cornell 1999",
+      "visual_tags": [
+        "psicologia",
+        "historia",
+        "datos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1999"
+      },
+      "_raw": "En 1999, Justin Kruger y David Dunning probaron este fenómeno en Cornell."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL EXPERIMENTO",
+      "narration": "Aplicaron 4 pruebas sobre lógica, gramática y humor, y luego pidieron autoevaluarse.",
+      "image_prompt": "Low poly 3D symbolic visual for el experimento",
+      "visual_tags": [
+        "analisis",
+        "psicologia",
+        "logica"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 4,
+        "label": "estudios"
+      },
+      "_raw": "Aplicaron 4 pruebas sobre lógica, gramática y humor, y luego pidieron autoevaluarse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOBLE CARGA",
+      "narration": "Descubrieron una trampa doble en quienes obtenían los puntajes más bajos.",
+      "image_prompt": "Low poly 3D symbolic visual for doble carga",
+      "visual_tags": [
+        "laberinto",
+        "mente",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Descubrieron una trampa doble en quienes obtenían los puntajes más bajos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIN BRÚJULA",
+      "narration": "No solo cometían errores: les faltaba criterio para detectar sus propios fallos.",
+      "image_prompt": "Low poly 3D symbolic visual for sin brújula",
+      "visual_tags": [
+        "sesgo",
+        "espejo",
+        "error"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No solo cometían errores: les faltaba criterio para detectar sus propios fallos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "REAL VS ESTIMADO",
+      "narration": "Mira la brecha del grupo más bajo entre su resultado y su creencia.",
+      "bars": [
+        {
+          "label": "Real",
+          "value": 12
+        },
+        {
+          "label": "Creían",
+          "value": 62
+        }
+      ],
+      "prefix": "",
+      "suffix": "°",
+      "sfx": "impact",
+      "_raw": "Mira la brecha del grupo más bajo entre su resultado y su creencia."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "BRECHA REAL",
+      "narration": "Su puntaje real rondó el percentil 12, pero creyeron estar en el 62.",
+      "value": 62,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "percentil estimado",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Su puntaje real rondó el percentil 12, pero creyeron estar en el 62."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL OTRO EXTREMO",
+      "narration": "Con los expertos ocurrió justo lo contrario al mirar resultados sobre el percentil 86.",
+      "image_prompt": "Low poly 3D symbolic visual for el otro extremo",
+      "visual_tags": [
+        "experto",
+        "mente",
+        "psicologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 86,
+        "label": "percentil alto"
+      },
+      "_raw": "Con los expertos ocurrió justo lo contrario al mirar resultados sobre el percentil 86."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EXPERTOS DUDAN",
+      "narration": "Como el examen les parecía sencillo, asumieron que cualquiera lo resolvía igual.",
+      "image_prompt": "Low poly 3D symbolic visual for expertos dudan",
+      "visual_tags": [
+        "calma",
+        "pensamiento",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Como el examen les parecía sencillo, asumieron que cualquiera lo resolvía igual."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CURA",
+      "narration": "Cuando entrenaron al grupo más bajo, su autoevaluación por fin se volvió realista.",
+      "image_prompt": "Low poly 3D symbolic visual for la cura",
+      "visual_tags": [
+        "aprendizaje",
+        "progreso",
+        "cerebro"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "APRENDER CALIBRA"
+      },
+      "_raw": "Cuando entrenaron al grupo más bajo, su autoevaluación por fin se volvió realista."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA IRONÍA",
+      "narration": "Aprender un poco te humilla porque por fin ves todo lo que ignoras.",
+      "image_prompt": "Low poly 3D symbolic visual for la ironía",
+      "visual_tags": [
+        "espejo",
+        "sabiduria",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aprender un poco te humilla porque por fin ves todo lo que ignoras."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Desconfía de quien nunca duda en temas complejos. Guárdalo y comenta tu experiencia.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "psicologia",
+        "mente"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Desconfía de quien nunca duda en temas complejos. Guárdalo y comenta tu experiencia."
+    }
+  ]
+}

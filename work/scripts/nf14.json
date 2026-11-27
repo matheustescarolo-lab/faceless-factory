@@ -1,0 +1,229 @@
+{
+  "id": "nf14",
+  "category": "salud",
+  "script_type": "factual_verified",
+  "topic": "Cómo la luz matutina sincroniza el reloj biológico humano",
+  "angle_hint": "El núcleo supraquiasmático tiene ~20,000 neuronas que coordinan ciclos de 24 horas vía retina",
+  "title": "El reloj de 20,000 neuronas que controla tu día",
+  "caption": "Tu reloj interno se ajusta con la luz que entra por tus ojos cada mañana ☀️🧠",
+  "hashtags": [
+    "#salud",
+    "#sueno",
+    "#ciencia",
+    "#biologia",
+    "#cerebro"
+  ],
+  "facts": [
+    {
+      "claim": "El núcleo supraquiasmático del hipotálamo contiene alrededor de 20,000 neuronas y actúa como reloj maestro",
+      "value": "20,000 neuronas",
+      "source_url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx"
+    },
+    {
+      "claim": "Los ritmos circadianos coordinan procesos físicos y hormonales en ciclos cercanos a 24 horas",
+      "value": "24 horas",
+      "source_url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx"
+    },
+    {
+      "claim": "La luz captada por células de la retina suprime la melatonina diurna y activa la respuesta matutina de cortisol",
+      "value": "melatonina y cortisol",
+      "source_url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TU RELOJ MAESTRO",
+      "narration": "Dentro de tu cerebro vive un reloj biológico que sincroniza casi cada órgano.",
+      "image_prompt": "Low poly 3D symbolic visual for tu reloj maestro",
+      "visual_tags": [
+        "ritmo_circadiano",
+        "cerebro",
+        "salud"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RELOJ INTERNO"
+      },
+      "_raw": "Dentro de tu cerebro vive un reloj biológico que sincroniza casi cada órgano."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SOLO 20,000 NEURONAS",
+      "narration": "Se llama núcleo supraquiasmático y reúne apenas unas 20,000 neuronas en el hipotálamo.",
+      "value": 20000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "neuronas maestras",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Se llama núcleo supraquiasmático y reúne apenas unas 20,000 neuronas en el hipotálamo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CICLO DE 24 HORAS",
+      "narration": "Desde allí coordina temperatura, alerta y digestión en ciclos cercanos a 24 horas.",
+      "value": 24,
+      "prefix": "",
+      "suffix": " h",
+      "decimals": 0,
+      "label": "horas de ciclo",
+      "raw": false,
+      "sfx": "whoosh",
+      "_raw": "Desde allí coordina temperatura, alerta y digestión en ciclos cercanos a 24 horas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DISPARADOR",
+      "narration": "Pero ese reloj interno necesita una señal externa diaria para no desfasarse: la luz.",
+      "image_prompt": "Low poly 3D symbolic visual for el disparador",
+      "visual_tags": [
+        "sol",
+        "luz",
+        "salud"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero ese reloj interno necesita una señal externa diaria para no desfasarse: la luz."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA RETINA",
+      "narration": "Tus ojos tienen células especializadas que detectan brillo natural incluso sin mirar el sol.",
+      "image_prompt": "Low poly 3D symbolic visual for en la retina",
+      "visual_tags": [
+        "ojo",
+        "biologia",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Tus ojos tienen células especializadas que detectan brillo natural incluso sin mirar el sol."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEÑAL DIRECTA",
+      "narration": "Esas células envían un impulso directo al hipotálamo avisando que empezó el día.",
+      "image_prompt": "Low poly 3D symbolic visual for señal directa",
+      "visual_tags": [
+        "cerebro",
+        "senal",
+        "salud"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esas células envían un impulso directo al hipotálamo avisando que empezó el día."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RESPUESTA DIURNA",
+      "narration": "Al recibir esa señal, el organismo frena la melatonina y eleva el cortisol matutino.",
+      "image_prompt": "Low poly 3D symbolic visual for respuesta diurna",
+      "visual_tags": [
+        "energia",
+        "sol",
+        "salud"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al recibir esa señal, el organismo frena la melatonina y eleva el cortisol matutino."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERIFÉRICOS",
+      "narration": "También sincroniza relojes secundarios en hígado, corazón e intestino.",
+      "image_prompt": "Low poly 3D symbolic visual for periféricos",
+      "visual_tags": [
+        "corazon",
+        "cuerpo",
+        "biologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "También sincroniza relojes secundarios en hígado, corazón e intestino."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUANDO OSCURECE",
+      "narration": "Al caer la noche y bajar la luz, la glándula pineal libera melatonina.",
+      "image_prompt": "Low poly 3D symbolic visual for cuando oscurece",
+      "visual_tags": [
+        "noche",
+        "sueno",
+        "calma"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al caer la noche y bajar la luz, la glándula pineal libera melatonina."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DESFASE MODERNO",
+      "narration": "Vivir en interiores oscuros de día y pantallas brillantes de noche confunde la señal.",
+      "image_prompt": "Low poly 3D symbolic visual for el desfase moderno",
+      "visual_tags": [
+        "pantallas",
+        "ojo",
+        "salud"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SEÑAL CONFUSA"
+      },
+      "_raw": "Vivir en interiores oscuros de día y pantallas brillantes de noche confunde la señal."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA BIOLOGÍA",
+      "narration": "Según el NIH, la constancia de luz y oscuridad sostiene el ritmo circadiano.",
+      "image_prompt": "Low poly 3D symbolic visual for la biología",
+      "visual_tags": [
+        "ritmo_circadiano",
+        "equilibrio",
+        "ciencia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Según el NIH, la constancia de luz y oscuridad sostiene el ritmo circadiano."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Tu cuerpo lee la luz como calendario diario. Guárdalo y comenta a qué hora despiertas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "sol",
+        "salud",
+        "sueno"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Tu cuerpo lee la luz como calendario diario. Guárdalo y comenta a qué hora despiertas."
+    }
+  ]
+}

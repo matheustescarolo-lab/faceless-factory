@@ -1,0 +1,228 @@
+{
+  "id": "nf17",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "Por qué el universo observable mide 93 mil millones de años luz si tiene 13.8 mil millones",
+  "angle_hint": "El espacio mismo se expande: la luz viajó 13.8 mil millones de años y su origen ya está a 46.5 mil millones",
+  "title": "Cómo mide 93 mil millones de años luz un universo de 13.8",
+  "caption": "La luz viajó 13.8 mil millones de años, pero el espacio se estiró a 46.5 por lado 🌌🔭",
+  "hashtags": [
+    "#ciencia",
+    "#universo",
+    "#espacio",
+    "#fisica",
+    "#astronomia"
+  ],
+  "facts": [
+    {
+      "claim": "La edad del universo medida por misiones como Planck (ESA) y WMAP (NASA) es de 13.8 mil millones de años",
+      "value": "13.8 mil millones de años",
+      "source_url": "https://science.nasa.gov/universe/overview/"
+    },
+    {
+      "claim": "El radio del universo observable es de unos 46.5 mil millones de años luz y su diámetro de 93 mil millones",
+      "value": "46.5 mil millones radio / 93 mil millones diámetro",
+      "source_url": "https://science.nasa.gov/universe/overview/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CONTRADICCIÓN",
+      "narration": "Si el universo tiene 13.8 mil millones de años, ¿cómo mide 93 mil millones?",
+      "image_prompt": "Low poly 3D symbolic visual for la contradicción",
+      "visual_tags": [
+        "universo",
+        "espacio",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PARADOJA CÓSMICA"
+      },
+      "_raw": "Si el universo tiene 13.8 mil millones de años, ¿cómo mide 93 mil millones?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL LÍMITE FAMOSO",
+      "narration": "Ningún objeto puede viajar por el espacio más rápido que la luz.",
+      "image_prompt": "Low poly 3D symbolic visual for el límite famoso",
+      "visual_tags": [
+        "luz",
+        "fisica",
+        "espacio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ningún objeto puede viajar por el espacio más rápido que la luz."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "EDAD MEDIDA",
+      "narration": "Misiones como Planck y WMAP fijaron la edad cósmica en 13.8 mil millones de años.",
+      "value": 13.8,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 1,
+      "label": "mil millones de años",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Misiones como Planck y WMAP fijaron la edad cósmica en 13.8 mil millones de años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA TRAMPA MENTAL",
+      "narration": "Por eso muchos esperan un borde máximo de 13.8 mil millones por cada lado.",
+      "image_prompt": "Low poly 3D symbolic visual for la trampa mental",
+      "visual_tags": [
+        "duda",
+        "espacio",
+        "astronomia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso muchos esperan un borde máximo de 13.8 mil millones por cada lado."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA REGLA CLAVE",
+      "narration": "La relatividad limita objetos en el espacio, no la expansión espacial.",
+      "image_prompt": "Low poly 3D symbolic visual for la regla clave",
+      "visual_tags": [
+        "gravedad",
+        "einstein",
+        "fisica"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La relatividad limita objetos en el espacio, no la expansión espacial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CINTA ELÁSTICA",
+      "narration": "Piensa en una hormiga caminando sobre una banda elástica que se estira sin parar.",
+      "image_prompt": "Low poly 3D symbolic visual for cinta elástica",
+      "visual_tags": [
+        "espacio",
+        "ciencia",
+        "logica"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Piensa en una hormiga caminando sobre una banda elástica que se estira sin parar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LUZ EN CAMINO",
+      "narration": "Mientras esa luz viajaba hacia aquí, el cosmos seguía estirándose.",
+      "image_prompt": "Low poly 3D symbolic visual for luz en camino",
+      "visual_tags": [
+        "luz",
+        "universo",
+        "estrellas"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Mientras esa luz viajaba hacia aquí, el cosmos seguía estirándose."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DÓNDE ESTÁ HOY",
+      "narration": "La región que emitió esa luz ya fue arrastrada mucho más lejos por la expansión.",
+      "image_prompt": "Low poly 3D symbolic visual for dónde está hoy",
+      "visual_tags": [
+        "telescopio",
+        "espacio",
+        "astronomia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La región que emitió esa luz ya fue arrastrada mucho más lejos por la expansión."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "RADIO ACTUAL",
+      "narration": "Hoy ese horizonte está a 46.5 mil millones de años luz.",
+      "value": 46.5,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 1,
+      "label": "mil M años luz",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Hoy ese horizonte está a 46.5 mil millones de años luz."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "EDAD VS DIÁMETRO",
+      "narration": "Al sumar ambos lados, el diámetro observable multiplica varias veces la edad.",
+      "bars": [
+        {
+          "label": "Edad",
+          "value": 13.8
+        },
+        {
+          "label": "Radio",
+          "value": 46.5
+        },
+        {
+          "label": "Diámetro",
+          "value": 93
+        }
+      ],
+      "prefix": "",
+      "suffix": "",
+      "sfx": "impact",
+      "_raw": "Al sumar ambos lados, el diámetro observable multiplica varias veces la edad."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DIÁMETRO TOTAL",
+      "narration": "De extremo a extremo, el universo observable alcanza 93 mil millones de años luz.",
+      "value": 93,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "mil M años luz",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "De extremo a extremo, el universo observable alcanza 93 mil millones de años luz."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El escenario mismo también se mueve. Guárdalo y comenta qué tema espacial quieres.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "universo",
+        "ciencia",
+        "espacio"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "El escenario mismo también se mueve. Guárdalo y comenta qué tema espacial quieres."
+    }
+  ]
+}

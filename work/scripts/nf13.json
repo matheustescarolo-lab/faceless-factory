@@ -1,0 +1,239 @@
+{
+  "id": "nf13",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "La enfermedad holandesa: cuando encontrar gas o petróleo frena a un país",
+  "angle_hint": "Tras hallar gas en Groningen en 1959, el florín se encareció y golpeó a la industria; The Economist lo bautizó en 1977",
+  "title": "Enfermedad holandesa: cuando una riqueza daña tu economía",
+  "caption": "Encontrar un recurso gigante puede hundir a tu propia industria ⛽📉 Economía contraintuitiva.",
+  "hashtags": [
+    "#economia",
+    "#historia",
+    "#finanzas",
+    "#industria",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "En 1959 se descubrió el gigantesco yacimiento de gas natural de Groningen en Países Bajos",
+      "value": "1959",
+      "source_url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Dutch-Disease"
+    },
+    {
+      "claim": "En 1977 la revista The Economist acuñó el término enfermedad holandesa para describir la caída manufacturera",
+      "value": "1977",
+      "source_url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Dutch-Disease"
+    },
+    {
+      "claim": "Los economistas Corden y Neary formalizaron el modelo económico en 1982",
+      "value": "1982",
+      "source_url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Dutch-Disease"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RIQUEZA PELIGROSA",
+      "narration": "Descubrir un tesoro bajo tierra puede debilitar al resto de la economía nacional.",
+      "image_prompt": "Low poly 3D symbolic visual for riqueza peligrosa",
+      "visual_tags": [
+        "economia",
+        "industria",
+        "paradoja"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PARADOJA ECONÓMICA"
+      },
+      "_raw": "Descubrir un tesoro bajo tierra puede debilitar al resto de la economía nacional."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GRONINGEN 1959",
+      "narration": "Todo comenzó en 1959 cuando Países Bajos halló un enorme yacimiento de gas.",
+      "image_prompt": "Low poly 3D symbolic visual for groningen 1959",
+      "visual_tags": [
+        "energia",
+        "historia",
+        "economia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1959"
+      },
+      "_raw": "Todo comenzó en 1959 cuando Países Bajos halló un enorme yacimiento de gas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LLUVIA DE DIVISAS",
+      "narration": "Exportar gas trajo miles de millones en moneda extranjera al país en pocos años.",
+      "image_prompt": "Low poly 3D symbolic visual for lluvia de divisas",
+      "visual_tags": [
+        "dinero",
+        "comercio",
+        "economia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Exportar gas trajo miles de millones en moneda extranjera al país en pocos años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO MONEDA",
+      "narration": "Esa avalancha disparó la demanda de su moneda local y la volvió mucho más cara.",
+      "image_prompt": "Low poly 3D symbolic visual for efecto moneda",
+      "visual_tags": [
+        "balanza",
+        "precio",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa avalancha disparó la demanda de su moneda local y la volvió mucho más cara."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GOLPE OCULTO",
+      "narration": "Al encarecerse su moneda, sus fábricas y exportaciones perdieron competitividad afuera.",
+      "image_prompt": "Low poly 3D symbolic visual for el golpe oculto",
+      "visual_tags": [
+        "industria",
+        "caida",
+        "economia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al encarecerse su moneda, sus fábricas y exportaciones perdieron competitividad afuera."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FUGA DE TALENTO",
+      "narration": "Además, capital y trabajadores migraron al sector energético dejando atrás otras industrias.",
+      "image_prompt": "Low poly 3D symbolic visual for fuga de talento",
+      "visual_tags": [
+        "engranajes",
+        "trabajo",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Además, capital y trabajadores migraron al sector energético dejando atrás otras industrias."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AÑO 1977",
+      "narration": "En 1977, la revista The Economist bautizó este fenómeno como enfermedad holandesa.",
+      "image_prompt": "Low poly 3D symbolic visual for año 1977",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "economia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1977"
+      },
+      "_raw": "En 1977, la revista The Economist bautizó este fenómeno como enfermedad holandesa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MODELO EN 1982",
+      "narration": "En 1982 los economistas Corden y Neary formalizaron cómo un auge desplaza a otros sectores.",
+      "image_prompt": "Low poly 3D symbolic visual for modelo en 1982",
+      "visual_tags": [
+        "analisis",
+        "economia",
+        "historia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1982"
+      },
+      "_raw": "En 1982 los economistas Corden y Neary formalizaron cómo un auge desplaza a otros sectores."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RIESGO REAL",
+      "narration": "Si el precio del recurso cae después, el país queda sin industria para sostenerse.",
+      "image_prompt": "Low poly 3D symbolic visual for el riesgo real",
+      "visual_tags": [
+        "crisis",
+        "riesgo",
+        "economia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si el precio del recurso cae después, el país queda sin industria para sostenerse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÓMO EVITARLO",
+      "narration": "El FMI destaca fondos soberanos e inversión productiva para equilibrar esos ingresos.",
+      "image_prompt": "Low poly 3D symbolic visual for cómo evitarlo",
+      "visual_tags": [
+        "escudo",
+        "estrategia",
+        "economia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DIVERSIFICAR"
+      },
+      "_raw": "El FMI destaca fondos soberanos e inversión productiva para equilibrar esos ingresos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "OTROS PAÍSES",
+      "narration": "El mismo patrón se repite hoy en economías dependientes de una sola materia prima.",
+      "image_prompt": "Low poly 3D symbolic visual for otros países",
+      "visual_tags": [
+        "mundo",
+        "comercio",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El mismo patrón se repite hoy en economías dependientes de una sola materia prima."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Depender de una sola fuente de ingresos siempre cobra factura. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "economia",
+        "estrategia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Depender de una sola fuente de ingresos siempre cobra factura. Guárdalo y comenta."
+    }
+  ]
+}

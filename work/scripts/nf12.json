@@ -1,0 +1,232 @@
+{
+  "id": "nf12",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "El 99% del internet internacional no viaja por satélites, sino bajo el mar",
+  "angle_hint": "Según NOAA y TeleGeography, más del 99% de la capacidad intercontinental cruza cables submarinos",
+  "title": "El 99% del internet global viaja por el fondo del mar",
+  "caption": "Creemos que todo va por la nube y satélites, pero el 99% cruza cables submarinos 🌊🔌",
+  "hashtags": [
+    "#tecnologia",
+    "#internet",
+    "#oceano",
+    "#datos",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Más del 99% del tráfico y capacidad de datos intercontinental viaja por cables submarinos de fibra óptica",
+      "value": "99%",
+      "source_url": "https://oceanservice.noaa.gov/facts/submarine-cables.html"
+    },
+    {
+      "claim": "Los satélites cubren menos del 1% del tráfico troncal intercontinental pese a su auge en zonas remotas",
+      "value": "1%",
+      "source_url": "https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ESTÁ EN EL CIELO",
+      "narration": "Cuando mandas un mensaje a otro continente, casi nunca sube a un satélite.",
+      "image_prompt": "Low poly 3D symbolic visual for no está en el cielo",
+      "visual_tags": [
+        "internet",
+        "cables",
+        "oceano"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BAJO EL MAR"
+      },
+      "_raw": "Cuando mandas un mensaje a otro continente, casi nunca sube a un satélite."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MITO DE LA NUBE",
+      "narration": "Llamarla nube hace pensar que tus datos flotan en el aire o el espacio.",
+      "image_prompt": "Low poly 3D symbolic visual for el mito de la nube",
+      "visual_tags": [
+        "nube",
+        "tecnologia",
+        "satelite"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Llamarla nube hace pensar que tus datos flotan en el aire o el espacio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA REALIDAD FÍSICA",
+      "narration": "En realidad cruzan fibras de vidrio del grosor de una manguera en el fondo marino.",
+      "image_prompt": "Low poly 3D symbolic visual for la realidad física",
+      "visual_tags": [
+        "cables",
+        "oceano",
+        "fibra"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En realidad cruzan fibras de vidrio del grosor de una manguera en el fondo marino."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PULSOS DE LUZ",
+      "narration": "Esos cables transmiten pulsos de luz láser a través de miles de kilómetros oscuros.",
+      "image_prompt": "Low poly 3D symbolic visual for pulsos de luz",
+      "visual_tags": [
+        "luz",
+        "fibra",
+        "tecnologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esos cables transmiten pulsos de luz láser a través de miles de kilómetros oscuros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ CABLES",
+      "narration": "La fibra óptica ofrece muchísimo más ancho de banda y menor retraso que el espacio.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué cables",
+      "visual_tags": [
+        "velocidad",
+        "tecnologia",
+        "datos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La fibra óptica ofrece muchísimo más ancho de banda y menor retraso que el espacio."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "TRÁFICO GLOBAL",
+      "narration": "Compara cuánto tráfico intercontinental lleva el mar frente a los satélites.",
+      "bars": [
+        {
+          "label": "Satélites",
+          "value": 1
+        },
+        {
+          "label": "Submarinos",
+          "value": 99
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "Compara cuánto tráfico intercontinental lleva el mar frente a los satélites."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DOMINIO SUBMARINO",
+      "narration": "Según la NOAA y TeleGeography, el 99% del tráfico intercontinental va bajo el mar.",
+      "value": 99,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% por cables marinos",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Según la NOAA y TeleGeography, el 99% del tráfico intercontinental va bajo el mar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "QUEDA UN 1%",
+      "narration": "Los satélites mueven alrededor del 1% troncal, vitales en zonas remotas y barcos.",
+      "image_prompt": "Low poly 3D symbolic visual for queda un 1%",
+      "visual_tags": [
+        "satelite",
+        "espacio",
+        "tecnologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 1,
+        "suffix": "%",
+        "label": "vía satélite"
+      },
+      "_raw": "Los satélites mueven alrededor del 1% troncal, vitales en zonas remotas y barcos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RIESGOS REALES",
+      "narration": "Anclas de buques y terremotos submarinos pueden cortar líneas y obligar a desviar rutas.",
+      "image_prompt": "Low poly 3D symbolic visual for riesgos reales",
+      "visual_tags": [
+        "ancla",
+        "oceano",
+        "riesgo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Anclas de buques y terremotos submarinos pueden cortar líneas y obligar a desviar rutas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BARCOS REPARADORES",
+      "narration": "Por eso existen barcos especializados listos para pescar y soldar fibra en alta mar.",
+      "image_prompt": "Low poly 3D symbolic visual for barcos reparadores",
+      "visual_tags": [
+        "barco",
+        "ingenieria",
+        "oceano"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso existen barcos especializados listos para pescar y soldar fibra en alta mar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COLUMNA INVISIBLE",
+      "narration": "Pagos bancarios, videollamadas y servidores globales dependen de esa red silenciosa.",
+      "image_prompt": "Low poly 3D symbolic visual for columna invisible",
+      "visual_tags": [
+        "economia",
+        "global",
+        "internet"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pagos bancarios, videollamadas y servidores globales dependen de esa red silenciosa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La nube moderna descansa en el fondo oceánico. Guárdalo y comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "cables",
+        "oceano",
+        "tecnologia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "La nube moderna descansa en el fondo oceánico. Guárdalo y comenta si lo sabías."
+    }
+  ]
+}
