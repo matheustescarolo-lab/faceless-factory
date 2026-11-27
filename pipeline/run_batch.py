@@ -96,6 +96,12 @@ def run_stage(name: str, cmd: list[str], envd: dict, logf) -> None:
     logf.write(f"----- {name}: exit {res.returncode} ({time.time() - t0:.1f}s)\n")
     logf.flush()
     if res.returncode != 0:
+        logf.flush()
+        try:  # muestra el final del log en la consola (visible en GitHub Actions)
+            tail = Path(logf.name).read_text(encoding="utf-8", errors="replace").splitlines()[-25:]
+            print("\n".join(f"    | {l}" for l in tail), flush=True)
+        except Exception:
+            pass
         raise RuntimeError(f"{name} exit {res.returncode}")
 
 

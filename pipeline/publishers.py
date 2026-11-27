@@ -11,7 +11,11 @@ from pathlib import Path
 
 import requests
 
-from common import env, log
+from common import env as _env, log
+
+
+def env(name: str, default: str = "") -> str:
+    return (_env(name, default) or "").strip()  # los secrets pegados a veces traen espacios o saltos de linea
 
 STAGE = "publish"
 GRAPH = "https://graph.facebook.com/v23.0"

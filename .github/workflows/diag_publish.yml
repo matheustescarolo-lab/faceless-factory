@@ -1,0 +1,25 @@
+name: diag-publish
+on: workflow_dispatch
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - name: Probar credenciales de YouTube (sin subir nada)
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
+              v = os.environ.get(k, "")
+              print(f"{k}: {'OK' if v.strip() else 'FALTA'} (largo {len(v)}, espacios extra: {v != v.strip()})")
+          data = urllib.parse.urlencode({k2: os.environ[k].strip() for k, k2 in [("YT_CLIENT_ID", "client_id"), ("YT_CLIENT_SECRET", "client_secret"), ("YT_REFRESH_TOKEN", "refresh_token")]} | {"grant_type": "refresh_token"}).encode()
+          try:
+              r = urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=30)
+              print("Token de Google: OK", list(json.load(r).keys()))
+          except urllib.error.HTTPError as e:
+              print("Token de Google: ERROR", e.code, e.read().decode()[:300])
+          PY
