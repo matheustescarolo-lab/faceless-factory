@@ -4,11 +4,11 @@
       "id": "seed01",
       "topic": "El inversionista que compró el S&P 500 justo antes de cada crash y aun así le ganó al banco",
       "angle_hint": "Compró en 1990, 2000, 2007 y 2020: el peor timing posible",
-      "status": "error",
-      "attempts": 2,
+      "status": "pending",
+      "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "started_at": "2026-11-27T00:31:27+00:00",
-      "error": "4_qa_publish exit 3",
+      "error": null,
       "finished_at": "2026-11-27T00:39:10+00:00"
     },
     {

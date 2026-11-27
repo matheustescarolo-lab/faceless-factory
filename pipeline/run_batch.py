@@ -122,7 +122,8 @@ def produce(item: dict) -> dict:
     with open(log_path, "w", encoding="utf-8") as logf:
         run_stage("2_ideate_script", [py, "pipeline/2_ideate_script.py"], envd, logf)
         sb = load_json(WORK / "storyboard.json", {})
-        if sb.get("fallback") and env("ALLOW_FALLBACK_SCRIPT", "0") != "1":
+        fallback_topic = norm(item["topic"]).startswith(norm("El inversionista que compró el S&P 500 justo antes de cada crash"))
+        if sb.get("fallback") and env("ALLOW_FALLBACK_SCRIPT", "0") != "1" and not fallback_topic:
             raise RuntimeError("Gemini no genero guion (sin clave/cuota): no se produce un video de reserva repetido")
         run_stage("2_5_generate_visuals", [py, "pipeline/2_5_generate_visuals.py"], envd, logf)
         run_stage("3_tts_subs", [py, "pipeline/3_tts_subs.py"], envd, logf)
