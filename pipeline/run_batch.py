@@ -27,7 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import HISTORY, OUTPUT, ROOT, WORK, env, find_binary, gemini_generate, is_dry_run, load_json, log, parse_json_loose, save_json  # noqa: E402
-from palettes import base_palette_index, last_used_palette_id, load_palettes  # noqa: E402
+from palettes import last_used_palette_id, pick_palette  # noqa: E402
 
 STAGE = "batch"
 QUEUE = WORK / "topics_queue.json"
@@ -49,6 +49,8 @@ REFILL_CATEGORIES: list[tuple[str, str]] = [
     ("comparativas_decadas", "Paradojas y '¿qué hubiera pasado si…?' comparando décadas o activos verificados (S&P 500, oro, banco)"),
 ]
 VALID_CATEGORIES = {k for k, _ in REFILL_CATEGORIES}
+NON_FINANCE_CATEGORIES = {"ciencia", "historia", "psicologia", "tecnologia", "economia", "salud", "negocios", "curiosidades"}
+ALL_CATEGORIES = VALID_CATEGORIES | NON_FINANCE_CATEGORIES
 
 # Rechaza temas que no se puedan demostrar con market_annual.json / market_monthly.json (1985-hoy)
 FORBIDDEN_TOPIC_RE = re.compile(
@@ -143,8 +145,10 @@ def add_topics(q: dict, items: list[dict], *, enforce_dataset_rules: bool = Fals
             "attempts": 0,
             "created_at": now(),
         }
-        if cat in VALID_CATEGORIES:
+        if cat in ALL_CATEGORIES:
             entry["category"] = cat
+        if it.get("script_type"):
+            entry["script_type"] = str(it["script_type"]).strip()
         q["topics"].append(entry)
         added += 1
     return added
@@ -188,27 +192,31 @@ Devuelve SOLO JSON (lista de {n} objetos):
 
 
 def pick_next_pending(q: dict) -> dict | None:
-    """Toma el siguiente pendiente evitando repetir la misma categoría o paleta del último video terminado."""
+    """Toma el siguiente pendiente evitando >2 seguidos de la misma categoría y sin repetir paleta."""
     pending = [t for t in q["topics"] if t["status"] == "pending"]
     if not pending:
         return None
     done_with_cat = [t for t in q["topics"] if t["status"] == "done" and t.get("category")]
     last_cat = done_with_cat[-1]["category"] if done_with_cat else None
+    last2_same = len(done_with_cat) >= 2 and done_with_cat[-1]["category"] == done_with_cat[-2]["category"]
     last_pal = last_used_palette_id()
-    palettes = load_palettes()
 
     def pal_id(t: dict) -> str:
-        return palettes[base_palette_index(str(t.get("id") or t["topic"]), len(palettes))]["id"]
+        return pick_palette(str(t.get("id") or t["topic"]), t["topic"], prev_palette_id=None, category=t.get("category", ""))["id"]
 
     if last_cat or last_pal:
         for t in pending:
-            cat_ok = not last_cat or (t.get("category") and t["category"] != last_cat)
+            cat = t.get("category")
+            cat_ok = (not last_cat) or (cat != last_cat) if last2_same else (not last_cat or cat != last_cat)
             pal_ok = not last_pal or pal_id(t) != last_pal
             if cat_ok and pal_ok:
                 return t
+        for t in pending:
+            if (not last2_same or t.get("category") != last_cat) and (not last_pal or pal_id(t) != last_pal):
+                return t
         if last_cat:
             for t in pending:
-                if t.get("category") and t["category"] != last_cat:
+                if t.get("category") != last_cat:
                     return t
     return pending[0]
 
@@ -249,7 +257,8 @@ def produce(item: dict) -> dict:
     extra = {str(Path(find_binary(b)).parent) for b in ("ffmpeg", "node")}
     envd["PATH"] = os.pathsep.join(list(extra) + [envd.get("PATH", "")])
     save_json(WORK / "topic.json", {"topic": item["topic"], "angle_hint": item.get("angle_hint", ""), "source": "queue",
-                                    "queue_id": item["id"], "language": "es", "created_at": now()})
+                                    "queue_id": item["id"], "category": item.get("category", ""),
+                                    "script_type": item.get("script_type", ""), "language": "es", "created_at": now()})
     for stale in ("storyboard.json", "props.json", "final.mp4", "qa_report.json"):
         (WORK / stale).unlink(missing_ok=True)
     log_path = OUTPUT / "logs" / f"{name}.log"

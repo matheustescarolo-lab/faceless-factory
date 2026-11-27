@@ -19,6 +19,16 @@ from common import HISTORY, WORK, env, load_config, load_json, log, save_json
 
 STAGE = "1_scout"
 APIFY_ACTOR = "apify~instagram-scraper"
+QUEUE = WORK / "topics_queue.json"
+
+
+def _queue_match(topic_text: str) -> dict | None:
+    q = load_json(QUEUE, None) or {}
+    t_low = topic_text.strip().lower()
+    for item in q.get("topics", []):
+        if str(item.get("topic", "")).strip().lower() == t_low:
+            return item
+    return None
 
 
 def used_topics() -> set[str]:
@@ -110,6 +120,15 @@ def main() -> int:
     if custom:
         log(STAGE, f"CUSTOM_TOPIC: {custom}")
         topic = {"topic": custom, "source": "custom"}
+        qhit = _queue_match(custom)
+        if qhit:
+            topic["queue_id"] = qhit["id"]
+            if qhit.get("category"):
+                topic["category"] = qhit["category"]
+            if qhit.get("angle_hint"):
+                topic["angle_hint"] = qhit["angle_hint"]
+            if qhit.get("script_type"):
+                topic["script_type"] = qhit["script_type"]
     elif env("APIFY_TOKEN"):
         try:
             topic = scout_apify(cfg, env("APIFY_TOKEN"))

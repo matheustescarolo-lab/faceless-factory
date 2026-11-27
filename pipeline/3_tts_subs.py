@@ -28,6 +28,7 @@ os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
 SR = 44100
 LEAD_IN = 0.25      # silencio inicial
 GAP = 0.30          # pausa entre escenas
+TWIST_PAUSE = 0.40  # pausa dramatica (0.3-0.5 s) antes del dato sorpresa
 TAIL = 1.2          # cola final
 TTS_DIR = WORK / "tts"
 
@@ -312,14 +313,19 @@ def main() -> int:
         tail += max(0.0, missing - extra_gap * (len(clips) - 1))
         log(STAGE, f"Narracion corta ({total:.1f}s): pausas {gap:.2f}s, cola {tail:.2f}s")
 
-    # componer pista de voz
+    # componer pista de voz (pausa dramatica antes del giro/dato sorpresa: escenas 10-12 o sfx=impact)
     parts, t = [np.zeros(int(LEAD_IN * SR), np.float32)], LEAD_IN
     for i, (s, c) in enumerate(zip(scenes, clips)):
         s["audio_start"] = round(t, 3)
         s["audio_dur"] = round(len(c) / SR, 3)
         parts.append(c)
         t += len(c) / SR
-        pause = gap if i < len(clips) - 1 else tail
+        if i < len(clips) - 1:
+            nxt = scenes[i + 1]
+            is_twist = (i + 1 in (9, 10, 11) and nxt.get("sfx") in ("impact", "riser", "ding")) or (i + 1 == 9)
+            pause = max(gap, TWIST_PAUSE) if is_twist else gap
+        else:
+            pause = tail
         parts.append(np.zeros(int(pause * SR), np.float32))
         t += pause
     voice = np.concatenate(parts)
@@ -363,12 +369,14 @@ def main() -> int:
         "title": sb.get("title", ""),
         "brandHandle": sb.get("brand_handle", vcfg.get("brand_handle", "")),
         "music": music,
-        "musicVolume": float(env("MUSIC_VOLUME", "0.16")),
+        "musicVolume": float(env("MUSIC_VOLUME", "0.09")),  # ~-21 dB atmosferica con ducking
         "scenes": [{k: s[k] for k in keys if s.get(k) is not None} for s in scenes],
         "words": words,
     }
     if sb.get("palette"):
         props["palette"] = sb["palette"]
+    if sb.get("disclaimer"):
+        props["disclaimer"] = sb["disclaimer"]
     save_json(WORK / "props.json", props)
     sb["scenes"] = scenes
     sb["tts_engine"] = engine

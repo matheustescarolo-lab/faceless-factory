@@ -11,14 +11,14 @@ for (const weight of ['700', '800', '900']) {
 export const FONT = `${fontFamily}, 'Arial Black', Arial, sans-serif`;
 
 export const COLORS = {
-  bgTop: '#12124a',
-  bgBottom: '#3b1a6b',
+  bgTop: '#0B0F19',
+  bgBottom: '#131B2E',
   accent: '#FFD23F',
-  win: '#2EE59D',
-  lose: '#FF5A6E',
-  neutral: '#7AA2FF',
+  win: '#10B981',
+  lose: '#EF4444',
+  neutral: '#3B82F6',
   white: '#FFFFFF',
-  ink: '#0b0b1e',
+  ink: '#060911',
 };
 
 export type TransitionStyle = 'slide' | 'zoom' | 'rise' | 'flip' | 'wipe' | 'fade_scale';
@@ -29,6 +29,7 @@ export type Palette = {
   name: string;
   bgTop: string;
   bgBottom: string;
+  surface: string;
   gridColor: string;
   glowColor: string;
   cubeColors: [string, string, string, string];
@@ -38,6 +39,7 @@ export type Palette = {
   neutral: string;
   crash: string;
   white: string;
+  muted: string;
   ink: string;
   subtitleActive: string;
   subtitleKeyword: string;
@@ -47,25 +49,27 @@ export type Palette = {
 };
 
 export const DEFAULT_PALETTE: Palette = {
-  id: 'midnight_emerald',
-  name: 'Midnight Emerald',
-  bgTop: COLORS.bgTop,
-  bgBottom: COLORS.bgBottom,
-  gridColor: 'rgba(122,162,255,0.35)',
-  glowColor: 'rgba(255,210,63,0.18)',
-  cubeColors: ['#FFD23F', '#2EE59D', '#FF5A6E', '#7AA2FF'],
-  accent: COLORS.accent,
-  win: COLORS.win,
-  lose: COLORS.lose,
-  neutral: COLORS.neutral,
-  crash: COLORS.lose,
-  white: COLORS.white,
-  ink: COLORS.ink,
-  subtitleActive: COLORS.accent,
-  subtitleKeyword: COLORS.win,
-  subtitleBg: 'rgba(5,5,12,0.42)',
+  id: 'dark_tech_emerald',
+  name: 'Dark Tech Emerald',
+  bgTop: '#0B0F19',
+  bgBottom: '#131B2E',
+  surface: '#131B2E',
+  gridColor: 'rgba(16,185,129,0.26)',
+  glowColor: 'rgba(59,130,246,0.20)',
+  cubeColors: ['#10B981', '#3B82F6', '#34D399', '#60A5FA'],
+  accent: '#3B82F6',
+  win: '#10B981',
+  lose: '#EF4444',
+  neutral: '#3B82F6',
+  crash: '#EF4444',
+  white: '#FFFFFF',
+  muted: '#94A3B8',
+  ink: '#060911',
+  subtitleActive: '#FFFFFF',
+  subtitleKeyword: '#10B981',
+  subtitleBg: 'rgba(11,15,25,0.62)',
   subtitleStyle: 'pill',
-  transition: 'slide',
+  transition: 'fade_scale',
 };
 
 export const resolvePalette = (raw?: Partial<Palette> | null): Palette => {

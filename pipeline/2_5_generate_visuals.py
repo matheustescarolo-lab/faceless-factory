@@ -203,6 +203,23 @@ def select_library_image(
     return best_img
 
 
+def choose_video_style(library: list[dict], blocked: set[str], needed: int) -> tuple[str | None, list[dict]]:
+    """Elige un UNICO estilo visual por video (nunca mezcla pixar y low_poly). Prefiere low_poly si cubre el video."""
+    by_style: dict[str, list[dict]] = {}
+    for img in library:
+        if img.get("id") in blocked:
+            continue
+        st = str(img.get("style") or "pixar").lower()
+        by_style.setdefault(st, []).append(img)
+    if not by_style:
+        return None, []
+    # Preferencia editorial: low_poly cuando tiene al menos 4 disponibles o cubre las escenas del video
+    if "low_poly" in by_style and (len(by_style["low_poly"]) >= needed or len(by_style["low_poly"]) >= 4):
+        return "low_poly", by_style["low_poly"]
+    best_style = max(by_style, key=lambda k: (len(by_style[k]), 1 if k == "low_poly" else 0))
+    return best_style, by_style[best_style]
+
+
 # ------------------------------------------------------------------ util
 def cover(img: Image.Image) -> Image.Image:
     img = img.convert("RGB")
@@ -368,16 +385,17 @@ def main() -> int:
         log(STAGE, "IMAGE_PROVIDER=gemini pero falta GEMINI_API_KEY; uso biblioteca/local")
     SCENE_DIR.mkdir(parents=True, exist_ok=True)
 
-    library = load_library() if use_library else []
+    library_all = load_library() if use_library else []
     used_data = load_used_media()
     blocked = blocked_media_ids(used_data, NO_REPEAT_WINDOW)
     video_id = str(sb.get("topic_id") or hashlib.md5(sb.get("topic", "").encode()).hexdigest()[:10])
+    ai_scene_count = sum(1 for s in sb.get("scenes", []) if s.get("visual_mode") == "ai_3d_scene")
+    chosen_style, library = choose_video_style(library_all, blocked, ai_scene_count)
     used_in_video: set[str] = set()
     chosen_ids: list[str] = []
 
-    if library:
-        avail = sum(1 for img in library if img.get("id") not in blocked)
-        log(STAGE, f"biblioteca: {len(library)} imagenes ({avail} disponibles fuera de los ultimos {NO_REPEAT_WINDOW} videos)")
+    if library_all:
+        log(STAGE, f"biblioteca: {len(library_all)} total, estilo={chosen_style or 'none'} ({len(library)} disponibles fuera de los ultimos {NO_REPEAT_WINDOW} videos)")
 
     made = {"library": 0, "cache": 0, "gemini": 0, "local": 0}
     for scene in sb.get("scenes", []):

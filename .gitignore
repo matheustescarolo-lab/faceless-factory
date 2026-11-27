@@ -3,6 +3,7 @@
 node_modules/
 work/*
 !work/topics_queue.json
+!work/scripts/
 output/
 *.mp4
 __pycache__/

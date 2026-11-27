@@ -24,7 +24,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 62364
+      "bytes": 62364,
+      "style": "pixar"
     },
     {
       "id": "lib_002",
@@ -46,7 +47,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 30638
+      "bytes": 30638,
+      "style": "pixar"
     },
     {
       "id": "lib_003",
@@ -68,7 +70,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 95620
+      "bytes": 95620,
+      "style": "pixar"
     },
     {
       "id": "lib_004",
@@ -90,7 +93,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 21426
+      "bytes": 21426,
+      "style": "pixar"
     },
     {
       "id": "lib_005",
@@ -112,7 +116,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 43944
+      "bytes": 43944,
+      "style": "pixar"
     },
     {
       "id": "lib_006",
@@ -134,7 +139,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 41520
+      "bytes": 41520,
+      "style": "pixar"
     },
     {
       "id": "lib_008",
@@ -156,7 +162,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 90712
+      "bytes": 90712,
+      "style": "pixar"
     },
     {
       "id": "lib_009",
@@ -178,7 +185,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 64660
+      "bytes": 64660,
+      "style": "pixar"
     },
     {
       "id": "lib_010",
@@ -200,7 +208,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 28026
+      "bytes": 28026,
+      "style": "pixar"
     },
     {
       "id": "lib_011",
@@ -221,7 +230,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 43308
+      "bytes": 43308,
+      "style": "pixar"
     },
     {
       "id": "lib_012",
@@ -243,7 +253,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 46192
+      "bytes": 46192,
+      "style": "pixar"
     },
     {
       "id": "lib_016",
@@ -264,7 +275,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 82960
+      "bytes": 82960,
+      "style": "pixar"
     },
     {
       "id": "lib_018",
@@ -285,7 +297,8 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 99376
+      "bytes": 99376,
+      "style": "pixar"
     },
     {
       "id": "lib_019",
@@ -306,7 +319,13 @@
       ],
       "width": 768,
       "height": 1376,
-      "bytes": 74270
+      "bytes": 74270,
+      "style": "pixar"
     }
-  ]
+  ],
+  "styles": [
+    "pixar",
+    "low_poly"
+  ],
+  "default_new_style": "low_poly"
 }

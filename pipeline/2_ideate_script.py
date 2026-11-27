@@ -18,10 +18,59 @@ from common import ROOT, WORK, env, gemini_generate, load_config, load_json, log
 from palettes import pick_palette
 
 STAGE = "2_ideate"
+SCRIPTS_DIR = WORK / "scripts"
 MARKET = load_json(ROOT / "pipeline" / "data" / "market_annual.json", {})
 SERIES = MARKET.get("series", {})
 CRASHES = MARKET.get("crash_events", {})
 LAST_YEAR = max((int(y) for s in SERIES.values() for y in s["returns"]), default=2025)
+
+FINANCE_CATEGORIES = {
+    "crisis_historicas", "oro_vs_mercado", "interes_compuesto", "bonos_vs_acciones",
+    "timing_mercado", "ahorro_periodico", "errores_inversionistas", "dividendos_reinvertidos",
+    "tasas_e_inflacion_2022", "comparativas_decadas", "finanzas",
+}
+NON_FINANCE_CATEGORIES = {
+    "ciencia", "historia", "psicologia", "tecnologia", "economia", "salud", "negocios", "curiosidades",
+}
+HEALTH_FORBIDDEN_RE = re.compile(
+    r"\b(dosis|miligramos|mg|receta|automedic\w*|debes\s+tomar|toma\s+\d+|cura\s+(?:el|la|tu)|prescripci[oó]n)\b",
+    re.IGNORECASE,
+)
+
+
+def disclaimer_for(category: str, script_type: str) -> str:
+    cat = (category or "").strip().lower()
+    if cat == "salud":
+        return "Divulgación general, no es consejo médico."
+    if cat in FINANCE_CATEGORIES or (not cat and script_type == "finance_dataset"):
+        return "Contenido educativo, no es recomendación de inversión."
+    return ""
+
+
+def _extract_nums(text: str) -> set[str]:
+    nums: set[str] = set()
+    for raw in re.findall(r"\d+(?:[.,]\d+)*", str(text or "")):
+        cleaned = raw.replace(",", "")
+        nums.add(cleaned)
+        if "." in cleaned:
+            nums.add(cleaned.rstrip("0").rstrip("."))
+            try:
+                nums.add(str(int(round(float(cleaned)))))
+            except ValueError:
+                pass
+        # tambien sub-partes de miles separados por coma (ej. 1,500 -> 1500)
+        for part in re.split(r"[.,]", raw):
+            if part and len(part) >= 2:
+                nums.add(part)
+    return nums
+
+
+def _facts_numbers(facts: list[dict]) -> set[str]:
+    out: set[str] = set()
+    for f in facts:
+        out |= _extract_nums(str(f.get("value", "")))
+        out |= _extract_nums(str(f.get("claim", "")))
+    return out
 
 CHART_TYPES = ["line_chart", "bar_chart", "stat"]
 CAMERA = ["zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "pan_down"]
@@ -318,9 +367,12 @@ Los datos son MENSUALES para sp500_tr y tbill_3m (hasta {LAST_MONTH}) y ANUALES 
 con {{"year": Y, "month_num": M}} en ese mes. Los años que diga la narración deben ser los del dataset.
 Si el tema no encaja con esas series, usa "annual_rate" (supuesto) o kind "values_compare".
 IMPORTANTE: Tu historia y titulares SIEMPRE deben reflejar al ganador REAL según los datos anteriores (por ejemplo, entre 2000-{LAST_YEAR} y 2020-{LAST_YEAR} el oro ganó al S&P 500; entre 1985-{LAST_YEAR} el S&P 500 ganó al oro y el oro ganó al banco). Pon al ganador en "a" siempre que no necesites event_markers del S&P 500; si "b" gana, usa b_vs_a_pct o winner_vs_loser_pct (nunca a_vs_b_pct negativo).
-3) Escribe el guion: 135-155 palabras en total, 12-15 micro-escenas de 2.5-4.5 s (8-14 palabras cada una).
-Estructura: 0-3 s gancho con paradoja concreta; setup del personaje y la regla; escalada con 3-4 hitos (cada hito
-= una escena full_chart line_chart con "focus_year"); revelacion final vs banco; leccion seca de una frase.
+3) Escribe el guion: 135-155 palabras en total, 12-15 micro-escenas de 3.5-4.5 s (8-14 palabras cada una).
+Plantilla obligatoria de 4 bloques:
+- Escena 1 (0-3 s): gancho contraintuitivo directo, SIN saludos.
+- Escenas 2-9: mecanismo y contraste A vs B con 3-4 hitos (cada hito = una escena full_chart line_chart con "focus_year").
+- Escenas 10-12: giro y dato sorpresa (revelación final vs banco / comparativa).
+- Escenas 13-15: cierre seco de 1 frase + invitación breve a guardar o comentar.
 NUNCA escribas cifras de dinero ni porcentajes a mano: usa marcadores {{d1.CLAVE}} (claves: {metric_keys_help()}).
 Para cifras en pantalla (overlay/headline) usa {{d1.CLAVE|screen}}. Los *_drop_pct son caidas: escribe "cayó un {{d1.m1_drop_pct}}", nunca "cayó a". Los años sueltos (2008) si puedes escribirlos.
 Estilo: frases cortas, directo, tuteo latino, cero relleno. PROHIBIDO: {", ".join(BANNED)}.
@@ -412,17 +464,29 @@ def chart_data(scene: dict, ds: dict, prev_focus: dict, palette: dict | None = N
             "source": ds.get("chart_source") or ("Datos mensuales con dividendos · Shiller (Yale) y NYU Stern" if ds.get("verified") else "Cifras ilustrativas")}
 
 
-def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict, palette: dict | None = None, topic_id: str = "") -> tuple[dict, list[str]]:
+def normalize(
+    raw: dict,
+    datasets: list[dict],
+    topic: dict,
+    cfg: dict,
+    palette: dict | None = None,
+    topic_id: str = "",
+    script_type: str = "finance_dataset",
+    facts: list[dict] | None = None,
+) -> tuple[dict, list[str]]:
     ds_by_id = {d["id"]: d for d in datasets}
     missing: list[str] = []
     scenes, prev_focus = [], {}
+    c_win = (palette or {}).get("win", WIN)
+    c_neutral = (palette or {}).get("neutral", NEUTRAL)
     for i, s in enumerate(raw.get("scenes", [])[:15]):
         vm = s.get("visual_mode") if s.get("visual_mode") in ("ai_3d_scene", "full_chart") else "ai_3d_scene"
-        narration = fill(str(s.get("narration", "")).strip(), ds_by_id, missing)
+        narration = fill(str(s.get("narration", "")).strip(), ds_by_id, missing) if ds_by_id else str(s.get("narration", "")).strip()
         if not narration:
             continue
+        raw_head = str(s.get("headline", ""))
         sc = {"id": f"s{len(scenes) + 1}", "visual_mode": vm,
-              "headline": fill(str(s.get("headline", "")), ds_by_id, missing).upper()[:48],
+              "headline": (fill(raw_head, ds_by_id, missing) if ds_by_id else raw_head).upper()[:48],
               "narration": narration,
               "sfx": s.get("sfx") if s.get("sfx") in SFX else ("whoosh" if vm == "full_chart" else "none")}
         if vm == "ai_3d_scene":
@@ -436,31 +500,67 @@ def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict, palette: 
             sc["camera_motion"] = s.get("camera_motion") if s.get("camera_motion") in CAMERA else CAMERA[i % len(CAMERA)]
             ot = s.get("overlay_type") if s.get("overlay_type") in OVERLAYS else "none"
             od = s.get("overlay_data") or {}
-            if ot == "stat" and od.get("metric"):
+            if ot == "stat" and od.get("metric") and ds_by_id:
                 ds, key = resolve_metric(od["metric"], ds_by_id, missing)
                 od = stat_data(ds, key, fill(str(od.get("label", "")), ds_by_id, missing))
+            elif ot == "stat" and od.get("value") is not None:
+                od = {
+                    "value": float(od["value"]),
+                    "prefix": str(od.get("prefix", "")),
+                    "suffix": str(od.get("suffix", "")),
+                    "decimals": int(od.get("decimals", 0)),
+                    "label": str(od.get("label", "")),
+                    "raw": bool(od.get("raw", False)),
+                }
             elif ot in ("year", "text"):
-                od = {"text": fill(str(od.get("text", "")), ds_by_id, missing)[:28]}
+                txt = str(od.get("text", ""))
+                od = {"text": (fill(txt, ds_by_id, missing) if ds_by_id else txt)[:28]}
                 if not od["text"]:
                     ot = "none"
             sc["overlay_type"], sc["overlay_data"], sc["data"] = ot, od if ot != "none" else {}, {}
         else:
-            sc["type"] = s.get("type") if s.get("type") in CHART_TYPES else "line_chart"
+            sc["type"] = s.get("type") if s.get("type") in CHART_TYPES else ("stat" if not datasets else "line_chart")
             if sc["type"] == "stat":
-                ds, key = resolve_metric(s.get("metric"), ds_by_id, missing)
-                sc["data"] = stat_data(ds, key, fill(str(s.get("label", "")), ds_by_id, missing))
+                if s.get("metric") and ds_by_id:
+                    ds, key = resolve_metric(s.get("metric"), ds_by_id, missing)
+                    sc["data"] = stat_data(ds, key, fill(str(s.get("label", "")), ds_by_id, missing))
+                elif s.get("value") is not None:
+                    sc["data"] = {
+                        "value": float(s["value"]),
+                        "prefix": str(s.get("prefix", "")),
+                        "suffix": str(s.get("suffix", "")),
+                        "decimals": int(s.get("decimals", 0)),
+                        "label": str(s.get("label", "")),
+                        "raw": bool(s.get("raw", False)),
+                    }
+                else:
+                    sc["data"] = {"value": 0, "label": str(s.get("label", ""))}
+            elif sc["type"] == "bar_chart" and not datasets and isinstance(s.get("bars"), list):
+                bars = s["bars"][:5]
+                top = max((float(b.get("value", 0)) for b in bars), default=0)
+                sc["data"] = {
+                    "prefix": str(s.get("prefix", "")),
+                    "suffix": str(s.get("suffix", "")),
+                    "bars": [{"label": str(b.get("label", "")), "value": float(b.get("value", 0)),
+                              "color": b.get("color") or (c_win if float(b.get("value", 0)) == top else c_neutral)} for b in bars],
+                }
             else:
                 sc["focus_year"] = s.get("focus_year")
                 ds = ds_by_id.get(s.get("dataset")) or datasets[0]
                 sc["data"] = chart_data(sc, ds, prev_focus, palette=palette)
         scenes.append(sc)
-    sb = {"topic": topic["topic"], "topic_id": topic_id, "language": topic.get("language", "es"),
+    cat = str(raw.get("category") or topic.get("category") or "").strip().lower()
+    raw_title = str(raw.get("title") or topic["topic"])
+    raw_cap = str(raw.get("caption", ""))
+    sb = {"topic": topic["topic"], "topic_id": topic_id, "category": cat, "script_type": script_type,
+          "disclaimer": disclaimer_for(cat, script_type),
+          "language": topic.get("language", "es"),
           "case_study": raw.get("case_study", ""), "angle": raw.get("angle", ""),
-          "title": fill(str(raw.get("title") or topic["topic"]), ds_by_id, missing)[:100],
-          "caption": fill(raw.get("caption", ""), ds_by_id, missing),
+          "title": (fill(raw_title, ds_by_id, missing) if ds_by_id else raw_title)[:100],
+          "caption": fill(raw_cap, ds_by_id, missing) if ds_by_id else raw_cap,
           "hashtags": [h if h.startswith("#") else f"#{h}" for h in raw.get("hashtags", [])][:10],
           "brand_handle": cfg.get("video", {}).get("brand_handle", ""),
-          "palette": palette,
+          "palette": palette, "facts": facts or [],
           "datasets": datasets, "scenes": scenes}
     return sb, missing
 
@@ -468,11 +568,62 @@ def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict, palette: 
 def validate(sb: dict, missing: list[str]) -> list[str]:
     problems = []
     sc = sb["scenes"]
+    stype = sb.get("script_type", "finance_dataset")
+    cat = (sb.get("category") or "").lower()
     words = sum(len(s["narration"].split()) for s in sc)
     if not 128 <= words <= 162:
-        problems.append(f"{words} palabras (objetivo 135-155)")
+        problems.append(f"{words} palabras (objetivo 128-162)")
     if not 12 <= len(sc) <= 15:
         problems.append(f"{len(sc)} escenas (objetivo 12-15)")
+    text = " ".join(s["narration"].lower() for s in sc)
+    hits = [b for b in BANNED if re.search(rf"\b{re.escape(b)}\b", text)]
+    if hits:
+        problems.append(f"frases prohibidas: {hits}")
+    if cat == "salud" and HEALTH_FORBIDDEN_RE.search(text):
+        problems.append("salud: contiene lenguaje de consejo médico o dosis prohibido")
+
+    if stype == "factual_verified":
+        facts = sb.get("facts") or []
+        if not isinstance(facts, list) or len(facts) < 1:
+            problems.append("guion factual_verified sin 'facts' verificados")
+        else:
+            for idx, f in enumerate(facts, 1):
+                if not f.get("claim") or f.get("value") in (None, "") or not str(f.get("source_url", "")).startswith(("http://", "https://")):
+                    problems.append(f"fact #{idx} incompleto (requiere claim, value y source_url https)")
+            fact_nums = _facts_numbers(facts)
+            # Todo numero en voz o pantalla debe aparecer en facts
+            unverified: list[str] = []
+            for s in sc:
+                for field in (s.get("narration", ""), s.get("headline", "")):
+                    for m in re.findall(r"\d+(?:[.,]\d+)*", str(field)):
+                        c = m.replace(",", "").rstrip("0").rstrip(".") if "." in m else m.replace(",", "")
+                        if c not in fact_nums and m.replace(",", "") not in fact_nums:
+                            unverified.append(m)
+                od = s.get("overlay_data") or {}
+                if od.get("value") is not None:
+                    v_str = str(int(od["value"])) if float(od["value"]).is_integer() else str(od["value"])
+                    if v_str not in fact_nums:
+                        unverified.append(v_str)
+                if od.get("text"):
+                    for m in re.findall(r"\d+(?:[.,]\d+)*", str(od["text"])):
+                        if m.replace(",", "") not in fact_nums:
+                            unverified.append(m)
+                d = s.get("data") or {}
+                if s.get("type") == "stat" and d.get("value") is not None:
+                    v_str = str(int(d["value"])) if float(d["value"]).is_integer() else str(d["value"])
+                    if v_str not in fact_nums:
+                        unverified.append(v_str)
+                for bar in d.get("bars") or []:
+                    bv = bar.get("value")
+                    if bv is not None:
+                        v_str = str(int(bv)) if float(bv).is_integer() else str(bv)
+                        if v_str not in fact_nums:
+                            unverified.append(v_str)
+            if unverified:
+                problems.append(f"números no respaldados en facts: {sorted(set(unverified))}")
+        return problems
+
+    # Validación tipo (a): finanzas con dataset
     if sum(s["visual_mode"] == "full_chart" for s in sc) < 4:
         problems.append("menos de 4 escenas full_chart")
     for a, b, c in zip(sc, sc[1:], sc[2:]):
@@ -496,10 +647,6 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
     said = {int(y) for s in sc for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", s["narration"])}
     if sb.get("datasets") and sb["datasets"][0].get("kind") == "compound_compare" and said - allowed:
         problems.append(f"años en la narración que no están en los datos: {sorted(said - allowed)}")
-    text = " ".join(s["narration"].lower() for s in sc)
-    hits = [b for b in BANNED if re.search(rf"\b{re.escape(b)}\b", text)]
-    if hits:
-        problems.append(f"frases prohibidas: {hits}")
     if re.search(r"\d[\d,.]*\s*(%|d[oó]lares|mil)", re.sub(PH, "", " ".join(s.get("_raw", "") for s in sc))):
         problems.append("cifras escritas a mano")
     return problems
@@ -538,21 +685,42 @@ def fallback_raw() -> dict:
 
 # ============================================================== main
 def build(raw: dict, topic: dict, cfg: dict) -> tuple[dict, list[str]]:
-    topic_id = str(topic.get("queue_id") or topic.get("id") or hashlib.md5(topic["topic"].encode()).hexdigest()[:10])
-    palette = pick_palette(topic_id, topic["topic"])
-    datasets = [compute_dataset(d, crash_color=palette["crash"]) for d in raw.get("datasets", [])[:2]]
-    if not datasets:
+    topic_id = str(topic.get("queue_id") or topic.get("id") or raw.get("id") or hashlib.md5(topic["topic"].encode()).hexdigest()[:10])
+    cat = str(raw.get("category") or topic.get("category") or "").strip().lower()
+    facts = raw.get("facts") if isinstance(raw.get("facts"), list) else []
+    script_type = str(raw.get("script_type") or topic.get("script_type") or ("factual_verified" if facts or cat in NON_FINANCE_CATEGORIES else "finance_dataset"))
+    palette = pick_palette(topic_id, topic["topic"], category=cat)
+    raw_datasets = raw.get("datasets") or []
+    datasets = [compute_dataset(d, crash_color=palette["crash"]) for d in raw_datasets[:2]]
+    if script_type == "finance_dataset" and not datasets:
         raise ValueError("sin datasets")
     for s in raw.get("scenes", []):
         s_raw = str(s.get("narration", ""))
         s["_raw"] = s_raw
-    sb, missing = normalize(raw, datasets, topic, cfg, palette=palette, topic_id=topic_id)
+    sb, missing = normalize(raw, datasets, topic, cfg, palette=palette, topic_id=topic_id, script_type=script_type, facts=facts)
     for s, r in zip(sb["scenes"], raw.get("scenes", [])):
         s["_raw"] = r.get("_raw", "")
     problems = validate(sb, missing)
     for s in sb["scenes"]:
         s.pop("_raw", None)
     return sb, problems
+
+
+def find_local_script(topic: dict) -> Path | None:
+    if not SCRIPTS_DIR.exists():
+        return None
+    qid = str(topic.get("queue_id") or topic.get("id") or "").strip()
+    if qid:
+        p = SCRIPTS_DIR / f"{qid}.json"
+        if p.exists():
+            return p
+    target = str(topic.get("topic", "")).strip().lower()
+    if target:
+        for p in sorted(SCRIPTS_DIR.glob("*.json")):
+            data = load_json(p, None) or {}
+            if str(data.get("topic", "")).strip().lower() == target:
+                return p
+    return None
 
 
 def main() -> int:
@@ -562,12 +730,25 @@ def main() -> int:
         log(STAGE, "ERROR: falta work/topic.json")
         return 1
     language = topic.get("language", cfg.get("language", "es"))
+    cat = str(topic.get("category") or "").strip().lower()
+    declared_type = str(topic.get("script_type") or "").strip().lower()
+    is_non_finance = declared_type == "factual_verified" or cat in NON_FINANCE_CATEGORIES
     cache_dir = WORK / "cache"
     cache_dir.mkdir(parents=True, exist_ok=True)
     cache = cache_dir / f"script_{hashlib.md5(topic['topic'].encode()).hexdigest()[:10]}.json"
 
     sb, best = None, None
-    if cache.exists() and env("FORCE_SCRIPT", "0") != "1":
+    local_script = find_local_script(topic)
+    if local_script and env("FORCE_SCRIPT", "0") != "1":
+        log(STAGE, f"usando guion local verificado ({local_script.name})")
+        raw_local = load_json(local_script)
+        sb, problems = build(raw_local, topic, cfg)
+        if problems:
+            log(STAGE, f"AVISO validacion en {local_script.name}: {problems}")
+    elif is_non_finance:
+        log(STAGE, f"ERROR: tema no financiero/factual sin guion en work/scripts/<id>.json ({topic['topic']})")
+        return 1
+    elif cache.exists() and env("FORCE_SCRIPT", "0") != "1":
         log(STAGE, f"usando guion en cache ({cache.name})")
         sb, problems = build(load_json(cache), topic, cfg)
     elif env("GEMINI_API_KEY") or env("GOOGLE_API_KEY"):
@@ -596,7 +777,7 @@ def main() -> int:
         sb["fallback"] = True
     words = sum(len(s["narration"].split()) for s in sb["scenes"])
     save_json(WORK / "storyboard.json", sb)
-    log(STAGE, f"OK -> work/storyboard.json ({len(sb['scenes'])} escenas, {words} palabras)")
+    log(STAGE, f"OK -> work/storyboard.json ({len(sb['scenes'])} escenas, {words} palabras, tipo={sb.get('script_type')}, paleta={(sb.get('palette') or {}).get('id')})")
     return 0
 
 
