@@ -1,0 +1,237 @@
+{
+  "id": "nf23",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El efecto de anclaje: cómo un número al azar distorsiona tus decisiones",
+  "angle_hint": "Tversky y Kahneman (1974): una ruleta trucada en 10 o 65 movió estimaciones sobre la ONU de 25% a 45%",
+  "title": "Efecto anclaje: cómo un número al azar manipula tu mente",
+  "caption": "Una ruleta trucada en 10 o 65 cambió respuestas sobre la ONU de 25% a 45% 🎯🧠",
+  "hashtags": [
+    "#psicologia",
+    "#sesgos",
+    "#negocios",
+    "#marketing",
+    "#mente"
+  ],
+  "facts": [
+    {
+      "claim": "Amos Tversky y Daniel Kahneman publicaron el experimento del anclaje en 1974",
+      "value": "1974",
+      "source_url": "https://www.science.org/doi/10.1126/science.185.4157.1124"
+    },
+    {
+      "claim": "Una ruleta numerada de 0 a 100 estaba trucada para caer solo en 10 o en 65",
+      "value": "ruleta 0 a 100 trucada en 10 o 65",
+      "source_url": "https://www.science.org/doi/10.1126/science.185.4157.1124"
+    },
+    {
+      "claim": "Al estimar el porcentaje de países africanos en la ONU, el grupo del 10 dio mediana 25% y el del 65 dio 45%",
+      "value": "25% vs 45%",
+      "source_url": "https://www.science.org/doi/10.1126/science.185.4157.1124"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN NÚMERO AL AZAR",
+      "narration": "Un número totalmente inventado puede cambiar cuánto estás dispuesto a pagar hoy.",
+      "image_prompt": "Low poly 3D symbolic visual for un número al azar",
+      "visual_tags": [
+        "anclaje",
+        "sesgo",
+        "psicologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO ANCLAJE"
+      },
+      "_raw": "Un número totalmente inventado puede cambiar cuánto estás dispuesto a pagar hoy."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EXPERIMENTO 1974",
+      "narration": "En 1974, Tversky y Kahneman hicieron girar una ruleta delante de sus voluntarios.",
+      "image_prompt": "Low poly 3D symbolic visual for experimento 1974",
+      "visual_tags": [
+        "psicologia",
+        "historia",
+        "azar"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1974"
+      },
+      "_raw": "En 1974, Tversky y Kahneman hicieron girar una ruleta delante de sus voluntarios."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RULETA TRUCADA",
+      "narration": "La rueda del 0 al 100 estaba arreglada para detenerse solo en 10 o en 65.",
+      "image_prompt": "Low poly 3D symbolic visual for ruleta trucada",
+      "visual_tags": [
+        "azar",
+        "trampa",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "10 O 65"
+      },
+      "_raw": "La rueda del 0 al 100 estaba arreglada para detenerse solo en 10 o en 65."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PREGUNTA",
+      "narration": "Luego preguntaron qué porcentaje de países miembros de la ONU pertenecía a África.",
+      "image_prompt": "Low poly 3D symbolic visual for la pregunta",
+      "visual_tags": [
+        "mundo",
+        "duda",
+        "analisis"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Luego preguntaron qué porcentaje de países miembros de la ONU pertenecía a África."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SABÍAN QUE ERA AZAR",
+      "narration": "Todos vieron girar la ruleta y sabían que aquel número no tenía relación alguna.",
+      "image_prompt": "Low poly 3D symbolic visual for sabían que era azar",
+      "visual_tags": [
+        "ojo",
+        "logica",
+        "mente"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Todos vieron girar la ruleta y sabían que aquel número no tenía relación alguna."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AUN ASÍ FALLARON",
+      "narration": "Pero al ajustar desde ese número, quedaron pegados al ancla.",
+      "image_prompt": "Low poly 3D symbolic visual for aun así fallaron",
+      "visual_tags": [
+        "anclaje",
+        "sesgo",
+        "cerebro"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero al ajustar desde ese número, quedaron pegados al ancla."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "RESPUESTA MEDIANA",
+      "narration": "El grupo que vio 10 estimó 25%; el grupo que vio 65 estimó 45%.",
+      "bars": [
+        {
+          "label": "Vio 10",
+          "value": 25
+        },
+        {
+          "label": "Vio 65",
+          "value": 45
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "El grupo que vio 10 estimó 25%; el grupo que vio 65 estimó 45%."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DIFERENCIA PURA",
+      "narration": "Un giro irrelevante empujó las estimaciones hasta 45% frente a solo 25%.",
+      "value": 45,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% grupo ancla 65",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Un giro irrelevante empujó las estimaciones hasta 45% frente a solo 25%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN TIENDAS",
+      "narration": "Por eso un precio tachado alto hace que el descuento siguiente parezca una ganga.",
+      "image_prompt": "Low poly 3D symbolic visual for en tiendas",
+      "visual_tags": [
+        "precio",
+        "marketing",
+        "negocios"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso un precio tachado alto hace que el descuento siguiente parezca una ganga."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN NEGOCIACIONES",
+      "narration": "Quien pone el primer número sobre la mesa suele mover todo el rango del acuerdo.",
+      "image_prompt": "Low poly 3D symbolic visual for en negociaciones",
+      "visual_tags": [
+        "balanza",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Quien pone el primer número sobre la mesa suele mover todo el rango del acuerdo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÓMO DEFENDERTE",
+      "narration": "Antes de mirar ofertas o precios sugeridos, decide por tu cuenta tu referencia real.",
+      "image_prompt": "Low poly 3D symbolic visual for cómo defenderte",
+      "visual_tags": [
+        "escudo",
+        "decision",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Antes de mirar ofertas o precios sugeridos, decide por tu cuenta tu referencia real."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El primer número que escuchas no es neutral. Guárdalo y comenta dónde lo viste.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "anclaje",
+        "psicologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "El primer número que escuchas no es neutral. Guárdalo y comenta dónde lo viste."
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "nf37",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "Por qué el hielo flota: la anomalía del 9% que salvó la vida marina",
+  "angle_hint": "El agua alcanza densidad máxima a 4 °C y al congelarse a 0 °C se expande 9%, aislando lagos desde arriba",
+  "title": "La rareza física del hielo sin la cual morirían los océanos",
+  "caption": "Casi todo se encoge al enfriarse, pero el agua se expande un 9% al congelarse 🧊🌊",
+  "hashtags": [
+    "#ciencia",
+    "#agua",
+    "#fisica",
+    "#naturaleza",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Al congelarse a 0 °C, el agua se expande aproximadamente 9% en volumen formando una red hexagonal abierta",
+      "value": "0 °C y 9% de expansión",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    },
+    {
+      "claim": "La densidad del hielo (~0.92 g/cm³) es menor que la del agua líquida (~1.00 g/cm³), por eso flota",
+      "value": "0.92 vs 1.00 g/cm³",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    },
+    {
+      "claim": "El agua alcanza su máxima densidad alrededor de 4 °C, manteniendo el fondo de los lagos líquido en invierno",
+      "value": "4 °C densidad máxima",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ANOMALÍA VITAL",
+      "narration": "Que el hielo flote sostiene toda la vida marina del planeta.",
+      "image_prompt": "Low poly 3D symbolic visual for anomalía vital",
+      "visual_tags": [
+        "hielo",
+        "agua",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ANOMALÍA DEL AGUA"
+      },
+      "_raw": "Que el hielo flote sostiene toda la vida marina del planeta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA REGLA NORMAL",
+      "narration": "Casi toda sustancia se encoge y se hunde al solidificarse.",
+      "image_prompt": "Low poly 3D symbolic visual for la regla normal",
+      "visual_tags": [
+        "quimica",
+        "molecula",
+        "fisica"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi toda sustancia se encoge y se hunde al solidificarse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HASTA 4 GRADOS",
+      "narration": "El agua obedece esa regla al enfriarse hasta alcanzar su máxima densidad a 4 grados.",
+      "image_prompt": "Low poly 3D symbolic visual for hasta 4 grados",
+      "visual_tags": [
+        "agua",
+        "ciencia",
+        "fisica"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 4,
+        "suffix": " °C",
+        "label": "densidad máxima"
+      },
+      "_raw": "El agua obedece esa regla al enfriarse hasta alcanzar su máxima densidad a 4 grados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GIRO",
+      "narration": "Pero al bajar de 4 grados hacia 0 grados, hace exactamente lo contrario.",
+      "image_prompt": "Low poly 3D symbolic visual for el giro",
+      "visual_tags": [
+        "hielo",
+        "sorpresa",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero al bajar de 4 grados hacia 0 grados, hace exactamente lo contrario."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RED HEXAGONAL",
+      "narration": "Sus enlaces forman cristales hexagonales con espacios vacíos.",
+      "image_prompt": "Low poly 3D symbolic visual for red hexagonal",
+      "visual_tags": [
+        "molecula",
+        "hielo",
+        "simetria"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sus enlaces forman cristales hexagonales con espacios vacíos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SE EXPANDE 9%",
+      "narration": "Al congelarse a 0 grados, el agua aumenta su volumen alrededor de un 9%.",
+      "value": 9,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% más volumen",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Al congelarse a 0 grados, el agua aumenta su volumen alrededor de un 9%."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "DENSIDAD",
+      "narration": "Con menos masa por volumen, el hielo pesa 0.92 frente a 1.00 del agua líquida.",
+      "bars": [
+        {
+          "label": "Hielo",
+          "value": 0.92
+        },
+        {
+          "label": "Líquida",
+          "value": 1.0
+        }
+      ],
+      "prefix": "",
+      "suffix": "",
+      "sfx": "pop",
+      "_raw": "Con menos masa por volumen, el hielo pesa 0.92 frente a 1.00 del agua líquida."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FLOTA ARRIBA",
+      "narration": "Por eso el hielo nace y flota en la superficie en vez de caer al fondo.",
+      "image_prompt": "Low poly 3D symbolic visual for flota arriba",
+      "visual_tags": [
+        "iceberg",
+        "oceano",
+        "hielo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso el hielo nace y flota en la superficie en vez de caer al fondo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MANTA TÉRMICA",
+      "narration": "Esa capa aísla el frío y mantiene el fondo a 4 grados.",
+      "image_prompt": "Low poly 3D symbolic visual for manta térmica",
+      "visual_tags": [
+        "escudo",
+        "oceano",
+        "naturaleza"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa capa aísla el frío y mantiene el fondo a 4 grados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI SE HUNDIERA",
+      "narration": "Si el hielo se hundiera, lagos y mares se congelarían desde el fondo eliminando ecosistemas.",
+      "image_prompt": "Low poly 3D symbolic visual for si se hundiera",
+      "visual_tags": [
+        "crisis",
+        "oceano",
+        "biologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si el hielo se hundiera, lagos y mares se congelarían desde el fondo eliminando ecosistemas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DISEÑO MOLECULAR",
+      "narration": "Un solo ángulo en la molécula de agua sostuvo miles de millones de años de evolución.",
+      "image_prompt": "Low poly 3D symbolic visual for diseño molecular",
+      "visual_tags": [
+        "agua",
+        "vida",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un solo ángulo en la molécula de agua sostuvo miles de millones de años de evolución."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Una excepción microscópica salvó al planeta entero. Guárdalo y comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "hielo",
+        "ciencia",
+        "agua"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Una excepción microscópica salvó al planeta entero. Guárdalo y comenta si lo sabías."
+    }
+  ]
+}

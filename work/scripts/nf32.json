@@ -1,0 +1,239 @@
+{
+  "id": "nf32",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "El día en que el creador de la Web la regaló gratis al mundo",
+  "angle_hint": "Tim Berners-Lee propuso la Web en 1989 en el CERN, lanzó el primer sitio en 1991 y el CERN la liberó gratis en 1993",
+  "title": "El inventor de la Web pudo cobrar regalías y la regaló",
+  "caption": "En 1993 el CERN liberó la World Wide Web al dominio público sin cobrar un centavo 🌐💡",
+  "hashtags": [
+    "#tecnologia",
+    "#internet",
+    "#historia",
+    "#web",
+    "#innovacion"
+  ],
+  "facts": [
+    {
+      "claim": "Tim Berners-Lee propuso la World Wide Web en marzo de 1989 mientras trabajaba en el CERN",
+      "value": "1989",
+      "source_url": "https://home.cern/science/computing/birth-web"
+    },
+    {
+      "claim": "El primer sitio web del mundo (info.cern.ch) se publicó en 1991",
+      "value": "1991",
+      "source_url": "https://home.cern/science/computing/birth-web"
+    },
+    {
+      "claim": "El 30 de abril de 1993 el CERN liberó la tecnología de la Web al dominio público libre de regalías",
+      "value": "30 de abril de 1993",
+      "source_url": "https://home.cern/science/computing/birth-web"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REGALO HISTÓRICO",
+      "narration": "Si la World Wide Web hubiera sido patentada, internet hoy sería irreconocible.",
+      "image_prompt": "Low poly 3D symbolic visual for regalo histórico",
+      "visual_tags": [
+        "internet",
+        "tecnologia",
+        "mundo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DOMINIO PÚBLICO"
+      },
+      "_raw": "Si la World Wide Web hubiera sido patentada, internet hoy sería irreconocible."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERN 1989",
+      "narration": "En 1989, el informático Tim Berners-Lee trabajaba en el laboratorio europeo CERN.",
+      "image_prompt": "Low poly 3D symbolic visual for cern 1989",
+      "visual_tags": [
+        "laboratorio",
+        "ciencia",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1989"
+      },
+      "_raw": "En 1989, el informático Tim Berners-Lee trabajaba en el laboratorio europeo CERN."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PROBLEMA",
+      "narration": "Miles de científicos perdían documentos porque cada computadora usaba formatos incompatibles.",
+      "image_prompt": "Low poly 3D symbolic visual for el problema",
+      "visual_tags": [
+        "datos",
+        "confusion",
+        "tecnologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Miles de científicos perdían documentos porque cada computadora usaba formatos incompatibles."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PROPUESTA",
+      "narration": "Ideó enlazar textos mediante hipervínculos universales accesibles desde cualquier máquina.",
+      "image_prompt": "Low poly 3D symbolic visual for la propuesta",
+      "visual_tags": [
+        "red_neuronal",
+        "internet",
+        "idea"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ideó enlazar textos mediante hipervínculos universales accesibles desde cualquier máquina."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER SITIO 1991",
+      "narration": "En 1991 puso en línea la primera página web de la historia.",
+      "image_prompt": "Low poly 3D symbolic visual for primer sitio 1991",
+      "visual_tags": [
+        "codigo",
+        "internet",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1991"
+      },
+      "_raw": "En 1991 puso en línea la primera página web de la historia."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA ENCRUCIJADA",
+      "narration": "Otros sistemas rivales planeaban cobrar licencias comerciales por cada servidor conectado.",
+      "image_prompt": "Low poly 3D symbolic visual for la encrucijada",
+      "visual_tags": [
+        "candado",
+        "precio",
+        "negocios"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Otros sistemas rivales planeaban cobrar licencias comerciales por cada servidor conectado."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ABRIL DE 1993",
+      "narration": "El 30 de abril de 1993 llegó la decisión que cambió el siglo.",
+      "image_prompt": "Low poly 3D symbolic visual for abril de 1993",
+      "visual_tags": [
+        "calendario",
+        "historia",
+        "internet"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1993"
+      },
+      "_raw": "El 30 de abril de 1993 llegó la decisión que cambió el siglo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERO REGALÍAS",
+      "narration": "El CERN liberó la Web al dominio público: gratis para cualquiera y sin permisos.",
+      "image_prompt": "Low poly 3D symbolic visual for cero regalías",
+      "visual_tags": [
+        "libertad",
+        "mundo",
+        "tecnologia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LIBRE DE REGALÍAS"
+      },
+      "_raw": "El CERN liberó la Web al dominio público: gratis para cualquiera y sin permisos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EXPLOSIÓN GLOBAL",
+      "narration": "Al no exigir patentes ni pagos, universidades, empresas y personas adoptaron el estándar.",
+      "image_prompt": "Low poly 3D symbolic visual for explosión global",
+      "visual_tags": [
+        "cohete",
+        "global",
+        "internet"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al no exigir patentes ni pagos, universidades, empresas y personas adoptaron el estándar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CONTRASTE",
+      "narration": "Berners-Lee pudo volverse multimillonario, pero un estándar cerrado jamás habría conectado al planeta.",
+      "image_prompt": "Low poly 3D symbolic visual for el contraste",
+      "visual_tags": [
+        "balanza",
+        "economia",
+        "estrategia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Berners-Lee pudo volverse multimillonario, pero un estándar cerrado jamás habría conectado al planeta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BASE MODERNA",
+      "narration": "Toda la economía digital actual corre sobre esa decisión abierta tomada en 1993.",
+      "image_prompt": "Low poly 3D symbolic visual for base moderna",
+      "visual_tags": [
+        "servidor",
+        "economia",
+        "internet"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Toda la economía digital actual corre sobre esa decisión abierta tomada en 1993."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Abrir un estándar a veces crea más riqueza que cerrarlo. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "internet",
+        "tecnologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Abrir un estándar a veces crea más riqueza que cerrarlo. Guárdalo y comenta."
+    }
+  ]
+}

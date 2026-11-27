@@ -1,0 +1,233 @@
+{
+  "id": "nf30",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "Quién descifró primero la máquina Enigma antes de Bletchley Park",
+  "angle_hint": "Marian Rejewski y criptólogos polacos rompieron Enigma en 1932; en 1939 entregaron sus planos a Turing",
+  "title": "El matemático polaco que rompió Enigma antes que Turing",
+  "caption": "En 1932 Marian Rejewski venció las 158 trillones de combinaciones de Enigma 🔐📜",
+  "hashtags": [
+    "#historia",
+    "#enigma",
+    "#criptografia",
+    "#matematicas",
+    "#guerra"
+  ],
+  "facts": [
+    {
+      "claim": "La máquina Enigma militar tenía alrededor de 158 trillones (158 quintillion en escala corta, 1.58×10^20) de configuraciones posibles",
+      "value": "158 trillones de combinaciones",
+      "source_url": "https://www.nsa.gov/History/Cryptologic-History/Historical-Figures/Historical-Figures-View/Article/1621599/marian-rejewski/"
+    },
+    {
+      "claim": "En diciembre de 1932 el matemático polaco Marian Rejewski y su equipo dedujeron el cableado interno de Enigma",
+      "value": "1932",
+      "source_url": "https://www.nsa.gov/History/Cryptologic-History/Historical-Figures/Historical-Figures-View/Article/1621599/marian-rejewski/"
+    },
+    {
+      "claim": "En julio de 1939 Polonia compartió sus réplicas y planos con Reino Unido y Francia, base del trabajo de Alan Turing en Bletchley Park",
+      "value": "1939",
+      "source_url": "https://www.britannica.com/topic/Enigma-German-code-device"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HISTORIA INCOMPLETA",
+      "narration": "Las películas dan todo el crédito de Enigma a Inglaterra, pero empezó antes.",
+      "image_prompt": "Low poly 3D symbolic visual for historia incompleta",
+      "visual_tags": [
+        "codigo",
+        "historia",
+        "guerra"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ANTES DE TURING"
+      },
+      "_raw": "Las películas dan todo el crédito de Enigma a Inglaterra, pero empezó antes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁQUINA ENIGMA",
+      "narration": "Alemania confiaba sus mensajes militares a Enigma, cambiando sus ajustes cada día.",
+      "image_prompt": "Low poly 3D symbolic visual for máquina enigma",
+      "visual_tags": [
+        "codigo",
+        "engranajes",
+        "guerra"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Alemania confiaba sus mensajes militares a Enigma, cambiando sus ajustes cada día."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CIFRA ASTRONÓMICA",
+      "narration": "Sus rotores y cables ofrecían unos 158 trillones de combinaciones posibles.",
+      "value": 158,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "trillones de claves",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Sus rotores y cables ofrecían unos 158 trillones de combinaciones posibles."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CREÍAN IMPOSIBLE",
+      "narration": "El alto mando asumía que ningún humano podría romper ese cifrado a tiempo.",
+      "image_prompt": "Low poly 3D symbolic visual for creían imposible",
+      "visual_tags": [
+        "candado",
+        "seguridad",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El alto mando asumía que ningún humano podría romper ese cifrado a tiempo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POLONIA 1932",
+      "narration": "Pero en diciembre de 1932 un joven matemático polaco llamado Marian Rejewski lo logró.",
+      "image_prompt": "Low poly 3D symbolic visual for polonia 1932",
+      "visual_tags": [
+        "historia",
+        "matematicas",
+        "codigo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1932"
+      },
+      "_raw": "Pero en diciembre de 1932 un joven matemático polaco llamado Marian Rejewski lo logró."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MATEMÁTICA PURA",
+      "narration": "Con teoría de grupos y colegas polacos, reconstruyó el cableado interno de la máquina.",
+      "image_prompt": "Low poly 3D symbolic visual for matemática pura",
+      "visual_tags": [
+        "logica",
+        "codigo",
+        "engranajes"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con teoría de grupos y colegas polacos, reconstruyó el cableado interno de la máquina."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA BOMBA POLACA",
+      "narration": "Incluso construyeron un dispositivo mecánico precursor para encontrar claves diarias rápido.",
+      "image_prompt": "Low poly 3D symbolic visual for la bomba polaca",
+      "visual_tags": [
+        "engranajes",
+        "historia",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Incluso construyeron un dispositivo mecánico precursor para encontrar claves diarias rápido."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JULIO DE 1939",
+      "narration": "Al hacerse inminente la invasión en 1939, Polonia entregó sus réplicas a los aliados.",
+      "image_prompt": "Low poly 3D symbolic visual for julio de 1939",
+      "visual_tags": [
+        "historia",
+        "guerra",
+        "europa"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1939"
+      },
+      "_raw": "Al hacerse inminente la invasión en 1939, Polonia entregó sus réplicas a los aliados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BLETCHLEY PARK",
+      "narration": "Con esa base vital, Alan Turing y su equipo escalaron la máquina Bombe británica.",
+      "image_prompt": "Low poly 3D symbolic visual for bletchley park",
+      "visual_tags": [
+        "codigo",
+        "tecnologia",
+        "historia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con esa base vital, Alan Turing y su equipo escalaron la máquina Bombe británica."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INTELIGENCIA ULTRA",
+      "narration": "Así lograron leer miles de mensajes enemigos y acortaron significativamente la guerra.",
+      "image_prompt": "Low poly 3D symbolic visual for inteligencia ultra",
+      "visual_tags": [
+        "escudo",
+        "victoria",
+        "historia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Así lograron leer miles de mensajes enemigos y acortaron significativamente la guerra."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRABAJO EN RELEVO",
+      "narration": "El avance no fue obra de un genio solitario, sino un relevo histórico decisivo.",
+      "image_prompt": "Low poly 3D symbolic visual for trabajo en relevo",
+      "visual_tags": [
+        "equipo",
+        "historia",
+        "matematicas"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El avance no fue obra de un genio solitario, sino un relevo histórico decisivo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Detrás de cada hito famoso suele haber pioneros olvidados. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "codigo",
+        "historia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Detrás de cada hito famoso suele haber pioneros olvidados. Guárdalo y comenta."
+    }
+  ]
+}

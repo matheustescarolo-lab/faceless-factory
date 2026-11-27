@@ -1,0 +1,229 @@
+{
+  "id": "nf22",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "La imprenta de Gutenberg: cómo derrumbó 80% el precio de los libros",
+  "angle_hint": "Hacia 1450 Gutenberg creó los tipos móviles; en 1468 los libros ya costaban ~80% menos y las ciudades crecieron 60% más rápido",
+  "title": "Cómo Gutenberg hundió un 80% el precio del conocimiento",
+  "caption": "Antes de 1450 copiar un libro tomaba meses; en menos de 20 años su precio cayó 80% 📖⚙️",
+  "hashtags": [
+    "#historia",
+    "#gutenberg",
+    "#libros",
+    "#economia",
+    "#innovacion"
+  ],
+  "facts": [
+    {
+      "claim": "Johannes Gutenberg desarrolló la imprenta de tipos móviles en Maguncia hacia 1450",
+      "value": "1450",
+      "source_url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+    },
+    {
+      "claim": "En 1468 Giovanni Andrea Bussi reportó al papa Pablo II que el precio de los libros había caído cerca de 80%",
+      "value": "1468: caída del 80%",
+      "source_url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+    },
+    {
+      "claim": "Estudios de historia económica hallan que ciudades europeas que adoptaron imprentas crecieron hasta 60% más rápido en el siglo siguiente",
+      "value": "60% mayor crecimiento urbano",
+      "source_url": "https://www.lse.ac.uk/economic-history"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PRIMER INTERNET",
+      "narration": "Antes de 1450, tener un libro equivalía a poseer un artículo de lujo extremo.",
+      "image_prompt": "Low poly 3D symbolic visual for el primer internet",
+      "visual_tags": [
+        "imprenta",
+        "libros",
+        "historia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1450"
+      },
+      "_raw": "Antes de 1450, tener un libro equivalía a poseer un artículo de lujo extremo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COPIADO A MANO",
+      "narration": "Cada ejemplar se transcribía a mano durante meses sobre cientos de pergaminos costosos.",
+      "image_prompt": "Low poly 3D symbolic visual for copiado a mano",
+      "visual_tags": [
+        "historia",
+        "tiempo",
+        "trabajo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada ejemplar se transcribía a mano durante meses sobre cientos de pergaminos costosos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GUTENBERG",
+      "narration": "Hacia 1450 en Maguncia, Johannes Gutenberg combinó tipos móviles de metal, tinta y prensa.",
+      "image_prompt": "Low poly 3D symbolic visual for gutenberg",
+      "visual_tags": [
+        "imprenta",
+        "gutenberg",
+        "engranajes"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hacia 1450 en Maguncia, Johannes Gutenberg combinó tipos móviles de metal, tinta y prensa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESCALA REAL",
+      "narration": "Montar el molde era caro, pero cada copia adicional salía muchísimo más barata.",
+      "image_prompt": "Low poly 3D symbolic visual for escala real",
+      "visual_tags": [
+        "economia",
+        "industria",
+        "imprenta"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Montar el molde era caro, pero cada copia adicional salía muchísimo más barata."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN 1468",
+      "narration": "Menos de dos décadas después, en 1468, el obispo Bussi escribió asombrado al papa.",
+      "image_prompt": "Low poly 3D symbolic visual for en 1468",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "europa"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1468"
+      },
+      "_raw": "Menos de dos décadas después, en 1468, el obispo Bussi escribió asombrado al papa."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DESPLOME DE PRECIOS",
+      "narration": "Reportó que el precio de los libros ya había caído alrededor de un 80%.",
+      "value": 80,
+      "prefix": "-",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% más baratos",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Reportó que el precio de los libros ya había caído alrededor de un 80%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MONOPOLIO ROTO",
+      "narration": "El conocimiento dejó de pertenecer solo a palacios y monasterios cerrados.",
+      "image_prompt": "Low poly 3D symbolic visual for monopolio roto",
+      "visual_tags": [
+        "libros",
+        "libertad",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El conocimiento dejó de pertenecer solo a palacios y monasterios cerrados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CIENCIA Y DEBATE",
+      "narration": "Mapas, tratados científicos e ideas nuevas empezaron a viajar por toda Europa.",
+      "image_prompt": "Low poly 3D symbolic visual for ciencia y debate",
+      "visual_tags": [
+        "mapa",
+        "ciencia",
+        "europa"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Mapas, tratados científicos e ideas nuevas empezaron a viajar por toda Europa."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "IMPACTO URBANO",
+      "narration": "Estudios económicos hallan que las ciudades con imprenta crecieron hasta 60% más rápido.",
+      "value": 60,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% más crecimiento",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Estudios económicos hallan que las ciudades con imprenta crecieron hasta 60% más rápido."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL VERDADERO CAMBIO",
+      "narration": "Bajar el costo de copiar información desató el Renacimiento y la ciencia moderna.",
+      "image_prompt": "Low poly 3D symbolic visual for el verdadero cambio",
+      "visual_tags": [
+        "idea",
+        "progreso",
+        "historia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Bajar el costo de copiar información desató el Renacimiento y la ciencia moderna."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ECO ACTUAL",
+      "narration": "Cada vez que el costo de distribuir conocimiento cae, el mundo cambia de era.",
+      "image_prompt": "Low poly 3D symbolic visual for eco actual",
+      "visual_tags": [
+        "internet",
+        "tecnologia",
+        "progreso"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada vez que el costo de distribuir conocimiento cae, el mundo cambia de era."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Abaratar el acceso a las ideas transforma civilizaciones. Guárdalo y comenta qué opinas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "imprenta",
+        "historia",
+        "libros"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Abaratar el acceso a las ideas transforma civilizaciones. Guárdalo y comenta qué opinas."
+    }
+  ]
+}

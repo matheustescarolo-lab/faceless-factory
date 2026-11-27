@@ -1556,6 +1556,206 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "nf21",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "El mito de las 10 bacterias por célula humana: la proporción real",
+      "angle_hint": "Estudio PLOS Biology 2016 (Sender y Milo): 38 billones de bacterias vs 30 billones de células humanas (~1.3 a 1)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf22",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "La imprenta de Gutenberg: cómo derrumbó 80% el precio de los libros",
+      "angle_hint": "Hacia 1450 Gutenberg creó los tipos móviles; en 1468 los libros ya costaban ~80% menos y las ciudades crecieron 60% más rápido",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf23",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto de anclaje: cómo un número al azar distorsiona tus decisiones",
+      "angle_hint": "Tversky y Kahneman (1974): una ruleta trucada en 10 o 65 movió estimaciones sobre la ONU de 25% a 45%",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf24",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "La ley de Moore: duplicar transistores cada dos años durante décadas",
+      "angle_hint": "Gordon Moore predijo en 1965 duplicar cada año y en 1975 ajustó a cada 2 años, marcando 60 años de cómputo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf25",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "El efecto látigo: cómo un pequeño cambio dispara la escasez global",
+      "angle_hint": "Modelado por Jay Forrester (MIT, 1958), bautizado por P&G con pañales Pampers y formalizado por Hau Lee en 1997",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf26",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Por qué la cafeína no crea energía nueva: el truco de la adenosina",
+      "angle_hint": "Bloquea receptores de adenosina con una vida media promedio de ~5 horas en adultos sanos (NIH)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf27",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "El mito de Gillette: no regalaba mangos mientras tuvo patente",
+      "angle_hint": "Investigación de Randal Picker (U. Chicago): de 1904 a 1921 cobró $5 por mango y bajó a $1 solo al expirar su patente",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf28",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "Por qué doblar una hoja 42 veces llegaría hasta la Luna",
+      "angle_hint": "Una hoja de 0.1 mm duplicada 42 veces (2^42) mide ~439,805 km, superando los 384,400 km a la Luna",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf29",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "La luz del Sol tarda 8 minutos en llegar, pero 100,000 años en salir del Sol",
+      "angle_hint": "La energía tarda ~100,000 años en escapar del denso núcleo solar y solo 8 minutos 20 segundos hasta la Tierra",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf30",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "Quién descifró primero la máquina Enigma antes de Bletchley Park",
+      "angle_hint": "Marian Rejewski y criptólogos polacos rompieron Enigma en 1932; en 1939 entregaron sus planos a Turing",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf31",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "La paradoja de la elección: por qué 24 opciones vendieron 10 veces menos que 6",
+      "angle_hint": "Estudio de mermeladas (Iyengar y Lepper, 2000): 24 sabores atrajeron 60% pero solo compró 3%; con 6 sabores compró 30%",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf32",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "El día en que el creador de la Web la regaló gratis al mundo",
+      "angle_hint": "Tim Berners-Lee propuso la Web en 1989 en el CERN, lanzó el primer sitio en 1991 y el CERN la liberó gratis en 1993",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf33",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "La paradoja de Jevons: cuando ser más eficiente hace consumir más",
+      "angle_hint": "En 1865 William Stanley Jevons mostró que la máquina de vapor eficiente de Watt disparó el consumo de carbón",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf34",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Cuánto trabaja tu corazón sin descansar ni un solo segundo",
+      "angle_hint": "Aproximadamente 100,000 latidos diarios, 7,000 litros de sangre al día y 2,500 millones de latidos en la vida (NIH/AHA)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf35",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "La Ley de Metcalfe: por qué las redes digitales se vuelven imparables",
+      "angle_hint": "Formulada por Robert Metcalfe en los 80: 10 usuarios crean 45 conexiones, pero 100 crean 4,950 (escala cuadrática)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf36",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "Por qué el Everest no es el punto más cercano al espacio",
+      "angle_hint": "Por el abultamiento ecuatorial de 21 km, la cima del Chimborazo (6,384 km) queda 2 km más lejos del centro que el Everest (6,382 km)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf37",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "Por qué el hielo flota: la anomalía del 9% que salvó la vida marina",
+      "angle_hint": "El agua alcanza densidad máxima a 4 °C y al congelarse a 0 °C se expande 9%, aislando lagos desde arriba",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf38",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "Cómo se desplomó el costo de la luz artificial en dos siglos",
+      "angle_hint": "Estudio del Nobel William Nordhaus (1996): medir en horas de trabajo por 1,000 lúmenes-hora revela una caída de miles de veces",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf39",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto Hawthorne: cómo saber que te observan cambia tu rendimiento",
+      "angle_hint": "Entre 1924 y 1932 en Western Electric subió la productividad tanto al subir como al bajar la luz; bautizado en 1953",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "nf40",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "El símbolo olvidado que destruyó la sonda Mariner 1 de la NASA en 1962",
+      "angle_hint": "Una barra superior omitida en código destruyó Mariner 1 a los 293 segundos del despegue (18.5 millones de dólares)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     }
   ]
 }

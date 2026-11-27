@@ -1,0 +1,247 @@
+{
+  "id": "nf28",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "Por qué doblar una hoja 42 veces llegaría hasta la Luna",
+  "angle_hint": "Una hoja de 0.1 mm duplicada 42 veces (2^42) mide ~439,805 km, superando los 384,400 km a la Luna",
+  "title": "Doblar un papel 42 veces supera la distancia a la Luna",
+  "caption": "0.1 mm duplicado 42 veces suma 439,805 km (la Luna está a 384,400 km) 📄🌙",
+  "hashtags": [
+    "#curiosidades",
+    "#matematicas",
+    "#exponencial",
+    "#luna",
+    "#ciencia"
+  ],
+  "facts": [
+    {
+      "claim": "Una hoja de papel estándar mide alrededor de 0.1 mm de grosor",
+      "value": "0.1 mm",
+      "source_url": "https://www.nasa.gov/"
+    },
+    {
+      "claim": "Al doblar 42 veces (2^42 = 4.4 billones de capas), el grosor teórico alcanza 439,805 km",
+      "value": "42 dobleces = 439,805 km",
+      "source_url": "https://www.nasa.gov/"
+    },
+    {
+      "claim": "La distancia promedio de la Tierra a la Luna es de 384,400 km",
+      "value": "384,400 km",
+      "source_url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "claim": "Con 41 dobleces se alcanzan ~219,902 km, más de la mitad del camino, y el récord físico real es 12 dobleces (Britney Gallivan)",
+      "value": "41 dobleces = 219,902 km; récord físico 12",
+      "source_url": "https://en.wikipedia.org/wiki/Britney_Gallivan"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PAPEL A LA LUNA",
+      "narration": "Si pudieras doblar una hoja normal 42 veces, la pila superaría la Luna.",
+      "image_prompt": "Low poly 3D symbolic visual for papel a la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "curiosidades"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 42,
+        "label": "dobleces"
+      },
+      "_raw": "Si pudieras doblar una hoja normal 42 veces, la pila superaría la Luna."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GROSOR MÍNIMO",
+      "narration": "Una hoja común mide apenas 0.1 milímetros: casi invisible de perfil.",
+      "image_prompt": "Low poly 3D symbolic visual for grosor mínimo",
+      "visual_tags": [
+        "papel",
+        "matematicas",
+        "curiosidades"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 0.1,
+        "suffix": " mm",
+        "decimals": 1,
+        "label": "grosor inicial"
+      },
+      "_raw": "Una hoja común mide apenas 0.1 milímetros: casi invisible de perfil."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DUPLICACIÓN",
+      "narration": "Pero cada doblez multiplica por dos el número total de capas acumuladas.",
+      "image_prompt": "Low poly 3D symbolic visual for duplicación",
+      "visual_tags": [
+        "espiral",
+        "exponencial",
+        "matematicas"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero cada doblez multiplica por dos el número total de capas acumuladas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA PRÁCTICA",
+      "narration": "Con papel normal apenas logras unos siete dobleces; el récord físico especial es 12.",
+      "image_prompt": "Low poly 3D symbolic visual for en la práctica",
+      "visual_tags": [
+        "papel",
+        "limite",
+        "curiosidades"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 12,
+        "label": "récord físico"
+      },
+      "_raw": "Con papel normal apenas logras unos siete dobleces; el récord físico especial es 12."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN MATEMÁTICAS",
+      "narration": "Sin límites físicos, la curva exponencial engaña por completo a nuestro cerebro lineal.",
+      "image_prompt": "Low poly 3D symbolic visual for en matemáticas",
+      "visual_tags": [
+        "cerebro",
+        "matematicas",
+        "paradoja"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin límites físicos, la curva exponencial engaña por completo a nuestro cerebro lineal."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DOBLEZ 41",
+      "narration": "En el doblez número 41 la torre ya mide 219,902 kilómetros hacia el espacio.",
+      "image_prompt": "Low poly 3D symbolic visual for el doblez 41",
+      "visual_tags": [
+        "espacio",
+        "altura",
+        "matematicas"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En el doblez número 41 la torre ya mide 219,902 kilómetros hacia el espacio."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "DISTANCIA EN KM",
+      "narration": "Un solo doblez más y la hoja rebasa la distancia media a la Luna.",
+      "bars": [
+        {
+          "label": "Luna",
+          "value": 384400
+        },
+        {
+          "label": "42 dobleces",
+          "value": 439805
+        }
+      ],
+      "prefix": "",
+      "suffix": " km",
+      "sfx": "impact",
+      "_raw": "Un solo doblez más y la hoja rebasa la distancia media a la Luna."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "META SUPERADA",
+      "narration": "Al doblez 42 alcanza 439,805 kilómetros, superando los 384,400 hasta la Luna.",
+      "value": 439805,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km teóricos",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Al doblez 42 alcanza 439,805 kilómetros, superando los 384,400 hasta la Luna."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ SORPRENDE",
+      "narration": "Nuestro instinto suma pasos iguales, pero la duplicación guarda lo explosivo para el final.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué sorprende",
+      "visual_tags": [
+        "bola_de_nieve",
+        "exponencial",
+        "crecimiento"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Nuestro instinto suma pasos iguales, pero la duplicación guarda lo explosivo para el final."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISMO PRINCIPIO",
+      "narration": "Es la misma lógica que gobierna pandemias, intereses compuestos y redes digitales.",
+      "image_prompt": "Low poly 3D symbolic visual for mismo principio",
+      "visual_tags": [
+        "interes_compuesto",
+        "red_neuronal",
+        "matematicas"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Es la misma lógica que gobierna pandemias, intereses compuestos y redes digitales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ÚLTIMO PASO",
+      "narration": "De la mitad del camino hasta cruzar la meta solo hizo falta un paso final.",
+      "image_prompt": "Low poly 3D symbolic visual for el último paso",
+      "visual_tags": [
+        "cima",
+        "meta",
+        "exponencial"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "De la mitad del camino hasta cruzar la meta solo hizo falta un paso final."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Nunca subestimes lo exponencial cuando empieza pequeño. Guárdalo y comenta si lo calculaste.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "curiosidades"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Nunca subestimes lo exponencial cuando empieza pequeño. Guárdalo y comenta si lo calculaste."
+    }
+  ]
+}

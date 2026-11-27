@@ -1,0 +1,238 @@
+{
+  "id": "nf35",
+  "category": "negocios",
+  "script_type": "factual_verified",
+  "topic": "La Ley de Metcalfe: por qué las redes digitales se vuelven imparables",
+  "angle_hint": "Formulada por Robert Metcalfe en los 80: 10 usuarios crean 45 conexiones, pero 100 crean 4,950 (escala cuadrática)",
+  "title": "Ley de Metcalfe: el secreto detrás de los gigantes digitales",
+  "caption": "10 usuarios = 45 conexiones. 100 usuarios = 4,950 conexiones 🌐📈 Efecto red explicado simple.",
+  "hashtags": [
+    "#negocios",
+    "#tecnologia",
+    "#estrategia",
+    "#redes",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Robert Metcalfe, coinventor de Ethernet, formuló en 1980 el principio del valor cuadrático de una red",
+      "value": "1980",
+      "source_url": "https://en.wikipedia.org/wiki/Metcalfe%27s_law"
+    },
+    {
+      "claim": "En una red de 10 usuarios existen 45 conexiones únicas posibles (10×9/2)",
+      "value": "10 usuarios = 45 conexiones",
+      "source_url": "https://en.wikipedia.org/wiki/Metcalfe%27s_law"
+    },
+    {
+      "claim": "Al multiplicar usuarios por 10 (100 usuarios), las conexiones saltan a 4,950 (más de 100 veces más)",
+      "value": "100 usuarios = 4,950 conexiones",
+      "source_url": "https://en.wikipedia.org/wiki/Metcalfe%27s_law"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ NO CAMBIAS",
+      "narration": "¿Por qué seguimos usando la misma app de mensajes aunque otra sea técnicamente mejor?",
+      "image_prompt": "Low poly 3D symbolic visual for por qué no cambias",
+      "visual_tags": [
+        "red_neuronal",
+        "negocios",
+        "tecnologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO RED"
+      },
+      "_raw": "¿Por qué seguimos usando la misma app de mensajes aunque otra sea técnicamente mejor?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AÑO 1980",
+      "narration": "En 1980, Robert Metcalfe, coinventor de Ethernet, explicó esta ventaja matemática.",
+      "image_prompt": "Low poly 3D symbolic visual for año 1980",
+      "visual_tags": [
+        "historia",
+        "internet",
+        "tecnologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1980"
+      },
+      "_raw": "En 1980, Robert Metcalfe, coinventor de Ethernet, explicó esta ventaja matemática."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RED SOLITARIA",
+      "narration": "Un teléfono solo en el planeta no sirve de nada: necesita a quién llamar.",
+      "image_prompt": "Low poly 3D symbolic visual for red solitaria",
+      "visual_tags": [
+        "celular",
+        "soledad",
+        "negocios"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un teléfono solo en el planeta no sirve de nada: necesita a quién llamar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON 10 USUARIOS",
+      "narration": "Cuando una red conecta a 10 personas, surgen exactamente 45 enlaces posibles entre ellas.",
+      "image_prompt": "Low poly 3D symbolic visual for con 10 usuarios",
+      "visual_tags": [
+        "red_neuronal",
+        "matematicas",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 45,
+        "label": "enlaces con 10"
+      },
+      "_raw": "Cuando una red conecta a 10 personas, surgen exactamente 45 enlaces posibles entre ellas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MULTIPLICA POR 10",
+      "narration": "Ahora multiplica los usuarios por 10, pasando de 10 a 100 miembros.",
+      "image_prompt": "Low poly 3D symbolic visual for multiplica por 10",
+      "visual_tags": [
+        "crecimiento",
+        "escala",
+        "negocios"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ahora multiplica los usuarios por 10, pasando de 10 a 100 miembros."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "CONEXIONES POSIBLES",
+      "narration": "Los usuarios subieron diez veces, pero las conexiones saltaron de 45 a 4,950.",
+      "bars": [
+        {
+          "label": "10 usuarios",
+          "value": 45
+        },
+        {
+          "label": "100 usuarios",
+          "value": 4950
+        }
+      ],
+      "prefix": "",
+      "suffix": "",
+      "sfx": "impact",
+      "_raw": "Los usuarios subieron diez veces, pero las conexiones saltaron de 45 a 4,950."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SALTO CUADRÁTICO",
+      "narration": "Al pasar a 100 usuarios, las combinaciones útiles explotan hasta 4,950 enlaces.",
+      "value": 4950,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "conexiones posibles",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Al pasar a 100 usuarios, las combinaciones útiles explotan hasta 4,950 enlaces."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL FOSO COMPETITIVO",
+      "narration": "El costo crece de forma lineal, pero la utilidad crece al cuadrado del tamaño.",
+      "image_prompt": "Low poly 3D symbolic visual for el foso competitivo",
+      "visual_tags": [
+        "escudo",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El costo crece de forma lineal, pero la utilidad crece al cuadrado del tamaño."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MASA CRÍTICA",
+      "narration": "Por eso arrancar una plataforma nueva es dificilísimo y desplazar a la líder casi imposible.",
+      "image_prompt": "Low poly 3D symbolic visual for masa crítica",
+      "visual_tags": [
+        "volante",
+        "negocios",
+        "competencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso arrancar una plataforma nueva es dificilísimo y desplazar a la líder casi imposible."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GANADOR ÚNICO",
+      "narration": "No gana siempre el software más bonito, sino el que reúne primero a tus contactos.",
+      "image_prompt": "Low poly 3D symbolic visual for ganador único",
+      "visual_tags": [
+        "trofeo",
+        "negocios",
+        "mercado"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No gana siempre el software más bonito, sino el que reúne primero a tus contactos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN ECONOMÍA",
+      "narration": "Este mismo efecto gobierna tarjetas de pago, mercados en línea y mensajería global.",
+      "image_prompt": "Low poly 3D symbolic visual for en economía",
+      "visual_tags": [
+        "global",
+        "economia",
+        "comercio"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Este mismo efecto gobierna tarjetas de pago, mercados en línea y mensajería global."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "En negocios de red, la escala construye la muralla. Guárdalo y comenta un ejemplo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "red_neuronal",
+        "negocios",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "En negocios de red, la escala construye la muralla. Guárdalo y comenta un ejemplo."
+    }
+  ]
+}

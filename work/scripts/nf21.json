@@ -1,0 +1,249 @@
+{
+  "id": "nf21",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "El mito de las 10 bacterias por célula humana: la proporción real",
+  "angle_hint": "Estudio PLOS Biology 2016 (Sender y Milo): 38 billones de bacterias vs 30 billones de células humanas (~1.3 a 1)",
+  "title": "No tienes 10 bacterias por célula: el conteo real",
+  "caption": "Durante 40 años se repitió el 10 a 1, pero el conteo de 2016 dio 38 vs 30 billones 🦠🔬",
+  "hashtags": [
+    "#ciencia",
+    "#biologia",
+    "#microbioma",
+    "#mitos",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "En 1972 se popularizó una estimación aproximada de 10 células bacterianas por cada 1 célula humana",
+      "value": "1972: mito 10 a 1",
+      "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+    },
+    {
+      "claim": "El estudio de Sender, Fuchs y Milo en PLOS Biology (2016) estimó 30 billones (trillion) de células humanas y 38 billones de bacterias",
+      "value": "2016: 30 billones humanas vs 38 billones bacterias",
+      "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+    },
+    {
+      "claim": "La proporción real es cercana a 1.3 a 1 (casi 1 a 1) y el 90% de las células humanas son glóbulos rojos",
+      "value": "1.3 a 1 y 90% glóbulos rojos",
+      "source_url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MITO CIENTÍFICO",
+      "narration": "Seguro escuchaste que tienes 10 bacterias por cada 1 célula humana. No es cierto.",
+      "image_prompt": "Low poly 3D symbolic visual for mito científico",
+      "visual_tags": [
+        "microbioma",
+        "biologia",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MITO DEL 10 A 1"
+      },
+      "_raw": "Seguro escuchaste que tienes 10 bacterias por cada 1 célula humana. No es cierto."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ORIGEN EN 1972",
+      "narration": "Esa cifra nació de un cálculo rápido en servilleta publicado allá por 1972.",
+      "image_prompt": "Low poly 3D symbolic visual for origen en 1972",
+      "visual_tags": [
+        "historia",
+        "ciencia",
+        "libros"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1972"
+      },
+      "_raw": "Esa cifra nació de un cálculo rápido en servilleta publicado allá por 1972."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REPITIÉNDOSE",
+      "narration": "Durante décadas libros y charlas la copiaron sin volver a medir los órganos.",
+      "image_prompt": "Low poly 3D symbolic visual for repitiéndose",
+      "visual_tags": [
+        "error",
+        "ciencia",
+        "datos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Durante décadas libros y charlas la copiaron sin volver a medir los órganos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RECONTEO 2016",
+      "narration": "En 2016, investigadores del Instituto Weizmann publicaron una revisión exhaustiva en PLOS Biology.",
+      "image_prompt": "Low poly 3D symbolic visual for el reconteo 2016",
+      "visual_tags": [
+        "microscopio",
+        "laboratorio",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2016"
+      },
+      "_raw": "En 2016, investigadores del Instituto Weizmann publicaron una revisión exhaustiva en PLOS Biology."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GLÓBULOS ROJOS",
+      "narration": "Midieron tejidos con resonancia y descubrieron que el 90% de tus células son glóbulos rojos.",
+      "image_prompt": "Low poly 3D symbolic visual for glóbulos rojos",
+      "visual_tags": [
+        "sangre",
+        "celula",
+        "biologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 90,
+        "suffix": "%",
+        "label": "glóbulos rojos"
+      },
+      "_raw": "Midieron tejidos con resonancia y descubrieron que el 90% de tus células son glóbulos rojos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "CONTEO EN BILLONES",
+      "narration": "Al sumar todo el cuerpo, ambas cifras resultaron sorprendentemente parecidas.",
+      "bars": [
+        {
+          "label": "Humanas",
+          "value": 30
+        },
+        {
+          "label": "Bacterias",
+          "value": 38
+        }
+      ],
+      "prefix": "",
+      "suffix": " B",
+      "sfx": "impact",
+      "_raw": "Al sumar todo el cuerpo, ambas cifras resultaron sorprendentemente parecidas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÉLULAS HUMANAS",
+      "narration": "Un adulto de referencia tiene alrededor de 30 billones de células humanas propias.",
+      "image_prompt": "Low poly 3D symbolic visual for células humanas",
+      "visual_tags": [
+        "celula",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 30,
+        "suffix": " B",
+        "label": "humanas"
+      },
+      "_raw": "Un adulto de referencia tiene alrededor de 30 billones de células humanas propias."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BACTERIAS",
+      "narration": "Y aloja cerca de 38 billones de bacterias, concentradas casi todas en el colon.",
+      "image_prompt": "Low poly 3D symbolic visual for bacterias",
+      "visual_tags": [
+        "microbioma",
+        "intestino",
+        "biologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 38,
+        "suffix": " B",
+        "label": "bacterias"
+      },
+      "_raw": "Y aloja cerca de 38 billones de bacterias, concentradas casi todas en el colon."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PROPORCIÓN REAL",
+      "narration": "No es 10 a 1: la proporción real apenas ronda 1.3 bacterias por célula.",
+      "value": 1.3,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 1,
+      "label": "bacterias por célula",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "No es 10 a 1: la proporción real apenas ronda 1.3 bacterias por célula."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DATO CURIOSO",
+      "narration": "Están tan empatadas que incluso ir al baño puede inclinar brevemente la balanza.",
+      "image_prompt": "Low poly 3D symbolic visual for dato curioso",
+      "visual_tags": [
+        "balanza",
+        "biologia",
+        "sorpresa"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Están tan empatadas que incluso ir al baño puede inclinar brevemente la balanza."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CIENCIA VIVA",
+      "narration": "El valor de la ciencia no es no equivocarse, sino corregir cifras cuando mide mejor.",
+      "image_prompt": "Low poly 3D symbolic visual for ciencia viva",
+      "visual_tags": [
+        "microscopio",
+        "ciencia",
+        "verdad"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El valor de la ciencia no es no equivocarse, sino corregir cifras cuando mide mejor."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Incluso los datos famosos merecen revisión. Guárdalo y comenta si creías el 10 a 1.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "ciencia",
+        "microbioma",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Incluso los datos famosos merecen revisión. Guárdalo y comenta si creías el 10 a 1."
+    }
+  ]
+}

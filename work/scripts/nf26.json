@@ -1,0 +1,235 @@
+{
+  "id": "nf26",
+  "category": "salud",
+  "script_type": "factual_verified",
+  "topic": "Por qué la cafeína no crea energía nueva: el truco de la adenosina",
+  "angle_hint": "Bloquea receptores de adenosina con una vida media promedio de ~5 horas en adultos sanos (NIH)",
+  "title": "La cafeína no te da energía: solo silencia el cansancio",
+  "caption": "Su vida media ronda las 5 horas y solo bloquea los receptores de sueño ☕🧠",
+  "hashtags": [
+    "#salud",
+    "#cafe",
+    "#cerebro",
+    "#sueno",
+    "#ciencia"
+  ],
+  "facts": [
+    {
+      "claim": "La cafeína tiene una estructura similar a la adenosina y bloquea sus receptores A1 y A2A en el cerebro",
+      "value": "bloquea receptores de adenosina",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK519490/"
+    },
+    {
+      "claim": "En adultos sanos, la vida media promedio de eliminación de la cafeína ronda las 5 horas (queda 50%)",
+      "value": "5 horas = 50% restante",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK519490/"
+    },
+    {
+      "claim": "A las 10 horas (dos vidas medias) todavía puede permanecer cerca del 25% circulando en el organismo",
+      "value": "10 horas = 25% restante",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK519490/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES ENERGÍA",
+      "narration": "Tu café de la tarde no fabrica energía nueva: solo apaga la alarma del cansancio.",
+      "image_prompt": "Low poly 3D symbolic visual for no es energía",
+      "visual_tags": [
+        "cafe",
+        "cerebro",
+        "salud"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SEÑAL BLOQUEADA"
+      },
+      "_raw": "Tu café de la tarde no fabrica energía nueva: solo apaga la alarma del cansancio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA ADENOSINA",
+      "narration": "Mientras estás despierto, tu cerebro acumula una molécula llamada adenosina cada hora.",
+      "image_prompt": "Low poly 3D symbolic visual for la adenosina",
+      "visual_tags": [
+        "molecula",
+        "cerebro",
+        "biologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Mientras estás despierto, tu cerebro acumula una molécula llamada adenosina cada hora."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRESIÓN DE SUEÑO",
+      "narration": "Cuando la adenosina encaja en sus receptores neuronales, sientes pesadez y sueño.",
+      "image_prompt": "Low poly 3D symbolic visual for presión de sueño",
+      "visual_tags": [
+        "sueno",
+        "cerebro",
+        "salud"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cuando la adenosina encaja en sus receptores neuronales, sientes pesadez y sueño."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LLAVE FALSA",
+      "narration": "La cafeína tiene una forma molecular parecida y entra en esos mismos receptores.",
+      "image_prompt": "Low poly 3D symbolic visual for la llave falsa",
+      "visual_tags": [
+        "llave",
+        "cafe",
+        "quimica"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La cafeína tiene una forma molecular parecida y entra en esos mismos receptores."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIN ACTIVARLOS",
+      "narration": "Ocupa el asiento sin activar el sueño, impidiendo que la adenosina real avise fatiga.",
+      "image_prompt": "Low poly 3D symbolic visual for sin activarlos",
+      "visual_tags": [
+        "escudo",
+        "cerebro",
+        "cafe"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ocupa el asiento sin activar el sueño, impidiendo que la adenosina real avise fatiga."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ACUMULACIÓN OCULTA",
+      "narration": "Pero tu cerebro sigue produciendo adenosina en segundo plano mientras el receptor está ocupado.",
+      "image_prompt": "Low poly 3D symbolic visual for acumulación oculta",
+      "visual_tags": [
+        "reloj",
+        "energia",
+        "biologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero tu cerebro sigue produciendo adenosina en segundo plano mientras el receptor está ocupado."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "VIDA MEDIA",
+      "narration": "Según literatura del NIH, su vida media promedio en adultos ronda las 5 horas.",
+      "value": 5,
+      "prefix": "",
+      "suffix": " h",
+      "decimals": 0,
+      "label": "horas de vida media",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Según literatura del NIH, su vida media promedio en adultos ronda las 5 horas."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "CAFEÍNA RESTANTE",
+      "narration": "Tras 5 horas queda la mitad y a las 10 horas aún puede quedar 25%.",
+      "bars": [
+        {
+          "label": "5 horas",
+          "value": 50
+        },
+        {
+          "label": "10 horas",
+          "value": 25
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "pop",
+      "_raw": "Tras 5 horas queda la mitad y a las 10 horas aún puede quedar 25%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO EN EL SUEÑO",
+      "narration": "Por eso una taza tardía puede reducir el sueño profundo aunque logres quedarte dormido.",
+      "image_prompt": "Low poly 3D symbolic visual for efecto en el sueño",
+      "visual_tags": [
+        "noche",
+        "sueno",
+        "salud"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso una taza tardía puede reducir el sueño profundo aunque logres quedarte dormido."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL BAJÓN",
+      "narration": "Cuando el hígado despeja la cafeína, toda la adenosina acumulada entra de golpe.",
+      "image_prompt": "Low poly 3D symbolic visual for el bajón",
+      "visual_tags": [
+        "caida",
+        "energia",
+        "cafe"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO REBOTE"
+      },
+      "_raw": "Cuando el hígado despeja la cafeína, toda la adenosina acumulada entra de golpe."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CRÉDITO PRESTADO",
+      "narration": "En biología, bloquear el aviso de cansancio equivale a pedir energía prestada.",
+      "image_prompt": "Low poly 3D symbolic visual for crédito prestado",
+      "visual_tags": [
+        "balanza",
+        "salud",
+        "ritmo_circadiano"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En biología, bloquear el aviso de cansancio equivale a pedir energía prestada."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Entender cómo funciona tu cerebro explica ese bajón vespertino. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "cafe",
+        "cerebro",
+        "salud"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Entender cómo funciona tu cerebro explica ese bajón vespertino. Guárdalo y comenta."
+    }
+  ]
+}

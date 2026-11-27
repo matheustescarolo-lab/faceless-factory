@@ -1,0 +1,240 @@
+{
+  "id": "nf40",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "El símbolo olvidado que destruyó la sonda Mariner 1 de la NASA en 1962",
+  "angle_hint": "Una barra superior omitida en código destruyó Mariner 1 a los 293 segundos del despegue (18.5 millones de dólares)",
+  "title": "Un solo símbolo perdido destruyó un cohete de 18.5 millones",
+  "caption": "293 segundos después del despegue en 1962, una línea sobre una letra costó 18.5 millones 🚀💥",
+  "hashtags": [
+    "#tecnologia",
+    "#nasa",
+    "#software",
+    "#historia",
+    "#espacio"
+  ],
+  "facts": [
+    {
+      "claim": "El 22 de julio de 1962 la NASA lanzó la sonda Mariner 1 rumbo a Venus",
+      "value": "1962",
+      "source_url": "https://science.nasa.gov/mission/mariner-1/"
+    },
+    {
+      "claim": "A los 293 segundos del lanzamiento el oficial de seguridad destruyó el cohete al salirse de curso",
+      "value": "293 segundos",
+      "source_url": "https://science.nasa.gov/mission/mariner-1/"
+    },
+    {
+      "claim": "La misión perdida costó alrededor de 18.5 millones de dólares de 1962 por omitir una barra superior (overbar) en la ecuación de guía",
+      "value": "18.5 millones de dólares",
+      "source_url": "https://science.nasa.gov/mission/mariner-1/"
+    },
+    {
+      "claim": "La sonda de respaldo Mariner 2 despegó 5 semanas después y completó el primer sobrevuelo planetario exitoso",
+      "value": "5 semanas después (Mariner 2)",
+      "source_url": "https://science.nasa.gov/mission/mariner-2/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN SOLO SÍMBOLO",
+      "narration": "Un único trazo matemático olvidado al programar destruyó una misión entera a Venus.",
+      "image_prompt": "Low poly 3D symbolic visual for un solo símbolo",
+      "visual_tags": [
+        "cohete",
+        "codigo",
+        "tecnologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ERROR DE 1 SÍMBOLO"
+      },
+      "_raw": "Un único trazo matemático olvidado al programar destruyó una misión entera a Venus."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JULIO DE 1962",
+      "narration": "En julio de 1962, la NASA lanzó Mariner 1, su primera sonda hacia Venus.",
+      "image_prompt": "Low poly 3D symbolic visual for julio de 1962",
+      "visual_tags": [
+        "cohete",
+        "espacio",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1962"
+      },
+      "_raw": "En julio de 1962, la NASA lanzó Mariner 1, su primera sonda hacia Venus."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DESPEGUE NORMAL",
+      "narration": "Durante los primeros minutos todo parecía avanzar según el plan de vuelo.",
+      "image_prompt": "Low poly 3D symbolic visual for despegue normal",
+      "visual_tags": [
+        "cohete",
+        "cielo",
+        "espacio"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Durante los primeros minutos todo parecía avanzar según el plan de vuelo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEÑAL PERDIDA",
+      "narration": "De pronto una antena en tierra perdió brevemente la señal y entró el software de respaldo.",
+      "image_prompt": "Low poly 3D symbolic visual for señal perdida",
+      "visual_tags": [
+        "radar",
+        "senal",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "De pronto una antena en tierra perdió brevemente la señal y entró el software de respaldo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CAOS EN VUELO",
+      "narration": "El cohete empezó a girar bruscamente fuera de ruta poniendo en riesgo rutas marítimas.",
+      "image_prompt": "Low poly 3D symbolic visual for caos en vuelo",
+      "visual_tags": [
+        "alerta",
+        "riesgo",
+        "cohete"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El cohete empezó a girar bruscamente fuera de ruta poniendo en riesgo rutas marítimas."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "293 SEGUNDOS",
+      "narration": "Apenas 293 segundos tras despegar, el oficial de seguridad tuvo que autodestruirlo.",
+      "value": 293,
+      "prefix": "",
+      "suffix": " s",
+      "decimals": 0,
+      "label": "segundos de vuelo",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Apenas 293 segundos tras despegar, el oficial de seguridad tuvo que autodestruirlo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "COSTO TOTAL",
+      "narration": "La pérdida alcanzó 18.5 millones de dólares de 1962 en menos de cinco minutos.",
+      "value": 18.5,
+      "prefix": "$",
+      "suffix": "M",
+      "decimals": 1,
+      "label": "millones USD (1962)",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "La pérdida alcanzó 18.5 millones de dólares de 1962 en menos de cinco minutos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CAUSA REAL",
+      "narration": "Al pasar ecuaciones escritas a mano al código, faltó una pequeña barra superior.",
+      "image_prompt": "Low poly 3D symbolic visual for la causa real",
+      "visual_tags": [
+        "codigo",
+        "error",
+        "ingenieria"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FALTÓ UNA BARRA"
+      },
+      "_raw": "Al pasar ecuaciones escritas a mano al código, faltó una pequeña barra superior."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIN SUAVIZADO",
+      "narration": "Esa barra indicaba promediar variaciones normales; sin ella, el software corrigió ruido imaginario.",
+      "image_prompt": "Low poly 3D symbolic visual for sin suavizado",
+      "visual_tags": [
+        "onda",
+        "algoritmo",
+        "error"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa barra indicaba promediar variaciones normales; sin ella, el software corrigió ruido imaginario."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MITO DEL GUION",
+      "narration": "La prensa lo llamó el guion más caro de la historia, aunque era una barra matemática.",
+      "image_prompt": "Low poly 3D symbolic visual for el mito del guion",
+      "visual_tags": [
+        "libros",
+        "historia",
+        "codigo"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La prensa lo llamó el guion más caro de la historia, aunque era una barra matemática."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MARINER 2",
+      "narration": "Con el error corregido, Mariner 2 despegó 5 semanas después y triunfó en Venus.",
+      "image_prompt": "Low poly 3D symbolic visual for mariner 2",
+      "visual_tags": [
+        "cohete",
+        "exito",
+        "planeta"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 5,
+        "suffix": " sem",
+        "label": "después triunfó"
+      },
+      "_raw": "Con el error corregido, Mariner 2 despegó 5 semanas después y triunfó en Venus."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "En sistemas críticos, un detalle minúsculo decide todo. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "codigo",
+        "ingenieria",
+        "tecnologia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "En sistemas críticos, un detalle minúsculo decide todo. Guárdalo y comenta."
+    }
+  ]
+}

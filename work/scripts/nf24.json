@@ -1,0 +1,241 @@
+{
+  "id": "nf24",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "La ley de Moore: duplicar transistores cada dos años durante décadas",
+  "angle_hint": "Gordon Moore predijo en 1965 duplicar cada año y en 1975 ajustó a cada 2 años, marcando 60 años de cómputo",
+  "title": "La predicción de 1965 que diseñó toda tu tecnología",
+  "caption": "No era una ley física: era la hoja de ruta de Gordon Moore desde 1965 💻⚡",
+  "hashtags": [
+    "#tecnologia",
+    "#chips",
+    "#historia",
+    "#innovacion",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Gordon Moore publicó su famosa observación el 19 de abril de 1965 en la revista Electronics",
+      "value": "1965",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/resources/moores-law.html"
+    },
+    {
+      "claim": "En 1965 proyectó duplicar el número de componentes por chip cada 1 año durante 10 años",
+      "value": "cada 1 año por 10 años",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/resources/moores-law.html"
+    },
+    {
+      "claim": "En 1975 revisó el ritmo a duplicar transistores aproximadamente cada 2 años",
+      "value": "1975: cada 2 años",
+      "source_url": "https://www.intel.com/content/www/us/en/newsroom/resources/moores-law.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES LEY FÍSICA",
+      "narration": "La famosa Ley de Moore nunca fue una ley de la naturaleza, sino una apuesta.",
+      "image_prompt": "Low poly 3D symbolic visual for no es ley física",
+      "visual_tags": [
+        "chip",
+        "tecnologia",
+        "procesador"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LEY DE MOORE"
+      },
+      "_raw": "La famosa Ley de Moore nunca fue una ley de la naturaleza, sino una apuesta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ABRIL DE 1965",
+      "narration": "En 1965, el ingeniero Gordon Moore escribió un breve artículo para una revista técnica.",
+      "image_prompt": "Low poly 3D symbolic visual for abril de 1965",
+      "visual_tags": [
+        "historia",
+        "chip",
+        "tecnologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1965"
+      },
+      "_raw": "En 1965, el ingeniero Gordon Moore escribió un breve artículo para una revista técnica."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SU OBSERVACIÓN",
+      "narration": "Notó que la cantidad de transistores en un chip se duplicaba cada 1 año.",
+      "image_prompt": "Low poly 3D symbolic visual for su observación",
+      "visual_tags": [
+        "procesador",
+        "crecimiento",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 1,
+        "suffix": " año",
+        "label": "ritmo inicial"
+      },
+      "_raw": "Notó que la cantidad de transistores en un chip se duplicaba cada 1 año."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DIEZ AÑOS",
+      "narration": "Se arriesgó a pronosticar que esa duplicación seguiría al menos 10 años más.",
+      "image_prompt": "Low poly 3D symbolic visual for diez años",
+      "visual_tags": [
+        "calendario",
+        "futuro",
+        "tecnologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 10,
+        "suffix": " años",
+        "label": "apuesta inicial"
+      },
+      "_raw": "Se arriesgó a pronosticar que esa duplicación seguiría al menos 10 años más."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AJUSTE EN 1975",
+      "narration": "Al llegar 1975 revisó su cálculo al ver crecer la complejidad de fabricación.",
+      "image_prompt": "Low poly 3D symbolic visual for ajuste en 1975",
+      "visual_tags": [
+        "engranajes",
+        "ingenieria",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1975"
+      },
+      "_raw": "Al llegar 1975 revisó su cálculo al ver crecer la complejidad de fabricación."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "NUEVO RITMO",
+      "narration": "Fijó la nueva meta en duplicar transistores aproximadamente cada 2 años.",
+      "value": 2,
+      "prefix": "",
+      "suffix": " años",
+      "decimals": 0,
+      "label": "años por duplicación",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Fijó la nueva meta en duplicar transistores aproximadamente cada 2 años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PROFECÍA CUMPLIDA",
+      "narration": "Como cofundador de Intel, toda la industria convirtió esa curva en su calendario obligatorio.",
+      "image_prompt": "Low poly 3D symbolic visual for profecía cumplida",
+      "visual_tags": [
+        "chip",
+        "negocios",
+        "industria"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Como cofundador de Intel, toda la industria convirtió esa curva en su calendario obligatorio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO EXPONENCIAL",
+      "narration": "Duplicar cada 2 años encogió computadoras gigantes hasta tu muñeca.",
+      "image_prompt": "Low poly 3D symbolic visual for efecto exponencial",
+      "visual_tags": [
+        "celular",
+        "espiral",
+        "tecnologia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Duplicar cada 2 años encogió computadoras gigantes hasta tu muñeca."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COSTO EN PICADA",
+      "narration": "A la vez, el precio por unidad de cálculo se desplomó millones de veces.",
+      "image_prompt": "Low poly 3D symbolic visual for costo en picada",
+      "visual_tags": [
+        "precio",
+        "economia",
+        "chip"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "A la vez, el precio por unidad de cálculo se desplomó millones de veces."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LÍMITE ATÓMICO",
+      "narration": "Hoy los transistores rozan átomos y la física frena ese ritmo.",
+      "image_prompt": "Low poly 3D symbolic visual for límite atómico",
+      "visual_tags": [
+        "atomo",
+        "fisica",
+        "chip"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hoy los transistores rozan átomos y la física frena ese ritmo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NUEVA ERA",
+      "narration": "Por eso ahora la industria apuesta por chips especializados, empaquetado vertical y arquitectura nueva.",
+      "image_prompt": "Low poly 3D symbolic visual for nueva era",
+      "visual_tags": [
+        "ia",
+        "tecnologia",
+        "futuro"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso ahora la industria apuesta por chips especializados, empaquetado vertical y arquitectura nueva."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Una métrica clara puede coordinar a toda una industria. Guárdalo y comenta qué opinas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "chip",
+        "tecnologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Una métrica clara puede coordinar a toda una industria. Guárdalo y comenta qué opinas."
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "id": "nf36",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "Por qué el Everest no es el punto más cercano al espacio",
+  "angle_hint": "Por el abultamiento ecuatorial de 21 km, la cima del Chimborazo (6,384 km) queda 2 km más lejos del centro que el Everest (6,382 km)",
+  "title": "La montaña de Ecuador que supera al Everest hacia el espacio",
+  "caption": "Desde el centro de la Tierra, el Chimborazo llega 2 km más lejos que el Everest 🏔️🌎",
+  "hashtags": [
+    "#curiosidades",
+    "#geografia",
+    "#ciencia",
+    "#ecuador",
+    "#everest"
+  ],
+  "facts": [
+    {
+      "claim": "La Tierra es un esferoide achatado: el radio ecuatorial (~6,378 km) supera al polar (~6,357 km) en 21 km",
+      "value": "21 km de abultamiento (6,378 vs 6,357 km)",
+      "source_url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    },
+    {
+      "claim": "El Monte Everest mide 8,849 m sobre el mar, quedando a 6,382 km del centro terrestre",
+      "value": "Everest: 8,849 m / 6,382 km del centro",
+      "source_url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    },
+    {
+      "claim": "El volcán Chimborazo en Ecuador mide 6,263 m sobre el mar, pero está a 6,384 km del centro (2 km más lejos que el Everest)",
+      "value": "Chimborazo: 6,263 m / 6,384 km (+2 km)",
+      "source_url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES EL EVEREST",
+      "narration": "El punto más cercano a las estrellas no es el Everest.",
+      "image_prompt": "Low poly 3D symbolic visual for no es el everest",
+      "visual_tags": [
+        "montana",
+        "tierra",
+        "curiosidades"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "NO ES EL EVEREST"
+      },
+      "_raw": "El punto más cercano a las estrellas no es el Everest."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOBRE EL MAR",
+      "narration": "Medido desde el nivel del mar, el Everest gana sin discusión con 8,849 metros.",
+      "image_prompt": "Low poly 3D symbolic visual for sobre el mar",
+      "visual_tags": [
+        "cima",
+        "montana",
+        "geografia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 8849,
+        "suffix": " m",
+        "label": "Everest sobre mar"
+      },
+      "_raw": "Medido desde el nivel del mar, el Everest gana sin discusión con 8,849 metros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA FORMA REAL",
+      "narration": "Pero la Tierra no es una esfera perfecta: su rotación la ensancha en el ecuador.",
+      "image_prompt": "Low poly 3D symbolic visual for la forma real",
+      "visual_tags": [
+        "tierra",
+        "ciencia",
+        "planeta"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero la Tierra no es una esfera perfecta: su rotación la ensancha en el ecuador."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ABULTAMIENTO",
+      "narration": "El radio en el ecuador supera al de los polos en unos 21 kilómetros.",
+      "value": 21,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km más ancho",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "El radio en el ecuador supera al de los polos en unos 21 kilómetros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA VENTAJA",
+      "narration": "Allá incluso el nivel del mar está más lejos del núcleo.",
+      "image_prompt": "Low poly 3D symbolic visual for la ventaja",
+      "visual_tags": [
+        "oceano",
+        "tierra",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Allá incluso el nivel del mar está más lejos del núcleo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CHIMBORAZO",
+      "narration": "En Ecuador se levanta el volcán Chimborazo, casi pegado a la línea ecuatorial.",
+      "image_prompt": "Low poly 3D symbolic visual for chimborazo",
+      "visual_tags": [
+        "volcan",
+        "montana",
+        "geografia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En Ecuador se levanta el volcán Chimborazo, casi pegado a la línea ecuatorial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MENOS ALTITUD",
+      "narration": "Mide 6,263 metros sobre el mar, bastante menos que el gigante del Himalaya.",
+      "image_prompt": "Low poly 3D symbolic visual for menos altitud",
+      "visual_tags": [
+        "montana",
+        "comparativa",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 6263,
+        "suffix": " m",
+        "label": "Chimborazo"
+      },
+      "_raw": "Mide 6,263 metros sobre el mar, bastante menos que el gigante del Himalaya."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "DISTANCIA AL CENTRO",
+      "narration": "Pero medido desde el centro de la Tierra, el Chimborazo toma la delantera.",
+      "bars": [
+        {
+          "label": "Everest",
+          "value": 6382
+        },
+        {
+          "label": "Chimborazo",
+          "value": 6384
+        }
+      ],
+      "prefix": "",
+      "suffix": " km",
+      "sfx": "impact",
+      "_raw": "Pero medido desde el centro de la Tierra, el Chimborazo toma la delantera."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DOS KILÓMETROS MÁS",
+      "narration": "Su cumbre llega a 6,384 kilómetros del núcleo, 2 kilómetros más lejos que el Everest.",
+      "value": 2,
+      "prefix": "+",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km más al espacio",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Su cumbre llega a 6,384 kilómetros del núcleo, 2 kilómetros más lejos que el Everest."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DEPENDE DE LA REGLA",
+      "narration": "El Everest es el más alto sobre el mar; el Chimborazo es el más lejano del centro.",
+      "image_prompt": "Low poly 3D symbolic visual for depende de la regla",
+      "visual_tags": [
+        "balanza",
+        "paradoja",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El Everest es el más alto sobre el mar; el Chimborazo es el más lejano del centro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PUNTO DE REFERENCIA",
+      "narration": "Cambiar el punto de medición cambia quién gana.",
+      "image_prompt": "Low poly 3D symbolic visual for punto de referencia",
+      "visual_tags": [
+        "brujula",
+        "datos",
+        "curiosidades"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cambiar el punto de medición cambia quién gana."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Antes de aceptar un récord, pregunta cómo se midió. Guárdalo y comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "tierra",
+        "montana",
+        "curiosidades"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Antes de aceptar un récord, pregunta cómo se midió. Guárdalo y comenta si lo sabías."
+    }
+  ]
+}

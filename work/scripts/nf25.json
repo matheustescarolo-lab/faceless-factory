@@ -1,0 +1,238 @@
+{
+  "id": "nf25",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "El efecto látigo: cómo un pequeño cambio dispara la escasez global",
+  "angle_hint": "Modelado por Jay Forrester (MIT, 1958), bautizado por P&G con pañales Pampers y formalizado por Hau Lee en 1997",
+  "title": "Efecto látigo: por qué una pequeña duda vacía los estantes",
+  "caption": "Un pequeño susto en tiendas se convierte en caos gigante en fábricas 🏭📦",
+  "hashtags": [
+    "#economia",
+    "#negocios",
+    "#logistica",
+    "#mercados",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Jay Forrester del MIT describió la amplificación de la demanda en cadenas de suministro en 1958",
+      "value": "1958",
+      "source_url": "https://mitsloan.mit.edu/"
+    },
+    {
+      "claim": "Ejecutivos de Procter & Gamble acuñaron el nombre efecto látigo al analizar los pedidos de pañales Pampers",
+      "value": "Procter & Gamble / Pampers",
+      "source_url": "https://mitsloan.mit.edu/"
+    },
+    {
+      "claim": "Hau Lee y colegas formalizaron en 1997 las 4 causas operativas del efecto látigo",
+      "value": "1997 y 4 causas",
+      "source_url": "https://mitsloan.mit.edu/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTANTES VACÍOS",
+      "narration": "¿Por qué un leve repunte de compras termina causando escasez mundial meses después?",
+      "image_prompt": "Low poly 3D symbolic visual for estantes vacíos",
+      "visual_tags": [
+        "logistica",
+        "economia",
+        "comercio"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO LÁTIGO"
+      },
+      "_raw": "¿Por qué un leve repunte de compras termina causando escasez mundial meses después?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CASO PAÑALES",
+      "narration": "Ejecutivos de Procter & Gamble notaron algo extraño al estudiar pañales Pampers.",
+      "image_prompt": "Low poly 3D symbolic visual for el caso pañales",
+      "visual_tags": [
+        "negocios",
+        "analisis",
+        "economia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ejecutivos de Procter & Gamble notaron algo extraño al estudiar pañales Pampers."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CONSUMO PLANO",
+      "narration": "Los bebés usaban pañales a un ritmo casi constante semana tras semana en tiendas.",
+      "image_prompt": "Low poly 3D symbolic visual for consumo plano",
+      "visual_tags": [
+        "equilibrio",
+        "datos",
+        "comercio"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Los bebés usaban pañales a un ritmo casi constante semana tras semana en tiendas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERO EN FÁBRICAS",
+      "narration": "Sin embargo, al subir hacia distribuidores y proveedores, los pedidos oscilaban violentamente.",
+      "image_prompt": "Low poly 3D symbolic visual for pero en fábricas",
+      "visual_tags": [
+        "industria",
+        "volatilidad",
+        "logistica"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin embargo, al subir hacia distribuidores y proveedores, los pedidos oscilaban violentamente."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MIT 1958",
+      "narration": "Jay Forrester en el MIT ya había simulado esa amplificación en cadena en 1958.",
+      "image_prompt": "Low poly 3D symbolic visual for mit 1958",
+      "visual_tags": [
+        "historia",
+        "ciencia",
+        "engranajes"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1958"
+      },
+      "_raw": "Jay Forrester en el MIT ya había simulado esa amplificación en cadena en 1958."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMO UN LÁTIGO",
+      "narration": "Igual que un leve giro de muñeca produce un chasquido gigante al final del látigo.",
+      "image_prompt": "Low poly 3D symbolic visual for como un látigo",
+      "visual_tags": [
+        "onda",
+        "fuerza",
+        "economia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Igual que un leve giro de muñeca produce un chasquido gigante al final del látigo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HAU LEE 1997",
+      "narration": "En 1997, el investigador Hau Lee demostró 4 mecanismos que disparan esa distorsión.",
+      "image_prompt": "Low poly 3D symbolic visual for hau lee 1997",
+      "visual_tags": [
+        "datos",
+        "analisis",
+        "negocios"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 4,
+        "label": "causas clave"
+      },
+      "_raw": "En 1997, el investigador Hau Lee demostró 4 mecanismos que disparan esa distorsión."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER FACTOR",
+      "narration": "Cada eslabón actualiza pronósticos con retraso y pide inventario extra por miedo.",
+      "image_prompt": "Low poly 3D symbolic visual for primer factor",
+      "visual_tags": [
+        "miedo",
+        "logistica",
+        "error"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada eslabón actualiza pronósticos con retraso y pide inventario extra por miedo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PEDIDOS POR LOTES",
+      "narration": "Además, agrupar compras por lotes y promociones temporales exagera las señales reales.",
+      "image_prompt": "Low poly 3D symbolic visual for pedidos por lotes",
+      "visual_tags": [
+        "paquete",
+        "comercio",
+        "precio"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Además, agrupar compras por lotes y promociones temporales exagera las señales reales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JUEGO DE ESCASEZ",
+      "narration": "Cuando falta producto, todos piden el doble para asegurar cuota y saturan las fábricas.",
+      "image_prompt": "Low poly 3D symbolic visual for juego de escasez",
+      "visual_tags": [
+        "crisis",
+        "industria",
+        "riesgo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SOBREPEDIDO"
+      },
+      "_raw": "Cuando falta producto, todos piden el doble para asegurar cuota y saturan las fábricas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL REBOTE",
+      "narration": "Meses después sobran mercancías por todas partes y se desploman los precios.",
+      "image_prompt": "Low poly 3D symbolic visual for el rebote",
+      "visual_tags": [
+        "caida",
+        "economia",
+        "ciclos"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Meses después sobran mercancías por todas partes y se desploman los precios."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Sin datos compartidos, el miedo amplifica cada ruido. Guárdalo y comenta un ejemplo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "economia",
+        "logistica"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Sin datos compartidos, el miedo amplifica cada ruido. Guárdalo y comenta un ejemplo."
+    }
+  ]
+}

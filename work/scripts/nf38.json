@@ -1,0 +1,240 @@
+{
+  "id": "nf38",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "Cómo se desplomó el costo de la luz artificial en dos siglos",
+  "angle_hint": "Estudio del Nobel William Nordhaus (1996): medir en horas de trabajo por 1,000 lúmenes-hora revela una caída de miles de veces",
+  "title": "El lujo cotidiano que hace 200 años costaba horas de trabajo",
+  "caption": "El Nobel William Nordhaus demostró que el precio real de la luz cayó miles de veces 💡⏳",
+  "hashtags": [
+    "#historia",
+    "#economia",
+    "#energia",
+    "#progreso",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "En 1996 el economista Nobel William Nordhaus publicó su estudio clásico sobre el precio histórico de la luz",
+      "value": "1996",
+      "source_url": "https://www.nber.org/books-and-chapters/economics-new-goods/do-real-output-and-real-wage-measures-capture-reality-history-lighting-suggests-not"
+    },
+    {
+      "claim": "Nordhaus midió el costo en tiempo laboral necesario para comprar 1,000 lúmenes-hora (una bombilla de ~75 a 100 vatios por 1 hora)",
+      "value": "1,000 lúmenes-hora (~75-100 W por 1 hora)",
+      "source_url": "https://www.nber.org/books-and-chapters/economics-new-goods/do-real-output-and-real-wage-measures-capture-reality-history-lighting-suggests-not"
+    },
+    {
+      "claim": "Alrededor de 1800 un trabajador requería horas enteras de labor para unas pocas horas de luz de vela, frente a fracciones de segundo con luz eléctrica moderna",
+      "value": "1800 vs era eléctrica moderna",
+      "source_url": "https://www.nber.org/books-and-chapters/economics-new-goods/do-real-output-and-real-wage-measures-capture-reality-history-lighting-suggests-not"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LUJO INVISIBLE",
+      "narration": "Hoy enciendes la luz sin pensarlo, pero hace dos siglos era un lujo caro.",
+      "image_prompt": "Low poly 3D symbolic visual for lujo invisible",
+      "visual_tags": [
+        "luz",
+        "historia",
+        "economia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PRECIO DE LA LUZ"
+      },
+      "_raw": "Hoy enciendes la luz sin pensarlo, pero hace dos siglos era un lujo caro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTUDIO NOBEL 1996",
+      "narration": "En 1996, el Nobel William Nordhaus decidió medir cuánto cuesta realmente iluminar un cuarto.",
+      "image_prompt": "Low poly 3D symbolic visual for estudio nobel 1996",
+      "visual_tags": [
+        "historia",
+        "economia",
+        "libros"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1996"
+      },
+      "_raw": "En 1996, el Nobel William Nordhaus decidió medir cuánto cuesta realmente iluminar un cuarto."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LÚMENES POR HORA",
+      "narration": "Usó una medida exacta: cuánto tiempo trabajabas para comprar 1,000 lúmenes durante 1 hora.",
+      "image_prompt": "Low poly 3D symbolic visual for lúmenes por hora",
+      "visual_tags": [
+        "reloj",
+        "luz",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 1000,
+        "label": "lúmenes-hora"
+      },
+      "_raw": "Usó una medida exacta: cuánto tiempo trabajabas para comprar 1,000 lúmenes durante 1 hora."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA ANTIGÜEDAD",
+      "narration": "Con lámparas de aceite primitivas, conseguir esa luz exigía jornadas extenuantes de trabajo.",
+      "image_prompt": "Low poly 3D symbolic visual for en la antigüedad",
+      "visual_tags": [
+        "antiguo",
+        "historia",
+        "trabajo"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con lámparas de aceite primitivas, conseguir esa luz exigía jornadas extenuantes de trabajo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EL AÑO 1800",
+      "narration": "Incluso alrededor de 1800, las velas de sebo seguían costando horas enteras de salario.",
+      "image_prompt": "Low poly 3D symbolic visual for en el año 1800",
+      "visual_tags": [
+        "historia",
+        "vela",
+        "precio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1800"
+      },
+      "_raw": "Incluso alrededor de 1800, las velas de sebo seguían costando horas enteras de salario."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NOCHES OSCURAS",
+      "narration": "Por eso casi nadie leía de noche: iluminar la casa devoraba el presupuesto familiar.",
+      "image_prompt": "Low poly 3D symbolic visual for noches oscuras",
+      "visual_tags": [
+        "noche",
+        "hogar",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso casi nadie leía de noche: iluminar la casa devoraba el presupuesto familiar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GAS Y ELECTRICIDAD",
+      "narration": "Luego llegaron el queroseno, la bombilla incandescente de 100 vatios y las redes eléctricas.",
+      "image_prompt": "Low poly 3D symbolic visual for gas y electricidad",
+      "visual_tags": [
+        "electricidad",
+        "progreso",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Luego llegaron el queroseno, la bombilla incandescente de 100 vatios y las redes eléctricas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REVOLUCIÓN LED",
+      "narration": "Y finalmente fluorescentes y diodos modernos multiplicaron aún más la eficiencia lumínica.",
+      "image_prompt": "Low poly 3D symbolic visual for revolución led",
+      "visual_tags": [
+        "luz",
+        "energia",
+        "tecnologia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Y finalmente fluorescentes y diodos modernos multiplicaron aún más la eficiencia lumínica."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DATO SORPRESA",
+      "narration": "Hoy una sola hora de salario promedio compra miles de horas de iluminación brillante.",
+      "image_prompt": "Low poly 3D symbolic visual for el dato sorpresa",
+      "visual_tags": [
+        "abundancia",
+        "economia",
+        "luz"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MILES DE VECES MENOS"
+      },
+      "_raw": "Hoy una sola hora de salario promedio compra miles de horas de iluminación brillante."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PUNTO DE NORDHAUS",
+      "narration": "Nordhaus probó que los índices subestiman nuestra mejora real.",
+      "image_prompt": "Low poly 3D symbolic visual for el punto de nordhaus",
+      "visual_tags": [
+        "analisis",
+        "economia",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Nordhaus probó que los índices subestiman nuestra mejora real."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PROGRESO SILENCIOSO",
+      "narration": "Damos por sentado en segundos lo que antes costaba días de esfuerzo humano.",
+      "image_prompt": "Low poly 3D symbolic visual for progreso silencioso",
+      "visual_tags": [
+        "reloj",
+        "progreso",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Damos por sentado en segundos lo que antes costaba días de esfuerzo humano."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La verdadera riqueza es tecnología que se vuelve casi gratis. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "luz",
+        "historia",
+        "economia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "La verdadera riqueza es tecnología que se vuelve casi gratis. Guárdalo y comenta."
+    }
+  ]
+}

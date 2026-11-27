@@ -1,0 +1,225 @@
+{
+  "id": "nf34",
+  "category": "salud",
+  "script_type": "factual_verified",
+  "topic": "Cuánto trabaja tu corazón sin descansar ni un solo segundo",
+  "angle_hint": "Aproximadamente 100,000 latidos diarios, 7,000 litros de sangre al día y 2,500 millones de latidos en la vida (NIH/AHA)",
+  "title": "El motor incansable que late 100,000 veces al día",
+  "caption": "Cerca de 100,000 latidos y 7,000 litros bombeados cada día sin pedir vacaciones ❤️🔬",
+  "hashtags": [
+    "#salud",
+    "#corazon",
+    "#biologia",
+    "#ciencia",
+    "#cuerpo"
+  ],
+  "facts": [
+    {
+      "claim": "El corazón humano late aproximadamente 100,000 veces al día según el NIH",
+      "value": "100,000 latidos al día",
+      "source_url": "https://www.nhlbi.nih.gov/health/heart"
+    },
+    {
+      "claim": "Bombea cerca de 7,000 litros de sangre diariamente según la American Heart Association",
+      "value": "7,000 litros al día",
+      "source_url": "https://www.heart.org/"
+    },
+    {
+      "claim": "A lo largo de una vida promedio supera los 2,500 millones (2.5 billion) de latidos",
+      "value": "2,500 millones de latidos",
+      "source_url": "https://www.nhlbi.nih.gov/health/heart"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIN DESCANSO",
+      "narration": "Existe un músculo en tu pecho que jamás ha tomado un segundo libre.",
+      "image_prompt": "Low poly 3D symbolic visual for sin descanso",
+      "visual_tags": [
+        "corazon",
+        "salud",
+        "cuerpo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MOTOR INCANSABLE"
+      },
+      "_raw": "Existe un músculo en tu pecho que jamás ha tomado un segundo libre."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TAMAÑO COMPACTO",
+      "narration": "Apenas mide cerca del tamaño de tu puño, pero impulsa todo tu sistema circulatorio.",
+      "image_prompt": "Low poly 3D symbolic visual for tamaño compacto",
+      "visual_tags": [
+        "corazon",
+        "biologia",
+        "salud"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Apenas mide cerca del tamaño de tu puño, pero impulsa todo tu sistema circulatorio."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CADA DÍA",
+      "narration": "Según el NIH, tu corazón late aproximadamente 100,000 veces cada solo día.",
+      "value": 100000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "latidos diarios",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Según el NIH, tu corazón late aproximadamente 100,000 veces cada solo día."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CADA LATIDO",
+      "narration": "Con cada contracción envía sangre oxigenada a través de miles de vasos sanguíneos.",
+      "image_prompt": "Low poly 3D symbolic visual for cada latido",
+      "visual_tags": [
+        "sangre",
+        "oxigeno",
+        "corazon"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con cada contracción envía sangre oxigenada a través de miles de vasos sanguíneos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "VOLUMEN DIARIO",
+      "narration": "Eso equivale a bombear alrededor de 7,000 litros de sangre en veinticuatro horas.",
+      "value": 7000,
+      "prefix": "",
+      "suffix": " L",
+      "decimals": 0,
+      "label": "litros al día",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Eso equivale a bombear alrededor de 7,000 litros de sangre en veinticuatro horas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUÁNTO ES ESO",
+      "narration": "Bastaría para llenar decenas de tinas completas cada jornada sin detenerse jamás.",
+      "image_prompt": "Low poly 3D symbolic visual for cuánto es eso",
+      "visual_tags": [
+        "agua",
+        "corazon",
+        "escala"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Bastaría para llenar decenas de tinas completas cada jornada sin detenerse jamás."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN UN AÑO",
+      "narration": "Mientras lees, trabajas o duermes, mantiene ritmo eléctrico propio las veinticuatro horas.",
+      "image_prompt": "Low poly 3D symbolic visual for en un año",
+      "visual_tags": [
+        "reloj",
+        "energia",
+        "salud"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Mientras lees, trabajas o duermes, mantiene ritmo eléctrico propio las veinticuatro horas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIN MANTENIMIENTO",
+      "narration": "Ninguna bomba mecánica doméstica soporta ese trabajo continuo durante décadas sin repuestos.",
+      "image_prompt": "Low poly 3D symbolic visual for sin mantenimiento",
+      "visual_tags": [
+        "engranajes",
+        "ingenieria",
+        "corazon"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ninguna bomba mecánica doméstica soporta ese trabajo continuo durante décadas sin repuestos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "EN UNA VIDA",
+      "narration": "En una vida promedio acumula más de 2,500 millones de latidos ininterrumpidos.",
+      "value": 2500,
+      "prefix": "",
+      "suffix": " M",
+      "decimals": 0,
+      "label": "millones de latidos",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "En una vida promedio acumula más de 2,500 millones de latidos ininterrumpidos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ADAPTACIÓN",
+      "narration": "Ajusta su ritmo al instante si corres, descansas o sientes una emoción intensa.",
+      "image_prompt": "Low poly 3D symbolic visual for adaptación",
+      "visual_tags": [
+        "ejercicio",
+        "corazon",
+        "biologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ajusta su ritmo al instante si corres, descansas o sientes una emoción intensa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DIVULGACIÓN",
+      "narration": "Comprender esa escala muestra por qué el movimiento diario y el descanso son tan valiosos.",
+      "image_prompt": "Low poly 3D symbolic visual for divulgación",
+      "visual_tags": [
+        "caminar",
+        "sueno",
+        "salud"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Comprender esa escala muestra por qué el movimiento diario y el descanso son tan valiosos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Llevas la máquina más resistente de la biología adentro. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "corazon",
+        "salud",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Llevas la máquina más resistente de la biología adentro. Guárdalo y comenta."
+    }
+  ]
+}

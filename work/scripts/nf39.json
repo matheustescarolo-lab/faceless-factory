@@ -1,0 +1,237 @@
+{
+  "id": "nf39",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El efecto Hawthorne: cómo saber que te observan cambia tu rendimiento",
+  "angle_hint": "Entre 1924 y 1932 en Western Electric subió la productividad tanto al subir como al bajar la luz; bautizado en 1953",
+  "title": "Efecto Hawthorne: por qué rindes distinto cuando te observan",
+  "caption": "Subieron la luz y subió la producción; bajaron la luz... y también subió 💡👀",
+  "hashtags": [
+    "#psicologia",
+    "#productividad",
+    "#trabajo",
+    "#historia",
+    "#mente"
+  ],
+  "facts": [
+    {
+      "claim": "Los estudios de Hawthorne se realizaron entre 1924 y 1932 en la planta Western Electric cerca de Chicago",
+      "value": "1924 a 1932",
+      "source_url": "https://en.wikipedia.org/wiki/Hawthorne_effect"
+    },
+    {
+      "claim": "En los experimentos de iluminación (1924-1927), la productividad subió tanto al aumentar como al reducir la luz",
+      "value": "1924-1927: subió en ambos casos",
+      "source_url": "https://en.wikipedia.org/wiki/Hawthorne_effect"
+    },
+    {
+      "claim": "El término efecto Hawthorne fue acuñado en 1953 por John French y popularizado por Henry Landsberger",
+      "value": "1953",
+      "source_url": "https://en.wikipedia.org/wiki/Hawthorne_effect"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MIRADA INVISIBLE",
+      "narration": "El simple hecho de saber que alguien te está midiendo cambia cómo te comportas.",
+      "image_prompt": "Low poly 3D symbolic visual for mirada invisible",
+      "visual_tags": [
+        "ojo",
+        "psicologia",
+        "efecto_foco"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO HAWTHORNE"
+      },
+      "_raw": "El simple hecho de saber que alguien te está midiendo cambia cómo te comportas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CHICAGO 1924",
+      "narration": "Entre 1924 y 1932, una fábrica eléctrica cerca de Chicago realizó un experimento famoso.",
+      "image_prompt": "Low poly 3D symbolic visual for chicago 1924",
+      "visual_tags": [
+        "industria",
+        "historia",
+        "trabajo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1924"
+      },
+      "_raw": "Entre 1924 y 1932, una fábrica eléctrica cerca de Chicago realizó un experimento famoso."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA HIPÓTESIS",
+      "narration": "Querían comprobar si mejorar la iluminación hacía que los trabajadores ensamblaran más rápido.",
+      "image_prompt": "Low poly 3D symbolic visual for la hipótesis",
+      "visual_tags": [
+        "luz",
+        "idea",
+        "trabajo"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Querían comprobar si mejorar la iluminación hacía que los trabajadores ensamblaran más rápido."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SUBIERON LA LUZ",
+      "narration": "Aumentaron la intensidad de las lámparas y, como esperaban, la productividad subió.",
+      "image_prompt": "Low poly 3D symbolic visual for subieron la luz",
+      "visual_tags": [
+        "luz",
+        "subida",
+        "industria"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aumentaron la intensidad de las lámparas y, como esperaban, la productividad subió."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA SORPRESA",
+      "narration": "Pero cuando volvieron a bajar la luz casi a penumbra, la producción subió otra vez.",
+      "image_prompt": "Low poly 3D symbolic visual for la sorpresa",
+      "visual_tags": [
+        "sorpresa",
+        "paradoja",
+        "psicologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_up",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SUBIÓ OTRA VEZ"
+      },
+      "_raw": "Pero cuando volvieron a bajar la luz casi a penumbra, la producción subió otra vez."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ELTON MAYO",
+      "narration": "Psicólogos de Harvard analizaron el enigma y cambiaron descansos y horarios durante años.",
+      "image_prompt": "Low poly 3D symbolic visual for elton mayo",
+      "visual_tags": [
+        "analisis",
+        "psicologia",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Psicólogos de Harvard analizaron el enigma y cambiaron descansos y horarios durante años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISMO PATRÓN",
+      "narration": "Casi cada ajuste producía mejoras temporales mientras el grupo se sentía protagonista.",
+      "image_prompt": "Low poly 3D symbolic visual for mismo patrón",
+      "visual_tags": [
+        "efecto_foco",
+        "grupo",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi cada ajuste producía mejoras temporales mientras el grupo se sentía protagonista."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AÑO 1953",
+      "narration": "En 1953, el fenómeno recibió el nombre que sigue vigente hoy: efecto Hawthorne.",
+      "image_prompt": "Low poly 3D symbolic visual for año 1953",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1953"
+      },
+      "_raw": "En 1953, el fenómeno recibió el nombre que sigue vigente hoy: efecto Hawthorne."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL FACTOR HUMANO",
+      "narration": "Las personas no son piezas mecánicas: responden a atención, propósito y sentirse observadas.",
+      "image_prompt": "Low poly 3D symbolic visual for el factor humano",
+      "visual_tags": [
+        "mente",
+        "trabajo",
+        "equipo"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las personas no son piezas mecánicas: responden a atención, propósito y sentirse observadas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN CIENCIA",
+      "narration": "Por eso hoy los experimentos psicológicos y médicos cuidan que observar no altere el resultado.",
+      "image_prompt": "Low poly 3D symbolic visual for en ciencia",
+      "visual_tags": [
+        "laboratorio",
+        "ciencia",
+        "datos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso hoy los experimentos psicológicos y médicos cuidan que observar no altere el resultado."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN TUS HÁBITOS",
+      "narration": "Llevar registro visible de un hábito propio aprovecha exactamente ese mismo mecanismo.",
+      "image_prompt": "Low poly 3D symbolic visual for en tus hábitos",
+      "visual_tags": [
+        "habito",
+        "disciplina",
+        "enfoque"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Llevar registro visible de un hábito propio aprovecha exactamente ese mismo mecanismo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Lo que se observa y se mide tiende a mejorar. Guárdalo y comenta si lo notas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "ojo",
+        "psicologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Lo que se observa y se mide tiende a mejorar. Guárdalo y comenta si lo notas."
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "nf33",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "La paradoja de Jevons: cuando ser más eficiente hace consumir más",
+  "angle_hint": "En 1865 William Stanley Jevons mostró que la máquina de vapor eficiente de Watt disparó el consumo de carbón",
+  "title": "Paradoja de Jevons: por qué ahorrar energía dispara su uso",
+  "caption": "Cuando una tecnología gasta menos recurso, se vuelve barata y todos la usan más ⚙️📈",
+  "hashtags": [
+    "#economia",
+    "#energia",
+    "#historia",
+    "#paradoja",
+    "#tecnologia"
+  ],
+  "facts": [
+    {
+      "claim": "William Stanley Jevons publicó esta paradoja en su libro The Coal Question en 1865",
+      "value": "1865",
+      "source_url": "https://en.wikipedia.org/wiki/Jevons_paradox"
+    },
+    {
+      "claim": "La máquina de vapor mucho más eficiente de James Watt abarató la potencia y multiplicó el consumo total de carbón en Gran Bretaña",
+      "value": "James Watt y consumo creciente de carbón",
+      "source_url": "https://en.wikipedia.org/wiki/Jevons_paradox"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PARADOJA DE EFICIENCIA",
+      "narration": "Hacer una máquina mucho más eficiente suele aumentar el consumo del recurso, no bajarlo.",
+      "image_prompt": "Low poly 3D symbolic visual for paradoja de eficiencia",
+      "visual_tags": [
+        "engranajes",
+        "energia",
+        "economia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PARADOJA DE JEVONS"
+      },
+      "_raw": "Hacer una máquina mucho más eficiente suele aumentar el consumo del recurso, no bajarlo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GRAN BRETAÑA 1865",
+      "narration": "En 1865, el economista William Stanley Jevons estudiaba las reservas británicas de carbón.",
+      "image_prompt": "Low poly 3D symbolic visual for gran bretaña 1865",
+      "visual_tags": [
+        "historia",
+        "economia",
+        "industria"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1865"
+      },
+      "_raw": "En 1865, el economista William Stanley Jevons estudiaba las reservas británicas de carbón."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CREENCIA",
+      "narration": "Casi todos suponían que motores más ahorradores gastarían menos carbón cada año.",
+      "image_prompt": "Low poly 3D symbolic visual for la creencia",
+      "visual_tags": [
+        "duda",
+        "energia",
+        "logica"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi todos suponían que motores más ahorradores gastarían menos carbón cada año."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JAMES WATT",
+      "narration": "James Watt había revolucionado la máquina de vapor extrayendo mucha más fuerza por tonelada.",
+      "image_prompt": "Low poly 3D symbolic visual for james watt",
+      "visual_tags": [
+        "tren",
+        "industria",
+        "historia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "James Watt había revolucionado la máquina de vapor extrayendo mucha más fuerza por tonelada."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERO PASÓ LO OPUESTO",
+      "narration": "En lugar de caer, el consumo total de carbón en el país se disparó.",
+      "image_prompt": "Low poly 3D symbolic visual for pero pasó lo opuesto",
+      "visual_tags": [
+        "subida",
+        "industria",
+        "sorpresa"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En lugar de caer, el consumo total de carbón en el país se disparó."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MECANISMO",
+      "narration": "Al volverse más eficiente, cada unidad de potencia mecánica bajó drásticamente de precio.",
+      "image_prompt": "Low poly 3D symbolic visual for el mecanismo",
+      "visual_tags": [
+        "precio",
+        "economia",
+        "engranajes"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al volverse más eficiente, cada unidad de potencia mecánica bajó drásticamente de precio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NUEVOS USOS",
+      "narration": "Antes solo bombeaba agua en minas; al abaratarse invadió fábricas, barcos y trenes.",
+      "image_prompt": "Low poly 3D symbolic visual for nuevos usos",
+      "visual_tags": [
+        "tren",
+        "barco",
+        "industria"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Antes solo bombeaba agua en minas; al abaratarse invadió fábricas, barcos y trenes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DEMANDA EXPLOSIVA",
+      "narration": "La avalancha de usos nuevos superó con creces el ahorro logrado en cada motor.",
+      "image_prompt": "Low poly 3D symbolic visual for demanda explosiva",
+      "visual_tags": [
+        "cohete",
+        "crecimiento",
+        "economia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La avalancha de usos nuevos superó con creces el ahorro logrado en cada motor."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA ERA ACTUAL",
+      "narration": "Lo mismo pasa con iluminación LED, autos eficientes y chips de inteligencia artificial.",
+      "image_prompt": "Low poly 3D symbolic visual for en la era actual",
+      "visual_tags": [
+        "chip",
+        "luz",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Lo mismo pasa con iluminación LED, autos eficientes y chips de inteligencia artificial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO REBOTE",
+      "narration": "Cuando algo cuesta menos por uso, la sociedad encuentra mil formas nuevas de usarlo.",
+      "image_prompt": "Low poly 3D symbolic visual for efecto rebote",
+      "visual_tags": [
+        "espiral",
+        "economia",
+        "consumo"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO REBOTE"
+      },
+      "_raw": "Cuando algo cuesta menos por uso, la sociedad encuentra mil formas nuevas de usarlo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CLAVE",
+      "narration": "Eficiencia sin límites de uso abarata el acceso y expande la demanda total.",
+      "image_prompt": "Low poly 3D symbolic visual for la clave",
+      "visual_tags": [
+        "balanza",
+        "energia",
+        "economia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Eficiencia sin límites de uso abarata el acceso y expande la demanda total."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La tecnología barata rara vez se usa menos. Guárdalo y comenta un ejemplo actual.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "engranajes",
+        "economia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "La tecnología barata rara vez se usa menos. Guárdalo y comenta un ejemplo actual."
+    }
+  ]
+}

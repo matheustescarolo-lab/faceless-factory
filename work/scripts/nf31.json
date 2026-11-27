@@ -1,0 +1,245 @@
+{
+  "id": "nf31",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "La paradoja de la elección: por qué 24 opciones vendieron 10 veces menos que 6",
+  "angle_hint": "Estudio de mermeladas (Iyengar y Lepper, 2000): 24 sabores atrajeron 60% pero solo compró 3%; con 6 sabores compró 30%",
+  "title": "Por qué ofrecer más opciones hace que vendan 10 veces menos",
+  "caption": "24 mermeladas: solo compró el 3%. 6 mermeladas: compró el 30% 🍓🧠",
+  "hashtags": [
+    "#psicologia",
+    "#negocios",
+    "#marketing",
+    "#decisiones",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "En 2000 Sheena Iyengar y Mark Lepper realizaron el experimento de mermeladas en California",
+      "value": "2000",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11138768/"
+    },
+    {
+      "claim": "La mesa con 24 mermeladas atrajo al 60% de clientes, pero solo el 3% compró",
+      "value": "24 opciones: 60% miró, 3% compró",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11138768/"
+    },
+    {
+      "claim": "La mesa con 6 mermeladas atrajo al 40%, pero el 30% compró (tasa 10 veces mayor)",
+      "value": "6 opciones: 40% miró, 30% compró (10 veces más)",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/11138768/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DEMASIADAS OPCIONES",
+      "narration": "Darle más opciones a alguien parece mejor, pero a menudo lo paraliza por completo.",
+      "image_prompt": "Low poly 3D symbolic visual for demasiadas opciones",
+      "visual_tags": [
+        "eleccion",
+        "paradoja",
+        "psicologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MENOS ES MÁS"
+      },
+      "_raw": "Darle más opciones a alguien parece mejor, pero a menudo lo paraliza por completo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL EXPERIMENTO 2000",
+      "narration": "En el año 2000, Iyengar y Lepper montaron una mesa de degustación de mermeladas.",
+      "image_prompt": "Low poly 3D symbolic visual for el experimento 2000",
+      "visual_tags": [
+        "psicologia",
+        "supermercado",
+        "negocios"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2000"
+      },
+      "_raw": "En el año 2000, Iyengar y Lepper montaron una mesa de degustación de mermeladas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS ESCENARIOS",
+      "narration": "Unos días ofrecían 24 sabores distintos; otros días reducían la mesa a solo 6.",
+      "image_prompt": "Low poly 3D symbolic visual for dos escenarios",
+      "visual_tags": [
+        "comparativa",
+        "eleccion",
+        "negocios"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "24 VS 6 SABORES"
+      },
+      "_raw": "Unos días ofrecían 24 sabores distintos; otros días reducían la mesa a solo 6."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ATENCIÓN INICIAL",
+      "narration": "La mesa gigante de 24 sabores llamó más la atención: se detuvo el 60%.",
+      "image_prompt": "Low poly 3D symbolic visual for atención inicial",
+      "visual_tags": [
+        "atencion",
+        "marketing",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 60,
+        "suffix": "%",
+        "label": "se detuvo en 24"
+      },
+      "_raw": "La mesa gigante de 24 sabores llamó más la atención: se detuvo el 60%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA MESA PEQUEÑA",
+      "narration": "En cambio, en la mesa de 6 sabores se detuvo apenas el 40%.",
+      "image_prompt": "Low poly 3D symbolic visual for la mesa pequeña",
+      "visual_tags": [
+        "eleccion",
+        "psicologia",
+        "datos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 40,
+        "suffix": "%",
+        "label": "se detuvo en 6"
+      },
+      "_raw": "En cambio, en la mesa de 6 sabores se detuvo apenas el 40%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERO AL PAGAR",
+      "narration": "Todo parecía indicar que la mesa grande arrasaría en ventas. Pasó lo opuesto.",
+      "image_prompt": "Low poly 3D symbolic visual for pero al pagar",
+      "visual_tags": [
+        "sorpresa",
+        "paradoja",
+        "negocios"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Todo parecía indicar que la mesa grande arrasaría en ventas. Pasó lo opuesto."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "TASA DE COMPRA",
+      "narration": "Mira el porcentaje de visitantes que realmente compró en cada mesa.",
+      "bars": [
+        {
+          "label": "24 sabores",
+          "value": 3
+        },
+        {
+          "label": "6 sabores",
+          "value": 30
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "Mira el porcentaje de visitantes que realmente compró en cada mesa."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DIEZ VECES MÁS",
+      "narration": "Con 24 opciones compró el 3%; con 6 sabores compró el 30%: 10 veces más.",
+      "value": 30,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% compró con 6",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Con 24 opciones compró el 3%; con 6 sabores compró el 30%: 10 veces más."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOBRECARGA MENTAL",
+      "narration": "Cuando hay demasiadas alternativas, comparar cansa y crece el miedo a equivocarse.",
+      "image_prompt": "Low poly 3D symbolic visual for sobrecarga mental",
+      "visual_tags": [
+        "estres",
+        "cerebro",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cuando hay demasiadas alternativas, comparar cansa y crece el miedo a equivocarse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PARÁLISIS",
+      "narration": "Ante la duda de elegir mal, la salida más cómoda del cerebro es no comprar.",
+      "image_prompt": "Low poly 3D symbolic visual for parálisis",
+      "visual_tags": [
+        "duda",
+        "decision",
+        "error"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ante la duda de elegir mal, la salida más cómoda del cerebro es no comprar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CURAR OPCIONES",
+      "narration": "Por eso los mejores menús, planes y catálogos filtran opciones en vez de abrumar.",
+      "image_prompt": "Low poly 3D symbolic visual for curar opciones",
+      "visual_tags": [
+        "estrategia",
+        "negocios",
+        "claridad"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso los mejores menús, planes y catálogos filtran opciones en vez de abrumar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Reducir ruido multiplica decisiones. Guárdalo y comenta qué te cuesta elegir más.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "eleccion",
+        "psicologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Reducir ruido multiplica decisiones. Guárdalo y comenta qué te cuesta elegir más."
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "nf29",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "La luz del Sol tarda 8 minutos en llegar, pero 100,000 años en salir del Sol",
+  "angle_hint": "La energía tarda ~100,000 años en escapar del denso núcleo solar y solo 8 minutos 20 segundos hasta la Tierra",
+  "title": "La luz que ves hoy nació hace 100,000 años en el Sol",
+  "caption": "100,000 años para salir del Sol y apenas 8 minutos con 20 segundos hasta tus ojos ☀️✨",
+  "hashtags": [
+    "#ciencia",
+    "#sol",
+    "#espacio",
+    "#fisica",
+    "#astronomia"
+  ],
+  "facts": [
+    {
+      "claim": "La luz del Sol recorre unos 150 millones de kilómetros hasta la Tierra en 8 minutos y 20 segundos",
+      "value": "150 millones km en 8 minutos 20 segundos",
+      "source_url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "claim": "Por la extrema densidad del plasma solar, la energía tarda cerca de 100,000 años en llegar del núcleo a la superficie en una caminata aleatoria",
+      "value": "100,000 años",
+      "source_url": "https://sunearthday.nasa.gov/2007/locations/ttt_sunlight.php"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LUZ ANCESTRAL",
+      "narration": "La luz solar que toca tu cara hoy nació hace 100,000 años.",
+      "image_prompt": "Low poly 3D symbolic visual for luz ancestral",
+      "visual_tags": [
+        "sol",
+        "luz",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 100000,
+        "suffix": " años",
+        "label": "saliendo del Sol"
+      },
+      "_raw": "La luz solar que toca tu cara hoy nació hace 100,000 años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DATO CONOCIDO",
+      "narration": "Todos aprendimos que la luz tarda apenas 8 minutos y 20 segundos hasta aquí.",
+      "image_prompt": "Low poly 3D symbolic visual for el dato conocido",
+      "visual_tags": [
+        "sol",
+        "tierra",
+        "espacio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "8 MIN 20 SEG"
+      },
+      "_raw": "Todos aprendimos que la luz tarda apenas 8 minutos y 20 segundos hasta aquí."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DISTANCIA",
+      "narration": "Ese sprint final cubre 150 millones de kilómetros de vacío espacial casi sin obstáculos.",
+      "image_prompt": "Low poly 3D symbolic visual for distancia",
+      "visual_tags": [
+        "espacio",
+        "luz",
+        "velocidad"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 150,
+        "suffix": " M km",
+        "label": "hasta la Tierra"
+      },
+      "_raw": "Ese sprint final cubre 150 millones de kilómetros de vacío espacial casi sin obstáculos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERO ANTES",
+      "narration": "Sin embargo, la parte difícil ocurre mucho antes de tocar el espacio exterior.",
+      "image_prompt": "Low poly 3D symbolic visual for pero antes",
+      "visual_tags": [
+        "sol",
+        "energia",
+        "fisica"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin embargo, la parte difícil ocurre mucho antes de tocar el espacio exterior."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EL NÚCLEO",
+      "narration": "En el corazón del Sol la fusión nuclear genera fotones de altísima energía.",
+      "image_prompt": "Low poly 3D symbolic visual for en el núcleo",
+      "visual_tags": [
+        "atomo",
+        "sol",
+        "energia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En el corazón del Sol la fusión nuclear genera fotones de altísima energía."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRÁFICO EXTREMO",
+      "narration": "El interior solar es un plasma tan denso que un fotón apenas avanza milímetros.",
+      "image_prompt": "Low poly 3D symbolic visual for tráfico extremo",
+      "visual_tags": [
+        "sol",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El interior solar es un plasma tan denso que un fotón apenas avanza milímetros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CAMINATA ALEATORIA",
+      "narration": "Choca, se absorbe y reemite al azar millones de veces.",
+      "image_prompt": "Low poly 3D symbolic visual for caminata aleatoria",
+      "visual_tags": [
+        "laberinto",
+        "onda",
+        "fisica"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Choca, se absorbe y reemite al azar millones de veces."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIGLOS DENTRO",
+      "narration": "Según la NASA, ese laberinto interno retrasa la energía alrededor de 100,000 años.",
+      "image_prompt": "Low poly 3D symbolic visual for siglos dentro",
+      "visual_tags": [
+        "reloj",
+        "tiempo",
+        "sol"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Según la NASA, ese laberinto interno retrasa la energía alrededor de 100,000 años."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ESCAPE LENTO",
+      "narration": "Tarda unos 100,000 años en cruzar el interior solar hasta alcanzar la superficie.",
+      "value": 100000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "años dentro del Sol",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Tarda unos 100,000 años en cruzar el interior solar hasta alcanzar la superficie."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LIBERTAD",
+      "narration": "Apenas rompe la fotosfera, nada la frena y cruza el espacio en 8 minutos.",
+      "image_prompt": "Low poly 3D symbolic visual for libertad",
+      "visual_tags": [
+        "luz",
+        "espacio",
+        "velocidad"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Apenas rompe la fotosfera, nada la frena y cruza el espacio en 8 minutos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CONTRASTE",
+      "narration": "Cien mil años atrapada en plasma y 8 minutos de vuelo libre hacia tus ojos.",
+      "image_prompt": "Low poly 3D symbolic visual for la contraste",
+      "visual_tags": [
+        "sol",
+        "tierra",
+        "astronomia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cien mil años atrapada en plasma y 8 minutos de vuelo libre hacia tus ojos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Salir del entorno denso siempre toma más que el tramo final. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "sol",
+        "ciencia",
+        "espacio"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Salir del entorno denso siempre toma más que el tramo final. Guárdalo y comenta."
+    }
+  ]
+}
