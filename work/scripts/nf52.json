@@ -1,0 +1,231 @@
+{
+  "id": "nf52",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "El primer mensaje de la historia de internet fue solo 'LO' y se cayó el sistema",
+  "angle_hint": "El 29 de octubre de 1969 entre UCLA y Stanford intentaron enviar 'LOGIN' y el sistema colapsó tras 2 letras",
+  "title": "El primer mensaje de internet se cayó en la tercera letra",
+  "caption": "El 29 de octubre de 1969 intentaron escribir LOGIN y solo llegaron la L y la O 💻⚡",
+  "hashtags": [
+    "#tecnologia",
+    "#internet",
+    "#historia",
+    "#arpanet",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "El 29 de octubre de 1969 se envió el primer mensaje entre computadoras de ARPANET entre UCLA y Stanford (SRI)",
+      "value": "29 de octubre de 1969",
+      "source_url": "https://www.britannica.com/topic/ARPANET"
+    },
+    {
+      "claim": "El estudiante Charley Kline bajo dirección de Leonard Kleinrock intentó escribir 'login', pero el sistema colapsó tras 2 letras ('lo')",
+      "value": "2 letras ('LO')",
+      "source_url": "https://www.britannica.com/topic/ARPANET"
+    },
+    {
+      "claim": "El fallo fue corregido y el inicio de sesión completo funcionó cerca de 1 hora después",
+      "value": "1 hora después",
+      "source_url": "https://www.britannica.com/topic/ARPANET"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOLO DOS LETRAS",
+      "narration": "El primer mensaje de la historia de internet no fue un gran discurso: se cayó.",
+      "image_prompt": "Low poly 3D symbolic visual for solo dos letras",
+      "visual_tags": [
+        "internet",
+        "tecnologia",
+        "historia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MENSAJE: LO"
+      },
+      "_raw": "El primer mensaje de la historia de internet no fue un gran discurso: se cayó."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "OCTUBRE 1969",
+      "narration": "El 29 de octubre de 1969, dos universidades conectaron sus computadoras.",
+      "image_prompt": "Low poly 3D symbolic visual for octubre 1969",
+      "visual_tags": [
+        "servidor",
+        "historia",
+        "tecnologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1969"
+      },
+      "_raw": "El 29 de octubre de 1969, dos universidades conectaron sus computadoras."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ARPANET",
+      "narration": "Era ARPANET, la red pionera entre UCLA y el Instituto de Investigación de Stanford.",
+      "image_prompt": "Low poly 3D symbolic visual for arpanet",
+      "visual_tags": [
+        "red_neuronal",
+        "internet",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Era ARPANET, la red pionera entre UCLA y el Instituto de Investigación de Stanford."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EL TECLADO",
+      "narration": "El estudiante Charley Kline, guiado por Leonard Kleinrock, debía iniciar sesión a distancia.",
+      "image_prompt": "Low poly 3D symbolic visual for en el teclado",
+      "visual_tags": [
+        "teclado",
+        "codigo",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El estudiante Charley Kline, guiado por Leonard Kleinrock, debía iniciar sesión a distancia."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR TELÉFONO",
+      "narration": "Hablaba por teléfono con Stanford confirmando cada letra recibida.",
+      "image_prompt": "Low poly 3D symbolic visual for por teléfono",
+      "visual_tags": [
+        "senal",
+        "comunicacion",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hablaba por teléfono con Stanford confirmando cada letra recibida."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PALABRA",
+      "narration": "El plan era sencillo: escribir la palabra inglesa login para entrar al servidor remoto.",
+      "image_prompt": "Low poly 3D symbolic visual for la palabra",
+      "visual_tags": [
+        "codigo",
+        "internet",
+        "servidor"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El plan era sencillo: escribir la palabra inglesa login para entrar al servidor remoto."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMERA Y SEGUNDA",
+      "narration": "Tecleó la ele y llegó perfecto; tecleó la o y también apareció al otro lado.",
+      "image_prompt": "Low poly 3D symbolic visual for primera y segunda",
+      "visual_tags": [
+        "teclado",
+        "exito",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Tecleó la ele y llegó perfecto; tecleó la o y también apareció al otro lado."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SOLO 2 LETRAS",
+      "narration": "Al teclear la tercera letra, la computadora remota colapsó dejando apenas 2 letras enviadas.",
+      "value": 2,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "letras transmitidas",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Al teclear la tercera letra, la computadora remota colapsó dejando apenas 2 letras enviadas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO AND BEHOLD",
+      "narration": "Así el primer mensaje digital de la historia quedó en lo, expresión de asombro.",
+      "image_prompt": "Low poly 3D symbolic visual for lo and behold",
+      "visual_tags": [
+        "sorpresa",
+        "historia",
+        "internet"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SOLO 2 LETRAS"
+      },
+      "_raw": "Así el primer mensaje digital de la historia quedó en lo, expresión de asombro."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "UNA HORA DESPUÉS",
+      "narration": "Ajustaron el error de memoria y apenas 1 hora después lograron el acceso completo.",
+      "value": 1,
+      "prefix": "",
+      "suffix": " h",
+      "decimals": 0,
+      "label": "hora después funcionó",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Ajustaron el error de memoria y apenas 1 hora después lograron el acceso completo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DE DOS A MILLONES",
+      "narration": "De aquel fallo con dos nodos nació la red que hoy conecta al planeta entero.",
+      "image_prompt": "Low poly 3D symbolic visual for de dos a millones",
+      "visual_tags": [
+        "global",
+        "internet",
+        "futuro"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "De aquel fallo con dos nodos nació la red que hoy conecta al planeta entero."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Casi toda revolución empieza tropezando en el primer intento. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "internet",
+        "tecnologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Casi toda revolución empieza tropezando en el primer intento. Guárdalo y comenta."
+    }
+  ]
+}

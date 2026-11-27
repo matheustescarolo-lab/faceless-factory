@@ -1,0 +1,235 @@
+{
+  "id": "nf49",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "La Fosa de las Marianas: más profunda que el Everest hacia arriba",
+  "angle_hint": "El Abismo Challenger alcanza ~10,935 m (NOAA) frente a 8,849 m del Everest, con presión 1,000 veces mayor",
+  "title": "Si hundieras el Everest aquí, aún le faltarían 2 km de agua",
+  "caption": "10,935 metros de abismo y más de 1,000 atmósferas de presión en el Pacífico 🌊🔬",
+  "hashtags": [
+    "#ciencia",
+    "#oceano",
+    "#geografia",
+    "#everest",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "El Abismo Challenger en la Fosa de las Marianas alcanza unos 10,935 metros de profundidad según NOAA",
+      "value": "10,935 metros",
+      "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "claim": "El Monte Everest mide 8,849 metros sobre el nivel del mar, dejando más de 2 kilómetros de diferencia",
+      "value": "8,849 m (más de 2 km de diferencia)",
+      "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "claim": "En el fondo la presión supera 1,000 veces la presión atmosférica y el agua ronda entre 1 °C y 4 °C",
+      "value": "1,000 atmósferas y 1 a 4 °C",
+      "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ABISMO OCULTO",
+      "narration": "Si hundieras el Everest en el océano, desaparecería bajo agua.",
+      "image_prompt": "Low poly 3D symbolic visual for abismo oculto",
+      "visual_tags": [
+        "oceano",
+        "montana",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FOSA MARIANAS"
+      },
+      "_raw": "Si hundieras el Everest en el océano, desaparecería bajo agua."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GIGANTE EN TIERRA",
+      "narration": "El Monte Everest se eleva 8,849 metros por encima del nivel del mar.",
+      "image_prompt": "Low poly 3D symbolic visual for el gigante en tierra",
+      "visual_tags": [
+        "montana",
+        "cima",
+        "geografia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 8849,
+        "suffix": " m",
+        "label": "altura Everest"
+      },
+      "_raw": "El Monte Everest se eleva 8,849 metros por encima del nivel del mar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EL PACÍFICO",
+      "narration": "Pero en el océano Pacífico occidental se abre la Fosa de las Marianas.",
+      "image_prompt": "Low poly 3D symbolic visual for en el pacífico",
+      "visual_tags": [
+        "oceano",
+        "profundidad",
+        "tierra"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero en el océano Pacífico occidental se abre la Fosa de las Marianas."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ABISMO CHALLENGER",
+      "narration": "Según la NOAA, el Abismo Challenger baja hasta 10,935 metros.",
+      "value": 10935,
+      "prefix": "",
+      "suffix": " m",
+      "decimals": 0,
+      "label": "metros de fondo",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Según la NOAA, el Abismo Challenger baja hasta 10,935 metros."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "EVEREST VS ABISMO",
+      "narration": "El abismo baja 2 kilómetros más de lo que sube el Everest.",
+      "bars": [
+        {
+          "label": "Everest",
+          "value": 8849
+        },
+        {
+          "label": "Marianas",
+          "value": 10935
+        }
+      ],
+      "prefix": "",
+      "suffix": " m",
+      "sfx": "pop",
+      "_raw": "El abismo baja 2 kilómetros más de lo que sube el Everest."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "OSCURIDAD TOTAL",
+      "narration": "Allá abajo no llega ni un solo fotón solar y el agua ronda entre 1 y 4 grados.",
+      "image_prompt": "Low poly 3D symbolic visual for oscuridad total",
+      "visual_tags": [
+        "oceano",
+        "noche",
+        "hielo"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Allá abajo no llega ni un solo fotón solar y el agua ronda entre 1 y 4 grados."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PRESIÓN EXTREMA",
+      "narration": "La columna de agua ejerce una presión más de 1,000 veces superior a la superficie.",
+      "value": 1000,
+      "prefix": "+",
+      "suffix": "x",
+      "decimals": 0,
+      "label": "veces más presión",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "La columna de agua ejerce una presión más de 1,000 veces superior a la superficie."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SUBMARINOS",
+      "narration": "Solo pocos sumergibles de titanio han soportado ese descenso.",
+      "image_prompt": "Low poly 3D symbolic visual for submarinos",
+      "visual_tags": [
+        "profundidad",
+        "ingenieria",
+        "exploracion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Solo pocos sumergibles de titanio han soportado ese descenso."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HAY VIDA ALLÍ",
+      "narration": "Y contra toda expectativa, viven anfípodos y microbios adaptados a esa presión aplastante.",
+      "image_prompt": "Low poly 3D symbolic visual for hay vida allí",
+      "visual_tags": [
+        "biologia",
+        "oceano",
+        "vida"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Y contra toda expectativa, viven anfípodos y microbios adaptados a esa presión aplastante."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN PLANETA DE AGUA",
+      "narration": "Conocemos mapas más detallados de la Luna que de gran parte de nuestro fondo marino.",
+      "image_prompt": "Low poly 3D symbolic visual for un planeta de agua",
+      "visual_tags": [
+        "luna",
+        "oceano",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Conocemos mapas más detallados de la Luna que de gran parte de nuestro fondo marino."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESCALA REAL",
+      "narration": "La mayor frontera inexplorada de la Tierra no está arriba, sino bajo el mar.",
+      "image_prompt": "Low poly 3D symbolic visual for escala real",
+      "visual_tags": [
+        "profundidad",
+        "tierra",
+        "exploracion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La mayor frontera inexplorada de la Tierra no está arriba, sino bajo el mar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Lo más extremo de nuestro planeta sigue casi oculto. Guárdalo y comenta si bajarías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "oceano",
+        "ciencia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Lo más extremo de nuestro planeta sigue casi oculto. Guárdalo y comenta si bajarías."
+    }
+  ]
+}

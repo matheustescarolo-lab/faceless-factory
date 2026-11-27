@@ -1,0 +1,227 @@
+{
+  "id": "nf46",
+  "category": "salud",
+  "script_type": "factual_verified",
+  "topic": "Por qué tus glóbulos rojos expulsan su núcleo y fabricas 2 millones por segundo",
+  "angle_hint": "Expulsan su núcleo para cargar más hemoglobina, viven ~120 días y la médula produce ~2 millones por segundo (NIH)",
+  "title": "Tu cuerpo fabrica 2 millones de glóbulos rojos cada segundo",
+  "caption": "Sin núcleo para cargar más oxígeno y renovados cada 120 días a ritmo de 2 millones/seg 🩸🔬",
+  "hashtags": [
+    "#salud",
+    "#biologia",
+    "#sangre",
+    "#ciencia",
+    "#cuerpo"
+  ],
+  "facts": [
+    {
+      "claim": "Los glóbulos rojos maduros en mamíferos expulsan su núcleo para maximizar espacio para hemoglobina y oxígeno",
+      "value": "sin núcleo",
+      "source_url": "https://www.britannica.com/science/red-blood-cell"
+    },
+    {
+      "claim": "Al no tener núcleo ni ADN, viven aproximadamente 120 días antes de ser reciclados",
+      "value": "120 días de vida",
+      "source_url": "https://www.britannica.com/science/red-blood-cell"
+    },
+    {
+      "claim": "La médula ósea produce alrededor de 2 millones de nuevos glóbulos rojos cada segundo",
+      "value": "2 millones por segundo",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK2263/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÉLULAS SIN NÚCLEO",
+      "narration": "Mientras escuchas esta frase, tu médula ósea acaba de fabricar millones de células nuevas.",
+      "image_prompt": "Low poly 3D symbolic visual for células sin núcleo",
+      "visual_tags": [
+        "sangre",
+        "salud",
+        "biologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "2 MILLONES / SEG"
+      },
+      "_raw": "Mientras escuchas esta frase, tu médula ósea acaba de fabricar millones de células nuevas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LOS GLÓBULOS ROJOS",
+      "narration": "Los glóbulos rojos son los repartidores de oxígeno que recorren todo tu organismo.",
+      "image_prompt": "Low poly 3D symbolic visual for los glóbulos rojos",
+      "visual_tags": [
+        "sangre",
+        "oxigeno",
+        "corazon"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Los glóbulos rojos son los repartidores de oxígeno que recorren todo tu organismo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DISEÑO EXTREMO",
+      "narration": "A diferencia de casi toda célula humana, al madurar expulsan su propio núcleo.",
+      "image_prompt": "Low poly 3D symbolic visual for diseño extremo",
+      "visual_tags": [
+        "celula",
+        "biologia",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "A diferencia de casi toda célula humana, al madurar expulsan su propio núcleo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ LO HACEN",
+      "narration": "Sin núcleo tienen muchísimo más espacio interior para empacar hemoglobina llena de oxígeno.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué lo hacen",
+      "visual_tags": [
+        "sangre",
+        "eficiencia",
+        "salud"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin núcleo tienen muchísimo más espacio interior para empacar hemoglobina llena de oxígeno."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FLEXIBLES",
+      "narration": "Esa forma hundida les permite doblarse para cruzar capilares más finos que un cabello.",
+      "image_prompt": "Low poly 3D symbolic visual for flexibles",
+      "visual_tags": [
+        "sangre",
+        "cuerpo",
+        "biologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa forma hundida les permite doblarse para cruzar capilares más finos que un cabello."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PRECIO",
+      "narration": "Sin núcleo ni instrucciones de reparación, no pueden dividirse ni arreglar su membrana.",
+      "image_prompt": "Low poly 3D symbolic visual for el precio",
+      "visual_tags": [
+        "reloj",
+        "celula",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin núcleo ni instrucciones de reparación, no pueden dividirse ni arreglar su membrana."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "VIDA DE 120 DÍAS",
+      "narration": "Tras unos 120 días de viajes continuos, el bazo y el hígado los reciclan.",
+      "value": 120,
+      "prefix": "",
+      "suffix": " días",
+      "decimals": 0,
+      "label": "días de vida",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Tras unos 120 días de viajes continuos, el bazo y el hígado los reciclan."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RECICLAJE",
+      "narration": "El cuerpo recupera su hierro valioso para fabricar células nuevas sin desperdiciar recursos.",
+      "image_prompt": "Low poly 3D symbolic visual for reciclaje",
+      "visual_tags": [
+        "engranajes",
+        "biologia",
+        "salud"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El cuerpo recupera su hierro valioso para fabricar células nuevas sin desperdiciar recursos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PRODUCCIÓN BRUTAL",
+      "narration": "Para mantener el equilibrio, tu médula produce alrededor de 2 millones por segundo.",
+      "value": 2,
+      "prefix": "",
+      "suffix": " M/s",
+      "decimals": 0,
+      "label": "millones cada segundo",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Para mantener el equilibrio, tu médula produce alrededor de 2 millones por segundo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN UN MINUTO",
+      "narration": "En el minuto que dura este video renovaste más de cien millones de mensajeros.",
+      "image_prompt": "Low poly 3D symbolic visual for en un minuto",
+      "visual_tags": [
+        "sangre",
+        "tiempo",
+        "ciencia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En el minuto que dura este video renovaste más de cien millones de mensajeros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BIOLOGÍA SILENCIOSA",
+      "narration": "Todo ocurre en piloto automático mientras trabajas, caminas o duermes profundamente.",
+      "image_prompt": "Low poly 3D symbolic visual for biología silenciosa",
+      "visual_tags": [
+        "calma",
+        "cuerpo",
+        "salud"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Todo ocurre en piloto automático mientras trabajas, caminas o duermes profundamente."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Tu cuerpo es una fábrica silenciosa de precisión asombrosa. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "sangre",
+        "salud",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Tu cuerpo es una fábrica silenciosa de precisión asombrosa. Guárdalo y comenta."
+    }
+  ]
+}

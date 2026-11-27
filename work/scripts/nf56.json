@@ -1,0 +1,241 @@
+{
+  "id": "nf56",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "La paradoja de la costa: por qué nadie puede medir cuánto mide una playa",
+  "angle_hint": "Benoit Mandelbrot (1967, Science): con regla de 100 km vs 50 km la costa crece; Gran Bretaña tiene dimensión fractal ~1.25",
+  "title": "Por qué una costa no tiene una longitud exacta",
+  "caption": "Cuanto más pequeña es tu regla, más larga se vuelve la costa 📐🌊 Geometría fractal de 1967.",
+  "hashtags": [
+    "#curiosidades",
+    "#matematicas",
+    "#fractales",
+    "#ciencia",
+    "#geografia"
+  ],
+  "facts": [
+    {
+      "claim": "En 1967 Benoit Mandelbrot publicó en Science el artículo How Long Is the Coast of Britain?",
+      "value": "1967",
+      "source_url": "https://en.wikipedia.org/wiki/Coastline_paradox"
+    },
+    {
+      "claim": "Al medir con una regla de 100 km frente a una de 50 km se incluyen bahías pequeñas y la longitud total aumenta",
+      "value": "regla de 100 km vs 50 km",
+      "source_url": "https://en.wikipedia.org/wiki/Coastline_paradox"
+    },
+    {
+      "claim": "Mandelbrot calculó para la costa oeste de Gran Bretaña una dimensión fractal cercana a 1.25",
+      "value": "dimensión fractal 1.25",
+      "source_url": "https://en.wikipedia.org/wiki/Coastline_paradox"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MEDIDA IMPOSIBLE",
+      "narration": "La costa de un país no tiene una longitud única.",
+      "image_prompt": "Low poly 3D symbolic visual for medida imposible",
+      "visual_tags": [
+        "oceano",
+        "mapa",
+        "curiosidades"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PARADOJA DE LA COSTA"
+      },
+      "_raw": "La costa de un país no tiene una longitud única."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS PAÍSES, DOS CIFRAS",
+      "narration": "Lewis Richardson notó países reportando longitudes distintas por igual frontera.",
+      "image_prompt": "Low poly 3D symbolic visual for dos países, dos cifras",
+      "visual_tags": [
+        "mapa",
+        "balanza",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Lewis Richardson notó países reportando longitudes distintas por igual frontera."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REGLA DE 100 KM",
+      "narration": "Si mides una costa usando segmentos rectos de 100 kilómetros, saltas bahías y penínsulas.",
+      "image_prompt": "Low poly 3D symbolic visual for regla de 100 km",
+      "visual_tags": [
+        "geografia",
+        "matematicas",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 100,
+        "suffix": " km",
+        "label": "regla grande"
+      },
+      "_raw": "Si mides una costa usando segmentos rectos de 100 kilómetros, saltas bahías y penínsulas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REGLA DE 50 KM",
+      "narration": "Si bajas tu regla a 50 kilómetros, capturas curvas nuevas y la costa se alarga.",
+      "image_prompt": "Low poly 3D symbolic visual for regla de 50 km",
+      "visual_tags": [
+        "geografia",
+        "analisis",
+        "curiosidades"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 50,
+        "suffix": " km",
+        "label": "regla menor"
+      },
+      "_raw": "Si bajas tu regla a 50 kilómetros, capturas curvas nuevas y la costa se alarga."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CADA VEZ MÁS LARGA",
+      "narration": "Al rodear cada roca en metros, el total sigue creciendo.",
+      "image_prompt": "Low poly 3D symbolic visual for cada vez más larga",
+      "visual_tags": [
+        "espiral",
+        "matematicas",
+        "paradoja"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al rodear cada roca en metros, el total sigue creciendo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MANDELBROT 1967",
+      "narration": "En 1967, el matemático Benoit Mandelbrot publicó en Science esta paradoja usando Gran Bretaña.",
+      "image_prompt": "Low poly 3D symbolic visual for mandelbrot 1967",
+      "visual_tags": [
+        "ciencia",
+        "historia",
+        "libros"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1967"
+      },
+      "_raw": "En 1967, el matemático Benoit Mandelbrot publicó en Science esta paradoja usando Gran Bretaña."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AUTOSIMILITUD",
+      "narration": "Descubrió que las formas naturales repiten su rugosidad sin importar cuánto acerques el zoom.",
+      "image_prompt": "Low poly 3D symbolic visual for autosimilitud",
+      "visual_tags": [
+        "prisma",
+        "naturaleza",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Descubrió que las formas naturales repiten su rugosidad sin importar cuánto acerques el zoom."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DIMENSIÓN FRACTAL",
+      "narration": "Para la costa británica calculó una dimensión fractal cercana a 1.25, entre línea y plano.",
+      "value": 1.25,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 2,
+      "label": "dimensión fractal",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Para la costa británica calculó una dimensión fractal cercana a 1.25, entre línea y plano."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NACEN LOS FRACTALES",
+      "narration": "De ahí nació la geometría fractal, que describe nubes, rayos, ríos y vasos sanguíneos.",
+      "image_prompt": "Low poly 3D symbolic visual for nacen los fractales",
+      "visual_tags": [
+        "naturaleza",
+        "matematicas",
+        "ciencia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GEOMETRÍA FRACTAL"
+      },
+      "_raw": "De ahí nació la geometría fractal, que describe nubes, rayos, ríos y vasos sanguíneos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN TECNOLOGÍA",
+      "narration": "Hoy los fractales se usan en antenas compactas, gráficos digitales y compresión de imágenes.",
+      "image_prompt": "Low poly 3D symbolic visual for en tecnología",
+      "visual_tags": [
+        "tecnologia",
+        "antena",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hoy los fractales se usan en antenas compactas, gráficos digitales y compresión de imágenes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA TRAMPA",
+      "narration": "En la naturaleza rugosa, la respuesta depende directamente de la escala con que mides.",
+      "image_prompt": "Low poly 3D symbolic visual for la trampa",
+      "visual_tags": [
+        "brujula",
+        "datos",
+        "paradoja"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En la naturaleza rugosa, la respuesta depende directamente de la escala con que mides."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Cambiar la lupa cambia lo que ves. Guárdalo y comenta qué otra paradoja te gusta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "mapa",
+        "curiosidades",
+        "matematicas"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Cambiar la lupa cambia lo que ves. Guárdalo y comenta qué otra paradoja te gusta."
+    }
+  ]
+}

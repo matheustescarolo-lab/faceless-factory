@@ -70,6 +70,16 @@
       "category": "bonos_vs_acciones"
     },
     {
+      "id": "nf01",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "El mito del 10% del cerebro: cuánto consume realmente en reposo",
+      "angle_hint": "Pesa apenas 2% del cuerpo pero consume 20% de toda tu energía en reposo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "seed06",
       "topic": "Invertir en el peor año de la historia reciente: 2008",
       "angle_hint": "Comprar con miedo cuando todos venden",
@@ -77,6 +87,16 @@
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "crisis_historicas"
+    },
+    {
+      "id": "nf02",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "La Biblioteca de Alejandría no desapareció en un solo incendio",
+      "angle_hint": "Sufrió siglos de declive: purga en 145 a.C., fuego en 48 a.C., guerra en 272 y cierre en 391",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "seed08",
@@ -88,6 +108,16 @@
       "category": "oro_vs_mercado"
     },
     {
+      "id": "nf03",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El sesgo de supervivencia: la lección de los aviones de la Segunda Guerra",
+      "angle_hint": "En 1943 Abraham Wald demostró que el blindaje debía ir donde NO había agujeros de bala",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "seed07",
       "topic": "Por qué esperar a que la bolsa baje te hace perder dinero",
       "angle_hint": "El inversionista que esperó la corrección perfecta",
@@ -95,6 +125,16 @@
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "timing_mercado"
+    },
+    {
+      "id": "nf05",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "La paradoja del agua y los diamantes que desconcertó a los economistas",
+      "angle_hint": "Adam Smith la planteó en 1776 y la utilidad marginal de 1870 explicó por qué el precio depende de la escasez",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "seed09",
@@ -106,6 +146,16 @@
       "category": "interes_compuesto"
     },
     {
+      "id": "nf04",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "Por qué el GPS fallaría kilómetros al día sin la relatividad de Einstein",
+      "angle_hint": "Gravedad (+45 microsegundos) menos velocidad (-7) = +38 microsegundos diarios (~11 km de error)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "seed10",
       "topic": "La burbuja puntocom: cuánto tardó el S&P 500 en recuperarse",
       "angle_hint": "Seis años para recuperar el máximo de 2000 con dividendos reinvertidos y luego el golpe de 2008",
@@ -113,6 +163,16 @@
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "crisis_historicas"
+    },
+    {
+      "id": "nf06",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Qué ocurre en tu cerebro durante el sueño profundo",
+      "angle_hint": "Estudio de 2013 en Science (NIH): el espacio entre neuronas se expande 60% para limpiar desechos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "seed11",
@@ -124,6 +184,16 @@
       "category": "interes_compuesto"
     },
     {
+      "id": "nf08",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "Por qué la miel natural de tumbas egipcias no se echa a perder",
+      "angle_hint": "Menos de 18% de humedad, pH ácido de 3 a 4.5 y peróxido enzimático conservan miel 3,000 años",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "seed12",
       "topic": "Bonos del Tesoro vs bolsa: el costo de no arriesgar nada",
       "angle_hint": "Cero sustos, cero riqueza",
@@ -131,6 +201,16 @@
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "bonos_vs_acciones"
+    },
+    {
+      "id": "nf07",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "Cómo el contenedor metálico de 1956 cambió el comercio mundial",
+      "angle_hint": "Malcolm McLean bajó el costo portuario de $5.83 a $0.16 por tonelada (-95%)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "seed13",
@@ -142,6 +222,16 @@
       "category": "errores_inversionistas"
     },
     {
+      "id": "nf09",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "Cuántos árboles hay en la Tierra frente a las estrellas de la Vía Láctea",
+      "angle_hint": "Estudio de Nature 2015: ~3 billones de árboles en la Tierra vs 100 a 400 mil millones de estrellas en la Vía Láctea",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "seed14",
       "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
       "angle_hint": "Banco vs bolsa en una sola cuenta mental",
@@ -149,6 +239,16 @@
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "interes_compuesto"
+    },
+    {
+      "id": "nf10",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "La burbuja de los tulipanes de 1637: mito contra realidad histórica",
+      "angle_hint": "La historiadora Anne Goldgar halló solo 37 compradores sobre 300 florines y 0 quiebras documentadas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "seed15",
@@ -160,6 +260,16 @@
       "category": "timing_mercado"
     },
     {
+      "id": "nf11",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto Dunning-Kruger: por qué quien sabe menos confía más",
+      "angle_hint": "Estudio original de Cornell 1999: quienes quedaron en percentil 12 creyeron estar en percentil 62",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "seed16",
       "topic": "Por qué 2022 asustó a todos y 2023 lo borró",
       "angle_hint": "Inflación, tasas y la memoria corta del mercado",
@@ -167,6 +277,16 @@
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "tasas_e_inflacion_2022"
+    },
+    {
+      "id": "nf12",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "El 99% del internet internacional no viaja por satélites, sino bajo el mar",
+      "angle_hint": "Según NOAA y TeleGeography, más del 99% de la capacidad intercontinental cruza cables submarinos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "v01",
@@ -178,13 +298,14 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
-      "id": "v02",
-      "category": "oro_vs_mercado",
-      "topic": "Oro contra el banco desde 1985: el refugio silencioso que arrasó al ahorro seguro",
-      "angle_hint": "Comparativa directa entre oro y bonos del Tesoro a 3 meses durante cuatro décadas",
+      "id": "nf13",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "La enfermedad holandesa: cuando encontrar gas o petróleo frena a un país",
+      "angle_hint": "Tras hallar gas en Groningen en 1959, el florín se encareció y golpeó a la industria; The Economist lo bautizó en 1977",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "v03",
@@ -196,6 +317,35 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf14",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Cómo la luz matutina sincroniza el reloj biológico humano",
+      "angle_hint": "El núcleo supraquiasmático tiene ~20,000 neuronas que coordinan ciclos de 24 horas vía retina",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "v02",
+      "category": "oro_vs_mercado",
+      "topic": "Oro contra el banco desde 1985: el refugio silencioso que arrasó al ahorro seguro",
+      "angle_hint": "Comparativa directa entre oro y bonos del Tesoro a 3 meses durante cuatro décadas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf15",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "Por qué las aerolíneas venden más boletos que asientos disponibles",
+      "angle_hint": "Entre 5% y 15% de pasajeros no se presentan; la sobreventa optimiza ocupación y el DOT audita rechazos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "v04",
       "category": "bonos_vs_acciones",
       "topic": "Los años en que el banco pagó casi cero: 2009-2015 y 2020-2021",
@@ -205,13 +355,14 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
-      "id": "v05",
-      "category": "timing_mercado",
-      "topic": "El inversionista que solo compró S&P 500 después de cada gran desplome desde 1990",
-      "angle_hint": "Aportar en los años posteriores a cada caída (1991, 2003, 2009 y 2023) frente a dejar el dinero en el banco",
+      "id": "nf16",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "La paradoja del cumpleaños: por qué 23 personas bastan para coincidir",
+      "angle_hint": "Con 23 personas existen 253 pares posibles, elevando la probabilidad de coincidencia al 50.7%",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "v06",
@@ -223,13 +374,33 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
-      "id": "v07",
-      "category": "errores_inversionistas",
-      "topic": "El error de comprar oro en 2011 cuando todos decían que nunca bajaría",
-      "angle_hint": "Entrar tras diez años de euforia dorada y comparar lo que rindió frente al S&P 500 hasta hoy",
+      "id": "nf17",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "Por qué el universo observable mide 93 mil millones de años luz si tiene 13.8 mil millones",
+      "angle_hint": "El espacio mismo se expande: la luz viajó 13.8 mil millones de años y su origen ya está a 46.5 mil millones",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "v05",
+      "category": "timing_mercado",
+      "topic": "El inversionista que solo compró S&P 500 después de cada gran desplome desde 1990",
+      "angle_hint": "Aportar en los años posteriores a cada caída (1991, 2003, 2009 y 2023) frente a dejar el dinero en el banco",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf18",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "El Imperio Romano y la devaluación silenciosa del denario de plata",
+      "angle_hint": "De 95% plata bajo Augusto a menos de 5% en el siglo III: inflación antigua y pérdida de confianza",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
     },
     {
       "id": "v08",
@@ -241,6 +412,35 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf19",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El sesgo del costo hundido: por qué cuesta tanto abandonar algo malo",
+      "angle_hint": "Estudio Arkes y Blumer 1985: el 85% siguió un proyecto condenado solo por recordar el dinero ya gastado",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "v07",
+      "category": "errores_inversionistas",
+      "topic": "El error de comprar oro en 2011 cuando todos decían que nunca bajaría",
+      "angle_hint": "Entrar tras diez años de euforia dorada y comparar lo que rindió frente al S&P 500 hasta hoy",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf20",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "Cuánta potencia tenía la computadora del Apolo 11 frente a un celular actual",
+      "angle_hint": "En 1969 el AGC aterrizó en la Luna con apenas 4 KB de RAM y 72 KB de ROM a 2 MHz",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
       "id": "v09",
       "category": "tasas_e_inflacion_2022",
       "topic": "Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió contra la bolsa",
@@ -248,6 +448,16 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf21",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "El mito de las 10 bacterias por célula humana: la proporción real",
+      "angle_hint": "Estudio PLOS Biology 2016 (Sender y Milo): 38 billones de bacterias vs 30 billones de células humanas (~1.3 a 1)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "v10",
@@ -259,6 +469,16 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf22",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "La imprenta de Gutenberg: cómo derrumbó 80% el precio de los libros",
+      "angle_hint": "Hacia 1450 Gutenberg creó los tipos móviles; en 1468 los libros ya costaban ~80% menos y las ciudades crecieron 60% más rápido",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "v11",
       "category": "crisis_historicas",
       "topic": "Tres años seguidos perdiendo dinero: sobrevivir a 2000, 2001 y 2002 en la bolsa",
@@ -266,6 +486,16 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf23",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto de anclaje: cómo un número al azar distorsiona tus decisiones",
+      "angle_hint": "Tversky y Kahneman (1974): una ruleta trucada en 10 o 65 movió estimaciones sobre la ONU de 25% a 45%",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "v12",
@@ -277,6 +507,16 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf24",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "La ley de Moore: duplicar transistores cada dos años durante décadas",
+      "angle_hint": "Gordon Moore predijo en 1965 duplicar cada año y en 1975 ajustó a cada 2 años, marcando 60 años de cómputo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "v13",
       "category": "interes_compuesto",
       "topic": "Invertir en 1995 contra invertir en 2005: cuánto cuesta esperar diez años",
@@ -284,6 +524,16 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf25",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "El efecto látigo: cómo un pequeño cambio dispara la escasez global",
+      "angle_hint": "Modelado por Jay Forrester (MIT, 1958), bautizado por P&G con pañales Pampers y formalizado por Hau Lee en 1997",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "v15",
@@ -295,6 +545,16 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf26",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Por qué la cafeína no crea energía nueva: el truco de la adenosina",
+      "angle_hint": "Bloquea receptores de adenosina con una vida media promedio de ~5 horas en adultos sanos (NIH)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "v14",
       "category": "bonos_vs_acciones",
       "topic": "El ahorrador que eligió bonos del Tesoro en 1985 cuando pagaban casi 8%",
@@ -302,6 +562,16 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf27",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "El mito de Gillette: no regalaba mangos mientras tuvo patente",
+      "angle_hint": "Investigación de Randal Picker (U. Chicago): de 1904 a 1921 cobró $5 por mango y bajó a $1 solo al expirar su patente",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "v16",
@@ -313,6 +583,16 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf28",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "Por qué doblar una hoja 42 veces llegaría hasta la Luna",
+      "angle_hint": "Una hoja de 0.1 mm duplicada 42 veces (2^42) mide ~439,805 km, superando los 384,400 km a la Luna",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "v17",
       "category": "errores_inversionistas",
       "topic": "Cambiar de bando en 2013: el año en que el oro se desplomó y el S&P 500 explotó",
@@ -320,6 +600,16 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf29",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "La luz del Sol tarda 8 minutos en llegar, pero 100,000 años en salir del Sol",
+      "angle_hint": "La energía tarda ~100,000 años en escapar del denso núcleo solar y solo 8 minutos 20 segundos hasta la Tierra",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "v18",
@@ -331,6 +621,16 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf30",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "Quién descifró primero la máquina Enigma antes de Bletchley Park",
+      "angle_hint": "Marian Rejewski y criptólogos polacos rompieron Enigma en 1932; en 1939 entregaron sus planos a Turing",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "v19",
       "category": "tasas_e_inflacion_2022",
       "topic": "El susto de 2018 y el desplome de 2022: cuando subir tasas sacude al S&P 500",
@@ -338,6 +638,16 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "nf32",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "El día en que el creador de la Web la regaló gratis al mundo",
+      "angle_hint": "Tim Berners-Lee propuso la Web en 1989 en el CERN, lanzó el primer sitio en 1991 y el CERN la liberó gratis en 1993",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "v20",
@@ -349,6 +659,16 @@
       "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
+      "id": "nf31",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "La paradoja de la elección: por qué 24 opciones vendieron 10 veces menos que 6",
+      "angle_hint": "Estudio de mermeladas (Iyengar y Lepper, 2000): 24 sabores atrajeron 60% pero solo compró 3%; con 6 sabores compró 30%",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "q001",
       "topic": "Qué pasó con 10 mil dólares invertidos justo el mes antes del Lunes Negro de 1987",
       "angle_hint": "Caída de 33.5% en pocos meses seguida por una recuperación histórica del S&P 500 frente al banco hasta hoy",
@@ -356,6 +676,16 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "crisis_historicas"
+    },
+    {
+      "id": "nf33",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "La paradoja de Jevons: cuando ser más eficiente hace consumir más",
+      "angle_hint": "En 1865 William Stanley Jevons mostró que la máquina de vapor eficiente de Watt disparó el consumo de carbón",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "q011",
@@ -367,6 +697,16 @@
       "category": "oro_vs_mercado"
     },
     {
+      "id": "nf34",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Cuánto trabaja tu corazón sin descansar ni un solo segundo",
+      "angle_hint": "Aproximadamente 100,000 latidos diarios, 7,000 litros de sangre al día y 2,500 millones de latidos en la vida (NIH/AHA)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "q002",
       "topic": "La crisis de 2008 duró 17 meses de terror: cuánto tardó en recuperarse quien no vendió",
       "angle_hint": "Del pico de octubre de 2007 al mínimo de marzo de 2009 el S&P 500 cayó 56.8%, pero en pocos años marcó nuevos récords",
@@ -374,6 +714,16 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "crisis_historicas"
+    },
+    {
+      "id": "nf35",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "La Ley de Metcalfe: por qué las redes digitales se vuelven imparables",
+      "angle_hint": "Formulada por Robert Metcalfe en los 80: 10 usuarios crean 45 conexiones, pero 100 crean 4,950 (escala cuadrática)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "q012",
@@ -385,6 +735,16 @@
       "category": "oro_vs_mercado"
     },
     {
+      "id": "nf36",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "Por qué el Everest no es el punto más cercano al espacio",
+      "angle_hint": "Por el abultamiento ecuatorial de 21 km, la cima del Chimborazo (6,384 km) queda 2 km más lejos del centro que el Everest (6,382 km)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "q003",
       "topic": "Los seis grandes desplomes del S&P 500 desde 1985 y cuánto ganaron quienes aguantaron",
       "angle_hint": "De 1987 a 2022 hubo caídas de 20% a 57%, y aun así la bolsa multiplicó casi por cien el dinero frente al banco",
@@ -392,6 +752,16 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "crisis_historicas"
+    },
+    {
+      "id": "nf37",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "Por qué el hielo flota: la anomalía del 9% que salvó la vida marina",
+      "angle_hint": "El agua alcanza densidad máxima a 4 °C y al congelarse a 0 °C se expande 9%, aislando lagos desde arriba",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "q013",
@@ -403,13 +773,14 @@
       "category": "oro_vs_mercado"
     },
     {
-      "id": "q004",
-      "topic": "Por qué la caída de marzo de 2020 fue la más rápida y la recuperación más feroz",
-      "angle_hint": "El S&P 500 perdió casi 34% en semanas, cerró 2020 con +18% y dejó atrás al banco",
+      "id": "nf38",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "Cómo se desplomó el costo de la luz artificial en dos siglos",
+      "angle_hint": "Estudio del Nobel William Nordhaus (1996): medir en horas de trabajo por 1,000 lúmenes-hora revela una caída de miles de veces",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
       "id": "q014",
@@ -421,6 +792,35 @@
       "category": "oro_vs_mercado"
     },
     {
+      "id": "nf39",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto Hawthorne: cómo saber que te observan cambia tu rendimiento",
+      "angle_hint": "Entre 1924 y 1932 en Western Electric subió la productividad tanto al subir como al bajar la luz; bautizado en 1953",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "q004",
+      "topic": "Por qué la caída de marzo de 2020 fue la más rápida y la recuperación más feroz",
+      "angle_hint": "El S&P 500 perdió casi 34% en semanas, cerró 2020 con +18% y dejó atrás al banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "nf40",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "El símbolo olvidado que destruyó la sonda Mariner 1 de la NASA en 1962",
+      "angle_hint": "Una barra superior omitida en código destruyó Mariner 1 a los 293 segundos del despegue (18.5 millones de dólares)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
       "id": "q005",
       "topic": "Invertir 10 mil dólares en plena recesión de 1990 cuando todos temían una guerra larga",
       "angle_hint": "La Guerra del Golfo asustó al mercado en 1990, pero el S&P 500 respondió con +30% en 1991 y una década dorada",
@@ -428,6 +828,16 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "crisis_historicas"
+    },
+    {
+      "id": "nf41",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "Por qué el pulpo tiene 3 corazones, sangre azul y neuronas en cada brazo",
+      "angle_hint": "2 corazones branquiales + 1 sistémico, hemocianina de cobre azul y ~2/3 de sus neuronas en sus 8 brazos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
       "id": "q015",
@@ -439,13 +849,14 @@
       "category": "oro_vs_mercado"
     },
     {
-      "id": "q006",
-      "topic": "Qué pasó con tu dinero si entraste al S&P 500 en 2001 en medio del derrumbe puntocom",
-      "angle_hint": "Aunque 2002 todavía cayó casi 22%, mantener hasta hoy multiplicó varias veces el capital frente al banco",
+      "id": "nf42",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "Cómo la Peste Negra de 1347 duplicó los salarios en Europa",
+      "angle_hint": "Al reducir 30% a 50% la población sin destruir tierras ni capital, los salarios reales se duplicaron y debilitaron el feudalismo",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
       "id": "q016",
@@ -457,6 +868,35 @@
       "category": "oro_vs_mercado"
     },
     {
+      "id": "nf44",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "Por qué sigues usando el teclado QWERTY diseñado en 1873",
+      "angle_hint": "Christopher Sholes lo vendió a Remington en 1873 por $12,000 para evitar atascos metálicos; hoy sobrevive por dependencia de trayectoria",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "q006",
+      "topic": "Qué pasó con tu dinero si entraste al S&P 500 en 2001 en medio del derrumbe puntocom",
+      "angle_hint": "Aunque 2002 todavía cayó casi 22%, mantener hasta hoy multiplicó varias veces el capital frente al banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "nf43",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto Zeigarnik: por qué tu mente no suelta lo inconcluso",
+      "angle_hint": "Bluma Zeigarnik (1927): las tareas interrumpidas generan tensión cognitiva y se recuerdan hasta 90% mejor",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
       "id": "q007",
       "topic": "Sobrevivir al año 2008 sin tocar el botón de vender: S&P 500 contra el banco hasta hoy",
       "angle_hint": "Quien entró en 2007 y aguantó un desplome de más de la mitad terminó multiplicando su dinero varias veces más que el banco",
@@ -464,6 +904,16 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "crisis_historicas"
+    },
+    {
+      "id": "nf45",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "La Ley de Goodhart: cuando una métrica se vuelve meta, se rompe",
+      "angle_hint": "Formulada por Charles Goodhart en 1975 y resumida por Marilyn Strathern en 1997: optimizar el número destruye su sentido",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
       "id": "q017",
@@ -475,6 +925,16 @@
       "category": "oro_vs_mercado"
     },
     {
+      "id": "nf46",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Por qué tus glóbulos rojos expulsan su núcleo y fabricas 2 millones por segundo",
+      "angle_hint": "Expulsan su núcleo para cargar más hemoglobina, viven ~120 días y la médula produce ~2 millones por segundo (NIH)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
       "id": "q009",
       "topic": "Las dos peores crisis del siglo XXI juntas: sobrevivir a 2000 y 2008 sin salir del S&P 500",
       "angle_hint": "Quien resistió dos desplomes de casi 50% terminó con mucho más dinero que dejándolo seguro en bonos del Tesoro",
@@ -484,6 +944,16 @@
       "category": "crisis_historicas"
     },
     {
+      "id": "nf47",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "El efecto señuelo: por qué las empresas ponen una opción que nadie elige",
+      "angle_hint": "Experimento de Dan Ariely con The Economist ($59 web, $125 papel, $125 ambos): con señuelo 84% eligió $125; sin señuelo solo 32%",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
       "id": "q018",
       "topic": "El salto histórico del oro en 2024 y 2025: cómo dio vuelta al duelo desde 2018",
       "angle_hint": "Con +26% en 2024 y +66% en 2025, el oro terminó superando al S&P 500 para quien empezó en 2018",
@@ -491,6 +961,245 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "oro_vs_mercado"
+    },
+    {
+      "id": "nf48",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "El problema de Monty Hall: por qué cambiar de puerta duplica tus chances",
+      "angle_hint": "En 1990 Marilyn vos Savant mostró que quedarse da 33.3% y cambiar sube a 66.7%, enfureciendo a cientos de doctores",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f01",
+      "category": "bonos_vs_acciones",
+      "topic": "El mito de guardar dinero seguro: T-bills vs S&P 500 con dividendos",
+      "angle_hint": "Cuatro décadas desde 1985 muestran el enorme costo real de quedarse en bonos del Tesoro",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf50",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "El Canal de Panamá de 1914: 82 km que ahorraron 15,000 km al comercio",
+      "angle_hint": "Inaugurado en 1914 con 82 km de longitud, evitó rodear el Cabo de Hornos y recortó ~15,000 km de ruta marítima",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f02",
+      "category": "crisis_historicas",
+      "topic": "Invertir justo antes del crash de 1987: cuánto tardó en recuperarse",
+      "angle_hint": "Comprar en agosto de 1987 antes del desplome de 33.5% y ver la recuperación mensual real",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf49",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "La Fosa de las Marianas: más profunda que el Everest hacia arriba",
+      "angle_hint": "El Abismo Challenger alcanza ~10,935 m (NOAA) frente a 8,849 m del Everest, con presión 1,000 veces mayor",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f03",
+      "category": "dividendos_reinvertidos",
+      "topic": "El poder oculto de los dividendos: S&P 500 con dividendos vs solo precio",
+      "angle_hint": "Desde 1960 el 85% del retorno total del S&P 500 vino de dividendos reinvertidos según Hartford Funds / S&P",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "script_type": "factual_verified"
+    },
+    {
+      "id": "nf51",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto halo: cómo una sola primera impresión distorsiona todo tu juicio",
+      "angle_hint": "Edward Thorndike (1920) halló que oficiales militares calificaban inteligencia y liderazgo según el físico del soldado",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f06",
+      "category": "crisis_historicas",
+      "topic": "2008: cuando el pánico transfirió riqueza a los pacientes",
+      "angle_hint": "Soportar el desplome de 56.8% en el S&P 500 multiplicó el capital frente a los bonos del Tesoro",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf52",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "El primer mensaje de la historia de internet fue solo 'LO' y se cayó el sistema",
+      "angle_hint": "El 29 de octubre de 1969 entre UCLA y Stanford intentaron enviar 'LOGIN' y el sistema colapsó tras 2 letras",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f08",
+      "category": "tasas_e_inflacion_2022",
+      "topic": "2022: quién resistió mejor entre T-bills, oro y acciones",
+      "angle_hint": "Desde enero de 2022 el oro lideró con claridad al S&P 500 y a los bonos del Tesoro hasta 2025",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf53",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "El efecto cobra: cuando un incentivo mal diseñado empeora el problema",
+      "angle_hint": "Bautizado por Horst Siebert en 2001: pagar recompensa por cobras llevó a criarlas y soltarlas al cancelar el premio",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f10",
+      "category": "oro_vs_mercado",
+      "topic": "Oro en crisis: cuándo protegió y cuándo falló (1987-2022)",
+      "angle_hint": "El oro subió en 1987, 2008 y 2020 pero cayó en 1990 y 2000; en largo plazo el S&P 500 dominó",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf54",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Cuánta agua compone realmente tu cuerpo, tu cerebro y tus pulmones",
+      "angle_hint": "Datos del USGS: hasta 60% del cuerpo adulto es agua; cerebro y corazón 73%, pulmones 83% y hasta huesos 31%",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f11",
+      "category": "bonos_vs_acciones",
+      "topic": "T-bills: cuándo tienen sentido y cuándo cuestan oportunidad",
+      "angle_hint": "Ganaron al S&P 500 en 2000-2009 pero en 25 años quedaron muy atrás de la bolsa",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf55",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "Por qué la leche y el pan siempre están al fondo del supermercado",
+      "angle_hint": "Diseño espacial y transferencia de Gruen (Victor Gruen): forzar recorrido frente a productos de alto margen aumenta compras impulsivas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:23+00:00"
+    },
+    {
+      "id": "f12",
+      "category": "comparativas_decadas",
+      "topic": "La década perdida 2000-2010: el oro brilló, el S&P sufrió",
+      "angle_hint": "Arrancar en el año 2000 dio al oro una ventaja histórica que conservó incluso hasta 2025",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf56",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "La paradoja de la costa: por qué nadie puede medir cuánto mide una playa",
+      "angle_hint": "Benoit Mandelbrot (1967, Science): con regla de 100 km vs 50 km la costa crece; Gran Bretaña tiene dimensión fractal ~1.25",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:24+00:00"
+    },
+    {
+      "id": "f13",
+      "category": "crisis_historicas",
+      "topic": "Recuperación en V vs lenta: 2020 frente a 2008",
+      "angle_hint": "Dos caídas brutales del S&P 500 con tiempos de recuperación totalmente opuestos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf57",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "En Venus un día dura más que un año completo",
+      "angle_hint": "Según NASA, Venus tarda 243 días terrestres en rotar sobre su eje y solo 225 días en orbitar el Sol (y gira al revés)",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:24+00:00"
+    },
+    {
+      "id": "f16",
+      "category": "oro_vs_mercado",
+      "topic": "S&P 500 vs oro en 30 años: la brecha que nadie imagina",
+      "angle_hint": "Entre 1995 y 2025 el S&P 500 más que duplicó al oro con dividendos reinvertidos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf58",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "La fiebre del oro de 1849: quiénes se hicieron ricos de verdad",
+      "angle_hint": "Cerca de 300,000 buscaron oro; Sam Brannan compró palas y bateas a 20 centavos y las vendió hasta $15, siendo el primer millonario",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:24+00:00"
+    },
+    {
+      "id": "f17",
+      "category": "crisis_historicas",
+      "topic": "Qué tienen en común todas las crisis de 1987 a 2022",
+      "angle_hint": "Seis desplomes históricos de 20% a 57% y un mismo patrón de recuperación en el S&P 500",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf59",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El sesgo de confirmación: el experimento 2-4-6 que nos deja en evidencia",
+      "angle_hint": "Peter Wason (1960): tras ver 2-4-6, casi todos buscaron confirmar 'sumar 2' y no probaron romper su hipótesis",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:24+00:00"
+    },
+    {
+      "id": "f19",
+      "category": "timing_mercado",
+      "topic": "Un solo activo para sobrevivir a 3 crisis seguidas: datos reales",
+      "angle_hint": "Aportar justo antes de 2000, 2008 y 2020 en el S&P 500 contra guardar ese dinero en el banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "nf60",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "La leyenda del ajedrez y los granos de trigo: la segunda mitad del tablero",
+      "angle_hint": "Duplicar 1 grano a través de las 64 casillas suma 2^64 - 1 (~18.4 trillones), explotando tras la casilla 32",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:19:24+00:00"
     },
     {
       "id": "q008",
@@ -1247,515 +1956,6 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "comparativas_decadas"
-    },
-    {
-      "id": "f01",
-      "category": "bonos_vs_acciones",
-      "topic": "El mito de guardar dinero seguro: T-bills vs S&P 500 con dividendos",
-      "angle_hint": "Cuatro décadas desde 1985 muestran el enorme costo real de quedarse en bonos del Tesoro",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f02",
-      "category": "crisis_historicas",
-      "topic": "Invertir justo antes del crash de 1987: cuánto tardó en recuperarse",
-      "angle_hint": "Comprar en agosto de 1987 antes del desplome de 33.5% y ver la recuperación mensual real",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f03",
-      "category": "dividendos_reinvertidos",
-      "topic": "El poder oculto de los dividendos: S&P 500 con dividendos vs solo precio",
-      "angle_hint": "Desde 1960 el 85% del retorno total del S&P 500 vino de dividendos reinvertidos según Hartford Funds / S&P",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00",
-      "script_type": "factual_verified"
-    },
-    {
-      "id": "f06",
-      "category": "crisis_historicas",
-      "topic": "2008: cuando el pánico transfirió riqueza a los pacientes",
-      "angle_hint": "Soportar el desplome de 56.8% en el S&P 500 multiplicó el capital frente a los bonos del Tesoro",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f08",
-      "category": "tasas_e_inflacion_2022",
-      "topic": "2022: quién resistió mejor entre T-bills, oro y acciones",
-      "angle_hint": "Desde enero de 2022 el oro lideró con claridad al S&P 500 y a los bonos del Tesoro hasta 2025",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f10",
-      "category": "oro_vs_mercado",
-      "topic": "Oro en crisis: cuándo protegió y cuándo falló (1987-2022)",
-      "angle_hint": "El oro subió en 1987, 2008 y 2020 pero cayó en 1990 y 2000; en largo plazo el S&P 500 dominó",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f11",
-      "category": "bonos_vs_acciones",
-      "topic": "T-bills: cuándo tienen sentido y cuándo cuestan oportunidad",
-      "angle_hint": "Ganaron al S&P 500 en 2000-2009 pero en 25 años quedaron muy atrás de la bolsa",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f12",
-      "category": "comparativas_decadas",
-      "topic": "La década perdida 2000-2010: el oro brilló, el S&P sufrió",
-      "angle_hint": "Arrancar en el año 2000 dio al oro una ventaja histórica que conservó incluso hasta 2025",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f13",
-      "category": "crisis_historicas",
-      "topic": "Recuperación en V vs lenta: 2020 frente a 2008",
-      "angle_hint": "Dos caídas brutales del S&P 500 con tiempos de recuperación totalmente opuestos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f16",
-      "category": "oro_vs_mercado",
-      "topic": "S&P 500 vs oro en 30 años: la brecha que nadie imagina",
-      "angle_hint": "Entre 1995 y 2025 el S&P 500 más que duplicó al oro con dividendos reinvertidos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f17",
-      "category": "crisis_historicas",
-      "topic": "Qué tienen en común todas las crisis de 1987 a 2022",
-      "angle_hint": "Seis desplomes históricos de 20% a 57% y un mismo patrón de recuperación en el S&P 500",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "f19",
-      "category": "timing_mercado",
-      "topic": "Un solo activo para sobrevivir a 3 crisis seguidas: datos reales",
-      "angle_hint": "Aportar justo antes de 2000, 2008 y 2020 en el S&P 500 contra guardar ese dinero en el banco",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
-      "id": "nf01",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "El mito del 10% del cerebro: cuánto consume realmente en reposo",
-      "angle_hint": "Pesa apenas 2% del cuerpo pero consume 20% de toda tu energía en reposo",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf02",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "La Biblioteca de Alejandría no desapareció en un solo incendio",
-      "angle_hint": "Sufrió siglos de declive: purga en 145 a.C., fuego en 48 a.C., guerra en 272 y cierre en 391",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf03",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "El sesgo de supervivencia: la lección de los aviones de la Segunda Guerra",
-      "angle_hint": "En 1943 Abraham Wald demostró que el blindaje debía ir donde NO había agujeros de bala",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf04",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "Por qué el GPS fallaría kilómetros al día sin la relatividad de Einstein",
-      "angle_hint": "Gravedad (+45 microsegundos) menos velocidad (-7) = +38 microsegundos diarios (~11 km de error)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf05",
-      "category": "economia",
-      "script_type": "factual_verified",
-      "topic": "La paradoja del agua y los diamantes que desconcertó a los economistas",
-      "angle_hint": "Adam Smith la planteó en 1776 y la utilidad marginal de 1870 explicó por qué el precio depende de la escasez",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf06",
-      "category": "salud",
-      "script_type": "factual_verified",
-      "topic": "Qué ocurre en tu cerebro durante el sueño profundo",
-      "angle_hint": "Estudio de 2013 en Science (NIH): el espacio entre neuronas se expande 60% para limpiar desechos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf07",
-      "category": "negocios",
-      "script_type": "factual_verified",
-      "topic": "Cómo el contenedor metálico de 1956 cambió el comercio mundial",
-      "angle_hint": "Malcolm McLean bajó el costo portuario de $5.83 a $0.16 por tonelada (-95%)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf08",
-      "category": "curiosidades",
-      "script_type": "factual_verified",
-      "topic": "Por qué la miel natural de tumbas egipcias no se echa a perder",
-      "angle_hint": "Menos de 18% de humedad, pH ácido de 3 a 4.5 y peróxido enzimático conservan miel 3,000 años",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf09",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "Cuántos árboles hay en la Tierra frente a las estrellas de la Vía Láctea",
-      "angle_hint": "Estudio de Nature 2015: ~3 billones de árboles en la Tierra vs 100 a 400 mil millones de estrellas en la Vía Láctea",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf10",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "La burbuja de los tulipanes de 1637: mito contra realidad histórica",
-      "angle_hint": "La historiadora Anne Goldgar halló solo 37 compradores sobre 300 florines y 0 quiebras documentadas",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf11",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "El efecto Dunning-Kruger: por qué quien sabe menos confía más",
-      "angle_hint": "Estudio original de Cornell 1999: quienes quedaron en percentil 12 creyeron estar en percentil 62",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf12",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "El 99% del internet internacional no viaja por satélites, sino bajo el mar",
-      "angle_hint": "Según NOAA y TeleGeography, más del 99% de la capacidad intercontinental cruza cables submarinos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf13",
-      "category": "economia",
-      "script_type": "factual_verified",
-      "topic": "La enfermedad holandesa: cuando encontrar gas o petróleo frena a un país",
-      "angle_hint": "Tras hallar gas en Groningen en 1959, el florín se encareció y golpeó a la industria; The Economist lo bautizó en 1977",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf14",
-      "category": "salud",
-      "script_type": "factual_verified",
-      "topic": "Cómo la luz matutina sincroniza el reloj biológico humano",
-      "angle_hint": "El núcleo supraquiasmático tiene ~20,000 neuronas que coordinan ciclos de 24 horas vía retina",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf15",
-      "category": "negocios",
-      "script_type": "factual_verified",
-      "topic": "Por qué las aerolíneas venden más boletos que asientos disponibles",
-      "angle_hint": "Entre 5% y 15% de pasajeros no se presentan; la sobreventa optimiza ocupación y el DOT audita rechazos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf16",
-      "category": "curiosidades",
-      "script_type": "factual_verified",
-      "topic": "La paradoja del cumpleaños: por qué 23 personas bastan para coincidir",
-      "angle_hint": "Con 23 personas existen 253 pares posibles, elevando la probabilidad de coincidencia al 50.7%",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf17",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "Por qué el universo observable mide 93 mil millones de años luz si tiene 13.8 mil millones",
-      "angle_hint": "El espacio mismo se expande: la luz viajó 13.8 mil millones de años y su origen ya está a 46.5 mil millones",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf18",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "El Imperio Romano y la devaluación silenciosa del denario de plata",
-      "angle_hint": "De 95% plata bajo Augusto a menos de 5% en el siglo III: inflación antigua y pérdida de confianza",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf19",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "El sesgo del costo hundido: por qué cuesta tanto abandonar algo malo",
-      "angle_hint": "Estudio Arkes y Blumer 1985: el 85% siguió un proyecto condenado solo por recordar el dinero ya gastado",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf20",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "Cuánta potencia tenía la computadora del Apolo 11 frente a un celular actual",
-      "angle_hint": "En 1969 el AGC aterrizó en la Luna con apenas 4 KB de RAM y 72 KB de ROM a 2 MHz",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "nf21",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "El mito de las 10 bacterias por célula humana: la proporción real",
-      "angle_hint": "Estudio PLOS Biology 2016 (Sender y Milo): 38 billones de bacterias vs 30 billones de células humanas (~1.3 a 1)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf22",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "La imprenta de Gutenberg: cómo derrumbó 80% el precio de los libros",
-      "angle_hint": "Hacia 1450 Gutenberg creó los tipos móviles; en 1468 los libros ya costaban ~80% menos y las ciudades crecieron 60% más rápido",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf23",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "El efecto de anclaje: cómo un número al azar distorsiona tus decisiones",
-      "angle_hint": "Tversky y Kahneman (1974): una ruleta trucada en 10 o 65 movió estimaciones sobre la ONU de 25% a 45%",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf24",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "La ley de Moore: duplicar transistores cada dos años durante décadas",
-      "angle_hint": "Gordon Moore predijo en 1965 duplicar cada año y en 1975 ajustó a cada 2 años, marcando 60 años de cómputo",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf25",
-      "category": "economia",
-      "script_type": "factual_verified",
-      "topic": "El efecto látigo: cómo un pequeño cambio dispara la escasez global",
-      "angle_hint": "Modelado por Jay Forrester (MIT, 1958), bautizado por P&G con pañales Pampers y formalizado por Hau Lee en 1997",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf26",
-      "category": "salud",
-      "script_type": "factual_verified",
-      "topic": "Por qué la cafeína no crea energía nueva: el truco de la adenosina",
-      "angle_hint": "Bloquea receptores de adenosina con una vida media promedio de ~5 horas en adultos sanos (NIH)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf27",
-      "category": "negocios",
-      "script_type": "factual_verified",
-      "topic": "El mito de Gillette: no regalaba mangos mientras tuvo patente",
-      "angle_hint": "Investigación de Randal Picker (U. Chicago): de 1904 a 1921 cobró $5 por mango y bajó a $1 solo al expirar su patente",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf28",
-      "category": "curiosidades",
-      "script_type": "factual_verified",
-      "topic": "Por qué doblar una hoja 42 veces llegaría hasta la Luna",
-      "angle_hint": "Una hoja de 0.1 mm duplicada 42 veces (2^42) mide ~439,805 km, superando los 384,400 km a la Luna",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf29",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "La luz del Sol tarda 8 minutos en llegar, pero 100,000 años en salir del Sol",
-      "angle_hint": "La energía tarda ~100,000 años en escapar del denso núcleo solar y solo 8 minutos 20 segundos hasta la Tierra",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf30",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "Quién descifró primero la máquina Enigma antes de Bletchley Park",
-      "angle_hint": "Marian Rejewski y criptólogos polacos rompieron Enigma en 1932; en 1939 entregaron sus planos a Turing",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf31",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "La paradoja de la elección: por qué 24 opciones vendieron 10 veces menos que 6",
-      "angle_hint": "Estudio de mermeladas (Iyengar y Lepper, 2000): 24 sabores atrajeron 60% pero solo compró 3%; con 6 sabores compró 30%",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf32",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "El día en que el creador de la Web la regaló gratis al mundo",
-      "angle_hint": "Tim Berners-Lee propuso la Web en 1989 en el CERN, lanzó el primer sitio en 1991 y el CERN la liberó gratis en 1993",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf33",
-      "category": "economia",
-      "script_type": "factual_verified",
-      "topic": "La paradoja de Jevons: cuando ser más eficiente hace consumir más",
-      "angle_hint": "En 1865 William Stanley Jevons mostró que la máquina de vapor eficiente de Watt disparó el consumo de carbón",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf34",
-      "category": "salud",
-      "script_type": "factual_verified",
-      "topic": "Cuánto trabaja tu corazón sin descansar ni un solo segundo",
-      "angle_hint": "Aproximadamente 100,000 latidos diarios, 7,000 litros de sangre al día y 2,500 millones de latidos en la vida (NIH/AHA)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf35",
-      "category": "negocios",
-      "script_type": "factual_verified",
-      "topic": "La Ley de Metcalfe: por qué las redes digitales se vuelven imparables",
-      "angle_hint": "Formulada por Robert Metcalfe en los 80: 10 usuarios crean 45 conexiones, pero 100 crean 4,950 (escala cuadrática)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf36",
-      "category": "curiosidades",
-      "script_type": "factual_verified",
-      "topic": "Por qué el Everest no es el punto más cercano al espacio",
-      "angle_hint": "Por el abultamiento ecuatorial de 21 km, la cima del Chimborazo (6,384 km) queda 2 km más lejos del centro que el Everest (6,382 km)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf37",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "Por qué el hielo flota: la anomalía del 9% que salvó la vida marina",
-      "angle_hint": "El agua alcanza densidad máxima a 4 °C y al congelarse a 0 °C se expande 9%, aislando lagos desde arriba",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf38",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "Cómo se desplomó el costo de la luz artificial en dos siglos",
-      "angle_hint": "Estudio del Nobel William Nordhaus (1996): medir en horas de trabajo por 1,000 lúmenes-hora revela una caída de miles de veces",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf39",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "El efecto Hawthorne: cómo saber que te observan cambia tu rendimiento",
-      "angle_hint": "Entre 1924 y 1932 en Western Electric subió la productividad tanto al subir como al bajar la luz; bautizado en 1953",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "nf40",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "El símbolo olvidado que destruyó la sonda Mariner 1 de la NASA en 1962",
-      "angle_hint": "Una barra superior omitida en código destruyó Mariner 1 a los 293 segundos del despegue (18.5 millones de dólares)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
     }
   ]
 }

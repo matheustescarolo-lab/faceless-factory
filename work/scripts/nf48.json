@@ -1,0 +1,240 @@
+{
+  "id": "nf48",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "El problema de Monty Hall: por qué cambiar de puerta duplica tus chances",
+  "angle_hint": "En 1990 Marilyn vos Savant mostró que quedarse da 33.3% y cambiar sube a 66.7%, enfureciendo a cientos de doctores",
+  "title": "El acertijo de 3 puertas que engañó a cientos de matemáticos",
+  "caption": "Quedarte te da 33.3%; cambiar de puerta duplica tus probabilidades a 66.7% 🚪🧮",
+  "hashtags": [
+    "#curiosidades",
+    "#matematicas",
+    "#probabilidad",
+    "#paradoja",
+    "#logica"
+  ],
+  "facts": [
+    {
+      "claim": "En 1990 Marilyn vos Savant publicó la solución correcta al problema de Monty Hall en la revista Parade",
+      "value": "1990",
+      "source_url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+    },
+    {
+      "claim": "Hay 3 puertas (1 premio y 2 cabras); mantener la elección inicial da 33.3% (1/3) de ganar",
+      "value": "3 puertas: 33.3% si te quedas",
+      "source_url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+    },
+    {
+      "claim": "Cambiar a la otra puerta cerrada después de que el presentador abre una cabra sube la probabilidad a 66.7% (2/3)",
+      "value": "66.7% si cambias",
+      "source_url": "https://en.wikipedia.org/wiki/Monty_Hall_problem"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRES PUERTAS",
+      "narration": "Este acertijo de 3 puertas hizo fallar a cientos de profesores.",
+      "image_prompt": "Low poly 3D symbolic visual for tres puertas",
+      "visual_tags": [
+        "eleccion",
+        "paradoja",
+        "curiosidades"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MONTY HALL 1990"
+      },
+      "_raw": "Este acertijo de 3 puertas hizo fallar a cientos de profesores."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LAS REGLAS",
+      "narration": "Frente a ti hay 3 puertas: detrás de 1 hay un auto y en 2 cabras.",
+      "image_prompt": "Low poly 3D symbolic visual for las reglas",
+      "visual_tags": [
+        "eleccion",
+        "azar",
+        "matematicas"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Frente a ti hay 3 puertas: detrás de 1 hay un auto y en 2 cabras."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TU ELECCIÓN",
+      "narration": "Eliges una puerta al azar, con apenas 33.3% de haber acertado el premio.",
+      "image_prompt": "Low poly 3D symbolic visual for tu elección",
+      "visual_tags": [
+        "probabilidad",
+        "eleccion",
+        "datos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 33.3,
+        "suffix": "%",
+        "decimals": 1,
+        "label": "tu puerta inicial"
+      },
+      "_raw": "Eliges una puerta al azar, con apenas 33.3% de haber acertado el premio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PRESENTADOR",
+      "narration": "El presentador, que sí sabe dónde está el auto, abre una de las otras cabras.",
+      "image_prompt": "Low poly 3D symbolic visual for el presentador",
+      "visual_tags": [
+        "ojo",
+        "estrategia",
+        "paradoja"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El presentador, que sí sabe dónde está el auto, abre una de las otras cabras."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PREGUNTA",
+      "narration": "Quedan 2 puertas y puedes cambiar. Casi todos creen que empatan.",
+      "image_prompt": "Low poly 3D symbolic visual for la pregunta",
+      "visual_tags": [
+        "duda",
+        "sesgo",
+        "mente"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Quedan 2 puertas y puedes cambiar. Casi todos creen que empatan."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MARILYN EN 1990",
+      "narration": "En 1990, Marilyn vos Savant respondió en prensa que siempre conviene cambiar de puerta.",
+      "image_prompt": "Low poly 3D symbolic visual for marilyn en 1990",
+      "visual_tags": [
+        "historia",
+        "logica",
+        "matematicas"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1990"
+      },
+      "_raw": "En 1990, Marilyn vos Savant respondió en prensa que siempre conviene cambiar de puerta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LLUVIA DE CRÍTICAS",
+      "narration": "Cientos de lectores con doctorados le escribieron asegurando que su respuesta era absurda.",
+      "image_prompt": "Low poly 3D symbolic visual for lluvia de críticas",
+      "visual_tags": [
+        "error",
+        "ego",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cientos de lectores con doctorados le escribieron asegurando que su respuesta era absurda."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "PROBABILIDAD DE GANAR",
+      "narration": "Pero las simulaciones demostraron que cambiar duplica exactamente tus probabilidades.",
+      "bars": [
+        {
+          "label": "Quedarte",
+          "value": 33.3
+        },
+        {
+          "label": "Cambiar",
+          "value": 66.7
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "Pero las simulaciones demostraron que cambiar duplica exactamente tus probabilidades."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SI CAMBIAS",
+      "narration": "Al cambiar, pasas de 33.3% hasta un 66.7% de llevarte el premio.",
+      "value": 66.7,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 1,
+      "label": "% cambiando puerta",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Al cambiar, pasas de 33.3% hasta un 66.7% de llevarte el premio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ PASA",
+      "narration": "Al principio había 66.7% de que el premio estuviera fuera de tu puerta elegida.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué pasa",
+      "visual_tags": [
+        "matematicas",
+        "logica",
+        "probabilidad"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al principio había 66.7% de que el premio estuviera fuera de tu puerta elegida."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INFORMACIÓN NUEVA",
+      "narration": "Como el presentador jamás abre el premio, concentra todo ese 66.7% en la otra puerta.",
+      "image_prompt": "Low poly 3D symbolic visual for información nueva",
+      "visual_tags": [
+        "llave",
+        "claridad",
+        "paradoja"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Como el presentador jamás abre el premio, concentra todo ese 66.7% en la otra puerta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Cuando entra información nueva, actualizar tu decisión paga el doble. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "eleccion",
+        "matematicas",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Cuando entra información nueva, actualizar tu decisión paga el doble. Guárdalo y comenta."
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "nf58",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "La fiebre del oro de 1849: quiénes se hicieron ricos de verdad",
+  "angle_hint": "Cerca de 300,000 buscaron oro; Sam Brannan compró palas y bateas a 20 centavos y las vendió hasta $15, siendo el primer millonario",
+  "title": "Fiebre del oro de 1849: por qué ganaron quienes vendían palas",
+  "caption": "300,000 fueron a buscar oro; Sam Brannan vendió bateas de 20 centavos a $15 ⛏️💰",
+  "hashtags": [
+    "#historia",
+    "#negocios",
+    "#oro",
+    "#economia",
+    "#estrategia"
+  ],
+  "facts": [
+    {
+      "claim": "Alrededor de 300,000 personas migraron a California durante la fiebre del oro iniciada en 1848-1849",
+      "value": "300,000 personas en 1848-1849",
+      "source_url": "https://en.wikipedia.org/wiki/California_gold_rush"
+    },
+    {
+      "claim": "Sam Brannan compró suministros mineros antes de anunciar el hallazgo, revendiendo bateas compradas a 20 centavos ($0.20) hasta en $15",
+      "value": "$0.20 a $15",
+      "source_url": "https://en.wikipedia.org/wiki/Samuel_Brannan"
+    },
+    {
+      "claim": "Levi Strauss llegó en 1853 como mayorista de textiles y patentó en 1873 los pantalones remachados con Jacob Davis",
+      "value": "1853 y patente 1873",
+      "source_url": "https://www.britannica.com/biography/Levi-Strauss"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "QUIÉN GANÓ EL ORO",
+      "narration": "En la fiebre del oro de 1849, la mayoría de los mineros regresó sin fortuna.",
+      "image_prompt": "Low poly 3D symbolic visual for quién ganó el oro",
+      "visual_tags": [
+        "oro",
+        "historia",
+        "negocios"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1849"
+      },
+      "_raw": "En la fiebre del oro de 1849, la mayoría de los mineros regresó sin fortuna."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ESTAMPIDA HUMANA",
+      "narration": "Cerca de 300,000 personas viajaron a California tras el hallazgo de oro en 1848.",
+      "value": 300000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "buscadores de oro",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Cerca de 300,000 personas viajaron a California tras el hallazgo de oro en 1848."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "APUESTA DURA",
+      "narration": "Enfrentaron ríos helados, precios inflados y bajas probabilidades de encontrar una gran veta.",
+      "image_prompt": "Low poly 3D symbolic visual for apuesta dura",
+      "visual_tags": [
+        "riesgo",
+        "oro",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Enfrentaron ríos helados, precios inflados y bajas probabilidades de encontrar una gran veta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SAM BRANNAN",
+      "narration": "Pero el comerciante Sam Brannan jugó distinto antes que nadie.",
+      "image_prompt": "Low poly 3D symbolic visual for sam brannan",
+      "visual_tags": [
+        "estrategia",
+        "negocios",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero el comerciante Sam Brannan jugó distinto antes que nadie."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMPRÓ TODO",
+      "narration": "Antes de difundir la noticia, acaparó todas las palas, picos y bateas de la zona.",
+      "image_prompt": "Low poly 3D symbolic visual for compró todo",
+      "visual_tags": [
+        "comercio",
+        "industria",
+        "negocios"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Antes de difundir la noticia, acaparó todas las palas, picos y bateas de la zona."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ANUNCIO",
+      "narration": "Luego caminó por San Francisco agitando polvo de oro para encender la estampida.",
+      "image_prompt": "Low poly 3D symbolic visual for el anuncio",
+      "visual_tags": [
+        "oro",
+        "marketing",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Luego caminó por San Francisco agitando polvo de oro para encender la estampida."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "PRECIO DE UNA BATEA",
+      "narration": "Bateas que compró a 0.20 dólares llegó a venderlas hasta en 15 dólares.",
+      "bars": [
+        {
+          "label": "Costo",
+          "value": 0.2
+        },
+        {
+          "label": "Venta",
+          "value": 15
+        }
+      ],
+      "prefix": "$",
+      "suffix": "",
+      "sfx": "impact",
+      "_raw": "Bateas que compró a 0.20 dólares llegó a venderlas hasta en 15 dólares."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER MILLONARIO",
+      "narration": "Brannan cobraba en cada venta, encontrara o no oro el minero, y lideró la fortuna.",
+      "image_prompt": "Low poly 3D symbolic visual for primer millonario",
+      "visual_tags": [
+        "oro",
+        "ganador",
+        "negocios"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VENDE PALAS"
+      },
+      "_raw": "Brannan cobraba en cada venta, encontrara o no oro el minero, y lideró la fortuna."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LEVI STRAUSS",
+      "narration": "Levi Strauss llegó en 1853 y patentó sus jeans en 1873.",
+      "image_prompt": "Low poly 3D symbolic visual for levi strauss",
+      "visual_tags": [
+        "historia",
+        "marca",
+        "negocios"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1873"
+      },
+      "_raw": "Levi Strauss llegó en 1853 y patentó sus jeans en 1873."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INFRAESTRUCTURA",
+      "narration": "Ambos entendieron lo mismo: la infraestructura gana sin depender de la suerte individual.",
+      "image_prompt": "Low poly 3D symbolic visual for infraestructura",
+      "visual_tags": [
+        "engranajes",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ambos entendieron lo mismo: la infraestructura gana sin depender de la suerte individual."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA ERA ACTUAL",
+      "narration": "En cada fiebre tecnológica moderna, quienes venden chips y nube repiten exactamente esa jugada.",
+      "image_prompt": "Low poly 3D symbolic visual for en la era actual",
+      "visual_tags": [
+        "chip",
+        "nube",
+        "tecnologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En cada fiebre tecnológica moderna, quienes venden chips y nube repiten exactamente esa jugada."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "En una fiebre masiva, mira quién vende las herramientas. Guárdalo y comenta un ejemplo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "oro",
+        "negocios",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "En una fiebre masiva, mira quién vende las herramientas. Guárdalo y comenta un ejemplo."
+    }
+  ]
+}

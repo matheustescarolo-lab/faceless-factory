@@ -1,0 +1,251 @@
+{
+  "id": "nf54",
+  "category": "salud",
+  "script_type": "factual_verified",
+  "topic": "Cuánta agua compone realmente tu cuerpo, tu cerebro y tus pulmones",
+  "angle_hint": "Datos del USGS: hasta 60% del cuerpo adulto es agua; cerebro y corazón 73%, pulmones 83% y hasta huesos 31%",
+  "title": "El 73% de tu cerebro y el 83% de tus pulmones son agua",
+  "caption": "Hasta tus huesos tienen 31% de agua según el Servicio Geológico de EE.UU. (USGS) 💧🧬",
+  "hashtags": [
+    "#salud",
+    "#agua",
+    "#biologia",
+    "#ciencia",
+    "#cuerpo"
+  ],
+  "facts": [
+    {
+      "claim": "Según el USGS, hasta el 60% del cuerpo humano adulto está compuesto por agua",
+      "value": "60% del cuerpo",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body"
+    },
+    {
+      "claim": "El cerebro y el corazón están compuestos en un 73% por agua",
+      "value": "73% cerebro y corazón",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body"
+    },
+    {
+      "claim": "Los pulmones contienen 83% de agua, los músculos 79%, la piel 64% y los huesos 31%",
+      "value": "pulmones 83%, músculos 79%, piel 64%, huesos 31%",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-you-water-and-human-body"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ERES MÁS AGUA",
+      "narration": "Aunque te sientas sólido, hasta tus huesos guardan casi un tercio de agua.",
+      "image_prompt": "Low poly 3D symbolic visual for eres más agua",
+      "visual_tags": [
+        "agua",
+        "salud",
+        "cuerpo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BIOLOGÍA DEL AGUA"
+      },
+      "_raw": "Aunque te sientas sólido, hasta tus huesos guardan casi un tercio de agua."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CUERPO ADULTO",
+      "narration": "Según el Servicio Geológico de Estados Unidos, hasta el 60% del cuerpo es agua.",
+      "value": 60,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% agua corporal",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Según el Servicio Geológico de Estados Unidos, hasta el 60% del cuerpo es agua."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES UNIFORME",
+      "narration": "Pero esa agua no se reparte igual: cada órgano tiene su propia proporción exacta.",
+      "image_prompt": "Low poly 3D symbolic visual for no es uniforme",
+      "visual_tags": [
+        "cuerpo",
+        "biologia",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero esa agua no se reparte igual: cada órgano tiene su propia proporción exacta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PIEL",
+      "narration": "Tu piel contiene alrededor de 64% de agua para mantener barrera y elasticidad.",
+      "image_prompt": "Low poly 3D symbolic visual for la piel",
+      "visual_tags": [
+        "agua",
+        "salud",
+        "biologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 64,
+        "suffix": "%",
+        "label": "en la piel"
+      },
+      "_raw": "Tu piel contiene alrededor de 64% de agua para mantener barrera y elasticidad."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CEREBRO Y CORAZÓN",
+      "narration": "Tanto el cerebro como el corazón están formados por un 73% de agua.",
+      "image_prompt": "Low poly 3D symbolic visual for cerebro y corazón",
+      "visual_tags": [
+        "cerebro",
+        "corazon",
+        "agua"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 73,
+        "suffix": "%",
+        "label": "cerebro y corazón"
+      },
+      "_raw": "Tanto el cerebro como el corazón están formados por un 73% de agua."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÚSCULOS",
+      "narration": "En los músculos y riñones el porcentaje sube todavía más, hasta un 79%.",
+      "image_prompt": "Low poly 3D symbolic visual for músculos",
+      "visual_tags": [
+        "musculo",
+        "salud",
+        "agua"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 79,
+        "suffix": "%",
+        "label": "músculos"
+      },
+      "_raw": "En los músculos y riñones el porcentaje sube todavía más, hasta un 79%."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PULMONES",
+      "narration": "Y los pulmones lideran la lista biológica con un impresionante 83% de agua.",
+      "value": 83,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% en pulmones",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Y los pulmones lideran la lista biológica con un impresionante 83% de agua."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "AGUA POR ÓRGANO",
+      "narration": "Desde huesos hasta pulmones, el agua sostiene cada tejido vital de tu cuerpo.",
+      "bars": [
+        {
+          "label": "Huesos",
+          "value": 31
+        },
+        {
+          "label": "Cerebro",
+          "value": 73
+        },
+        {
+          "label": "Pulmones",
+          "value": 83
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "pop",
+      "_raw": "Desde huesos hasta pulmones, el agua sostiene cada tejido vital de tu cuerpo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HASTA LOS HUESOS",
+      "narration": "Incluso los huesos, que parecen roca seca, conservan un 31% de agua interna.",
+      "image_prompt": "Low poly 3D symbolic visual for hasta los huesos",
+      "visual_tags": [
+        "postura",
+        "cuerpo",
+        "sorpresa"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 31,
+        "suffix": "%",
+        "label": "en huesos"
+      },
+      "_raw": "Incluso los huesos, que parecen roca seca, conservan un 31% de agua interna."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ IMPORTA",
+      "narration": "El agua regula temperatura, transporta nutrientes celulares y amortigua articulaciones todo el día.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué importa",
+      "visual_tags": [
+        "celula",
+        "agua",
+        "energia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El agua regula temperatura, transporta nutrientes celulares y amortigua articulaciones todo el día."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DIVULGACIÓN",
+      "narration": "Ver estas proporciones ayuda a entender por qué la hidratación constante es tan elemental.",
+      "image_prompt": "Low poly 3D symbolic visual for divulgación",
+      "visual_tags": [
+        "agua",
+        "salud",
+        "equilibrio"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ver estas proporciones ayuda a entender por qué la hidratación constante es tan elemental."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Casi todo dentro de ti depende del agua. Guárdalo y comenta qué dato te sorprendió.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "agua",
+        "salud",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Casi todo dentro de ti depende del agua. Guárdalo y comenta qué dato te sorprendió."
+    }
+  ]
+}

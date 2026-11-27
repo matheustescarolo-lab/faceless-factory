@@ -1,0 +1,231 @@
+{
+  "id": "nf44",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "Por qué sigues usando el teclado QWERTY diseñado en 1873",
+  "angle_hint": "Christopher Sholes lo vendió a Remington en 1873 por $12,000 para evitar atascos metálicos; hoy sobrevive por dependencia de trayectoria",
+  "title": "Tu celular usa un diseño de 1873 para no atascar metal",
+  "caption": "No hay palancas metálicas en tu pantalla, pero QWERTY de 1873 sigue mandando ⌨️📱",
+  "hashtags": [
+    "#tecnologia",
+    "#historia",
+    "#diseno",
+    "#economia",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "En 1873 Christopher Latham Sholes vendió los derechos de su máquina de escribir QWERTY a Remington por $12,000",
+      "value": "1873 y $12,000",
+      "source_url": "https://www.smithsonianmag.com/arts-culture/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/"
+    },
+    {
+      "claim": "El diseño separaba letras frecuentes para evitar que las barras metálicas se atascaran al escribir rápido",
+      "value": "evitar atascos mecánicos",
+      "source_url": "https://www.smithsonianmag.com/arts-culture/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/"
+    },
+    {
+      "claim": "Pese a alternativas como Dvorak en 1936, QWERTY sobrevivió más de 150 años por dependencia de trayectoria",
+      "value": "1936 (Dvorak) y >150 años",
+      "source_url": "https://www.britannica.com/topic/QWERTY-keyboard"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TECNOLOGÍA DE 1873",
+      "narration": "Cada mensaje que escribes en tu celular obedece una limitación mecánica de 1873.",
+      "image_prompt": "Low poly 3D symbolic visual for tecnología de 1873",
+      "visual_tags": [
+        "teclado",
+        "tecnologia",
+        "historia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1873"
+      },
+      "_raw": "Cada mensaje que escribes en tu celular obedece una limitación mecánica de 1873."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PRIMER TECLADO",
+      "narration": "Christopher Sholes ordenó sus primeras teclas alfabéticamente.",
+      "image_prompt": "Low poly 3D symbolic visual for el primer teclado",
+      "visual_tags": [
+        "teclado",
+        "historia",
+        "engranajes"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Christopher Sholes ordenó sus primeras teclas alfabéticamente."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL FALLO",
+      "narration": "Pero si presionabas dos letras vecinas rápido, los brazos metálicos chocaban y se trababan.",
+      "image_prompt": "Low poly 3D symbolic visual for el fallo",
+      "visual_tags": [
+        "error",
+        "engranajes",
+        "problema"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero si presionabas dos letras vecinas rápido, los brazos metálicos chocaban y se trababan."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA SOLUCIÓN",
+      "narration": "Sholes reubicó pares frecuentes en lados opuestos para que las palancas no se enredaran.",
+      "image_prompt": "Low poly 3D symbolic visual for la solución",
+      "visual_tags": [
+        "teclado",
+        "ingenieria",
+        "solucion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sholes reubicó pares frecuentes en lados opuestos para que las palancas no se enredaran."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "VENTA A REMINGTON",
+      "narration": "En 1873 vendió la patente a Remington por 12,000 dólares y nació el estándar QWERTY.",
+      "value": 12000,
+      "prefix": "$",
+      "suffix": "",
+      "decimals": 0,
+      "label": "dólares en 1873",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "En 1873 vendió la patente a Remington por 12,000 dólares y nació el estándar QWERTY."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL BUCLE",
+      "narration": "Escuelas enseñaron ese orden y fabricantes solo producían máquinas con esas teclas.",
+      "image_prompt": "Low poly 3D symbolic visual for el bucle",
+      "visual_tags": [
+        "red_neuronal",
+        "industria",
+        "mercado"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Escuelas enseñaron ese orden y fabricantes solo producían máquinas con esas teclas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DVORAK 1936",
+      "narration": "En 1936 surgieron teclados alternativos como Dvorak, pensados para reducir movimiento de dedos.",
+      "image_prompt": "Low poly 3D symbolic visual for dvorak 1936",
+      "visual_tags": [
+        "teclado",
+        "innovacion",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1936"
+      },
+      "_raw": "En 1936 surgieron teclados alternativos como Dvorak, pensados para reducir movimiento de dedos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NUNCA DESPEGARON",
+      "narration": "Pero reentrenar a millones de personas y cambiar cada oficina resultaba demasiado costoso.",
+      "image_prompt": "Low poly 3D symbolic visual for nunca despegaron",
+      "visual_tags": [
+        "ancla",
+        "economia",
+        "cambio"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero reentrenar a millones de personas y cambiar cada oficina resultaba demasiado costoso."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MÁS DE 150 AÑOS",
+      "narration": "Así sobrevivió más de 150 años incluso en pantallas de vidrio sin piezas móviles.",
+      "value": 150,
+      "prefix": "+",
+      "suffix": " años",
+      "decimals": 0,
+      "label": "años vigente",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Así sobrevivió más de 150 años incluso en pantallas de vidrio sin piezas móviles."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PATH DEPENDENCE",
+      "narration": "En economía se llama dependencia de trayectoria: una decisión antigua bloquea el estándar futuro.",
+      "image_prompt": "Low poly 3D symbolic visual for path dependence",
+      "visual_tags": [
+        "laberinto",
+        "economia",
+        "estrategia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DEPENDENCIA HISTÓRICA"
+      },
+      "_raw": "En economía se llama dependencia de trayectoria: una decisión antigua bloquea el estándar futuro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁS EJEMPLOS",
+      "narration": "Ocurre igual con el ancho de vías férreas, enchufes eléctricos y formatos digitales viejos.",
+      "image_prompt": "Low poly 3D symbolic visual for más ejemplos",
+      "visual_tags": [
+        "tren",
+        "tecnologia",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ocurre igual con el ancho de vías férreas, enchufes eléctricos y formatos digitales viejos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "No siempre gana lo más eficiente, sino lo que llega primero. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "teclado",
+        "tecnologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "No siempre gana lo más eficiente, sino lo que llega primero. Guárdalo y comenta."
+    }
+  ]
+}

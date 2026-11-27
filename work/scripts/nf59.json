@@ -1,0 +1,232 @@
+{
+  "id": "nf59",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El sesgo de confirmación: el experimento 2-4-6 que nos deja en evidencia",
+  "angle_hint": "Peter Wason (1960): tras ver 2-4-6, casi todos buscaron confirmar 'sumar 2' y no probaron romper su hipótesis",
+  "title": "El juego 2-4-6 que expone cómo te engaña tu cerebro",
+  "caption": "En 1960 Peter Wason demostró que buscamos pruebas que nos den la razón, no la verdad 🧠🔍",
+  "hashtags": [
+    "#psicologia",
+    "#sesgos",
+    "#logica",
+    "#ciencia",
+    "#mente"
+  ],
+  "facts": [
+    {
+      "claim": "En 1960 el psicólogo cognitivo Peter Wason diseñó la tarea de descubrimiento de reglas 2-4-6",
+      "value": "1960: secuencia 2-4-6",
+      "source_url": "https://en.wikipedia.org/wiki/Confirmation_bias"
+    },
+    {
+      "claim": "La regla real era cualquier trío de números en orden creciente, pero los participantes probaron ejemplos como 8-10-12 que confirmaban su hipótesis estrecha",
+      "value": "orden creciente (ej. 8-10-12)",
+      "source_url": "https://en.wikipedia.org/wiki/Confirmation_bias"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUSCAS TENER RAZÓN",
+      "narration": "Tu cerebro no busca la verdad: busca pruebas que confirmen lo que ya crees.",
+      "image_prompt": "Low poly 3D symbolic visual for buscas tener razón",
+      "visual_tags": [
+        "sesgo",
+        "cerebro",
+        "psicologia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SECUENCIA 2-4-6"
+      },
+      "_raw": "Tu cerebro no busca la verdad: busca pruebas que confirmen lo que ya crees."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EXPERIMENTO 1960",
+      "narration": "En 1960, el psicólogo Peter Wason inventó un juego sencillísimo con tres números.",
+      "image_prompt": "Low poly 3D symbolic visual for experimento 1960",
+      "visual_tags": [
+        "historia",
+        "psicologia",
+        "logica"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1960"
+      },
+      "_raw": "En 1960, el psicólogo Peter Wason inventó un juego sencillísimo con tres números."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PISTA",
+      "narration": "Decía a los voluntarios que la secuencia 2, 4 y 6 cumplía su regla secreta.",
+      "image_prompt": "Low poly 3D symbolic visual for la pista",
+      "visual_tags": [
+        "datos",
+        "logica",
+        "mente"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "2 - 4 - 6"
+      },
+      "_raw": "Decía a los voluntarios que la secuencia 2, 4 y 6 cumplía su regla secreta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RETO",
+      "narration": "Podían proponer cualquier trío nuevo y él solo respondía sí o no hasta adivinarla.",
+      "image_prompt": "Low poly 3D symbolic visual for el reto",
+      "visual_tags": [
+        "duda",
+        "analisis",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Podían proponer cualquier trío nuevo y él solo respondía sí o no hasta adivinarla."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO QUE HICIERON",
+      "narration": "Casi todos asumieron sumar dos y probaron 8, 10 y 12.",
+      "image_prompt": "Low poly 3D symbolic visual for lo que hicieron",
+      "visual_tags": [
+        "error",
+        "sesgo",
+        "matematicas"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi todos asumieron sumar dos y probaron 8, 10 y 12."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRAMPA DEL SÍ",
+      "narration": "Wason respondía sí y la confianza de los participantes se disparaba por las nubes.",
+      "image_prompt": "Low poly 3D symbolic visual for trampa del sí",
+      "visual_tags": [
+        "ego",
+        "sesgo",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Wason respondía sí y la confianza de los participantes se disparaba por las nubes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FALLO DE FALSACIÓN",
+      "narration": "Casi nadie propuso un trío para romper su propia teoría.",
+      "image_prompt": "Low poly 3D symbolic visual for fallo de falsación",
+      "visual_tags": [
+        "espejo",
+        "error",
+        "logica"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi nadie propuso un trío para romper su propia teoría."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA REGLA REAL",
+      "narration": "Al anunciar su respuesta, fallaban: la regla real era simplemente cualquier orden ascendente.",
+      "image_prompt": "Low poly 3D symbolic visual for la regla real",
+      "visual_tags": [
+        "sorpresa",
+        "verdad",
+        "psicologia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ORDEN CRECIENTE"
+      },
+      "_raw": "Al anunciar su respuesta, fallaban: la regla real era simplemente cualquier orden ascendente."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SESGO DE CONFIRMACIÓN",
+      "narration": "Ese reflejo se llama sesgo de confirmación: solo recogemos datos que aplauden nuestra idea.",
+      "image_prompt": "Low poly 3D symbolic visual for sesgo de confirmación",
+      "visual_tags": [
+        "cerebro",
+        "sesgo",
+        "mente"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ese reflejo se llama sesgo de confirmación: solo recogemos datos que aplauden nuestra idea."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN REDES E INVERSIÓN",
+      "narration": "Pasa cuando solo lees noticias que confirman tu opinión o defienden una mala inversión.",
+      "image_prompt": "Low poly 3D symbolic visual for en redes e inversión",
+      "visual_tags": [
+        "celular",
+        "inversion",
+        "error"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pasa cuando solo lees noticias que confirman tu opinión o defienden una mala inversión."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ANTÍDOTO",
+      "narration": "La pregunta más inteligente antes de decidir es: ¿qué dato demostraría que me equivoco?",
+      "image_prompt": "Low poly 3D symbolic visual for el antídoto",
+      "visual_tags": [
+        "escudo",
+        "pensamiento",
+        "claridad"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La pregunta más inteligente antes de decidir es: ¿qué dato demostraría que me equivoco?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Intenta refutar tu idea antes de apostar por ella. Guárdalo y comenta si acertaste.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "psicologia",
+        "logica"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Intenta refutar tu idea antes de apostar por ella. Guárdalo y comenta si acertaste."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": "nf57",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "En Venus un día dura más que un año completo",
+  "angle_hint": "Según NASA, Venus tarda 243 días terrestres en rotar sobre su eje y solo 225 días en orbitar el Sol (y gira al revés)",
+  "title": "El planeta donde un día dura más que un año entero",
+  "caption": "243 días terrestres para girar sobre sí mismo frente a 225 días para rodear el Sol 🪐☀️",
+  "hashtags": [
+    "#ciencia",
+    "#espacio",
+    "#venus",
+    "#astronomia",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "Según la NASA, Venus tarda 243 días terrestres en completar una rotación sobre su eje (día sideral)",
+      "value": "243 días terrestres (rotación)",
+      "source_url": "https://science.nasa.gov/venus/facts/"
+    },
+    {
+      "claim": "Venus completa una órbita alrededor del Sol (su año) en 225 días terrestres",
+      "value": "225 días terrestres (año)",
+      "source_url": "https://science.nasa.gov/venus/facts/"
+    },
+    {
+      "claim": "Venus gira en sentido retrógrado (al revés que la Tierra), por lo que el Sol sale por el oeste y su día solar dura 117 días terrestres",
+      "value": "117 días terrestres (día solar) y giro retrógrado",
+      "source_url": "https://science.nasa.gov/venus/facts/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TIEMPO AL REVÉS",
+      "narration": "En nuestro planeta vecino Venus, un solo día dura más que todo un año.",
+      "image_prompt": "Low poly 3D symbolic visual for tiempo al revés",
+      "visual_tags": [
+        "planeta",
+        "espacio",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DÍA > AÑO"
+      },
+      "_raw": "En nuestro planeta vecino Venus, un solo día dura más que todo un año."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA TIERRA",
+      "narration": "Aquí giramos rápido cada día y orbitamos el Sol mucho después.",
+      "image_prompt": "Low poly 3D symbolic visual for en la tierra",
+      "visual_tags": [
+        "tierra",
+        "sol",
+        "espacio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aquí giramos rápido cada día y orbitamos el Sol mucho después."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERO EN VENUS",
+      "narration": "Según la NASA, Venus tiene la rotación más lenta de todo el sistema solar.",
+      "image_prompt": "Low poly 3D symbolic visual for pero en venus",
+      "visual_tags": [
+        "planeta",
+        "reloj",
+        "astronomia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Según la NASA, Venus tiene la rotación más lenta de todo el sistema solar."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "UN AÑO EN VENUS",
+      "narration": "Completa una vuelta entera alrededor del Sol en 225 días terrestres.",
+      "value": 225,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "días terrestres = año",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Completa una vuelta entera alrededor del Sol en 225 días terrestres."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "UN DÍA EN VENUS",
+      "narration": "Pero girar sobre su propio eje le lleva 243 días.",
+      "value": 243,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "días terrestres = rotación",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Pero girar sobre su propio eje le lleva 243 días."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "VENUS EN DÍAS TERRESTRES",
+      "narration": "Su giro propio de 243 días supera a los 225 días que dura su año.",
+      "bars": [
+        {
+          "label": "Año",
+          "value": 225
+        },
+        {
+          "label": "Rotación",
+          "value": 243
+        }
+      ],
+      "prefix": "",
+      "suffix": "",
+      "sfx": "pop",
+      "_raw": "Su giro propio de 243 días supera a los 225 días que dura su año."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "Y GIRA AL REVÉS",
+      "narration": "Por si fuera poco, Venus gira en dirección retrógrada, al revés que casi todo planeta.",
+      "image_prompt": "Low poly 3D symbolic visual for y gira al revés",
+      "visual_tags": [
+        "planeta",
+        "sorpresa",
+        "espacio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GIRO RETRÓGRADO"
+      },
+      "_raw": "Por si fuera poco, Venus gira en dirección retrógrada, al revés que casi todo planeta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOL POR EL OESTE",
+      "narration": "Si pudieras ver el cielo bajo sus nubes, el Sol saldría por el oeste.",
+      "image_prompt": "Low poly 3D symbolic visual for sol por el oeste",
+      "visual_tags": [
+        "sol",
+        "horizonte",
+        "astronomia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si pudieras ver el cielo bajo sus nubes, el Sol saldría por el oeste."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DÍA SOLAR",
+      "narration": "Entre un amanecer y otro pasan 117 días terrestres.",
+      "value": 117,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "días entre amaneceres",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Entre un amanecer y otro pasan 117 días terrestres."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS AMANECERES",
+      "narration": "Eso provoca que en Venus el Sol salga casi dos veces en cada año venusiano.",
+      "image_prompt": "Low poly 3D symbolic visual for dos amaneceres",
+      "visual_tags": [
+        "sol",
+        "planeta",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Eso provoca que en Venus el Sol salga casi dos veces en cada año venusiano."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISTERIO",
+      "narration": "Los astrónomos debaten si un impacto gigante antiguo o su densa atmósfera frenaron su giro.",
+      "image_prompt": "Low poly 3D symbolic visual for misterio",
+      "visual_tags": [
+        "asteroide",
+        "planeta",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Los astrónomos debaten si un impacto gigante antiguo o su densa atmósfera frenaron su giro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Ni el calendario básico es igual fuera de casa. Guárdalo y comenta qué planeta sigue.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "planeta",
+        "ciencia",
+        "espacio"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Ni el calendario básico es igual fuera de casa. Guárdalo y comenta qué planeta sigue."
+    }
+  ]
+}

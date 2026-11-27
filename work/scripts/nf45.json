@@ -1,0 +1,232 @@
+{
+  "id": "nf45",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "La Ley de Goodhart: cuando una métrica se vuelve meta, se rompe",
+  "angle_hint": "Formulada por Charles Goodhart en 1975 y resumida por Marilyn Strathern en 1997: optimizar el número destruye su sentido",
+  "title": "Ley de Goodhart: por qué obsesionarse con una métrica la arruina",
+  "caption": "Cuando una medida se convierte en meta, deja de ser una buena medida 📊⚠️",
+  "hashtags": [
+    "#economia",
+    "#negocios",
+    "#estrategia",
+    "#datos",
+    "#psicologia"
+  ],
+  "facts": [
+    {
+      "claim": "El economista británico Charles Goodhart formuló este principio en 1975 sobre política monetaria",
+      "value": "1975",
+      "source_url": "https://en.wikipedia.org/wiki/Goodhart%27s_law"
+    },
+    {
+      "claim": "En 1997 la antropóloga Marilyn Strathern lo resumió como: cuando una medida se vuelve objetivo, deja de ser una buena medida",
+      "value": "1997",
+      "source_url": "https://en.wikipedia.org/wiki/Goodhart%27s_law"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÉTRICAS ROTAS",
+      "narration": "Cuando premias a alguien por un número, ese número deja de servir.",
+      "image_prompt": "Low poly 3D symbolic visual for métricas rotas",
+      "visual_tags": [
+        "datos",
+        "economia",
+        "estrategia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LEY DE GOODHART"
+      },
+      "_raw": "Cuando premias a alguien por un número, ese número deja de servir."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LONDRES 1975",
+      "narration": "En 1975, el economista Charles Goodhart advirtió este fallo al estudiar bancos centrales.",
+      "image_prompt": "Low poly 3D symbolic visual for londres 1975",
+      "visual_tags": [
+        "banco_central",
+        "historia",
+        "economia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1975"
+      },
+      "_raw": "En 1975, el economista Charles Goodhart advirtió este fallo al estudiar bancos centrales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PRINCIPIO",
+      "narration": "Mientras una estadística solo observa un sistema, refleja con fidelidad la realidad.",
+      "image_prompt": "Low poly 3D symbolic visual for el principio",
+      "visual_tags": [
+        "ojo",
+        "datos",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Mientras una estadística solo observa un sistema, refleja con fidelidad la realidad."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL PONER PREMIOS",
+      "narration": "Pero apenas se ata a bonos o castigos, las personas optimizan el indicador y no el fin.",
+      "image_prompt": "Low poly 3D symbolic visual for al poner premios",
+      "visual_tags": [
+        "balanza",
+        "incentivo",
+        "economia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero apenas se ata a bonos o castigos, las personas optimizan el indicador y no el fin."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EMPRESAS",
+      "narration": "Si mides programadores por líneas de código escritas, escribirán código largo e innecesario.",
+      "image_prompt": "Low poly 3D symbolic visual for en empresas",
+      "visual_tags": [
+        "codigo",
+        "negocios",
+        "error"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si mides programadores por líneas de código escritas, escribirán código largo e innecesario."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN BANCOS",
+      "narration": "Si premias abrir cuentas, crearán cuentas que nadie pidió.",
+      "image_prompt": "Low poly 3D symbolic visual for en bancos",
+      "visual_tags": [
+        "banco",
+        "riesgo",
+        "negocios"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si premias abrir cuentas, crearán cuentas que nadie pidió."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN ESCUELAS",
+      "narration": "Si evalúas colegios solo por exámenes estandarizados, memorizan respuestas sin aprender a pensar.",
+      "image_prompt": "Low poly 3D symbolic visual for en escuelas",
+      "visual_tags": [
+        "libros",
+        "educacion",
+        "error"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si evalúas colegios solo por exámenes estandarizados, memorizan respuestas sin aprender a pensar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA FRASE DE 1997",
+      "narration": "En 1997, Marilyn Strathern dejó la definición perfecta que hoy citan en todo el mundo.",
+      "image_prompt": "Low poly 3D symbolic visual for la frase de 1997",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "sabiduria"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1997"
+      },
+      "_raw": "En 1997, Marilyn Strathern dejó la definición perfecta que hoy citan en todo el mundo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA REGLA",
+      "narration": "Cuando una medida se convierte en meta, deja de ser una buena medida.",
+      "image_prompt": "Low poly 3D symbolic visual for la regla",
+      "visual_tags": [
+        "balanza",
+        "verdad",
+        "economia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_left",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "META VS MEDIDA"
+      },
+      "_raw": "Cuando una medida se convierte en meta, deja de ser una buena medida."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN REDES SOCIALES",
+      "narration": "Ocurre igual cuando un canal persigue clics vacíos en lugar de aportar valor real.",
+      "image_prompt": "Low poly 3D symbolic visual for en redes sociales",
+      "visual_tags": [
+        "celular",
+        "algoritmo",
+        "atencion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ocurre igual cuando un canal persigue clics vacíos en lugar de aportar valor real."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA SOLUCIÓN",
+      "narration": "Combina siempre indicadores de calidad con resultados de largo plazo para evitar trampas.",
+      "image_prompt": "Low poly 3D symbolic visual for la solución",
+      "visual_tags": [
+        "escudo",
+        "estrategia",
+        "equilibrio"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Combina siempre indicadores de calidad con resultados de largo plazo para evitar trampas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Mide lo que importa, no lo fácil de inflar. Guárdalo y comenta un ejemplo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "economia",
+        "negocios"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Mide lo que importa, no lo fácil de inflar. Guárdalo y comenta un ejemplo."
+    }
+  ]
+}

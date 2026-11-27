@@ -1,0 +1,228 @@
+{
+  "id": "nf55",
+  "category": "negocios",
+  "script_type": "factual_verified",
+  "topic": "Por qué la leche y el pan siempre están al fondo del supermercado",
+  "angle_hint": "Diseño espacial y transferencia de Gruen (Victor Gruen): forzar recorrido frente a productos de alto margen aumenta compras impulsivas",
+  "title": "El truco arquitectónico detrás de cada pasillo del súper",
+  "caption": "Entraste por leche y pan, pero saliste con cinco cosas más 🛒🧠 Así funciona el efecto Gruen.",
+  "hashtags": [
+    "#negocios",
+    "#marketing",
+    "#psicologia",
+    "#supermercado",
+    "#consumo"
+  ],
+  "facts": [
+    {
+      "claim": "Ubicar productos básicos de alta frecuencia (leche, pan) al fondo obliga a cruzar pasillos de mayor margen",
+      "value": "productos básicos al fondo",
+      "source_url": "https://en.wikipedia.org/wiki/Gruen_transfer"
+    },
+    {
+      "claim": "La transferencia de Gruen, nombrada por el arquitecto Victor Gruen, describe cómo el diseño comercial desorienta al comprador y eleva compras por impulso",
+      "value": "Victor Gruen / transferencia de Gruen",
+      "source_url": "https://en.wikipedia.org/wiki/Gruen_transfer"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DISEÑO CALCULADO",
+      "narration": "No es casualidad que leche y pan estén al fondo.",
+      "image_prompt": "Low poly 3D symbolic visual for diseño calculado",
+      "visual_tags": [
+        "supermercado",
+        "negocios",
+        "marketing"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DISEÑO DE TIENDA"
+      },
+      "_raw": "No es casualidad que leche y pan estén al fondo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TU LISTA RÁPIDA",
+      "narration": "La mayoría entra con un objetivo concreto: comprar básicos diarios y salir pronto.",
+      "image_prompt": "Low poly 3D symbolic visual for tu lista rápida",
+      "visual_tags": [
+        "carrito",
+        "consumo",
+        "tiempo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La mayoría entra con un objetivo concreto: comprar básicos diarios y salir pronto."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DESVÍO PLANEADO",
+      "narration": "Al enviar los básicos al fondo, la tienda te obliga a cruzar casi todo el local.",
+      "image_prompt": "Low poly 3D symbolic visual for el desvío planeado",
+      "visual_tags": [
+        "laberinto",
+        "supermercado",
+        "estrategia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al enviar los básicos al fondo, la tienda te obliga a cruzar casi todo el local."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ZONA DE ENTRADA",
+      "narration": "Al entrar, frutas y panadería buscan relajar tus defensas.",
+      "image_prompt": "Low poly 3D symbolic visual for zona de entrada",
+      "visual_tags": [
+        "fruta",
+        "marketing",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al entrar, frutas y panadería buscan relajar tus defensas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PASILLOS DE MARGEN",
+      "narration": "En el camino pasas frente a cabeceras llamativas con productos de mayor margen comercial.",
+      "image_prompt": "Low poly 3D symbolic visual for pasillos de margen",
+      "visual_tags": [
+        "precio",
+        "negocios",
+        "ventas"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En el camino pasas frente a cabeceras llamativas con productos de mayor margen comercial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VICTOR GRUEN",
+      "narration": "Este principio se relaciona con el arquitecto Victor Gruen, pionero de los centros comerciales.",
+      "image_prompt": "Low poly 3D symbolic visual for victor gruen",
+      "visual_tags": [
+        "arquitectura",
+        "historia",
+        "negocios"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Este principio se relaciona con el arquitecto Victor Gruen, pionero de los centros comerciales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO GRUEN",
+      "narration": "La transferencia de Gruen ocurre cuando estímulos visuales y música te sacan del modo racional.",
+      "image_prompt": "Low poly 3D symbolic visual for efecto gruen",
+      "visual_tags": [
+        "atencion",
+        "psicologia",
+        "consumo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO GRUEN"
+      },
+      "_raw": "La transferencia de Gruen ocurre cuando estímulos visuales y música te sacan del modo racional."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TIEMPO EN TIENDA",
+      "narration": "Más tiempo en pasillos aumenta siempre las compras impulsivas.",
+      "image_prompt": "Low poly 3D symbolic visual for tiempo en tienda",
+      "visual_tags": [
+        "reloj",
+        "carrito",
+        "negocios"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Más tiempo en pasillos aumenta siempre las compras impulsivas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "A LA ALTURA DE OJOS",
+      "narration": "Además, los productos que más convienen al comercio suelen colocarse justo a la altura visual.",
+      "image_prompt": "Low poly 3D symbolic visual for a la altura de ojos",
+      "visual_tags": [
+        "ojo",
+        "marketing",
+        "estrategia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Además, los productos que más convienen al comercio suelen colocarse justo a la altura visual."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA CAJA",
+      "narration": "Y al final, mientras esperas pagar, golosinas y antojos rematan el impulso fatigado.",
+      "image_prompt": "Low poly 3D symbolic visual for en la caja",
+      "visual_tags": [
+        "carrito",
+        "precio",
+        "psicologia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Y al final, mientras esperas pagar, golosinas y antojos rematan el impulso fatigado."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TU DEFENSA",
+      "narration": "Ir con lista cerrada y sin hambre reduce drásticamente el impacto de esa arquitectura.",
+      "image_prompt": "Low poly 3D symbolic visual for tu defensa",
+      "visual_tags": [
+        "escudo",
+        "ahorro",
+        "disciplina"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ir con lista cerrada y sin hambre reduce drásticamente el impacto de esa arquitectura."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El pasillo no está ordenado para ahorrarte pasos. Guárdalo y comenta si te pasa.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "supermercado",
+        "negocios",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "El pasillo no está ordenado para ahorrarte pasos. Guárdalo y comenta si te pasa."
+    }
+  ]
+}

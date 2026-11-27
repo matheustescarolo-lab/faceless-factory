@@ -1,0 +1,237 @@
+{
+  "id": "nf42",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "Cómo la Peste Negra de 1347 duplicó los salarios en Europa",
+  "angle_hint": "Al reducir 30% a 50% la población sin destruir tierras ni capital, los salarios reales se duplicaron y debilitaron el feudalismo",
+  "title": "Cómo la Peste Negra duplicó los salarios y quebró el feudalismo",
+  "caption": "Una tragedia demográfica de 1347 cambió para siempre el equilibrio entre tierra y trabajo 📜⚖️",
+  "hashtags": [
+    "#historia",
+    "#economia",
+    "#europa",
+    "#trabajo",
+    "#datos"
+  ],
+  "facts": [
+    {
+      "claim": "La Peste Negra azotó Europa entre 1347 y 1351 reduciendo entre 30% y 50% la población",
+      "value": "1347-1351: caída de 30% a 50%",
+      "source_url": "https://www.britannica.com/event/Black-Death"
+    },
+    {
+      "claim": "Los salarios reales de los trabajadores europeos aproximadamente se duplicaron (2x) por la escasez de mano de obra",
+      "value": "salarios reales x2",
+      "source_url": "https://www.britannica.com/event/Black-Death"
+    },
+    {
+      "claim": "Inglaterra emitió la Ordenanza de 1349 y el Estatuto de Trabajadores de 1351 para congelar salarios al nivel de 1346, pero fallaron",
+      "value": "1349, 1351 y nivel de 1346",
+      "source_url": "https://www.britannica.com/event/Statute-of-Labourers"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GIRO ECONÓMICO",
+      "narration": "La mayor tragedia demográfica medieval terminó duplicando el poder adquisitivo de los trabajadores.",
+      "image_prompt": "Low poly 3D symbolic visual for giro económico",
+      "visual_tags": [
+        "historia",
+        "economia",
+        "europa"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1347"
+      },
+      "_raw": "La mayor tragedia demográfica medieval terminó duplicando el poder adquisitivo de los trabajadores."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ANTES DE 1347",
+      "narration": "Antes de 1347, Europa tenía exceso de población: sobraban brazos y faltaba tierra libre.",
+      "image_prompt": "Low poly 3D symbolic visual for antes de 1347",
+      "visual_tags": [
+        "trabajo",
+        "historia",
+        "balanza"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Antes de 1347, Europa tenía exceso de población: sobraban brazos y faltaba tierra libre."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PANDEMIA",
+      "narration": "Entre 1347 y 1351, la Peste Negra borró entre el 30% y 50% de la población.",
+      "image_prompt": "Low poly 3D symbolic visual for la pandemia",
+      "visual_tags": [
+        "crisis",
+        "historia",
+        "caida"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 50,
+        "suffix": "%",
+        "label": "hasta pérdida poblacional"
+      },
+      "_raw": "Entre 1347 y 1351, la Peste Negra borró entre el 30% y 50% de la población."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CAPITAL INTACTO",
+      "narration": "Sin embargo, las tierras, herramientas, molinos y edificios siguieron exactamente en su lugar.",
+      "image_prompt": "Low poly 3D symbolic visual for capital intacto",
+      "visual_tags": [
+        "fortaleza",
+        "industria",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin embargo, las tierras, herramientas, molinos y edificios siguieron exactamente en su lugar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "OFERTA Y DEMANDA",
+      "narration": "De pronto faltaban manos para cosechar los campos y los señores compitieron por trabajadores.",
+      "image_prompt": "Low poly 3D symbolic visual for oferta y demanda",
+      "visual_tags": [
+        "balanza",
+        "economia",
+        "trabajo"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "De pronto faltaban manos para cosechar los campos y los señores compitieron por trabajadores."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SALARIOS REALES",
+      "narration": "En Europa Occidental los salarios reales se multiplicaron por 2.",
+      "value": 2,
+      "prefix": "x",
+      "suffix": "",
+      "decimals": 0,
+      "label": "veces mayor salario",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "En Europa Occidental los salarios reales se multiplicaron por 2."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INTENTO DE FRENO",
+      "narration": "En 1349 y 1351, Inglaterra aprobó leyes prohibiendo pagar más que en 1346.",
+      "image_prompt": "Low poly 3D symbolic visual for intento de freno",
+      "visual_tags": [
+        "candado",
+        "historia",
+        "ley"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1351"
+      },
+      "_raw": "En 1349 y 1351, Inglaterra aprobó leyes prohibiendo pagar más que en 1346."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERO FRACASÓ",
+      "narration": "Con campos pudriéndose sin cosecha, los propios terratenientes rompían la ley para contratar.",
+      "image_prompt": "Low poly 3D symbolic visual for pero fracasó",
+      "visual_tags": [
+        "economia",
+        "mercado",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con campos pudriéndose sin cosecha, los propios terratenientes rompían la ley para contratar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FIN DE SERVIDUMBRE",
+      "narration": "Los campesinos ganaron poder de negociación y en Occidente la servidumbre empezó a desaparecer.",
+      "image_prompt": "Low poly 3D symbolic visual for fin de servidumbre",
+      "visual_tags": [
+        "libertad",
+        "historia",
+        "cambio"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "NUEVO PODER"
+      },
+      "_raw": "Los campesinos ganaron poder de negociación y en Occidente la servidumbre empezó a desaparecer."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MEJOR DIETA",
+      "narration": "Durante generaciones comieron mejor, ganaron movilidad e impulsaron herramientas ahorradoras de labor.",
+      "image_prompt": "Low poly 3D symbolic visual for mejor dieta",
+      "visual_tags": [
+        "engranajes",
+        "progreso",
+        "historia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Durante generaciones comieron mejor, ganaron movilidad e impulsaron herramientas ahorradoras de labor."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO EN TODA EUROPA",
+      "narration": "En Europa del Este ocurrió lo opuesto: la nobleza endureció el control sobre campesinos.",
+      "image_prompt": "Low poly 3D symbolic visual for no en toda europa",
+      "visual_tags": [
+        "europa",
+        "balanza",
+        "historia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En Europa del Este ocurrió lo opuesto: la nobleza endureció el control sobre campesinos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La escasez real de trabajo pesa más que cualquier decreto. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "historia",
+        "economia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "La escasez real de trabajo pesa más que cualquier decreto. Guárdalo y comenta."
+    }
+  ]
+}

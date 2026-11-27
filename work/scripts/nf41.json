@@ -1,0 +1,239 @@
+{
+  "id": "nf41",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "Por qué el pulpo tiene 3 corazones, sangre azul y neuronas en cada brazo",
+  "angle_hint": "2 corazones branquiales + 1 sistémico, hemocianina de cobre azul y ~2/3 de sus neuronas en sus 8 brazos",
+  "title": "El animal real con 3 corazones y sangre azul en el mar",
+  "caption": "3 corazones, sangre azul a base de cobre y dos tercios de sus neuronas en sus 8 brazos 🐙🔬",
+  "hashtags": [
+    "#ciencia",
+    "#biologia",
+    "#oceano",
+    "#pulpo",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Los pulpos tienen 3 corazones: 2 branquiales para las branquias y 1 sistémico para el cuerpo",
+      "value": "3 corazones (2 + 1)",
+      "source_url": "https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/"
+    },
+    {
+      "claim": "Su sangre es azul porque usa hemocianina rica en cobre en lugar de hemoglobina con hierro",
+      "value": "hemocianina de cobre (sangre azul)",
+      "source_url": "https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/"
+    },
+    {
+      "claim": "Tienen 1 cerebro central y cerca de dos tercios de sus neuronas repartidas en sus 8 brazos (a menudo resumido como 9 cerebros)",
+      "value": "1 central + 8 brazos = 9",
+      "source_url": "https://www.smithsonianmag.com/science-nature/ten-curious-facts-about-octopuses-7625828/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BIOLOGÍA ALIENÍGENA",
+      "narration": "En la Tierra vive un animal con 3 corazones y sangre azul.",
+      "image_prompt": "Low poly 3D symbolic visual for biología alienígena",
+      "visual_tags": [
+        "pulpo",
+        "oceano",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "3 CORAZONES"
+      },
+      "_raw": "En la Tierra vive un animal con 3 corazones y sangre azul."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PULPO",
+      "narration": "El pulpo evolucionó por una rama tan distinta que parece diseñar reglas biológicas propias.",
+      "image_prompt": "Low poly 3D symbolic visual for el pulpo",
+      "visual_tags": [
+        "pulpo",
+        "evolucion",
+        "biologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El pulpo evolucionó por una rama tan distinta que parece diseñar reglas biológicas propias."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "TRES CORAZONES",
+      "narration": "Cuenta con 3 corazones: 2 bombean sangre a las branquias y 1 al resto.",
+      "value": 3,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "corazones activos",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Cuenta con 3 corazones: 2 bombean sangre a las branquias y 1 al resto."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ CAMINA",
+      "narration": "Su corazón principal se detiene al nadar, así que prefiere caminar.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué camina",
+      "visual_tags": [
+        "corazon",
+        "oceano",
+        "pulpo"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Su corazón principal se detiene al nadar, así que prefiere caminar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SANGRE AZUL",
+      "narration": "Su sangre no es roja porque no usa hierro: transporta oxígeno con cobre.",
+      "image_prompt": "Low poly 3D symbolic visual for sangre azul",
+      "visual_tags": [
+        "sangre",
+        "quimica",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Su sangre no es roja porque no usa hierro: transporta oxígeno con cobre."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HEMOCIANINA",
+      "narration": "Esa proteína llamada hemocianina se vuelve azul brillante al cargarse de oxígeno frío.",
+      "image_prompt": "Low poly 3D symbolic visual for hemocianina",
+      "visual_tags": [
+        "agua",
+        "molecula",
+        "biologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa proteína llamada hemocianina se vuelve azul brillante al cargarse de oxígeno frío."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VENTAJA MARINA",
+      "narration": "En aguas heladas y pobres en oxígeno, el cobre rinde más.",
+      "image_prompt": "Low poly 3D symbolic visual for ventaja marina",
+      "visual_tags": [
+        "oceano",
+        "escudo",
+        "naturaleza"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En aguas heladas y pobres en oxígeno, el cobre rinde más."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SISTEMA NERVIOSO",
+      "narration": "Pero su rasgo más extraño está en cómo reparte su inteligencia por el cuerpo.",
+      "image_prompt": "Low poly 3D symbolic visual for sistema nervioso",
+      "visual_tags": [
+        "cerebro",
+        "pulpo",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero su rasgo más extraño está en cómo reparte su inteligencia por el cuerpo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "CENTROS NERVIOSOS",
+      "narration": "Tiene 1 cerebro central más ganglios densos en cada uno de sus 8 brazos.",
+      "bars": [
+        {
+          "label": "Central",
+          "value": 1
+        },
+        {
+          "label": "Brazos",
+          "value": 8
+        },
+        {
+          "label": "Total",
+          "value": 9
+        }
+      ],
+      "prefix": "",
+      "suffix": "",
+      "sfx": "impact",
+      "_raw": "Tiene 1 cerebro central más ganglios densos en cada uno de sus 8 brazos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BRAZOS AUTÓNOMOS",
+      "narration": "Cerca de dos tercios de sus neuronas viven en sus 8 brazos, resolviendo tareas locales.",
+      "image_prompt": "Low poly 3D symbolic visual for brazos autónomos",
+      "visual_tags": [
+        "red_neuronal",
+        "pulpo",
+        "inteligencia"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MENTE DISTRIBUIDA"
+      },
+      "_raw": "Cerca de dos tercios de sus neuronas viven en sus 8 brazos, resolviendo tareas locales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DECISIÓN LOCAL",
+      "narration": "Cada tentáculo palpa y decide casi solo sin órdenes centrales.",
+      "image_prompt": "Low poly 3D symbolic visual for decisión local",
+      "visual_tags": [
+        "pulpo",
+        "biologia",
+        "oceano"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada tentáculo palpa y decide casi solo sin órdenes centrales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La inteligencia no siempre vive en un solo centro. Guárdalo y comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "pulpo",
+        "ciencia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "La inteligencia no siempre vive en un solo centro. Guárdalo y comenta si lo sabías."
+    }
+  ]
+}

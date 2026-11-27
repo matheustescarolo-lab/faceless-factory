@@ -1,0 +1,233 @@
+{
+  "id": "nf43",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El efecto Zeigarnik: por qué tu mente no suelta lo inconcluso",
+  "angle_hint": "Bluma Zeigarnik (1927): las tareas interrumpidas generan tensión cognitiva y se recuerdan hasta 90% mejor",
+  "title": "Por qué tu cerebro recuerda mejor lo que dejaste a medias",
+  "caption": "En 1927 Bluma Zeigarnik probó que una tarea abierta mantiene tu memoria en alerta 🧠📝",
+  "hashtags": [
+    "#psicologia",
+    "#memoria",
+    "#productividad",
+    "#cerebro",
+    "#habitos"
+  ],
+  "facts": [
+    {
+      "claim": "En 1927 la psicóloga Bluma Zeigarnik publicó el estudio clásico sobre recuerdo de tareas interrumpidas",
+      "value": "1927",
+      "source_url": "https://www.britannica.com/science/Zeigarnik-effect"
+    },
+    {
+      "claim": "La observación nació al notar que los meseros recordaban pedidos impagos y los olvidaban apenas se cerraba la cuenta",
+      "value": "meseros y cuentas abiertas",
+      "source_url": "https://www.britannica.com/science/Zeigarnik-effect"
+    },
+    {
+      "claim": "En las pruebas de laboratorio los participantes recordaron las tareas interrumpidas hasta un 90% mejor que las completadas",
+      "value": "hasta 90% mejor recuerdo",
+      "source_url": "https://www.simplypsychology.org/zeigarnik-effect.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLES ABIERTOS",
+      "narration": "¿Por qué una canción cortada o una tarea sin terminar te persigue todo el día?",
+      "image_prompt": "Low poly 3D symbolic visual for bucles abiertos",
+      "visual_tags": [
+        "memoria",
+        "psicologia",
+        "cerebro"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO ZEIGARNIK"
+      },
+      "_raw": "¿Por qué una canción cortada o una tarea sin terminar te persigue todo el día?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN UN CAFÉ 1927",
+      "narration": "En 1927, la psicóloga Bluma Zeigarnik notó algo curioso observando meseros en Viena.",
+      "image_prompt": "Low poly 3D symbolic visual for en un café 1927",
+      "visual_tags": [
+        "cafe",
+        "historia",
+        "psicologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1927"
+      },
+      "_raw": "En 1927, la psicóloga Bluma Zeigarnik notó algo curioso observando meseros en Viena."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MEMORIA SELECTIVA",
+      "narration": "Los meseros memorizaban pedidos larguísimos sin anotar nada mientras las mesas seguían abiertas.",
+      "image_prompt": "Low poly 3D symbolic visual for memoria selectiva",
+      "visual_tags": [
+        "memoria",
+        "enfoque",
+        "mente"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Los meseros memorizaban pedidos larguísimos sin anotar nada mientras las mesas seguían abiertas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "APENAS PAGABAN",
+      "narration": "Pero segundos después de cobrar la cuenta, olvidaban por completo qué habían servido.",
+      "image_prompt": "Low poly 3D symbolic visual for apenas pagaban",
+      "visual_tags": [
+        "dinero",
+        "memoria",
+        "sorpresa"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero segundos después de cobrar la cuenta, olvidaban por completo qué habían servido."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LABORATORIO",
+      "narration": "Zeigarnik replicó el fenómeno dando acertijos y tareas manuales a voluntarios.",
+      "image_prompt": "Low poly 3D symbolic visual for en laboratorio",
+      "visual_tags": [
+        "laboratorio",
+        "psicologia",
+        "analisis"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Zeigarnik replicó el fenómeno dando acertijos y tareas manuales a voluntarios."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA INTERRUPCIÓN",
+      "narration": "Dejó terminar la mitad de los ejercicios, pero interrumpió bruscamente la otra mitad.",
+      "image_prompt": "Low poly 3D symbolic visual for la interrupción",
+      "visual_tags": [
+        "reloj",
+        "alerta",
+        "psicologia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Dejó terminar la mitad de los ejercicios, pero interrumpió bruscamente la otra mitad."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "HASTA 90% MEJOR",
+      "narration": "Al preguntar después, recordaron las tareas interrumpidas hasta un 90% mejor.",
+      "value": 90,
+      "prefix": "+",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% más recuerdo",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "Al preguntar después, recordaron las tareas interrumpidas hasta un 90% mejor."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TENSIÓN MENTAL",
+      "narration": "Una tarea incompleta mantiene encendida una tensión cognitiva que ocupa memoria activa.",
+      "image_prompt": "Low poly 3D symbolic visual for tensión mental",
+      "visual_tags": [
+        "estres",
+        "cerebro",
+        "enfoque"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Una tarea incompleta mantiene encendida una tensión cognitiva que ocupa memoria activa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SERIES Y APPS",
+      "narration": "Por eso las series cortan en suspenso y las apps muestran barras al ochenta por ciento.",
+      "image_prompt": "Low poly 3D symbolic visual for series y apps",
+      "visual_tags": [
+        "celular",
+        "algoritmo",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso las series cortan en suspenso y las apps muestran barras al ochenta por ciento."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÓMO USARLO",
+      "narration": "Para vencer la pereza, basta empezar cinco minutos: el cerebro querrá cerrar el ciclo.",
+      "image_prompt": "Low poly 3D symbolic visual for cómo usarlo",
+      "visual_tags": [
+        "habito",
+        "progreso",
+        "disciplina"
+      ],
+      "sfx": "riser",
+      "camera_motion": "pan_left",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EMPIEZA EN PEQUEÑO"
+      },
+      "_raw": "Para vencer la pereza, basta empezar cinco minutos: el cerebro querrá cerrar el ciclo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "Y PARA DORMIR",
+      "narration": "Anotar tus pendientes en papel libera esa tensión antes de acostarte.",
+      "image_prompt": "Low poly 3D symbolic visual for y para dormir",
+      "visual_tags": [
+        "calma",
+        "sueno",
+        "mente"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Anotar tus pendientes en papel libera esa tensión antes de acostarte."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Cerrar o anotar bucles devuelve claridad mental. Guárdalo y comenta qué pendiente traes.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "memoria",
+        "psicologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Cerrar o anotar bucles devuelve claridad mental. Guárdalo y comenta qué pendiente traes."
+    }
+  ]
+}

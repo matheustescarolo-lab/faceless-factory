@@ -1,0 +1,236 @@
+{
+  "id": "nf60",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "La leyenda del ajedrez y los granos de trigo: la segunda mitad del tablero",
+  "angle_hint": "Duplicar 1 grano a través de las 64 casillas suma 2^64 - 1 (~18.4 trillones), explotando tras la casilla 32",
+  "title": "El acertijo del ajedrez que quebró a un rey por duplicar",
+  "caption": "De 1 grano en la casilla 1 a 18.4 trillones en la casilla 64 ♟️🌾 La magia exponencial.",
+  "hashtags": [
+    "#curiosidades",
+    "#ajedrez",
+    "#matematicas",
+    "#exponencial",
+    "#historia"
+  ],
+  "facts": [
+    {
+      "claim": "Un tablero de ajedrez estándar tiene 64 casillas (8×8)",
+      "value": "64 casillas (8×8)",
+      "source_url": "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem"
+    },
+    {
+      "claim": "Duplicando desde 1 grano (1, 2, 4, 8...) en las 64 casillas el total es 2^64 - 1 = 18.4 trillones (18.4 quintillion) de granos",
+      "value": "18.4 trillones de granos (1, 2, 4, 8)",
+      "source_url": "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem"
+    },
+    {
+      "claim": "La primera mitad (casillas 1 a 32) parece manejable, pero en la segunda mitad (33 a 64) el número explota superando cosechas mundiales",
+      "value": "casillas 1 a 32 vs 33 a 64",
+      "source_url": "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PREMIO IMPOSIBLE",
+      "narration": "Según la leyenda del ajedrez, un premio de simples granos de trigo quebró a un rey.",
+      "image_prompt": "Low poly 3D symbolic visual for premio imposible",
+      "visual_tags": [
+        "ajedrez",
+        "curiosidades",
+        "historia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "64 CASILLAS"
+      },
+      "_raw": "Según la leyenda del ajedrez, un premio de simples granos de trigo quebró a un rey."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PETICIÓN",
+      "narration": "Pidió 1 grano en la casilla inicial, 2 luego y 4 después.",
+      "image_prompt": "Low poly 3D symbolic visual for la petición",
+      "visual_tags": [
+        "ajedrez",
+        "matematicas",
+        "inicio"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pidió 1 grano en la casilla inicial, 2 luego y 4 después."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL REY SE RIÓ",
+      "narration": "Bastaba duplicar cada paso en las 64 casillas de 8 por 8.",
+      "image_prompt": "Low poly 3D symbolic visual for el rey se rió",
+      "visual_tags": [
+        "rey",
+        "ajedrez",
+        "confianza"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 64,
+        "label": "casillas totales"
+      },
+      "_raw": "Bastaba duplicar cada paso en las 64 casillas de 8 por 8."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMIENZO LENTO",
+      "narration": "Las primeras casillas parecían ridículas: 1, 2, 4, 8 granos caben en una cuchara.",
+      "image_prompt": "Low poly 3D symbolic visual for comienzo lento",
+      "visual_tags": [
+        "semilla",
+        "pequeno",
+        "matematicas"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las primeras casillas parecían ridículas: 1, 2, 4, 8 granos caben en una cuchara."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMERA MITAD",
+      "narration": "De la casilla 1 a la 32 la suma crece rápido, pero todavía parece imaginable.",
+      "image_prompt": "Low poly 3D symbolic visual for primera mitad",
+      "visual_tags": [
+        "calendario",
+        "tiempo",
+        "progreso"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CASILLAS 1 A 32"
+      },
+      "_raw": "De la casilla 1 a la 32 la suma crece rápido, pero todavía parece imaginable."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEGUNDA MITAD",
+      "narration": "Entre la casilla 33 y la 64, cada paso supera todo lo previo.",
+      "image_prompt": "Low poly 3D symbolic visual for segunda mitad",
+      "visual_tags": [
+        "espiral",
+        "exponencial",
+        "cohete"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CASILLAS 33 A 64"
+      },
+      "_raw": "Entre la casilla 33 y la 64, cada paso supera todo lo previo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "TOTAL IMPOSIBLE",
+      "narration": "Al completar la casilla 64 la cuenta alcanza 18.4 trillones de granos de trigo.",
+      "value": 18.4,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 1,
+      "label": "trillones de granos",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Al completar la casilla 64 la cuenta alcanza 18.4 trillones de granos de trigo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁS QUE EL MUNDO",
+      "narration": "Esa montaña pesaría más que cientos de cosechas globales anuales juntas.",
+      "image_prompt": "Low poly 3D symbolic visual for más que el mundo",
+      "visual_tags": [
+        "montana",
+        "tierra",
+        "escala"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa montaña pesaría más que cientos de cosechas globales anuales juntas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ FALLAMOS",
+      "narration": "Nuestro cerebro evolucionó para pensar de forma lineal, jamás en duplicaciones acumuladas.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué fallamos",
+      "visual_tags": [
+        "cerebro",
+        "sesgo",
+        "matematicas"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Nuestro cerebro evolucionó para pensar de forma lineal, jamás en duplicaciones acumuladas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN TU VIDA",
+      "narration": "Esa segunda mitad explica el interés compuesto y la tecnología.",
+      "image_prompt": "Low poly 3D symbolic visual for en tu vida",
+      "visual_tags": [
+        "interes_compuesto",
+        "chip",
+        "crecimiento"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa segunda mitad explica el interés compuesto y la tecnología."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PACIENCIA",
+      "narration": "Casi todos abandonan en la primera mitad cuando los números aún parecen pequeños.",
+      "image_prompt": "Low poly 3D symbolic visual for paciencia",
+      "visual_tags": [
+        "reloj_de_arena",
+        "paciencia",
+        "disciplina"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi todos abandonan en la primera mitad cuando los números aún parecen pequeños."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Lo exponencial siempre guarda lo gigante para el final. Guárdalo y comenta si lo conocías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "ajedrez",
+        "matematicas",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Lo exponencial siempre guarda lo gigante para el final. Guárdalo y comenta si lo conocías."
+    }
+  ]
+}

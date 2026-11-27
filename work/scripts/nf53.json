@@ -1,0 +1,230 @@
+{
+  "id": "nf53",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "El efecto cobra: cuando un incentivo mal diseñado empeora el problema",
+  "angle_hint": "Bautizado por Horst Siebert en 2001: pagar recompensa por cobras llevó a criarlas y soltarlas al cancelar el premio",
+  "title": "Efecto cobra: cuando tu solución multiplica el problema",
+  "caption": "Si pagas por cada problema entregado, alguien encontrará rentable fabricar el problema 🐍📉",
+  "hashtags": [
+    "#economia",
+    "#estrategia",
+    "#incentivos",
+    "#negocios",
+    "#psicologia"
+  ],
+  "facts": [
+    {
+      "claim": "El economista alemán Horst Siebert acuñó el término efecto cobra en su libro de 2001 sobre incentivos perversos",
+      "value": "2001",
+      "source_url": "https://en.wikipedia.org/wiki/Perverse_incentive"
+    },
+    {
+      "claim": "La parábola ilustra cómo una recompensa por cobras muertas en Delhi incentivó su crianza y terminó aumentando la población al cancelarse (aunque historiadores señalan que probablemente es apócrifa)",
+      "value": "parábola de incentivos perversos",
+      "source_url": "https://en.wikipedia.org/wiki/Perverse_incentive"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOLUCIÓN QUE EMPEORA",
+      "narration": "Pagar para eliminar un problema puede multiplicarlo si el incentivo falla.",
+      "image_prompt": "Low poly 3D symbolic visual for solución que empeora",
+      "visual_tags": [
+        "economia",
+        "riesgo",
+        "paradoja"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO COBRA"
+      },
+      "_raw": "Pagar para eliminar un problema puede multiplicarlo si el incentivo falla."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LIBRO DE 2001",
+      "narration": "En 2001, el economista alemán Horst Siebert popularizó este principio con una parábola célebre.",
+      "image_prompt": "Low poly 3D symbolic visual for libro de 2001",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "economia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2001"
+      },
+      "_raw": "En 2001, el economista alemán Horst Siebert popularizó este principio con una parábola célebre."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PARÁBOLA",
+      "narration": "Cuenta el relato que en la India colonial querían reducir la plaga de cobras venenosas.",
+      "image_prompt": "Low poly 3D symbolic visual for la parábola",
+      "visual_tags": [
+        "historia",
+        "alerta",
+        "problema"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cuenta el relato que en la India colonial querían reducir la plaga de cobras venenosas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA RECOMPENSA",
+      "narration": "La autoridad ofreció una recompensa en efectivo por cada cobra muerta entregada.",
+      "image_prompt": "Low poly 3D symbolic visual for la recompensa",
+      "visual_tags": [
+        "dinero",
+        "incentivo",
+        "economia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La autoridad ofreció una recompensa en efectivo por cada cobra muerta entregada."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL PRINCIPIO",
+      "narration": "En la primera etapa pareció funcionar: llegaron cientos de serpientes cazadas.",
+      "image_prompt": "Low poly 3D symbolic visual for al principio",
+      "visual_tags": [
+        "subida",
+        "exito",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En la primera etapa pareció funcionar: llegaron cientos de serpientes cazadas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL NEGOCIO",
+      "narration": "Pronto varios vieron oportunidad comercial y empezaron a criar cobras en casa para cobrar.",
+      "image_prompt": "Low poly 3D symbolic visual for el negocio",
+      "visual_tags": [
+        "engranajes",
+        "negocios",
+        "trampa"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CRÍA POR DINERO"
+      },
+      "_raw": "Pronto varios vieron oportunidad comercial y empezaron a criar cobras en casa para cobrar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CANCELAMIENTO",
+      "narration": "Cuando el gobierno descubrió la trampa, canceló de golpe las recompensas.",
+      "image_prompt": "Low poly 3D symbolic visual for el cancelamiento",
+      "visual_tags": [
+        "candado",
+        "caida",
+        "economia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cuando el gobierno descubrió la trampa, canceló de golpe las recompensas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DESASTRE",
+      "narration": "Al perder valor las serpientes criadas, sus dueños las soltaron y la plaga empeoró.",
+      "image_prompt": "Low poly 3D symbolic visual for el desastre",
+      "visual_tags": [
+        "crisis",
+        "alerta",
+        "error"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al perder valor las serpientes criadas, sus dueños las soltaron y la plaga empeoró."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MATIZ HISTÓRICO",
+      "narration": "Aunque los historiadores señalan que el relato es probablemente apócrifo, el mecanismo es real.",
+      "image_prompt": "Low poly 3D symbolic visual for matiz histórico",
+      "visual_tags": [
+        "verdad",
+        "historia",
+        "libros"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aunque los historiadores señalan que el relato es probablemente apócrifo, el mecanismo es real."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA VIDA REAL",
+      "narration": "Pasa cuando se pagan bonos por corregir errores de software y aparecen más fallos artificiales.",
+      "image_prompt": "Low poly 3D symbolic visual for en la vida real",
+      "visual_tags": [
+        "codigo",
+        "negocios",
+        "error"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pasa cuando se pagan bonos por corregir errores de software y aparecen más fallos artificiales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PIENSA EN SEGUNDO ORDEN",
+      "narration": "Las personas siempre adaptan su conducta a lo que realmente les paga, no a tu discurso.",
+      "image_prompt": "Low poly 3D symbolic visual for piensa en segundo orden",
+      "visual_tags": [
+        "ajedrez",
+        "estrategia",
+        "economia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las personas siempre adaptan su conducta a lo que realmente les paga, no a tu discurso."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Antes de premiar algo, piensa cómo podrían explotarlo. Guárdalo y comenta un ejemplo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "economia",
+        "estrategia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Antes de premiar algo, piensa cómo podrían explotarlo. Guárdalo y comenta un ejemplo."
+    }
+  ]
+}

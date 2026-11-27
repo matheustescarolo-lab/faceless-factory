@@ -1,0 +1,242 @@
+{
+  "id": "nf47",
+  "category": "negocios",
+  "script_type": "factual_verified",
+  "topic": "El efecto señuelo: por qué las empresas ponen una opción que nadie elige",
+  "angle_hint": "Experimento de Dan Ariely con The Economist ($59 web, $125 papel, $125 ambos): con señuelo 84% eligió $125; sin señuelo solo 32%",
+  "title": "Efecto señuelo: el truco de precios que casi siempre funciona",
+  "caption": "Nadie eligió la opción intermedia de $125, pero hizo subir las ventas caras de 32% a 84% 🎯💰",
+  "hashtags": [
+    "#negocios",
+    "#marketing",
+    "#psicologia",
+    "#precios",
+    "#estrategia"
+  ],
+  "facts": [
+    {
+      "claim": "Dan Ariely probó la oferta de The Economist con 100 estudiantes del MIT: Web $59, Papel $125 y Papel+Web $125",
+      "value": "100 estudiantes; $59 vs $125",
+      "source_url": "https://en.wikipedia.org/wiki/Decoy_effect"
+    },
+    {
+      "claim": "Con las 3 opciones: 16% eligió Web ($59), 0% eligió solo Papel ($125) y 84% eligió Papel+Web ($125)",
+      "value": "con señuelo: 16%, 0%, 84%",
+      "source_url": "https://en.wikipedia.org/wiki/Decoy_effect"
+    },
+    {
+      "claim": "Al quitar el señuelo (solo 2 opciones): 68% eligió Web ($59) y solo 32% eligió Papel+Web ($125)",
+      "value": "sin señuelo: 68% vs 32%",
+      "source_url": "https://en.wikipedia.org/wiki/Decoy_effect"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA OPCIÓN INÚTIL",
+      "narration": "A veces una marca crea un plan que nadie compra a propósito.",
+      "image_prompt": "Low poly 3D symbolic visual for la opción inútil",
+      "visual_tags": [
+        "precio",
+        "marketing",
+        "negocios"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO SEÑUELO"
+      },
+      "_raw": "A veces una marca crea un plan que nadie compra a propósito."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "THE ECONOMIST",
+      "narration": "Dan Ariely probó con 100 estudiantes del MIT una oferta real de The Economist.",
+      "image_prompt": "Low poly 3D symbolic visual for the economist",
+      "visual_tags": [
+        "negocios",
+        "psicologia",
+        "datos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 100,
+        "label": "estudiantes MIT"
+      },
+      "_raw": "Dan Ariely probó con 100 estudiantes del MIT una oferta real de The Economist."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRES PLANES",
+      "narration": "Había digital a 59 dólares, solo papel a 125 y papel más digital a 125.",
+      "image_prompt": "Low poly 3D symbolic visual for tres planes",
+      "visual_tags": [
+        "precio",
+        "comparativa",
+        "eleccion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "$59 VS $125"
+      },
+      "_raw": "Había digital a 59 dólares, solo papel a 125 y papel más digital a 125."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PARECE UN ERROR",
+      "narration": "¿Quién pagaría 125 solo por papel si por 125 recibe ambos formatos juntos?",
+      "image_prompt": "Low poly 3D symbolic visual for parece un error",
+      "visual_tags": [
+        "duda",
+        "paradoja",
+        "marketing"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "¿Quién pagaría 125 solo por papel si por 125 recibe ambos formatos juntos?"
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RESULTADO CON 3",
+      "narration": "Efectivamente, 0% eligió solo papel; 16% eligió digital y 84% pagó 125 dólares.",
+      "image_prompt": "Low poly 3D symbolic visual for resultado con 3",
+      "visual_tags": [
+        "embudo",
+        "ventas",
+        "negocios"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 84,
+        "suffix": "%",
+        "label": "pagó $125"
+      },
+      "_raw": "Efectivamente, 0% eligió solo papel; 16% eligió digital y 84% pagó 125 dólares."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "QUITARON EL SEÑUELO",
+      "narration": "Luego Ariely repitió la prueba quitando la opción que nadie había elegido.",
+      "image_prompt": "Low poly 3D symbolic visual for quitaron el señuelo",
+      "visual_tags": [
+        "eleccion",
+        "psicologia",
+        "experimento"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Luego Ariely repitió la prueba quitando la opción que nadie había elegido."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "ELIGIERON EL PLAN DE $125",
+      "narration": "Sin la opción inútil en medio, las compras del plan caro se desplomaron.",
+      "bars": [
+        {
+          "label": "Sin señuelo",
+          "value": 32
+        },
+        {
+          "label": "Con señuelo",
+          "value": 84
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "Sin la opción inútil en medio, las compras del plan caro se desplomaron."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CAMBIO BRUTAL",
+      "narration": "Sin el señuelo, 68% prefirió 59 dólares y solo 32% pagó el plan caro.",
+      "value": 32,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% sin señuelo",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Sin el señuelo, 68% prefirió 59 dólares y solo 32% pagó el plan caro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ FUNCIONA",
+      "narration": "Decidimos siempre comparando cada precio contra la opción vecina.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué funciona",
+      "visual_tags": [
+        "balanza",
+        "sesgo",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Decidimos siempre comparando cada precio contra la opción vecina."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EL CINE",
+      "narration": "Por eso unas palomitas medianas casi igual de caras empujan a todos hacia las grandes.",
+      "image_prompt": "Low poly 3D symbolic visual for en el cine",
+      "visual_tags": [
+        "precio",
+        "consumo",
+        "marketing"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso unas palomitas medianas casi igual de caras empujan a todos hacia las grandes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN SOFTWARE",
+      "narration": "Casi toda página de suscripciones incluye un plan puente diseñado solo para resaltar el superior.",
+      "image_prompt": "Low poly 3D symbolic visual for en software",
+      "visual_tags": [
+        "marca",
+        "negocios",
+        "estrategia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Casi toda página de suscripciones incluye un plan puente diseñado solo para resaltar el superior."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Si una opción parece ridícula, pregúntate hacia cuál te empuja. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "precio",
+        "negocios",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Si una opción parece ridícula, pregúntate hacia cuál te empuja. Guárdalo y comenta."
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "nf50",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "El Canal de Panamá de 1914: 82 km que ahorraron 15,000 km al comercio",
+  "angle_hint": "Inaugurado en 1914 con 82 km de longitud, evitó rodear el Cabo de Hornos y recortó ~15,000 km de ruta marítima",
+  "title": "82 kilómetros de ingeniería que partieron el mapa comercial",
+  "caption": "Inaugurado en 1914, el Canal de Panamá recortó unos 15,000 km de navegación peligrosa 🚢🌎",
+  "hashtags": [
+    "#historia",
+    "#ingenieria",
+    "#comercio",
+    "#panama",
+    "#economia"
+  ],
+  "facts": [
+    {
+      "claim": "El Canal de Panamá se inauguró en agosto de 1914 conectando los océanos Atlántico y Pacífico",
+      "value": "1914",
+      "source_url": "https://www.britannica.com/topic/Panama-Canal"
+    },
+    {
+      "claim": "Su trazado mide alrededor de 82 kilómetros de largo",
+      "value": "82 km",
+      "source_url": "https://www.britannica.com/topic/Panama-Canal"
+    },
+    {
+      "claim": "Evitar rodear el Cabo de Hornos ahorra cerca de 8,000 millas náuticas (~15,000 kilómetros)",
+      "value": "15,000 km ahorrados",
+      "source_url": "https://www.britannica.com/topic/Panama-Canal"
+    },
+    {
+      "claim": "Panamá asumió el control total en 1999 y las esclusas ampliadas se inauguraron en 2016",
+      "value": "1999 y ampliación 2016",
+      "source_url": "https://www.britannica.com/topic/Panama-Canal"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ATAJO HISTÓRICO",
+      "narration": "Un canal de apenas 82 kilómetros recortó 15,000 kilómetros del comercio marítimo mundial.",
+      "image_prompt": "Low poly 3D symbolic visual for atajo histórico",
+      "visual_tags": [
+        "barco",
+        "comercio",
+        "historia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 82,
+        "suffix": " km",
+        "label": "de canal"
+      },
+      "_raw": "Un canal de apenas 82 kilómetros recortó 15,000 kilómetros del comercio marítimo mundial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ANTES DE 1914",
+      "narration": "Antes de 1914, ir del Atlántico al Pacífico obligaba a rodear toda Sudamérica.",
+      "image_prompt": "Low poly 3D symbolic visual for antes de 1914",
+      "visual_tags": [
+        "mapa",
+        "barco",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1914"
+      },
+      "_raw": "Antes de 1914, ir del Atlántico al Pacífico obligaba a rodear toda Sudamérica."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CABO DE HORNOS",
+      "narration": "Cruzar el Cabo de Hornos significaba semanas extra, tormentas feroces y costos altísimos.",
+      "image_prompt": "Low poly 3D symbolic visual for cabo de hornos",
+      "visual_tags": [
+        "tormenta",
+        "barco",
+        "riesgo"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cruzar el Cabo de Hornos significaba semanas extra, tormentas feroces y costos altísimos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER INTENTO",
+      "narration": "Un primer proyecto francés fracasó frente a derrumbes, selva y enfermedades tropicales.",
+      "image_prompt": "Low poly 3D symbolic visual for primer intento",
+      "visual_tags": [
+        "historia",
+        "obstaculo",
+        "ingenieria"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un primer proyecto francés fracasó frente a derrumbes, selva y enfermedades tropicales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESCLUSAS",
+      "narration": "La solución definitiva construyó gigantescas esclusas que elevan barcos con agua dulce de lagos.",
+      "image_prompt": "Low poly 3D symbolic visual for esclusas",
+      "visual_tags": [
+        "ingenieria",
+        "agua",
+        "puente"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La solución definitiva construyó gigantescas esclusas que elevan barcos con agua dulce de lagos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AGOSTO DE 1914",
+      "narration": "En agosto de 1914 cruzó el primer buque comercial uniendo ambos océanos.",
+      "image_prompt": "Low poly 3D symbolic visual for agosto de 1914",
+      "visual_tags": [
+        "barco",
+        "exito",
+        "historia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En agosto de 1914 cruzó el primer buque comercial uniendo ambos océanos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "CANAL VS AHORRO",
+      "narration": "Excavar 82 kilómetros eliminó unos 15,000 kilómetros de ruta marítima peligrosa.",
+      "bars": [
+        {
+          "label": "Canal",
+          "value": 82
+        },
+        {
+          "label": "Ahorro",
+          "value": 15000
+        }
+      ],
+      "prefix": "",
+      "suffix": " km",
+      "sfx": "impact",
+      "_raw": "Excavar 82 kilómetros eliminó unos 15,000 kilómetros de ruta marítima peligrosa."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DISTANCIA AHORRADA",
+      "narration": "Cada barco se ahorraba alrededor de 15,000 kilómetros y semanas enteras de combustible.",
+      "value": 15000,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km menos de ruta",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Cada barco se ahorraba alrededor de 15,000 kilómetros y semanas enteras de combustible."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOBERANÍA 1999",
+      "narration": "En 1999 la administración pasó por completo a manos de Panamá.",
+      "image_prompt": "Low poly 3D symbolic visual for soberanía 1999",
+      "visual_tags": [
+        "historia",
+        "mundo",
+        "comercio"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1999"
+      },
+      "_raw": "En 1999 la administración pasó por completo a manos de Panamá."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AMPLIACIÓN 2016",
+      "narration": "Y en 2016 estrenó esclusas más anchas para recibir los megabuques modernos.",
+      "image_prompt": "Low poly 3D symbolic visual for ampliación 2016",
+      "visual_tags": [
+        "barco",
+        "logistica",
+        "progreso"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2016"
+      },
+      "_raw": "Y en 2016 estrenó esclusas más anchas para recibir los megabuques modernos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ARTERIA GLOBAL",
+      "narration": "Hoy sigue siendo una de las arterias más críticas de toda la economía global.",
+      "image_prompt": "Low poly 3D symbolic visual for arteria global",
+      "visual_tags": [
+        "global",
+        "economia",
+        "comercio"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hoy sigue siendo una de las arterias más críticas de toda la economía global."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Acortar cuellos de botella transforma el comercio por siglos. Guárdalo y comenta.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "barco",
+        "historia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Acortar cuellos de botella transforma el comercio por siglos. Guárdalo y comenta."
+    }
+  ]
+}

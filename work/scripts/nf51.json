@@ -1,0 +1,235 @@
+{
+  "id": "nf51",
+  "category": "psicologia",
+  "script_type": "factual_verified",
+  "topic": "El efecto halo: cómo una sola primera impresión distorsiona todo tu juicio",
+  "angle_hint": "Edward Thorndike (1920) halló que oficiales militares calificaban inteligencia y liderazgo según el físico del soldado",
+  "title": "Efecto halo: por qué un solo rasgo te hace juzgar todo mal",
+  "caption": "En 1920 Thorndike probó que una buena primera impresión contamina todas tus demás notas 🧠✨",
+  "hashtags": [
+    "#psicologia",
+    "#sesgos",
+    "#mente",
+    "#negocios",
+    "#decisiones"
+  ],
+  "facts": [
+    {
+      "claim": "En 1920 el psicólogo Edward Thorndike publicó A Constant Error in Psychological Ratings introduciendo el efecto halo",
+      "value": "1920",
+      "source_url": "https://www.britannica.com/science/halo-effect"
+    },
+    {
+      "claim": "Analizó evaluaciones de oficiales militares sobre subalternos en rasgos independientes como físico, inteligencia y liderazgo",
+      "value": "oficiales militares (físico vs inteligencia)",
+      "source_url": "https://www.britannica.com/science/halo-effect"
+    },
+    {
+      "claim": "El sesgo inverso, donde un defecto mancha toda la evaluación, se conoce como efecto cuerno",
+      "value": "efecto cuerno (inverso)",
+      "source_url": "https://www.britannica.com/science/halo-effect"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JUICIO CONTAMINADO",
+      "narration": "Cuando alguien te cae bien al instante, tu cerebro le inventa virtudes que nunca comprobó.",
+      "image_prompt": "Low poly 3D symbolic visual for juicio contaminado",
+      "visual_tags": [
+        "espejo",
+        "psicologia",
+        "sesgo"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO HALO"
+      },
+      "_raw": "Cuando alguien te cae bien al instante, tu cerebro le inventa virtudes que nunca comprobó."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTUDIO DE 1920",
+      "narration": "En 1920, Edward Thorndike detectó este sesgo en expedientes militares.",
+      "image_prompt": "Low poly 3D symbolic visual for estudio de 1920",
+      "visual_tags": [
+        "historia",
+        "psicologia",
+        "datos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1920"
+      },
+      "_raw": "En 1920, Edward Thorndike detectó este sesgo en expedientes militares."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PRUEBA",
+      "narration": "Comandantes calificaban físico, liderazgo, carácter e inteligencia por separado.",
+      "image_prompt": "Low poly 3D symbolic visual for la prueba",
+      "visual_tags": [
+        "analisis",
+        "balanza",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Comandantes calificaban físico, liderazgo, carácter e inteligencia por separado."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CORRELACIÓN IMPOSIBLE",
+      "narration": "Thorndike notó algo imposible: quienes destacaban en apariencia recibían notas altas en todo.",
+      "image_prompt": "Low poly 3D symbolic visual for correlación imposible",
+      "visual_tags": [
+        "efecto_foco",
+        "sesgo",
+        "error"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Thorndike notó algo imposible: quienes destacaban en apariencia recibían notas altas en todo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AURA MENTAL",
+      "narration": "Aun sin pruebas reales de inteligencia, la buena impresión inicial irradiaba como un halo.",
+      "image_prompt": "Low poly 3D symbolic visual for aura mental",
+      "visual_tags": [
+        "luz",
+        "mente",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Aun sin pruebas reales de inteligencia, la buena impresión inicial irradiaba como un halo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ATAJO COGNITIVO",
+      "narration": "El cerebro prefiere historias simples y coherentes en lugar de analizar rasgo por rasgo.",
+      "image_prompt": "Low poly 3D symbolic visual for atajo cognitivo",
+      "visual_tags": [
+        "cerebro",
+        "engranajes",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El cerebro prefiere historias simples y coherentes en lugar de analizar rasgo por rasgo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL OTRO LADO",
+      "narration": "Y al revés ocurre el efecto cuerno: un solo defecto visible arruina tu opinión completa.",
+      "image_prompt": "Low poly 3D symbolic visual for el otro lado",
+      "visual_tags": [
+        "espejo",
+        "alerta",
+        "sesgo"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO CUERNO"
+      },
+      "_raw": "Y al revés ocurre el efecto cuerno: un solo defecto visible arruina tu opinión completa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN MARCAS",
+      "narration": "En marketing, un solo producto icónico hace que confiemos ciegamente en toda la marca.",
+      "image_prompt": "Low poly 3D symbolic visual for en marcas",
+      "visual_tags": [
+        "marca",
+        "negocios",
+        "marketing"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En marketing, un solo producto icónico hace que confiemos ciegamente en toda la marca."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN ENTREVISTAS",
+      "narration": "En entrevistas de trabajo, los primeros minutos pueden sesgar toda la evaluación técnica posterior.",
+      "image_prompt": "Low poly 3D symbolic visual for en entrevistas",
+      "visual_tags": [
+        "trabajo",
+        "decision",
+        "psicologia"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En entrevistas de trabajo, los primeros minutos pueden sesgar toda la evaluación técnica posterior."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÓMO FRENARLO",
+      "narration": "Evaluar criterios concretos por escrito y a ciegas corta gran parte de ese sesgo automático.",
+      "image_prompt": "Low poly 3D symbolic visual for cómo frenarlo",
+      "visual_tags": [
+        "escudo",
+        "logica",
+        "claridad"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Evaluar criterios concretos por escrito y a ciegas corta gran parte de ese sesgo automático."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEPARA RASGOS",
+      "narration": "Que alguien hable con seguridad no prueba que sus datos sean verdaderos.",
+      "image_prompt": "Low poly 3D symbolic visual for separa rasgos",
+      "visual_tags": [
+        "verdad",
+        "pensamiento",
+        "psicologia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Que alguien hable con seguridad no prueba que sus datos sean verdaderos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Desconfía de las impresiones globales rápidas. Guárdalo y comenta dónde lo has notado.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "espejo",
+        "psicologia",
+        "brujula"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "_raw": "Desconfía de las impresiones globales rápidas. Guárdalo y comenta dónde lo has notado."
+    }
+  ]
+}
