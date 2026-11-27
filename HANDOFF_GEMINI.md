@@ -15,7 +15,7 @@ Una fábrica autónoma de videos verticales (9:16, 50-60 s) de finanzas en espa�
 | Cola | `work/topics_queue.json` + `pipeline/run_batch.py` | Toma 1 tema `pending`, lo produce y lo marca `done` o `error`. Si la cola se vacía, te pide temas nuevos (1 llamada). |
 | Guion | `pipeline/2_ideate_script.py` | 1 llamada a Gemini que devuelve dataset + guion + 12-15 escenas. Las cifras van como marcadores `{d1.final_a}` que Python rellena con `pipeline/data/market_annual.json` (NYU Stern / Damodaran). Valida palabras, escenas y frases prohibidas. |
 | Imágenes | `pipeline/2_5_generate_visuals.py` | `IMAGE_PROVIDER=none`: fondos 3D locales gratis. `gemini` solo si hay facturación. |
-| Voz y subtítulos | `pipeline/3_tts_subs.py` | Edge-TTS `es-MX-JorgeNeural`, rate `+7%`, pitch `+6Hz` (aprobada por el dueño, no la cambies sin pedírselo). Whisper alinea los subtítulos. |
+| Voz y subtítulos | `pipeline/3_tts_subs.py` | Edge-TTS `es-ES-AlvaroNeural`, rate `+12%`, pitch `-4Hz` ("Álvaro grave", aprobada por el dueño, no la cambies sin pedírselo). Whisper alinea los subtítulos. |
 | Render | `renderer/` (Remotion) | `Main.tsx` (escenas, SFX y música con ducking), `scenes/Scene3D.tsx` (Ken Burns), `scenes/LineChart.tsx` + `lib/chartLayout.ts` (gráficas sin choques), `components/Subtitles.tsx`. |
 | QA y publicación | `pipeline/4_qa_publish.py`, `pipeline/publishers.py` | Normaliza el audio a −14 LUFS, QA técnico y visual, guarda `output/<fecha>_<slug>.mp4` + `.json` y publica si `DRY_RUN=0`. |
 

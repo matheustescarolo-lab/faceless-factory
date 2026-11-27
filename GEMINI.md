@@ -59,7 +59,7 @@ start, duration, audio_start, audio_dur, camera_motion, overlay_type, overlay_da
 ## Estado actual (26-nov-2026)
 | Área | Archivo(s) | Estado |
 |---|---|---|
-| Voz | `pipeline/3_tts_subs.py` | Edge-TTS `es-MX-JorgeNeural`, rate `+7%`, pitch `+6Hz` por defecto (env `EDGE_TTS_*` lo sobrescribe). Caché por texto+voz. |
+| Voz | `pipeline/3_tts_subs.py` | Edge-TTS `es-ES-AlvaroNeural` ("Álvaro grave"), rate `+12%`, pitch `-4Hz` por defecto (env `EDGE_TTS_*` lo sobrescribe). Caché por texto+voz. |
 | Guion | `pipeline/2_ideate_script.py` | 1 llamada a Gemini; cifras vía marcadores `{d1.*}` sobre `pipeline/data/market_annual.json`; valida 12-15 escenas, 135-155 palabras, frases prohibidas. |
 | Imágenes | `pipeline/2_5_generate_visuals.py` | `IMAGE_PROVIDER=none` (fondos 3D locales gratis); `gemini` solo con facturación. |
 | Render | `renderer/src/*` | Gráfica sin choques (≤5 etiquetas X, ≥135 px; callouts por carriles), Ken Burns, subtítulos en zona segura, música con ducking, −14 LUFS. NO tocar `lib/chartLayout.ts` ni `scenes/LineChart.tsx`. |

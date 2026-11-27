@@ -47,8 +47,8 @@ def tts_elevenlabs(text: str, out: Path) -> None:
     out.write_bytes(r.content)
 
 
-# Voz aprobada del canal (nov 2026): es-MX-JorgeNeural, rate +7 %, pitch +6 Hz
-DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-MX-JorgeNeural", "+7%", "+6Hz"
+# Voz aprobada del canal (26-nov-2026): "Alvaro grave" (es-ES), rate +12 %, pitch -4 Hz
+DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-ES-AlvaroNeural", "+12%", "-4Hz"
 
 
 async def _edge(text: str, out: Path, voice: str, rate: str, pitch: str) -> None:
