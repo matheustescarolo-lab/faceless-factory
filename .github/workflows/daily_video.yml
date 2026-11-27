@@ -93,7 +93,7 @@ jobs:
         run: python scripts/generate_assets.py
 
       - name: Produce batch (cola work/topics_queue.json)
-        run: python pipeline/run_batch.py --limit ${{ github.event.inputs.limit || '1' }} --auto-refill 6
+        run: python pipeline/run_batch.py --limit ${{ github.event.inputs.limit || '1' }} --auto-refill 10 --refill-below 6
 
       - name: Aviso por Telegram si algo falla
         if: failure()

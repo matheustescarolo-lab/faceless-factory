@@ -4,7 +4,7 @@
   python pipeline/run_batch.py --limit 3          # hasta 3 temas
   python pipeline/run_batch.py --add "Tema" ...   # agrega temas a la cola
   python pipeline/run_batch.py --refill 8         # Gemini propone 8 temas nuevos (1 llamada)
-  python pipeline/run_batch.py --auto-refill 5    # si la cola esta vacia, rellena 5 y sigue
+  python pipeline/run_batch.py --auto-refill 10   # si hay < 6 pendientes, rellena 10 (1 llamada) y sigue
   python pipeline/run_batch.py --status           # resumen de la cola
   python pipeline/run_batch.py --retry-errors     # vuelve a 'pending' los temas con error
 
@@ -14,7 +14,9 @@ output/<fecha>_<slug>.mp4 + .json (titulo, caption, hashtags, QA) y su log en ou
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import datetime as dt
+import json
 import os
 import re
 import subprocess
@@ -24,12 +26,40 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import OUTPUT, ROOT, WORK, env, find_binary, gemini_generate, is_dry_run, load_json, log, parse_json_loose, save_json  # noqa: E402
+from common import HISTORY, OUTPUT, ROOT, WORK, env, find_binary, gemini_generate, is_dry_run, load_json, log, parse_json_loose, save_json  # noqa: E402
 
 STAGE = "batch"
 QUEUE = WORK / "topics_queue.json"
 LOCK = OUTPUT / ".batch.lock"
 MAX_ATTEMPTS = 2
+DEFAULT_REFILL_BELOW = 6
+
+# Categorias rotativas 100% respaldadas por pipeline/data/market_annual.json y market_monthly.json
+REFILL_CATEGORIES: list[tuple[str, str]] = [
+    ("crisis_historicas", "Crisis históricas y recuperaciones del S&P 500 (1987, 1990, 2000-2002, 2008, 2020, 2022)"),
+    ("oro_vs_mercado", "Oro vs S&P 500 o vs bonos del Tesoro a 3 meses (décadas perdidas del oro, 2002-2011, 2013, boom 2024-2025)"),
+    ("interes_compuesto", "Interés compuesto y horizonte de tiempo en el S&P 500 (empezar antes vs después, 15/20/30/40 años)"),
+    ("bonos_vs_acciones", "Bonos del Tesoro a 3 meses (ahorro bancario) vs S&P 500 en distintas épocas y tasas"),
+    ("timing_mercado", "Timing del mercado: comprar en el pico vs en el valle vs esperar la caída perfecta (1987-2022)"),
+    ("ahorro_periodico", "Aportes periódicos (mensuales o anuales) en S&P 500 vs banco vs oro en ventanas históricas desde 1985"),
+    ("errores_inversionistas", "Errores clásicos y psicología del inversionista (vender en pánico, perseguir al ganador pasado, paralizarse)"),
+    ("dividendos_reinvertidos", "El poder del S&P 500 con dividendos reinvertidos en décadas largas (90s, década perdida 2000-2009 y rebote)"),
+    ("tasas_e_inflacion_2022", "Ciclos de tasas de interés (era de tasas ~0% en 2009-2021 vs tasas ~5% en 2023-2025 y caída de 2022)"),
+    ("comparativas_decadas", "Paradojas y '¿qué hubiera pasado si…?' comparando décadas o activos verificados (S&P 500, oro, banco)"),
+]
+VALID_CATEGORIES = {k for k, _ in REFILL_CATEGORIES}
+
+# Rechaza temas que no se puedan demostrar con market_annual.json / market_monthly.json (1985-hoy)
+FORBIDDEN_TOPIC_RE = re.compile(
+    r"\b("
+    r"bitcoin|btc|ethereum|eth|cripto\w*|crypto\w*|blockchain|nft|solana|dogecoin|"
+    r"apple|tesla|nvidia|amazon|microsoft|netflix|google|alphabet|meta|berkshire|gamestop|acciones individuales|"
+    r"bienes ra[ií]ces|inmuebles?|hipotecas?|alquiler(?:es)?|arrendamiento|propiedad(?:es)?|casa propia|departamentos?|"
+    r"forex|divisas|d[oó]lar blue|peso mexicano|bonos a 10 a[ñn]os|"
+    r"19(?:[0-7]\d|8[0-4])"
+    r")\b",
+    re.IGNORECASE,
+)
 
 
 def now() -> str:
@@ -51,32 +81,123 @@ def load_queue() -> dict:
     return q
 
 
-def add_topics(q: dict, items: list[dict]) -> int:
-    seen = {norm(t["topic"]) for t in q["topics"]}
-    seen |= {norm(v.get("topic") or "") for v in (load_json(ROOT / "data" / "history.json", {}) or {}).get("videos", [])}
+def history_videos() -> list[dict]:
+    return (load_json(HISTORY, {}) or {}).get("videos", [])
+
+
+def dataset_summary() -> str:
+    annual = load_json(ROOT / "pipeline" / "data" / "market_annual.json", {}) or {}
+    monthly = load_json(ROOT / "pipeline" / "data" / "market_monthly.json", {}) or {}
+    series = annual.get("series", {})
+    crashes = annual.get("crash_events", {})
+    years = [int(y) for s in series.values() for y in s.get("returns", {})]
+    y_min, y_max = (min(years), max(years)) if years else (1985, 2025)
+    last_month = monthly.get("last_month", f"{y_max}-12")
+    s_desc = {k: v.get("desc", k) for k, v in series.items()}
+    c_desc = {k: f"{v['label']} ({v['year']}, {v['drawdown_pct']}%)" for k, v in crashes.items()}
+    return (
+        f"- Series anuales ({y_min}-{y_max}) y mensuales (1985-01 a {last_month} para S&P 500 y T-Bill 3m): "
+        f"{json.dumps(s_desc, ensure_ascii=False)}\n"
+        f"- Eventos de caída verificados: {json.dumps(c_desc, ensure_ascii=False)}"
+    )
+
+
+def next_categories(q: dict, n: int) -> list[tuple[str, str]]:
+    """Elige n categorías rotando por las menos usadas en la cola para forzar variedad."""
+    counts = Counter(t.get("category") for t in q.get("topics", []) if t.get("category") in VALID_CATEGORIES)
+    recent = [t.get("category") for t in q.get("topics", [])[-10:] if t.get("category") in VALID_CATEGORIES]
+    # Penaliza ligeramente las usadas más recientemente para evitar repetir seguidas
+    scores = {k: (counts[k], recent.count(k), idx) for idx, (k, _) in enumerate(REFILL_CATEGORIES)}
+    order = sorted(REFILL_CATEGORIES, key=lambda pair: scores[pair[0]])
+    return [order[i % len(order)] for i in range(n)]
+
+
+def add_topics(q: dict, items: list[dict], *, enforce_dataset_rules: bool = False) -> int:
+    seen_topics = {norm(t["topic"]) for t in q["topics"]}
+    seen_angles = {norm(t.get("angle_hint", "")) for t in q["topics"] if len(norm(t.get("angle_hint", ""))) >= 16}
+    for v in history_videos():
+        for field in ("topic", "title"):
+            val = norm(v.get(field) or "")
+            if val:
+                seen_topics.add(val)
     added = 0
     for it in items:
         topic = str(it.get("topic", "")).strip()
-        if len(topic) < 12 or norm(topic) in seen:
+        angle = str(it.get("angle_hint", "")).strip()
+        cat = str(it.get("category", "")).strip()
+        nt, na = norm(topic), norm(angle)
+        if len(topic) < 12 or nt in seen_topics or (len(na) >= 16 and na in seen_angles):
             continue
-        seen.add(norm(topic))
-        q["topics"].append({"id": f"t{int(time.time() * 1000) % 10**10}{added}", "topic": topic,
-                            "angle_hint": str(it.get("angle_hint", "")).strip(), "status": "pending",
-                            "attempts": 0, "created_at": now()})
+        if enforce_dataset_rules and FORBIDDEN_TOPIC_RE.search(f"{topic} {angle}"):
+            log(STAGE, f"descartado fuera de dataset: {topic}")
+            continue
+        seen_topics.add(nt)
+        if len(na) >= 16:
+            seen_angles.add(na)
+        entry = {
+            "id": f"t{int(time.time() * 1000) % 10**10}{added}",
+            "topic": topic,
+            "angle_hint": angle,
+            "status": "pending",
+            "attempts": 0,
+            "created_at": now(),
+        }
+        if cat in VALID_CATEGORIES:
+            entry["category"] = cat
+        q["topics"].append(entry)
         added += 1
     return added
 
 
 def refill(q: dict, n: int) -> int:
-    """Una sola llamada a Gemini para proponer temas nuevos y variados."""
-    existing = [t["topic"] for t in q["topics"]][-60:]
-    prompt = f"""Propón {n} temas NUEVOS para Reels de finanzas en español latino (50-60 s, caso de estudio concreto o paradoja con datos).
-Variedad: bolsa (S&P 500), oro, ahorro bancario/inflación, interés compuesto, errores de inversionistas, historia de crisis, psicología del dinero.
-Prioriza temas que se puedan demostrar con rendimientos anuales del S&P 500, bonos del Tesoro a 3 meses u oro (1985-hoy).
-No repitas ni parafrasees estos: {existing}
-Devuelve SOLO JSON: [{{"topic": "titulo del tema", "angle_hint": "gancho/paradoja en una frase"}}]"""
-    items = parse_json_loose(gemini_generate(prompt, temperature=1.0))
-    return add_topics(q, items if isinstance(items, list) else items.get("topics", []))
+    """Una sola llamada a Gemini para proponer n temas variados y 100% respaldados por los datasets."""
+    cats = next_categories(q, n)
+    cat_slots = "\n".join(f"  {i + 1}. [{k}] {desc}" for i, (k, desc) in enumerate(cats))
+    existing_topics = list(dict.fromkeys(
+        [t["topic"] for t in q["topics"]]
+        + [v.get("topic") or "" for v in history_videos()]
+        + [v.get("title") or "" for v in history_videos()]
+    ))
+    existing_topics = [x for x in existing_topics if x][-120:]
+    existing_angles = [t.get("angle_hint", "") for t in q["topics"] if t.get("angle_hint")][-80:]
+    prompt = f"""Propón exactamente {n} temas NUEVOS y MUY VARIADOS para Shorts/Reels de finanzas en español latino (50-60 s).
+
+REGLA CLAVE DE DATOS (obligatoria):
+TODOS los temas deben poder demostrarse SOLO con los datos reales de nuestros datasets locales:
+{dataset_summary()}
+
+PROHIBIDO proponer temas de: criptomonedas/Bitcoin, acciones individuales (Apple, Tesla, Nvidia, etc.), bienes raíces/vivienda/hipotecas, bonos a 10 años, inflación IPC/CPI suelta o precios cotidianos (cafés, salarios), ni fechas anteriores a 1985.
+
+CATEGORÍAS A CUBRIR (1 tema por cada línea, en ese orden exacto):
+{cat_slots}
+
+VARIEDAD DE FORMATO: alterna entre caso de estudio con protagonista, comparativa directa (A vs B), "¿qué hubiera pasado si…?", paradoja contraintuitiva y duelo entre décadas. Nunca repitas la misma fórmula dos veces seguidas.
+
+NO REPITAS NI PARAFRASEES ninguno de estos temas ya usados o en cola:
+{json.dumps(existing_topics, ensure_ascii=False)}
+
+NO REPITAS tampoco estos ángulos ya usados:
+{json.dumps(existing_angles, ensure_ascii=False)}
+
+Devuelve SOLO JSON (lista de {n} objetos):
+[{{"category": "clave_de_categoria", "topic": "titulo concreto del tema", "angle_hint": "gancho o paradoja en una frase basada en los datos reales"}}]"""
+    items = parse_json_loose(gemini_generate(prompt, temperature=0.95))
+    raw_list = items if isinstance(items, list) else items.get("topics", [])
+    return add_topics(q, raw_list, enforce_dataset_rules=True)
+
+
+def pick_next_pending(q: dict) -> dict | None:
+    """Toma el siguiente pendiente evitando repetir la misma categoría del último video terminado."""
+    pending = [t for t in q["topics"] if t["status"] == "pending"]
+    if not pending:
+        return None
+    done_with_cat = [t for t in q["topics"] if t["status"] == "done" and t.get("category")]
+    last_cat = done_with_cat[-1]["category"] if done_with_cat else None
+    if last_cat:
+        for t in pending:
+            if t.get("category") and t["category"] != last_cat:
+                return t
+    return pending[0]
 
 
 def acquire_lock() -> bool:
@@ -141,43 +262,53 @@ def main() -> int:
     ap.add_argument("--add", nargs="+")
     ap.add_argument("--refill", type=int, default=0)
     ap.add_argument("--auto-refill", type=int, default=0)
+    ap.add_argument("--refill-below", type=int, default=DEFAULT_REFILL_BELOW)
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--retry-errors", action="store_true")
     a = ap.parse_args()
 
     q = load_queue()
+    modified = False
     if a.add:
         log(STAGE, f"agregados {add_topics(q, [{'topic': t} for t in a.add])} temas")
+        modified = True
     if a.retry_errors:
         for t in q["topics"]:
             if t["status"] == "error":
                 t.update(status="pending", attempts=0)
+        modified = True
     if a.refill:
         log(STAGE, f"Gemini agrego {refill(q, a.refill)} temas")
-    save_json(QUEUE, q)
+        modified = True
+    if modified:
+        save_json(QUEUE, q)
 
     counts = {s: sum(t["status"] == s for t in q["topics"]) for s in ("pending", "done", "error", "running")}
     if a.status or a.add or a.refill or a.retry_errors:
         log(STAGE, f"cola: {counts}")
         for t in q["topics"]:
             if t["status"] != "done":
-                log(STAGE, f"  [{t['status']}] {t['topic']}" + (f"  <- {t.get('error')}" if t.get("error") else ""))
+                cat = f"({t['category']}) " if t.get("category") else ""
+                log(STAGE, f"  [{t['status']}] {cat}{t['topic']}" + (f"  <- {t.get('error')}" if t.get("error") else ""))
         return 0  # las opciones de gestion no producen videos; corre sin ellas para producir
 
     if not acquire_lock():
         return 1
     try:
         done = 0
+        refilled = False
         for _ in range(a.limit):
             q = load_queue()
-            item = next((t for t in q["topics"] if t["status"] == "pending"), None)
-            if item is None and a.auto_refill:
+            pending_count = sum(t["status"] == "pending" for t in q["topics"])
+            if a.auto_refill and not refilled and pending_count < a.refill_below:
+                refilled = True
                 try:
-                    log(STAGE, f"cola vacia: Gemini agrega {refill(q, a.auto_refill)} temas")
+                    added = refill(q, a.auto_refill)
+                    log(STAGE, f"cola baja ({pending_count} < {a.refill_below} pendientes): Gemini agrega {added} temas")
                     save_json(QUEUE, q)
-                    item = next((t for t in q["topics"] if t["status"] == "pending"), None)
                 except Exception as e:
                     log(STAGE, f"refill fallo: {str(e)[:200]}")
+            item = pick_next_pending(q)
             if item is None:
                 log(STAGE, "no hay temas pendientes")
                 break

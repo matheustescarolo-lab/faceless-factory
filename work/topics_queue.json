@@ -138,6 +138,186 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00"
+    },
+    {
+      "id": "v01",
+      "category": "crisis_historicas",
+      "topic": "La Guerra del Golfo de 1990: el desplome de tres meses que detonó una década récord",
+      "angle_hint": "Caída de casi 20% en 1990 seguida por el mayor auge del S&P 500 en los noventa frente al banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v02",
+      "category": "oro_vs_mercado",
+      "topic": "Oro contra el banco desde 1985: el refugio silencioso que arrasó al ahorro seguro",
+      "angle_hint": "Comparativa directa entre oro y bonos del Tesoro a 3 meses durante cuatro décadas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v03",
+      "category": "interes_compuesto",
+      "topic": "Qué pasa si inviertes 5 mil dólares una sola vez en 1985 y no vuelves a tocarlos",
+      "angle_hint": "El experimento de olvidar tu cartera en el S&P 500 con dividendos reinvertidos frente al banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v04",
+      "category": "bonos_vs_acciones",
+      "topic": "Los trece años en que el banco pagó casi cero: de 2009 a 2021",
+      "angle_hint": "Mientras los bonos del Tesoro a 3 meses apenas sumaron un 6% en trece años, el S&P 500 multiplicó el capital",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v05",
+      "category": "timing_mercado",
+      "topic": "El inversionista que solo compró S&P 500 después de cada gran desplome desde 1990",
+      "angle_hint": "Aportar en los años posteriores a cada caída (1991, 2003, 2009 y 2023) frente a dejar el dinero en el banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v06",
+      "category": "ahorro_periodico",
+      "topic": "Invertir mil dólares cada enero desde 2000: S&P 500 contra oro",
+      "angle_hint": "Dos ahorradores constantes arrancan en la cima puntocom y compiten hasta hoy con datos reales",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v07",
+      "category": "errores_inversionistas",
+      "topic": "El error de comprar oro en 2011 cuando todos decían que nunca bajaría",
+      "angle_hint": "Entrar tras diez años de euforia dorada y comparar lo que rindió frente al S&P 500 hasta hoy",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v08",
+      "category": "dividendos_reinvertidos",
+      "topic": "La década perdida del S&P 500 (2000-2009) y el giro que nadie vio venir después",
+      "angle_hint": "Quien abandonó tras diez años frustrantes se perdió el despegue compuesto con dividendos reinvertidos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v09",
+      "category": "tasas_e_inflacion_2022",
+      "topic": "Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió contra la bolsa",
+      "angle_hint": "Comparar bonos del Tesoro a 3 meses contra el S&P 500 desde 2022 tras el golpe de tasas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v10",
+      "category": "comparativas_decadas",
+      "topic": "Qué hubiera pasado si invertías 10 mil dólares el mes antes de la pandemia en 2020",
+      "angle_hint": "Comprar en febrero de 2020, soportar el desplome de marzo y comparar S&P 500 contra el banco hasta hoy",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v11",
+      "category": "crisis_historicas",
+      "topic": "Tres años seguidos perdiendo dinero: sobrevivir a 2000, 2001 y 2002 en la bolsa",
+      "angle_hint": "El desgaste emocional de tres años rojos consecutivos en el S&P 500 y la recompensa de no rendirse",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v12",
+      "category": "oro_vs_mercado",
+      "topic": "Oro contra S&P 500 desde 2020: el duelo inesperado de los últimos seis años",
+      "angle_hint": "Con el salto histórico del oro en 2024 y 2025, el metal terminó superando al S&P 500 desde la pandemia",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v13",
+      "category": "interes_compuesto",
+      "topic": "Invertir en 1995 contra invertir en 2005: cuánto cuesta esperar diez años",
+      "angle_hint": "El mismo aporte inicial en el S&P 500 con dividendos reinvertidos, pero una década entera de diferencia",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v14",
+      "category": "bonos_vs_acciones",
+      "topic": "El ahorrador que eligió bonos del Tesoro en 1985 cuando pagaban casi 8%",
+      "angle_hint": "Parecía una tasa imbatible sin sobresaltos, pero en cuatro décadas el S&P 500 lo dejó muy atrás",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v15",
+      "category": "timing_mercado",
+      "topic": "Comprar en el fondo de marzo de 2009 contra comprar en el pico de 2007",
+      "angle_hint": "La brecha real entre el mejor y el peor mes de la crisis de 2008 en el S&P 500",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v16",
+      "category": "ahorro_periodico",
+      "topic": "Ahorrar 500 dólares cada enero desde 1985 en el banco contra invertirlos en el S&P 500",
+      "angle_hint": "Cuarenta aportes anuales modestos que muestran la distancia brutal entre liquidez y crecimiento compuesto",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v17",
+      "category": "errores_inversionistas",
+      "topic": "Cambiar de bando en 2013: el año en que el oro se desplomó y el S&P 500 explotó",
+      "angle_hint": "Por qué perseguir al activo ganador de la década anterior suele castigar justo cuando cambia el ciclo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v18",
+      "category": "dividendos_reinvertidos",
+      "topic": "Qué logró un solo aporte de 10 mil dólares en el S&P 500 desde 1995 con dividendos",
+      "angle_hint": "Treinta años de reinversión continua atravesando cuatro desplomes sin agregar un solo dólar extra",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v19",
+      "category": "tasas_e_inflacion_2022",
+      "topic": "El susto de 2018 y el desplome de 2022: cuando subir tasas sacude al S&P 500",
+      "angle_hint": "Dos años rojos disparados por tasas altas que parecían el fin y terminaron siendo solo pausas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v20",
+      "category": "comparativas_decadas",
+      "topic": "Si hubieras invertido 10 mil dólares en el año 2000 en oro en vez del S&P 500",
+      "angle_hint": "El raro punto de partida donde el oro superó al S&P 500 por más del doble en 25 años",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
     }
   ]
 }
