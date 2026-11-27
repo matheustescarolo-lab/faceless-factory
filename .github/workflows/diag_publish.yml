@@ -1,25 +1,54 @@
 name: diag-publish
 on: workflow_dispatch
+permissions:
+  contents: write
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
+      - uses: actions/checkout@v4
       - name: Probar credenciales de YouTube (sin subir nada)
         run: |
           python3 - <<'PY'
           import os, json, urllib.request, urllib.parse
-          for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"):
-              v = os.environ.get(k, "")
-              print(f"{k}: {'OK' if v.strip() else 'FALTA'} (largo {len(v)}, espacios extra: {v != v.strip()})")
-          data = urllib.parse.urlencode({k2: os.environ[k].strip() for k, k2 in [("YT_CLIENT_ID", "client_id"), ("YT_CLIENT_SECRET", "client_secret"), ("YT_REFRESH_TOKEN", "refresh_token")]} | {"grant_type": "refresh_token"}).encode()
+          data = urllib.parse.urlencode({k2: os.environ[k].strip().strip('"') for k, k2 in [("YT_CLIENT_ID", "client_id"), ("YT_CLIENT_SECRET", "client_secret"), ("YT_REFRESH_TOKEN", "refresh_token")]} | {"grant_type": "refresh_token"}).encode()
           try:
-              r = urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=30)
-              print("Token de Google: OK", list(json.load(r).keys()))
+              urllib.request.urlopen("https://oauth2.googleapis.com/token", data=data, timeout=30); print("Token de Google: OK")
           except urllib.error.HTTPError as e:
               print("Token de Google: ERROR", e.code, e.read().decode()[:300])
           PY
+      - name: Muestras de imagenes IA (pollinations) y voz
+        run: |
+          pip install -q pillow requests edge-tts numpy python-dotenv
+          mkdir -p diag
+          cd pipeline && python3 - <<'PY'
+          import json, importlib.util, sys, time
+          sys.path.insert(0, ".")
+          spec = importlib.util.spec_from_file_location("v", "2_5_generate_visuals.py"); v = importlib.util.module_from_spec(spec); spec.loader.exec_module(v)
+          prompts = ["Stylized 3D clay character, a nervous middle-aged office worker in a grey suit, clutching a briefcase of cash at the edge of a cliff at night, red storm clouds",
+                     "Stylized 3D clay character, older man with grey hair holding a glowing green seedling growing from a stack of coins, warm rim light",
+                     "Stylized 3D clay character standing in a sleepy bank lobby holding a tiny piggy bank, cold blue light"]
+          for i, p in enumerate(prompts):
+              t = time.time()
+              try:
+                  img = v.pollinations_render(f"{p}. {v.STYLE}", 1000 + i)
+                  v.cover(img).resize((540, 960)).save(f"../diag/img_{i}.jpg", quality=85)
+                  print("imagen", i, "OK", img.size, round(time.time() - t, 1), "s")
+              except Exception as e:
+                  print("imagen", i, "FALLO", e)
+          spec = importlib.util.spec_from_file_location("t", "3_tts_subs.py"); t = importlib.util.module_from_spec(spec); spec.loader.exec_module(t)
+          from pathlib import Path
+          txt = "Este hombre invirtió justo antes de cada desplome. Su regla: diez mil dólares al S&P 500 y jamás vender. Lehman quiebra y su cartera queda en 43 mil dólares. Le ganó 15.0 veces al banco."
+          t.tts_edge(t.tts_text(txt), Path("../diag/voz.mp3"), "+12%")
+          print("voz OK")
+          PY
+      - name: Publicar muestras en la rama diag-assets
+        run: |
+          cd diag && git init -q && git checkout -q -b diag-assets && git add -A
+          git -c user.name=bot -c user.email=bot@users.noreply.github.com commit -qm "diag $(date -u +%F_%H%M)"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" diag-assets

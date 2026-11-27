@@ -57,9 +57,41 @@ async def _edge(text: str, out: Path, voice: str, rate: str, pitch: str) -> None
     await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(str(out))
 
 
-def tts_edge(text: str, out: Path) -> None:
+# Pronunciacion: la voz es en español; los términos en inglés se escriben como se dicen (solo para el audio, los subtítulos no cambian)
+PRONUNCIATION = [
+    (r"S\s*&\s*P\s*500", "ese and pi quinientos"), (r"S\s*&\s*P", "ese and pi"), (r"Wall Street", "Wol Strit"),
+    (r"Lehman Brothers", "Líman Brózers"), (r"Lehman", "Líman"), (r"Nasdaq", "Násdac"), (r"Dow Jones", "Dau Yóns"),
+    (r"Warren Buffett", "Guórren Báfet"), (r"Buffett", "Báfet"), (r"Berkshire", "Bérkshair"), (r"Bitcoin", "Bitcóin"),
+    (r"Apple", "Ápel"), (r"Google", "Gúgol"), (r"Amazon", "Ámazon"), (r"Microsoft", "Máicrosoft"), (r"Nvidia", "Envidia"),
+    (r"Meta", "Meta"), (r"Netflix", "Nétflix"), (r"ETFs", "e te efes"), (r"ETF", "e te efe"), (r"IPO", "i pe o"),
+    (r"COVID(-19)?", "cóvid"), (r"T-?Bills?", "bonos del Tesoro"), (r"trading", "tréiding"), (r"trader", "tréider"),
+    (r"stock", "estoc"), (r"crash", "crash"), (r"Black Monday", "el Lunes Negro"),
+]
+
+
+def tts_text(text: str) -> str:
+    """Texto que se manda a la voz: pronunciación en español y decimales leídos como 'punto'."""
+    for pat, rep in PRONUNCIATION:
+        text = re.sub(rf"(?<![\w&]){pat}(?![\w])", rep, text, flags=re.IGNORECASE)
+    text = re.sub(r"(\d+)\.(\d+)(?=\s*(veces|%|por ciento))", r"\1 punto \2", text)
+    return text
+
+
+def scene_rate(base: str, idx: int, total: int, narration: str) -> str:
+    """Prosodia por escena: gancho más rápido, cifras y cierre más pausados."""
+    b = int(re.sub(r"[^-\d]", "", base) or 0)
+    if idx == 0:
+        b += 4
+    elif re.search(r"\d|mil|millón|millones|%", narration):
+        b -= 5
+    if idx == total - 1:
+        b -= 4
+    return f"{b:+d}%"
+
+
+def tts_edge(text: str, out: Path, rate: str | None = None) -> None:
     voice = env("EDGE_TTS_VOICE", DEFAULT_VOICE)
-    rate = env("EDGE_TTS_RATE", DEFAULT_RATE)
+    rate = rate or env("EDGE_TTS_RATE", DEFAULT_RATE)
     pitch = env("EDGE_TTS_PITCH", DEFAULT_PITCH)
     last = None
     for attempt in range(3):
@@ -80,7 +112,7 @@ def tts_espeak(text: str, out: Path) -> None:
     run([find_binary("ffmpeg"), "-y", "-loglevel", "error", "-i", str(wav), str(out)])
 
 
-def synthesize(text: str, out: Path) -> str:
+def synthesize(text: str, out: Path, rate: str | None = None) -> str:
     engine = env("TTS_ENGINE", "auto").lower()
     if engine == "espeak":
         tts_espeak(text, out)
@@ -91,7 +123,7 @@ def synthesize(text: str, out: Path) -> str:
             return "elevenlabs"
         except Exception as e:
             log(STAGE, f"ElevenLabs fallo ({e}); usando edge-tts")
-    tts_edge(text, out)
+    tts_edge(text, out, rate)
     return "edge-tts"
 
 
@@ -117,6 +149,43 @@ def write_wav(path: Path, data: np.ndarray) -> None:
         w.setsampwidth(2)
         w.setframerate(SR)
         w.writeframes((np.clip(data, -1, 1) * 32767).astype(np.int16).tobytes())
+
+
+VOICE_FX = ("highpass=f=70,equalizer=f=170:t=q:w=1.1:g=2.5,equalizer=f=3300:t=q:w=1.4:g=2,"
+            "deesser=i=0.35,acompressor=threshold=0.1:ratio=2.8:attack=6:release=120:makeup=1.6,"
+            "aecho=0.88:0.55:28|46:0.07|0.04,alimiter=limit=0.95")
+
+
+def voice_fx(path: Path) -> None:
+    """Cadena tipo locutor: cuerpo en graves, presencia, compresion suave y un poco de sala (menos robotico)."""
+    if env("VOICE_FX", "1") != "1":
+        return
+    tmp = path.with_name("voice_fx.wav")
+    try:
+        run([find_binary("ffmpeg"), "-y", "-loglevel", "error", "-i", str(path), "-af", VOICE_FX, "-ar", str(SR), "-ac", "1",
+             "-c:a", "pcm_s16le", str(tmp)])
+        tmp.replace(path)
+    except Exception as e:
+        log(STAGE, f"voice_fx omitido: {e}")
+
+
+def clamp_to_scenes(words: list[dict], scenes: list[dict]) -> list[dict]:
+    """Evita desfase: cada palabra debe caer dentro del audio de su escena; si una escena se desalineó, se reparte."""
+    out, k = [], 0
+    for s in scenes:
+        n = len(s["narration"].split())
+        ws = words[k:k + n]
+        k += n
+        a, b = s["audio_start"], s["audio_start"] + s["audio_dur"]
+        bad = sum(1 for w in ws if w["start"] < a - 0.25 or w["end"] > b + 0.35)
+        if len(ws) != n or bad > 0.25 * max(1, n):
+            ws = proportional_words([s])
+        else:
+            for w in ws:
+                w["start"] = min(max(w["start"], a), b - 0.05)
+                w["end"] = min(max(w["end"], w["start"] + 0.05), b + 0.2)
+        out += ws
+    return out
 
 
 # ------------------------------------------------------------------ subtitulos
@@ -211,13 +280,16 @@ def main() -> int:
     mp3s = []
     voice_id = "|".join([env("TTS_ENGINE", "auto"), env("EDGE_TTS_VOICE", DEFAULT_VOICE), env("EDGE_TTS_RATE", DEFAULT_RATE),
                          env("EDGE_TTS_PITCH", DEFAULT_PITCH), env("ELEVENLABS_VOICE_ID")])
-    for s in scenes:
-        h = hashlib.md5((voice_id + "|" + s["narration"]).encode()).hexdigest()[:12]
+    base_rate = env("EDGE_TTS_RATE", DEFAULT_RATE)
+    for i, s in enumerate(scenes):
+        text = tts_text(s["narration"])
+        rate = scene_rate(base_rate, i, len(scenes), s["narration"])
+        h = hashlib.md5((voice_id + "|" + rate + "|" + text).encode()).hexdigest()[:12]
         p = TTS_DIR / f"{h}.mp3"
         if p.exists() and p.stat().st_size > 1000:
             engine = engine or "cache"
         else:
-            engine = synthesize(s["narration"], p)
+            engine = synthesize(text, p, rate)
         mp3s.append(p)
     log(STAGE, f"Voz generada con {engine} ({len(mp3s)} clips)")
 
@@ -253,6 +325,7 @@ def main() -> int:
     voice = np.concatenate(parts)
     total = len(voice) / SR
     write_wav(WORK / "voice.wav", voice)
+    voice_fx(WORK / "voice.wav")
     log(STAGE, f"work/voice.wav: {total:.2f}s")
 
     # tiempos de escena: cada escena empieza un poco antes de su voz
@@ -268,7 +341,7 @@ def main() -> int:
         heard = whisper_words(WORK / "voice.wav", full_text, sb.get("language", "es"))
         if len(heard) < 0.5 * len(full_text.split()):
             raise RuntimeError(f"whisper devolvio pocas palabras ({len(heard)})")
-        words = align_to_script(full_text.split(), heard)
+        words = clamp_to_scenes(align_to_script(full_text.split(), heard), scenes)
         log(STAGE, f"whisper: {len(heard)} palabras oidas -> {len(words)} alineadas al guion")
     except Exception as e:
         log(STAGE, f"Whisper fallo ({e}); tiempos proporcionales")

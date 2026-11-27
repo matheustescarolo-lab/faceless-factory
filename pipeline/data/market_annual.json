@@ -148,35 +148,51 @@
   "black_monday_1987": {
    "year": 1987,
    "label": "Lunes Negro",
-   "drawdown_pct": -33.5
+   "drawdown_pct": -33.5,
+   "peak_month": "1987-08",
+   "trough_month": "1987-12",
+   "trough_year": 1987
   },
   "gulf_war_1990": {
    "year": 1990,
    "label": "Guerra del Golfo",
-   "drawdown_pct": -19.9
+   "drawdown_pct": -19.9,
+   "peak_month": "1990-07",
+   "trough_month": "1990-10",
+   "trough_year": 1990
   },
   "dotcom_2000": {
    "year": 2000,
    "trough_year": 2002,
    "label": "Burbuja puntocom",
-   "drawdown_pct": -49.1
+   "drawdown_pct": -49.1,
+   "peak_month": "2000-03",
+   "trough_month": "2002-10"
   },
   "gfc_2008": {
    "year": 2007,
-   "trough_year": 2008,
+   "trough_year": 2009,
    "label": "Crisis 2008",
-   "drawdown_pct": -56.8
+   "drawdown_pct": -56.8,
+   "peak_month": "2007-10",
+   "trough_month": "2009-03"
   },
   "covid_2020": {
    "year": 2020,
    "label": "Pandemia",
-   "drawdown_pct": -33.9
+   "drawdown_pct": -33.9,
+   "peak_month": "2020-02",
+   "trough_month": "2020-03",
+   "trough_year": 2020
   },
   "inflation_2022": {
    "year": 2022,
    "label": "Inflación 2022",
-   "drawdown_pct": -25.4
+   "drawdown_pct": -25.4,
+   "peak_month": "2022-01",
+   "trough_month": "2022-10",
+   "trough_year": 2022
   }
  },
- "crash_events_note": "Caidas maximas del S&P 500 de pico a valle (precio, intra-periodo). 'year' = ano del pico; 'trough_year' = ano del minimo si es distinto."
+ "crash_events_note": "Caidas maximas del S&P 500 de pico a valle (cierres diarios). peak_month/trough_month = mes del maximo y del minimo."
 }

@@ -1,6 +1,7 @@
 """Etapa 2.5: imagenes verticales 9:16 para las escenas "ai_3d_scene".
 
 IMAGE_PROVIDER (variable de entorno):
+  pollinations     -> imagenes IA gratis sin clave (image.pollinations.ai, modelo flux); si falla, fondo local.
   none   (defecto) -> fondo 3D local gratis (estudio oscuro + personaje voxel del canal). Cero API.
   gemini           -> google-genai (Imagen o gemini-*-image); autodetecta el modelo. Requiere facturacion.
   auto             -> gemini si hay GEMINI_API_KEY, si falla cae a local.
@@ -152,6 +153,32 @@ def gemini_render(client, prompt: str) -> tuple[Image.Image, str]:
     raise RuntimeError(f"sin modelo de imagen util: {str(last)[:200]}")
 
 
+# ------------------------------------------------------------------ proveedor Pollinations (gratis, sin clave)
+def pollinations_render(prompt: str, seed: int) -> Image.Image:
+    import urllib.parse
+
+    import requests
+
+    url = "https://image.pollinations.ai/prompt/" + urllib.parse.quote(prompt[:900])
+    params = {"width": 1080, "height": 1920, "model": env("POLLINATIONS_MODEL", "flux"), "seed": seed, "nologo": "true",
+              "private": "true", "enhance": "false"}
+    last = None
+    for attempt in range(3):
+        try:
+            r = requests.get(url, params=params, timeout=120)
+            if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
+                img = Image.open(io.BytesIO(r.content))
+                img.load()
+                if min(img.size) >= 512:
+                    return img
+            last = f"HTTP {r.status_code}"
+        except Exception as e:
+            last = e
+        import time
+        time.sleep(8 * (attempt + 1))
+    raise RuntimeError(f"pollinations: {str(last)[:150]}")
+
+
 # ------------------------------------------------------------------ main
 def main() -> int:
     sb = load_json(WORK / "storyboard.json")
@@ -168,7 +195,7 @@ def main() -> int:
         log(STAGE, "IMAGE_PROVIDER=gemini pero falta GEMINI_API_KEY; uso local")
     SCENE_DIR.mkdir(parents=True, exist_ok=True)
 
-    made = {"cache": 0, "gemini": 0, "local": 0}
+    made = {"cache": 0, "gemini": 0, "local": 0}  # "gemini" = cualquier IA
     for scene in sb.get("scenes", []):
         if scene.get("visual_mode") != "ai_3d_scene":
             continue
@@ -179,6 +206,15 @@ def main() -> int:
             scene["imagePath"], scene["image_source"] = f"scenes/{ai_path.name}", "ai"
             made["cache"] += 1
             continue
+        if provider == "pollinations":
+            try:
+                cover(pollinations_render(prompt, int(h[:8], 16) % 1_000_000)).save(ai_path, quality=92)
+                scene["imagePath"], scene["image_source"] = f"scenes/{ai_path.name}", "ai:pollinations"
+                made["gemini"] += 1
+                log(STAGE, f"{scene['id']}: imagen IA (pollinations)")
+                continue
+            except Exception as e:
+                log(STAGE, f"{scene['id']}: pollinations fallo ({e}); fondo local")
         if client is not None:
             try:
                 img, model = gemini_render(client, prompt)

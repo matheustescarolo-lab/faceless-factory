@@ -46,10 +46,19 @@ def say_money(v: float, cur: str = "$") -> str:
     word = "dólares" if cur in ("$", "USD") else "pesos" if cur == "MXN" else "euros"
     a = abs(v)
     if a >= 1e6:
-        return f"{a / 1e6:.1f}".rstrip("0").rstrip(".") + f" millones de {word}"
+        mill, rest = int(a // 1e6), round((a % 1e6) / 1000)
+        if rest == 1000:
+            mill, rest = mill + 1, 0
+        head = "un millón" if mill == 1 else f"{mill} millones"
+        return f"{head} {rest} mil {word}" if rest else f"{head} de {word}"
     if a >= 10_000:
         return f"{round(a / 1000):,} mil {word}"
     return f"{a:,.0f} {word}"
+
+
+def round_like_voice(v: float) -> float:
+    """Redondeo identico al de la voz, para que pantalla y narracion digan la misma cifra."""
+    return round(v / 1000) * 1000 if abs(v) >= 10_000 else round(v)
 
 
 def say_pct(v: float) -> str:
@@ -67,54 +76,121 @@ def series_returns(spec: dict, start: int, end: int) -> tuple[list[float], str, 
     return [rate] * (end - start + 1), spec.get("label", f"{rate}% anual"), False
 
 
+MONTHLY = load_json(ROOT / "pipeline" / "data" / "market_monthly.json", {})
+MSERIES = MONTHLY.get("series", {})
+LAST_MONTH = MONTHLY.get("last_month", f"{LAST_YEAR}-12")
+
+
+def month_range(a: str, b: str) -> list[str]:
+    y, m = int(a[:4]), int(a[5:7])
+    out = []
+    while f"{y}-{m:02d}" <= b:
+        out.append(f"{y}-{m:02d}")
+        m += 1
+        if m > 12:
+            y, m = y + 1, 1
+    return out
+
+
+def month_returns(spec: dict, months: list[str]) -> tuple[list[float], str, bool]:
+    key = spec.get("series")
+    if key in MSERIES:
+        r = MSERIES[key]["returns"]
+        return [float(r.get(mm, 0.0)) for mm in months], spec.get("label") or MSERIES[key]["label"], True
+    if key in SERIES:  # serie anual sin version mensual (oro): reparte el año en 12 meses iguales
+        r = SERIES[key]["returns"]
+        vals = [((1 + float(r.get(mm[:4], 0)) / 100) ** (1 / 12) - 1) * 100 for mm in months]
+        return vals, spec.get("label") or SERIES[key]["label"], True
+    rate = float(spec.get("annual_rate", 0))
+    return [((1 + rate / 100) ** (1 / 12) - 1) * 100] * len(months), spec.get("label", f"{rate}% anual"), False
+
+
+def contribution_month(c: dict) -> str | None:
+    ev = CRASHES.get(str(c.get("event", "")))
+    if ev and ev.get("peak_month"):
+        return ev["peak_month"]  # compra justo en el mes del pico
+    if c.get("month") and len(str(c["month"])) == 7:
+        return str(c["month"])
+    if c.get("year"):
+        return f"{int(c['year'])}-{int(c.get('month_num', 1)):02d}"
+    return None
+
+
+def simulate_monthly(ds: dict) -> dict:
+    """Simulacion mes a mes (aportes en el mes exacto). La grafica muestra el valor cada enero + el ultimo mes."""
+    start = max(1985, min(int(ds.get("start_year", 1990)), LAST_YEAR - 3))
+    principal = float(ds.get("principal", 10000))
+    contrib: dict[str, float] = {}
+    first = None
+    for c in ds.get("contributions", []):
+        mm = contribution_month(c)
+        if mm and "1985-01" <= mm <= LAST_MONTH:
+            contrib[mm] = contrib.get(mm, 0) + float(c.get("amount", principal))
+            first = min(first or mm, mm)
+    start_m = first or ds.get("start_month") or f"{start}-01"  # con aportes, la simulacion arranca en el primero
+    start = int(start_m[:4])
+    if not contrib:
+        contrib[start_m] = principal
+    months = month_range(start_m, LAST_MONTH)
+    ra, la, va = month_returns(ds.get("a", {"series": "sp500_tr"}), months)
+    rb, lb, vb = month_returns(ds.get("b", {"series": "tbill_3m"}), months)
+    a = b = inv = 0.0
+    path_a, path_b = {}, {}
+    for i, mm in enumerate(months):
+        add = contrib.get(mm, 0)
+        a += add; b += add; inv += add
+        a *= 1 + ra[i] / 100; b *= 1 + rb[i] / 100
+        path_a[mm], path_b[mm] = a, b
+    # puntos de la grafica: inicio + cada fin de año + ultimo mes
+    pts = [start_m] + [f"{y}-12" for y in range(start, int(LAST_MONTH[:4])) if f"{y}-12" in path_a and f"{y}-12" != start_m]
+    if pts[-1] != LAST_MONTH:
+        pts.append(LAST_MONTH)
+    first_contrib = min(contrib)
+    labels = [str(start)] + [str(int(p[:4]) + 1) if p.endswith("-12") else p[:4] for p in pts[1:]]
+    if len(pts) > 2 and labels[-1] == labels[-2]:  # el ultimo mes cae en el mismo año que el cierre anterior
+        del pts[-2], labels[-2]
+    sa = [round(path_a[p] if p != start_m else contrib.get(start_m, 0), 2) for p in pts]
+    sb_ = [round(path_b[p] if p != start_m else contrib.get(start_m, 0), 2) for p in pts]
+    markers = []
+    for key in ds.get("event_markers", []):
+        ev = CRASHES.get(key if isinstance(key, str) else key.get("key", ""))
+        if not ev:
+            continue
+        tm = ev.get("trough_month") or f"{ev.get('trough_year', ev['year'])}-12"
+        if tm not in path_a or tm < first_contrib:
+            continue
+        ty = int(tm[:4])
+        idx = min(len(pts) - 1, max(1, next((i for i, p in enumerate(pts) if p >= tm), len(pts) - 1)))
+        markers.append({"key": key, "year": ev["year"], "index": idx, "label": f"{ev['label']} {ev['drawdown_pct']:.0f}%",
+                        "drawdown_pct": ev["drawdown_pct"], "value_a": round(path_a[tm], 2), "trough_month": tm, "color": CRASH})
+    markers.sort(key=lambda m: m["index"])
+    fa, fb = path_a[LAST_MONTH], path_b[LAST_MONTH]
+    years = round(len(months) / 12, 1)
+    m = {"final_a": round(fa, 2), "final_b": round(fb, 2), "invested": inv, "years": int(round(years)),
+         "start_year": start, "end_year": int(LAST_MONTH[:4]),
+         "gain_a_pct": round((fa / inv - 1) * 100, 1), "gain_b_pct": round((fb / inv - 1) * 100, 1),
+         "a_vs_b_pct": round((fa / fb - 1) * 100, 1), "diff_abs": round(fa - fb, 2),
+         "multiple_a": round(fa / inv, 2), "multiple_b": round(fb / inv, 2),
+         "worst_year_a_pct": min(SERIES.get("sp500_tr", {}).get("returns", {}).get(str(y), 0) for y in range(start, int(LAST_MONTH[:4])))}
+    if len(contrib) == 1:
+        m["cagr_a_pct"] = round(((fa / inv) ** (1 / years) - 1) * 100, 2)
+        m["cagr_b_pct"] = round(((fb / inv) ** (1 / years) - 1) * 100, 2)
+    for k, mk in enumerate(markers, 1):
+        m[f"m{k}_value"] = mk["value_a"]
+        m[f"m{k}_drop_pct"] = mk["drawdown_pct"]
+        m[f"m{k}_year"] = mk["year"]
+    return {"currency": ds.get("currency", "$"), "labels": labels, "start_year": start, "end_year": int(LAST_MONTH[:4]),
+            "end_month": LAST_MONTH, "contributions": [{"month": k, "amount": v} for k, v in sorted(contrib.items())],
+            "a": {"label": la, "values": sa, "verified": va}, "b": {"label": lb, "values": sb_, "verified": vb},
+            "event_markers": markers, "metrics": m, "verified": va and vb,
+            "source": MONTHLY.get("source") if (va or vb) else "supuesto del guion"}
+
+
 def compute_dataset(ds: dict) -> dict:
     kind = ds.get("kind", "compound_compare")
     out = {"id": ds.get("id", "d1"), "kind": kind}
     if kind == "compound_compare":
-        start = max(1985, min(int(ds.get("start_year", 1990)), LAST_YEAR - 3))
-        end = max(start + 3, min(int(ds.get("end_year", LAST_YEAR)), LAST_YEAR))
-        principal = float(ds.get("principal", 10000))
-        contrib = {int(c["year"]): float(c["amount"]) for c in ds.get("contributions", []) if start <= int(c.get("year", 0)) <= end}
-        contrib[start] = contrib.get(start, 0) + principal
-        ra, la, va = series_returns(ds.get("a", {"series": "sp500_tr"}), start, end)
-        rb, lb, vb = series_returns(ds.get("b", {"series": "tbill_3m"}), start, end)
-        a, b, sa, sb_, inv = 0.0, 0.0, [], [], 0.0
-        sa.append(contrib[start]); sb_.append(contrib[start])
-        for i, y in enumerate(range(start, end + 1)):
-            a += contrib.get(y, 0); b += contrib.get(y, 0); inv += contrib.get(y, 0)
-            a *= 1 + ra[i] / 100; b *= 1 + rb[i] / 100
-            sa.append(round(a, 2)); sb_.append(round(b, 2))
-        labels = [str(start + k) for k in range(len(sa))]
-        markers = []
-        for key in ds.get("event_markers", []):
-            ev = CRASHES.get(key if isinstance(key, str) else key.get("key", ""))
-            if not ev:
-                continue
-            ty = int(ev.get("trough_year", ev["year"]))
-            if not start <= ty <= end:
-                continue
-            idx = ty - start + 1
-            markers.append({"key": key, "year": ev["year"], "index": idx, "label": f"{ev['label']} {ev['drawdown_pct']:.0f}%",
-                            "drawdown_pct": ev["drawdown_pct"], "value_a": sa[idx], "color": CRASH})
-        markers.sort(key=lambda m: m["index"])
-        fa, fb = sa[-1], sb_[-1]
-        years = end - start + 1
-        m = {"final_a": fa, "final_b": fb, "invested": inv, "years": years, "start_year": start, "end_year": end,
-             "gain_a_pct": round((fa / inv - 1) * 100, 1), "gain_b_pct": round((fb / inv - 1) * 100, 1),
-             "a_vs_b_pct": round((fa / fb - 1) * 100, 1), "diff_abs": round(fa - fb, 2),
-             "multiple_a": round(fa / inv, 2), "multiple_b": round(fb / inv, 2), "worst_year_a_pct": min(ra)}
-        if len(contrib) == 1:
-            m["cagr_a_pct"] = round(((fa / inv) ** (1 / years) - 1) * 100, 2)
-            m["cagr_b_pct"] = round(((fb / inv) ** (1 / years) - 1) * 100, 2)
-        for k, mk in enumerate(markers, 1):
-            m[f"m{k}_value"] = mk["value_a"]
-            m[f"m{k}_drop_pct"] = mk["drawdown_pct"]
-            m[f"m{k}_year"] = mk["year"]
-        out.update({"currency": ds.get("currency", "$"), "labels": labels, "start_year": start, "end_year": end,
-                    "contributions": [{"year": y, "amount": v} for y, v in sorted(contrib.items())],
-                    "a": {"label": la, "values": sa, "verified": va}, "b": {"label": lb, "values": sb_, "verified": vb},
-                    "event_markers": markers, "metrics": m, "verified": va and vb,
-                    "source": MARKET.get("source") if (va or vb) else "supuesto del guion"})
+        out.update(simulate_monthly(ds))
     elif kind == "values_compare":
         items = [{"label": str(i.get("label")), "value": float(i.get("value", 0))} for i in ds.get("items", [])][:5]
         if len(items) < 2:
@@ -142,7 +218,7 @@ def render_placeholder(ds: dict, key: str, mode: str | None) -> str:
     if key.startswith("multiple"):
         return f"{v:.1f}".rstrip("0").rstrip(".") + " veces"
     if mode == "screen":
-        return f"{cur}{fmt_num(v)}"
+        return f"{cur}{fmt_num(round_like_voice(v))}"
     return say_money(v, cur)
 
 
@@ -175,6 +251,8 @@ Tema: "{topic['topic']}"
 2) Define el dataset. Series VERIFICADAS disponibles (rendimiento anual {min(int(y) for y in SERIES['sp500_tr']['returns'])}-{LAST_YEAR}):
 {json.dumps(cat_series, ensure_ascii=False)}
 Eventos de caida verificados (usa sus claves): {json.dumps(cat_crash, ensure_ascii=False)}
+Los datos son MENSUALES: una compra con {{"event": "clave"}} ocurre en el mes exacto del pico de ese evento;
+con {{"year": Y, "month_num": M}} en ese mes. Los años que diga la narración deben ser los del dataset.
 Si el tema no encaja con esas series, usa "annual_rate" (supuesto) o kind "values_compare".
 3) Escribe el guion: 135-155 palabras en total, 12-15 micro-escenas de 2.5-4.5 s (8-14 palabras cada una).
 Estructura: 0-3 s gancho con paradoja concreta; setup del personaje y la regla; escalada con 3-4 hitos (cada hito
@@ -182,6 +260,8 @@ Estructura: 0-3 s gancho con paradoja concreta; setup del personaje y la regla; 
 NUNCA escribas cifras de dinero ni porcentajes a mano: usa marcadores {{d1.CLAVE}} (claves: {metric_keys_help()}).
 Para cifras en pantalla (overlay/headline) usa {{d1.CLAVE|screen}}. Los *_drop_pct son caidas: escribe "cayó un {{d1.m1_drop_pct}}", nunca "cayó a". Los años sueltos (2008) si puedes escribirlos.
 Estilo: frases cortas, directo, tuteo latino, cero relleno. PROHIBIDO: {", ".join(BANNED)}.
+Evita palabras en inglés (la voz es en español): "desplome" o "caída" en vez de "crash", "bolsa" en vez de "stock market";
+si un nombre propio es inglés (S&P 500, Wall Street, Lehman), úsalo poco. Puntúa para que la voz respire: comas y puntos cortos.
 
 Cada escena:
 - "visual_mode": "ai_3d_scene" (emocion/narrativa) o "full_chart" (dato). Alterna; nunca 3 iguales seguidas; >=4 full_chart.
@@ -194,7 +274,8 @@ Devuelve SOLO JSON:
 {{"case_study": "...", "angle": "...",
  "datasets": [{{"id": "d1", "kind": "compound_compare", "principal": 10000, "currency": "$", "start_year": 1990, "end_year": {LAST_YEAR},
    "a": {{"series": "sp500_tr", "label": "S&P 500"}}, "b": {{"series": "tbill_3m", "label": "Banco"}},
-   "contributions": [{{"year": 2000, "amount": 10000}}], "event_markers": ["gulf_war_1990", "dotcom_2000"]}}],
+   "contributions": [{{"event": "dotcom_2000", "amount": 10000}}, {{"year": 2010, "month_num": 6, "amount": 5000}}],
+   "event_markers": ["gulf_war_1990", "dotcom_2000"]}}],
  "title": "titulo SEO max 70 caracteres", "caption": "caption con 1-2 emojis y pregunta final",
  "hashtags": ["#finanzas", "#inversion"],
  "scenes": [{{"visual_mode": "ai_3d_scene", "image_prompt": "...", "camera_motion": "zoom_in", "overlay_type": "year",
@@ -215,7 +296,7 @@ def stat_data(ds: dict, key: str, label: str) -> dict:
     elif key.endswith("year") or key == "years":
         d = {"value": v, "prefix": "", "suffix": " años" if key == "years" else "", "decimals": 0, "raw": True}
     else:
-        d = {"value": v, "prefix": cur, "suffix": "", "decimals": 0}
+        d = {"value": round_like_voice(v), "prefix": cur, "suffix": "", "decimals": 0}
     d.update({"label": label, "metric": f"{ds['id']}.{key}"})
     return d
 
@@ -320,6 +401,16 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
             break
     if missing:
         problems.append(f"marcadores desconocidos: {sorted(set(missing))}")
+    allowed = set()
+    for d in sb.get("datasets", []):
+        m = d.get("metrics", {})
+        allowed |= {m.get("start_year"), m.get("end_year")} | {int(c["month"][:4]) for c in d.get("contributions", []) if c.get("month")}
+        for mk in d.get("event_markers", []):
+            allowed |= {mk.get("year"), int(str(mk.get("trough_month", "0"))[:4] or 0)}
+    allowed |= {e.get("year") for e in CRASHES.values()} | {e.get("trough_year") for e in CRASHES.values()}
+    said = {int(y) for s in sc for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", s["narration"])}
+    if sb.get("datasets") and sb["datasets"][0].get("kind") == "compound_compare" and said - allowed:
+        problems.append(f"años en la narración que no están en los datos: {sorted(said - allowed)}")
     text = " ".join(s["narration"].lower() for s in sc)
     hits = [b for b in BANNED if re.search(rf"\b{re.escape(b)}\b", text)]
     if hits:
@@ -333,19 +424,20 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
 def fallback_raw() -> dict:
     ds = {"id": "d1", "kind": "compound_compare", "principal": 10000, "currency": "$", "start_year": 1990,
           "end_year": LAST_YEAR, "a": {"series": "sp500_tr", "label": "S&P 500"}, "b": {"series": "tbill_3m", "label": "Banco"},
-          "contributions": [{"year": 2000, "amount": 10000}, {"year": 2007, "amount": 10000}, {"year": 2020, "amount": 10000}],
+          "contributions": [{"event": "gulf_war_1990", "amount": 10000}, {"event": "dotcom_2000", "amount": 10000},
+                            {"event": "gfc_2008", "amount": 10000}, {"event": "covid_2020", "amount": 10000}],
           "event_markers": ["gulf_war_1990", "dotcom_2000", "gfc_2008", "covid_2020"]}
     P = "Stylized 3D clay character, a nervous middle-aged office worker in a grey suit, "
     scenes = [
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "clutching a briefcase of cash at the edge of a cliff at night, red storm clouds", "camera_motion": "zoom_in", "overlay_type": "text", "overlay_data": {"text": "EL PEOR TIMING"}, "sfx": "impact", "headline": "EL PEOR INVERSOR", "narration": "Este hombre invirtió justo antes de cada crash. Y aun así le ganó al banco."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "clutching a briefcase of cash at the edge of a cliff at night, red storm clouds", "camera_motion": "zoom_in", "overlay_type": "text", "overlay_data": {"text": "EL PEOR TIMING"}, "sfx": "impact", "headline": "EL PEOR INVERSOR", "narration": "Este hombre invirtió justo antes de cada desplome. Y aun así le ganó al banco."},
         {"visual_mode": "ai_3d_scene", "image_prompt": P + "signing papers at a desk under a single lamp, early nineties office", "camera_motion": "pan_right", "overlay_type": "year", "overlay_data": {"text": "1990"}, "sfx": "whoosh", "headline": "LA REGLA", "narration": "Su regla: diez mil dólares al S&P 500 y jamás vender."},
-        {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 1990, "sfx": "impact", "headline": "GUERRA DEL GOLFO", "narration": "Compra en 1990. Semanas después, la Guerra del Golfo tumba el mercado."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "staring at a glowing monitor, sweating, green light on his face, late nineties office", "camera_motion": "zoom_out", "overlay_type": "year", "overlay_data": {"text": "2000"}, "sfx": "riser", "headline": "OTRA VEZ", "narration": "En 2000 mete otros diez mil, en plena burbuja puntocom."},
+        {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 1990, "sfx": "impact", "headline": "GUERRA DEL GOLFO", "narration": "Julio de 1990: compra en el máximo. Llega la Guerra del Golfo y todo cae."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "staring at a glowing monitor, sweating, green light on his face, late nineties office", "camera_motion": "zoom_out", "overlay_type": "year", "overlay_data": {"text": "2000"}, "sfx": "riser", "headline": "OTRA VEZ", "narration": "Marzo de 2000: otros diez mil, en la cima de la burbuja puntocom."},
         {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2002, "sfx": "impact", "headline": "PUNTOCOM", "narration": "El índice cae casi a la mitad. Su cuenta baja a {d1.m2_value}."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "walking past a closed bank with boarded windows, falling autumn leaves, gloomy street", "camera_motion": "pan_left", "overlay_type": "year", "overlay_data": {"text": "2007"}, "sfx": "whoosh", "headline": "TERCERA COMPRA", "narration": "En 2007 compra otra vez, justo antes de la crisis financiera."},
-        {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2008, "sfx": "impact", "headline": "CRISIS 2008", "narration": "Lehman quiebra y su cartera queda en {d1.m3_value}. No vende."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "wearing a face mask, alone in an empty city square, pigeons flying, eerie calm", "camera_motion": "zoom_in", "overlay_type": "year", "overlay_data": {"text": "2020"}, "sfx": "whoosh", "headline": "PANDEMIA", "narration": "Enero de 2020, cuarta compra. Llega la pandemia."},
-        {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2020, "sfx": "impact", "headline": "COVID", "narration": "El mercado se desploma un tercio en un mes. Él no toca nada."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "walking past a closed bank with boarded windows, falling autumn leaves, gloomy street", "camera_motion": "pan_left", "overlay_type": "year", "overlay_data": {"text": "2007"}, "sfx": "whoosh", "headline": "TERCERA COMPRA", "narration": "Octubre de 2007: compra otra vez, justo antes de la crisis financiera."},
+        {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2009, "sfx": "impact", "headline": "CRISIS 2008", "narration": "Lehman quiebra y su cartera queda en {d1.m3_value}. No vende."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "wearing a face mask, alone in an empty city square, pigeons flying, eerie calm", "camera_motion": "zoom_in", "overlay_type": "year", "overlay_data": {"text": "2020"}, "sfx": "whoosh", "headline": "PANDEMIA", "narration": "Febrero de 2020, cuarta compra. Llega la pandemia."},
+        {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2020, "sfx": "impact", "headline": "COVID", "narration": "La bolsa se desploma un tercio en un mes. Él no toca nada."},
         {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "sfx": "riser", "headline": "HOY", "narration": "Aportó {d1.invested} en total. Hoy tiene {d1.final_a}."},
         {"visual_mode": "ai_3d_scene", "image_prompt": P + "standing in a sleepy bank lobby holding a tiny piggy bank, cold blue light, dusty counters", "camera_motion": "pan_up", "overlay_type": "stat", "overlay_data": {"metric": "d1.final_b|screen", "label": "en el banco"}, "sfx": "pop", "headline": "Y EL BANCO", "narration": "Ese mismo dinero en el banco serían apenas {d1.final_b}."},
         {"visual_mode": "full_chart", "type": "bar_chart", "dataset": "d1", "sfx": "pop", "headline": "MISMO DINERO", "narration": "Mismas fechas, mismo dinero, otra decisión."},
