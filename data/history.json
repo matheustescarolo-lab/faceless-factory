@@ -1,1 +1,18 @@
-{"videos": []}
+{
+  "videos": [
+    {
+      "date": "2026-11-27T00:30:29+00:00",
+      "topic": "El inversionista que compró el S&P 500 justo antes de cada crash y aun así le ganó al banco",
+      "title": "Compró antes de cada crash y venció al banco",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 54.4,
+      "vision_score": 10,
+      "published": false,
+      "upload": {
+        "error": "ninguna plataforma publico: {'youtube': '401 Client Error: Unauthorized for url: https://oauth2.googleapis.com/token'}"
+      }
+    }
+  ]
+}
