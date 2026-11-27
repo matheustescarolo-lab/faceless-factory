@@ -44,7 +44,7 @@ REFILL_CATEGORIES: list[tuple[str, str]] = [
     ("ahorro_periodico", "Aportes periódicos (mensuales o anuales) en S&P 500 vs banco vs oro en ventanas históricas desde 1985"),
     ("errores_inversionistas", "Errores clásicos y psicología del inversionista (vender en pánico, perseguir al ganador pasado, paralizarse)"),
     ("dividendos_reinvertidos", "El poder del S&P 500 con dividendos reinvertidos en décadas largas (90s, década perdida 2000-2009 y rebote)"),
-    ("tasas_e_inflacion_2022", "Ciclos de tasas de interés (era de tasas ~0% en 2009-2021 vs tasas ~5% en 2023-2025 y caída de 2022)"),
+    ("tasas_e_inflacion_2022", "Ciclos de tasas de interés (tasas casi cero en 2009-2015 y 2020-2021 vs ~5% en 2023-2025 y caída de 2022)"),
     ("comparativas_decadas", "Paradojas y '¿qué hubiera pasado si…?' comparando décadas o activos verificados (S&P 500, oro, banco)"),
 ]
 VALID_CATEGORIES = {k for k, _ in REFILL_CATEGORIES}

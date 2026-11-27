@@ -116,24 +116,38 @@ def contribution_month(c: dict) -> str | None:
     return None
 
 
+def series_last_month(spec: dict) -> str:
+    """Ultimo mes disponible para la serie (evita rellenar 2026 con 0% en series solo anuales como oro)."""
+    key = spec.get("series")
+    if key in MSERIES and MSERIES[key].get("returns"):
+        return max(MSERIES[key]["returns"])
+    if key in SERIES and SERIES[key].get("returns"):
+        return f"{max(int(y) for y in SERIES[key]['returns'])}-12"
+    return LAST_MONTH
+
+
 def simulate_monthly(ds: dict) -> dict:
     """Simulacion mes a mes (aportes en el mes exacto). La grafica muestra el valor cada enero + el ultimo mes."""
-    start = max(1985, min(int(ds.get("start_year", 1990)), LAST_YEAR - 3))
+    spec_a = ds.get("a", {"series": "sp500_tr"})
+    spec_b = ds.get("b", {"series": "tbill_3m"})
+    end_m = min(LAST_MONTH, series_last_month(spec_a), series_last_month(spec_b))
+    end_y = int(end_m[:4])
+    start = max(1985, min(int(ds.get("start_year", 1990)), min(LAST_YEAR, end_y) - 3))
     principal = float(ds.get("principal", 10000))
     contrib: dict[str, float] = {}
     first = None
     for c in ds.get("contributions", []):
         mm = contribution_month(c)
-        if mm and "1985-01" <= mm <= LAST_MONTH:
+        if mm and "1985-01" <= mm <= end_m:
             contrib[mm] = contrib.get(mm, 0) + float(c.get("amount", principal))
             first = min(first or mm, mm)
     start_m = first or ds.get("start_month") or f"{start}-01"  # con aportes, la simulacion arranca en el primero
     start = int(start_m[:4])
     if not contrib:
         contrib[start_m] = principal
-    months = month_range(start_m, LAST_MONTH)
-    ra, la, va = month_returns(ds.get("a", {"series": "sp500_tr"}), months)
-    rb, lb, vb = month_returns(ds.get("b", {"series": "tbill_3m"}), months)
+    months = month_range(start_m, end_m)
+    ra, la, va = month_returns(spec_a, months)
+    rb, lb, vb = month_returns(spec_b, months)
     a = b = inv = 0.0
     path_a, path_b = {}, {}
     for i, mm in enumerate(months):
@@ -142,36 +156,45 @@ def simulate_monthly(ds: dict) -> dict:
         a *= 1 + ra[i] / 100; b *= 1 + rb[i] / 100
         path_a[mm], path_b[mm] = a, b
     # puntos de la grafica: inicio + cada fin de año + ultimo mes
-    pts = [start_m] + [f"{y}-12" for y in range(start, int(LAST_MONTH[:4])) if f"{y}-12" in path_a and f"{y}-12" != start_m]
-    if pts[-1] != LAST_MONTH:
-        pts.append(LAST_MONTH)
+    pts = [start_m] + [f"{y}-12" for y in range(start, end_y) if f"{y}-12" in path_a and f"{y}-12" != start_m]
+    if pts[-1] != end_m:
+        pts.append(end_m)
     first_contrib = min(contrib)
     labels = [str(start)] + [str(int(p[:4]) + 1) if p.endswith("-12") else p[:4] for p in pts[1:]]
     if len(pts) > 2 and labels[-1] == labels[-2]:  # el ultimo mes cae en el mismo año que el cierre anterior
         del pts[-2], labels[-2]
     sa = [round(path_a[p] if p != start_m else contrib.get(start_m, 0), 2) for p in pts]
     sb_ = [round(path_b[p] if p != start_m else contrib.get(start_m, 0), 2) for p in pts]
+    a_key, b_key = spec_a.get("series"), spec_b.get("series")
     markers = []
-    for key in ds.get("event_markers", []):
-        ev = CRASHES.get(key if isinstance(key, str) else key.get("key", ""))
-        if not ev:
-            continue
-        tm = ev.get("trough_month") or f"{ev.get('trough_year', ev['year'])}-12"
-        if tm not in path_a or tm < first_contrib:
-            continue
-        ty = int(tm[:4])
-        idx = min(len(pts) - 1, max(1, next((i for i, p in enumerate(pts) if p >= tm), len(pts) - 1)))
-        markers.append({"key": key, "year": ev["year"], "index": idx, "label": f"{ev['label']} {ev['drawdown_pct']:.0f}%",
-                        "drawdown_pct": ev["drawdown_pct"], "value_a": round(path_a[tm], 2), "trough_month": tm, "color": CRASH})
-    markers.sort(key=lambda m: m["index"])
-    fa, fb = path_a[LAST_MONTH], path_b[LAST_MONTH]
+    # Los event_markers son caidas pico-a-valle del S&P 500 y el renderer los dibuja sobre series[0] ("a").
+    # Solo los adjuntamos cuando "a" es sp500_tr para no pintar caidas bursatiles sobre la curva del oro.
+    if a_key == "sp500_tr":
+        for key in ds.get("event_markers", []):
+            ev = CRASHES.get(key if isinstance(key, str) else key.get("key", ""))
+            if not ev:
+                continue
+            tm = ev.get("trough_month") or f"{ev.get('trough_year', ev['year'])}-12"
+            if tm not in path_a or tm < first_contrib:
+                continue
+            idx = min(len(pts) - 1, max(1, next((i for i, p in enumerate(pts) if p >= tm), len(pts) - 1)))
+            markers.append({"key": key, "year": ev["year"], "index": idx, "label": f"{ev['label']} {ev['drawdown_pct']:.0f}%",
+                            "drawdown_pct": ev["drawdown_pct"], "value_a": round(path_a[tm], 2), "trough_month": tm, "color": CRASH})
+        markers.sort(key=lambda m: m["index"])
+    fa, fb = path_a[end_m], path_b[end_m]
     years = round(len(months) / 12, 1)
+    annual_a = SERIES.get(a_key, SERIES.get("sp500_tr", {})).get("returns", {})
+    last_full_year = min(LAST_YEAR, end_y if end_m.endswith("-12") else end_y - 1)
+    worst_years = [annual_a.get(str(y), 0) for y in range(start, max(start, last_full_year) + 1)]
     m = {"final_a": round(fa, 2), "final_b": round(fb, 2), "invested": inv, "years": int(round(years)),
-         "start_year": start, "end_year": int(LAST_MONTH[:4]),
+         "start_year": start, "end_year": end_y,
          "gain_a_pct": round((fa / inv - 1) * 100, 1), "gain_b_pct": round((fb / inv - 1) * 100, 1),
-         "a_vs_b_pct": round((fa / fb - 1) * 100, 1), "diff_abs": round(fa - fb, 2),
+         "a_vs_b_pct": round((fa / fb - 1) * 100, 1),
+         "b_vs_a_pct": round((fb / fa - 1) * 100, 1),
+         "winner_vs_loser_pct": round((max(fa, fb) / min(fa, fb) - 1) * 100, 1) if min(fa, fb) > 0 else 0.0,
+         "diff_abs": round(abs(fa - fb), 2),
          "multiple_a": round(fa / inv, 2), "multiple_b": round(fb / inv, 2),
-         "worst_year_a_pct": min(SERIES.get("sp500_tr", {}).get("returns", {}).get(str(y), 0) for y in range(start, int(LAST_MONTH[:4])))}
+         "worst_year_a_pct": min(worst_years) if worst_years else 0}
     if len(contrib) == 1:
         m["cagr_a_pct"] = round(((fa / inv) ** (1 / years) - 1) * 100, 2)
         m["cagr_b_pct"] = round(((fb / inv) ** (1 / years) - 1) * 100, 2)
@@ -179,11 +202,26 @@ def simulate_monthly(ds: dict) -> dict:
         m[f"m{k}_value"] = mk["value_a"]
         m[f"m{k}_drop_pct"] = mk["drawdown_pct"]
         m[f"m{k}_year"] = mk["year"]
-    return {"currency": ds.get("currency", "$"), "labels": labels, "start_year": start, "end_year": int(LAST_MONTH[:4]),
-            "end_month": LAST_MONTH, "contributions": [{"month": k, "amount": v} for k, v in sorted(contrib.items())],
-            "a": {"label": la, "values": sa, "verified": va}, "b": {"label": lb, "values": sb_, "verified": vb},
+    uses_gold = "gold" in (a_key, b_key)
+    uses_sp = "sp500_tr" in (a_key, b_key)
+    if not (va or vb):
+        src = "supuesto del guion"
+        chart_src = "Cifras ilustrativas"
+    elif uses_gold and uses_sp:
+        src = MARKET.get("source") or MONTHLY.get("source")
+        chart_src = "Datos históricos (oro anual) · NYU Stern y Shiller (Yale)"
+    elif uses_gold:
+        src = MARKET.get("source") or MONTHLY.get("source")
+        chart_src = "Datos históricos (oro anual) · NYU Stern-Damodaran"
+    else:
+        src = MONTHLY.get("source")
+        chart_src = "Datos mensuales con dividendos · Shiller (Yale) y NYU Stern"
+    return {"currency": ds.get("currency", "$"), "labels": labels, "start_year": start, "end_year": end_y,
+            "end_month": end_m, "contributions": [{"month": k, "amount": v} for k, v in sorted(contrib.items())],
+            "a": {"label": la, "values": sa, "verified": va, "series": a_key},
+            "b": {"label": lb, "values": sb_, "verified": vb, "series": b_key},
             "event_markers": markers, "metrics": m, "verified": va and vb,
-            "source": MONTHLY.get("source") if (va or vb) else "supuesto del guion"}
+            "source": src, "chart_source": chart_src}
 
 
 def compute_dataset(ds: dict) -> dict:
@@ -233,16 +271,38 @@ def fill(text: str, ds_by_id: dict, missing: list) -> str:
 
 
 def metric_keys_help() -> str:
-    return ("final_a, final_b (valor final A y B), invested (total aportado), diff_abs (A-B), gain_a_pct, gain_b_pct, "
-            "a_vs_b_pct (cuanto mas tiene A que B), multiple_a, multiple_b, years, start_year, end_year, worst_year_a_pct, "
+    return ("final_a, final_b (valor final A y B), invested (total aportado), diff_abs (diferencia positiva |A-B|), "
+            "gain_a_pct, gain_b_pct, a_vs_b_pct (cuanto mas tiene A que B; solo usar si A > B), "
+            "b_vs_a_pct (cuanto mas tiene B que A), winner_vs_loser_pct (ventaja porcentual positiva del ganador), "
+            "multiple_a, multiple_b, years, start_year, end_year, worst_year_a_pct, "
             "cagr_a_pct/cagr_b_pct (solo si no hay aportes extra), m1_value/m1_drop_pct/m1_year ... (valor de A en el "
-            "minimo del evento N, caida y año, en orden cronologico)")
+            "minimo del evento N, caida y año, en orden cronologico; solo disponibles si A es sp500_tr)")
+
+
+def verified_facts_brief() -> str:
+    """Resumen compacto de $10,000 invertidos en ventanas clave para que el LLM conozca al ganador real."""
+    if not SERIES:
+        return ""
+    lines = []
+    for y0, y1 in ((1985, LAST_YEAR), (2000, LAST_YEAR), (2011, LAST_YEAR), (2020, LAST_YEAR)):
+        parts = []
+        for k in ("sp500_tr", "gold", "tbill_3m"):
+            r = SERIES.get(k, {}).get("returns", {})
+            if all(str(y) in r for y in range(y0, y1 + 1)):
+                val = 10000.0
+                for y in range(y0, y1 + 1):
+                    val *= 1 + float(r[str(y)]) / 100
+                parts.append(f"{SERIES[k]['label']}=${round(val):,}")
+        if parts:
+            lines.append(f"  {y0}-{y1}: " + ", ".join(parts))
+    return "\n".join(lines)
 
 
 # ============================================================== prompt unico
 def prompt_all(topic: dict, language: str, feedback: str = "") -> str:
     cat_series = {k: v["desc"] for k, v in SERIES.items()}
     cat_crash = {k: f"{v['label']} ({v['year']}, {v['drawdown_pct']}%)" for k, v in CRASHES.items()}
+    facts = verified_facts_brief()
     return f"""Eres guionista de Reels/Shorts de finanzas en español latino ({language}).
 Tema: "{topic['topic']}"
 {('Pista: ' + topic['angle_hint']) if topic.get('angle_hint') else ''}
@@ -250,10 +310,13 @@ Tema: "{topic['topic']}"
 1) Diseña un CASO DE ESTUDIO concreto (protagonista arquetipo, fechas, regla del experimento).
 2) Define el dataset. Series VERIFICADAS disponibles (rendimiento anual {min(int(y) for y in SERIES['sp500_tr']['returns'])}-{LAST_YEAR}):
 {json.dumps(cat_series, ensure_ascii=False)}
-Eventos de caida verificados (usa sus claves): {json.dumps(cat_crash, ensure_ascii=False)}
-Los datos son MENSUALES: una compra con {{"event": "clave"}} ocurre en el mes exacto del pico de ese evento;
+Referencia real de $10,000 invertidos (para que NUNCA te equivoques de ganador):
+{facts}
+Eventos de caida verificados (usa sus claves SOLO si "a" es "sp500_tr"; si "a" es "gold" deja event_markers en [] y no uses m1_*): {json.dumps(cat_crash, ensure_ascii=False)}
+Los datos son MENSUALES para sp500_tr y tbill_3m (hasta {LAST_MONTH}) y ANUALES para gold (hasta {LAST_YEAR}): cuando un dataset usa "gold", ambas series se comparan hasta cierre de {LAST_YEAR}. Una compra con {{"event": "clave"}} ocurre en el mes exacto del pico de ese evento;
 con {{"year": Y, "month_num": M}} en ese mes. Los años que diga la narración deben ser los del dataset.
 Si el tema no encaja con esas series, usa "annual_rate" (supuesto) o kind "values_compare".
+IMPORTANTE: Tu historia y titulares SIEMPRE deben reflejar al ganador REAL según los datos anteriores (por ejemplo, entre 2000-{LAST_YEAR} y 2020-{LAST_YEAR} el oro ganó al S&P 500; entre 1985-{LAST_YEAR} el S&P 500 ganó al oro y el oro ganó al banco). Pon al ganador en "a" siempre que no necesites event_markers del S&P 500; si "b" gana, usa b_vs_a_pct o winner_vs_loser_pct (nunca a_vs_b_pct negativo).
 3) Escribe el guion: 135-155 palabras en total, 12-15 micro-escenas de 2.5-4.5 s (8-14 palabras cada una).
 Estructura: 0-3 s gancho con paradoja concreta; setup del personaje y la regla; escalada con 3-4 hitos (cada hito
 = una escena full_chart line_chart con "focus_year"); revelacion final vs banco; leccion seca de una frase.
@@ -301,11 +364,17 @@ def stat_data(ds: dict, key: str, label: str) -> dict:
     return d
 
 
-def resolve_metric(ref: str, ds_by_id: dict) -> tuple[dict, str]:
+METRIC_ALIASES = {"principal": "invested", "initial": "invested", "aporte": "invested", "total_invested": "invested"}
+
+
+def resolve_metric(ref: str, ds_by_id: dict, missing: list[str] | None = None) -> tuple[dict, str]:
     ds_id, _, key = str(ref or "").split("|")[0].partition(".")
+    key = METRIC_ALIASES.get(key, key)
     ds = ds_by_id.get(ds_id) or next(iter(ds_by_id.values()))
     if key not in ds["metrics"]:
-        key = "a_vs_b_pct" if "a_vs_b_pct" in ds["metrics"] else next(iter(ds["metrics"]))
+        if missing is not None and ref:
+            missing.append(f"{{{ref}}}")
+        key = "winner_vs_loser_pct" if "winner_vs_loser_pct" in ds["metrics"] else next(iter(ds["metrics"]))
     return ds, key
 
 
@@ -335,7 +404,7 @@ def chart_data(scene: dict, ds: dict, prev_focus: dict) -> dict:
             "series": [{"name": ds["a"]["label"], "values": ds["a"]["values"], "color": ca},
                        {"name": ds["b"]["label"], "values": ds["b"]["values"], "color": cb}],
             "event_markers": ds["event_markers"], "reveal_from": start, "focus_index": focus,
-            "source": "Datos mensuales con dividendos · Shiller (Yale) y NYU Stern" if ds.get("verified") else "Cifras ilustrativas"}
+            "source": ds.get("chart_source") or ("Datos mensuales con dividendos · Shiller (Yale) y NYU Stern" if ds.get("verified") else "Cifras ilustrativas")}
 
 
 def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict) -> tuple[dict, list[str]]:
@@ -358,7 +427,7 @@ def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict) -> tuple[
             ot = s.get("overlay_type") if s.get("overlay_type") in OVERLAYS else "none"
             od = s.get("overlay_data") or {}
             if ot == "stat" and od.get("metric"):
-                ds, key = resolve_metric(od["metric"], ds_by_id)
+                ds, key = resolve_metric(od["metric"], ds_by_id, missing)
                 od = stat_data(ds, key, fill(str(od.get("label", "")), ds_by_id, missing))
             elif ot in ("year", "text"):
                 od = {"text": fill(str(od.get("text", "")), ds_by_id, missing)[:28]}
@@ -368,7 +437,7 @@ def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict) -> tuple[
         else:
             sc["type"] = s.get("type") if s.get("type") in CHART_TYPES else "line_chart"
             if sc["type"] == "stat":
-                ds, key = resolve_metric(s.get("metric"), ds_by_id)
+                ds, key = resolve_metric(s.get("metric"), ds_by_id, missing)
                 sc["data"] = stat_data(ds, key, fill(str(s.get("label", "")), ds_by_id, missing))
             else:
                 sc["focus_year"] = s.get("focus_year")
@@ -407,7 +476,12 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
         allowed |= {m.get("start_year"), m.get("end_year")} | {int(c["month"][:4]) for c in d.get("contributions", []) if c.get("month")}
         for mk in d.get("event_markers", []):
             allowed |= {mk.get("year"), int(str(mk.get("trough_month", "0"))[:4] or 0)}
-    allowed |= {e.get("year") for e in CRASHES.values()} | {e.get("trough_year") for e in CRASHES.values()}
+    for e in CRASHES.values():
+        y0, y1 = e.get("year"), e.get("trough_year") or e.get("year")
+        if y0 and y1:
+            allowed |= set(range(int(y0), int(y1) + 1))
+        for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", str(e.get("label", ""))):
+            allowed.add(int(y))
     said = {int(y) for s in sc for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", s["narration"])}
     if sb.get("datasets") and sb["datasets"][0].get("kind") == "compound_compare" and said - allowed:
         problems.append(f"años en la narración que no están en los datos: {sorted(said - allowed)}")

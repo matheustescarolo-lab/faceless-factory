@@ -69,8 +69,8 @@
     },
     {
       "id": "seed08",
-      "topic": "Diez años de oro sin ganar nada: 2011 a 2020",
-      "angle_hint": "El activo seguro también tiene décadas perdidas",
+      "topic": "Ocho años de oro sin ganar nada: 2012 a 2019",
+      "angle_hint": "El activo refugio pasó de 2012 a 2019 en números rojos mientras la bolsa subía",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00"
@@ -86,7 +86,7 @@
     {
       "id": "seed10",
       "topic": "La burbuja puntocom: cuánto tardó el S&P 500 en recuperarse",
-      "angle_hint": "Trece años para volver al punto de partida",
+      "angle_hint": "Seis años para recuperar el máximo de 2000 con dividendos reinvertidos y luego el golpe de 2008",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00"
@@ -169,8 +169,8 @@
     {
       "id": "v04",
       "category": "bonos_vs_acciones",
-      "topic": "Los trece años en que el banco pagó casi cero: de 2009 a 2021",
-      "angle_hint": "Mientras los bonos del Tesoro a 3 meses apenas sumaron un 6% en trece años, el S&P 500 multiplicó el capital",
+      "topic": "Los años en que el banco pagó casi cero: 2009-2015 y 2020-2021",
+      "angle_hint": "De 2009 a 2015 los bonos del Tesoro a 3 meses pagaron menos de 0.2% anual y volvieron cerca de cero en 2020-2021 frente al S&P 500",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
@@ -188,7 +188,7 @@
       "id": "v06",
       "category": "ahorro_periodico",
       "topic": "Invertir mil dólares cada enero desde 2000: S&P 500 contra oro",
-      "angle_hint": "Dos ahorradores constantes arrancan en la cima puntocom y compiten hasta hoy con datos reales",
+      "angle_hint": "Dos ahorradores constantes arrancan en el año de la burbuja puntocom y compiten hasta el cierre de 2025 con datos reales",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
@@ -278,7 +278,7 @@
       "id": "v16",
       "category": "ahorro_periodico",
       "topic": "Ahorrar 500 dólares cada enero desde 1985 en el banco contra invertirlos en el S&P 500",
-      "angle_hint": "Cuarenta aportes anuales modestos que muestran la distancia brutal entre liquidez y crecimiento compuesto",
+      "angle_hint": "Más de cuarenta aportes anuales modestos que muestran la distancia brutal entre liquidez y crecimiento compuesto",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T04:45:00+00:00"
