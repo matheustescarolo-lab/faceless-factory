@@ -27,6 +27,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import HISTORY, OUTPUT, ROOT, WORK, env, find_binary, gemini_generate, is_dry_run, load_json, log, parse_json_loose, save_json  # noqa: E402
+from palettes import base_palette_index, last_used_palette_id, load_palettes  # noqa: E402
 
 STAGE = "batch"
 QUEUE = WORK / "topics_queue.json"
@@ -187,16 +188,28 @@ Devuelve SOLO JSON (lista de {n} objetos):
 
 
 def pick_next_pending(q: dict) -> dict | None:
-    """Toma el siguiente pendiente evitando repetir la misma categoría del último video terminado."""
+    """Toma el siguiente pendiente evitando repetir la misma categoría o paleta del último video terminado."""
     pending = [t for t in q["topics"] if t["status"] == "pending"]
     if not pending:
         return None
     done_with_cat = [t for t in q["topics"] if t["status"] == "done" and t.get("category")]
     last_cat = done_with_cat[-1]["category"] if done_with_cat else None
-    if last_cat:
+    last_pal = last_used_palette_id()
+    palettes = load_palettes()
+
+    def pal_id(t: dict) -> str:
+        return palettes[base_palette_index(str(t.get("id") or t["topic"]), len(palettes))]["id"]
+
+    if last_cat or last_pal:
         for t in pending:
-            if t.get("category") and t["category"] != last_cat:
+            cat_ok = not last_cat or (t.get("category") and t["category"] != last_cat)
+            pal_ok = not last_pal or pal_id(t) != last_pal
+            if cat_ok and pal_ok:
                 return t
+        if last_cat:
+            for t in pending:
+                if t.get("category") and t["category"] != last_cat:
+                    return t
     return pending[0]
 
 

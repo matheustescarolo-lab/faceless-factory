@@ -1,7 +1,7 @@
 import React, {useMemo} from 'react';
 import {spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Word} from '../types';
-import {COLORS, FONT, SAFE} from '../theme';
+import {FONT, SAFE, usePalette} from '../theme';
 
 type Chunk = {words: Word[]; start: number; end: number};
 
@@ -33,6 +33,7 @@ const isKeyword = (t: string) => /\d|%|\$|€/.test(t);
 export const Subtitles: React.FC<{words: Word[]}> = ({words}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
+  const palette = usePalette();
   const t = frame / fps;
   const chunks = useMemo(() => buildChunks(words), [words]);
 
@@ -43,21 +44,31 @@ export const Subtitles: React.FC<{words: Word[]}> = ({words}) => {
   const longest = Math.max(...chunk.words.map((w) => w.text.length));
   const size = chunk.words.reduce((n, w) => n + w.text.length + 1, 0) > 14 || longest > 11 ? 74 : 84;
 
+  const boxStyle: React.CSSProperties =
+    palette.subtitleStyle === 'sharp'
+      ? {padding: '10px 26px', borderRadius: 10, background: palette.subtitleBg, borderBottom: `6px solid ${palette.accent}`}
+      : palette.subtitleStyle === 'outline'
+        ? {padding: '6px 14px', borderRadius: 0, background: 'transparent'}
+        : palette.subtitleStyle === 'glow'
+          ? {padding: '10px 24px', borderRadius: 28, background: palette.subtitleBg, border: `3px solid ${palette.accent}`, boxShadow: `0 0 28px ${palette.glowColor}`}
+          : {padding: '10px 22px', borderRadius: 26, background: palette.subtitleBg};
+
   return (
     <div style={{position: 'absolute', left: SAFE.left, right: SAFE.right, top: CENTER_Y - 70, height: 140,
       display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
       <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', rowGap: 4,
-        padding: '10px 22px', borderRadius: 26, background: 'rgba(5,5,12,0.42)',
+        ...boxStyle,
         transform: `scale(${0.75 + 0.25 * pop})`, opacity: Math.min(1, pop * 1.6)}}>
         {chunk.words.map((w, i) => {
           const active = t >= w.start - 0.03 && t < w.end + 0.05;
           const said = t >= w.start - 0.03;
-          const color = active ? COLORS.accent : isKeyword(w.text) ? COLORS.win : COLORS.white;
+          const color = active ? palette.subtitleActive : isKeyword(w.text) ? palette.subtitleKeyword : palette.white;
           return (
             <span key={i} style={{
               fontFamily: FONT, fontWeight: 900, fontSize: size, lineHeight: 1.1, textTransform: 'uppercase',
               color, opacity: said ? 1 : 0.55, margin: '0 16px',
-              WebkitTextStroke: '12px #0b0b1e', paintOrder: 'stroke fill', textShadow: '0 8px 0 rgba(0,0,0,0.5)',
+              WebkitTextStroke: `${palette.subtitleStyle === 'outline' ? 15 : 12}px ${palette.ink}`,
+              paintOrder: 'stroke fill', textShadow: '0 8px 0 rgba(0,0,0,0.55)',
               transform: `scale(${active ? 1.07 : 1})`, display: 'inline-block', whiteSpace: 'nowrap',
             }}>{w.text}</span>
           );

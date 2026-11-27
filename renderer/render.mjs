@@ -32,6 +32,9 @@ fs.rmSync(publicScenes, {recursive: true, force: true});
 fs.mkdirSync(publicScenes, {recursive: true});
 for (const sc of props.scenes ?? []) {
   if (!sc.imagePath) continue;
+  if (sc.imagePath.startsWith('library/') && fs.existsSync(path.join(here, 'public', sc.imagePath))) {
+    continue;
+  }
   const src = path.join(root, 'work', sc.imagePath);
   if (!fs.existsSync(src)) {
     console.warn(`[render] falta ${src}; la escena ${sc.id} ira sin imagen`);

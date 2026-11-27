@@ -26,6 +26,9 @@ if (props.audio) {
 }
 for (const sc of props.scenes) {
   if (!sc.imagePath) continue;
+  if (sc.imagePath.startsWith('library/') && fs.existsSync(path.join(here, 'public', sc.imagePath))) {
+    continue;
+  }
   const src = path.join(root, 'work', sc.imagePath);
   if (fs.existsSync(src)) {
     fs.copyFileSync(src, path.join(publicWork, 'scenes', path.basename(src)));

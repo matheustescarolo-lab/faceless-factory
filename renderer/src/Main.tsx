@@ -8,19 +8,71 @@ import {LineChartScene, frameReaching} from './scenes/LineChart';
 import {Scene3D} from './scenes/Scene3D';
 import {IconsScene, StatScene} from './scenes/Stat';
 import {Scene, VideoProps} from './types';
-import {COLORS, FONT} from './theme';
+import {FONT, Palette, ThemeContext, TransitionStyle, resolvePalette, usePalette} from './theme';
 
-const SceneWrap: React.FC<{children: React.ReactNode; durationFrames: number; index: number; full: boolean}> = ({children, durationFrames, index, full}) => {
+const SceneWrap: React.FC<{children: React.ReactNode; durationFrames: number; index: number; full: boolean; transition: TransitionStyle}> = ({
+  children, durationFrames, index, full, transition,
+}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   if (full) {
-    // escenas 3D a pantalla completa: corte con destello breve (sin deslizar)
-    const o = index === 0 ? 1 : interpolate(frame, [0, 4], [0, 1], {extrapolateRight: 'clamp'});
-    return <AbsoluteFill style={{opacity: o, transform: `scale(${1.04 - 0.04 * o})`}}>{children}</AbsoluteFill>;
+    if (index === 0) return <AbsoluteFill>{children}</AbsoluteFill>;
+    const o = interpolate(frame, [0, 5], [0, 1], {extrapolateRight: 'clamp'});
+    if (transition === 'rise') {
+      return <AbsoluteFill style={{opacity: o, transform: `translateY(${(1 - o) * 48}px) scale(${1.03 - 0.03 * o})`}}>{children}</AbsoluteFill>;
+    }
+    if (transition === 'wipe') {
+      const pct = (1 - o) * 18;
+      return <AbsoluteFill style={{opacity: o, clipPath: `inset(${pct}% 0% ${pct}% 0%)`}}>{children}</AbsoluteFill>;
+    }
+    if (transition === 'zoom') {
+      return <AbsoluteFill style={{opacity: o, transform: `scale(${0.94 + 0.06 * o})`}}>{children}</AbsoluteFill>;
+    }
+    return <AbsoluteFill style={{opacity: o, transform: `scale(${1.05 - 0.05 * o})`}}>{children}</AbsoluteFill>;
   }
   const enter = index === 0 ? 1 : spring({frame, fps, config: {damping: 15, stiffness: 130}});
   const exit = interpolate(frame, [durationFrames - 5, durationFrames], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
   const dir = index % 2 ? -1 : 1;
+
+  if (transition === 'zoom') {
+    return (
+      <AbsoluteFill style={{opacity: Math.min(exit, enter * 1.4), transform: `scale(${0.76 + 0.24 * enter})`}}>
+        {children}
+      </AbsoluteFill>
+    );
+  }
+  if (transition === 'rise') {
+    return (
+      <AbsoluteFill style={{opacity: Math.min(exit, enter * 1.3), transform: `translateY(${(1 - enter) * 420}px) scale(${0.94 + 0.06 * enter})`}}>
+        {children}
+      </AbsoluteFill>
+    );
+  }
+  if (transition === 'flip') {
+    return (
+      <AbsoluteFill style={{
+        opacity: Math.min(exit, enter * 1.4),
+        transform: `perspective(1400px) rotateY(${(1 - enter) * 32 * dir}deg) scale(${0.9 + 0.1 * enter})`,
+      }}>
+        {children}
+      </AbsoluteFill>
+    );
+  }
+  if (transition === 'wipe') {
+    const clip = Math.max(0, (1 - enter) * 100);
+    return (
+      <AbsoluteFill style={{opacity: exit, clipPath: dir > 0 ? `inset(0 ${clip}% 0 0)` : `inset(0 0 0 ${clip}%)`}}>
+        {children}
+      </AbsoluteFill>
+    );
+  }
+  if (transition === 'fade_scale') {
+    return (
+      <AbsoluteFill style={{opacity: Math.min(exit, enter), transform: `scale(${1.08 - 0.08 * enter})`}}>
+        {children}
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{opacity: exit, transform: `translateX(${(1 - enter) * 1080 * dir}px) scale(${0.92 + 0.08 * enter})`}}>
       {children}
@@ -71,7 +123,7 @@ const sfxFor = (scene: Scene, dur: number): Hit[] => {
 const musicVolumeAt = (frame: number, fps: number, total: number, scenes: Scene[], base: number) => {
   const t = frame / fps;
   const RAMP = 0.25;
-  const DUCK = 0.32; // la musica baja al 32 % mientras hay voz
+  const DUCK = 0.32;
   let speech = 0;
   for (const s of scenes) {
     if (s.audio_start == null || s.audio_dur == null) continue;
@@ -87,38 +139,43 @@ const musicVolumeAt = (frame: number, fps: number, total: number, scenes: Scene[
 const ProgressBar: React.FC = () => {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
-  return <div style={{position: 'absolute', top: 0, left: 0, height: 12, width: `${(frame / durationInFrames) * 100}%`, background: COLORS.accent}} />;
+  const palette = usePalette();
+  return <div style={{position: 'absolute', top: 0, left: 0, height: 12, width: `${(frame / durationInFrames) * 100}%`, background: palette.accent}} />;
 };
 
-export const Main: React.FC<VideoProps> = ({scenes, words, audio, music, musicVolume = 0.16, fps, durationInFrames, brandHandle}) => {
+export const Main: React.FC<VideoProps> = (props) => {
+  const {scenes, words, audio, music, musicVolume = 0.16, fps, durationInFrames, brandHandle} = props;
+  const palette = resolvePalette((props as VideoProps & {palette?: Partial<Palette>}).palette);
   return (
-    <AbsoluteFill style={{fontFamily: FONT, backgroundColor: COLORS.bgTop}}>
-      <Background />
-      {scenes.map((scene, i) => {
-        const from = Math.round(scene.start * fps);
-        const next = scenes[i + 1];
-        const until = next ? Math.round(next.start * fps) : from + Math.round(scene.duration * fps);
-        const dur = Math.max(1, until - from);
-        const full = scene.visual_mode === 'ai_3d_scene' || scene.type === 'scene3d';
-        return (
-          <Sequence key={scene.id} from={from} durationInFrames={dur} name={`${scene.id}-${scene.type}`}>
-            <SceneWrap durationFrames={dur} index={i} full={full}>{renderScene(scene, dur, brandHandle)}</SceneWrap>
-            {sfxFor(scene, dur).map((s, k) => (
-              <Sequence key={k} from={s.offset} layout="none">
-                <Html5Audio src={staticFile(`assets/${s.file}`)} volume={s.volume} />
-              </Sequence>
-            ))}
-          </Sequence>
-        );
-      })}
-      <Subtitles words={words} />
-      <ProgressBar />
-      <div style={{position: 'absolute', top: 40, right: 40, fontFamily: FONT, fontWeight: 800, fontSize: 30, color: 'rgba(255,255,255,0.55)'}}>{brandHandle}</div>
-      {music ? (
-        <Html5Audio src={staticFile(music)} loop loopVolumeCurveBehavior="extend"
-          volume={(f) => musicVolumeAt(f, fps, durationInFrames, scenes, musicVolume)} />
-      ) : null}
-      {audio ? <Html5Audio src={staticFile(audio)} /> : null}
-    </AbsoluteFill>
+    <ThemeContext.Provider value={palette}>
+      <AbsoluteFill style={{fontFamily: FONT, backgroundColor: palette.bgTop}}>
+        <Background />
+        {scenes.map((scene, i) => {
+          const from = Math.round(scene.start * fps);
+          const next = scenes[i + 1];
+          const until = next ? Math.round(next.start * fps) : from + Math.round(scene.duration * fps);
+          const dur = Math.max(1, until - from);
+          const full = scene.visual_mode === 'ai_3d_scene' || scene.type === 'scene3d';
+          return (
+            <Sequence key={scene.id} from={from} durationInFrames={dur} name={`${scene.id}-${scene.type}`}>
+              <SceneWrap durationFrames={dur} index={i} full={full} transition={palette.transition}>{renderScene(scene, dur, brandHandle)}</SceneWrap>
+              {sfxFor(scene, dur).map((s, k) => (
+                <Sequence key={k} from={s.offset} layout="none">
+                  <Html5Audio src={staticFile(`assets/${s.file}`)} volume={s.volume} />
+                </Sequence>
+              ))}
+            </Sequence>
+          );
+        })}
+        <Subtitles words={words} />
+        <ProgressBar />
+        <div style={{position: 'absolute', top: 40, right: 40, fontFamily: FONT, fontWeight: 800, fontSize: 30, color: 'rgba(255,255,255,0.55)'}}>{brandHandle}</div>
+        {music ? (
+          <Html5Audio src={staticFile(music)} loop loopVolumeCurveBehavior="extend"
+            volume={(f) => musicVolumeAt(f, fps, durationInFrames, scenes, musicVolume)} />
+        ) : null}
+        {audio ? <Html5Audio src={staticFile(audio)} /> : null}
+      </AbsoluteFill>
+    </ThemeContext.Provider>
   );
 };

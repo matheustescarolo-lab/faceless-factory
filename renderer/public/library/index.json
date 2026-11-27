@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "style": "3D Pixar cinematic vertical 9:16",
+  "count": 14,
+  "images": [
+    {
+      "id": "lib_001",
+      "file": "001_gold_vault.webp",
+      "path": "library/001_gold_vault.webp",
+      "cluster": "oro",
+      "mood": "warm",
+      "tags": [
+        "oro",
+        "gold",
+        "lingotes",
+        "bullion",
+        "boveda",
+        "vault",
+        "refugio",
+        "riqueza",
+        "seguro",
+        "metal",
+        "warm"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 62364
+    },
+    {
+      "id": "lib_002",
+      "file": "002_gold_bars_hands.webp",
+      "path": "library/002_gold_bars_hands.webp",
+      "cluster": "oro",
+      "mood": "warm",
+      "tags": [
+        "oro",
+        "gold",
+        "lingote",
+        "manos",
+        "valor",
+        "refugio",
+        "riqueza",
+        "inversionista",
+        "peso",
+        "warm"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 30638
+    },
+    {
+      "id": "lib_003",
+      "file": "003_gold_coins_mountain.webp",
+      "path": "library/003_gold_coins_mountain.webp",
+      "cluster": "oro",
+      "mood": "vibrant",
+      "tags": [
+        "oro",
+        "gold",
+        "monedas",
+        "coins",
+        "tesoro",
+        "riqueza",
+        "acumulacion",
+        "brillo",
+        "ganancia",
+        "vibrant"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 95620
+    },
+    {
+      "id": "lib_004",
+      "file": "004_gold_vs_emerald_orb.webp",
+      "path": "library/004_gold_vs_emerald_orb.webp",
+      "cluster": "oro",
+      "mood": "dramatic",
+      "tags": [
+        "oro",
+        "gold",
+        "comparativa",
+        "duelo",
+        "bolsa",
+        "sp500",
+        "decision",
+        "balanza",
+        "vs",
+        "dramatic"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 21426
+    },
+    {
+      "id": "lib_005",
+      "file": "005_gold_scale_balance.webp",
+      "path": "library/005_gold_scale_balance.webp",
+      "cluster": "oro",
+      "mood": "warm",
+      "tags": [
+        "oro",
+        "gold",
+        "balanza",
+        "equilibrio",
+        "comparativa",
+        "valor",
+        "peso",
+        "metal",
+        "justicia",
+        "warm"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 43944
+    },
+    {
+      "id": "lib_006",
+      "file": "006_gold_dusty_shelf.webp",
+      "path": "library/006_gold_dusty_shelf.webp",
+      "cluster": "oro",
+      "mood": "moody",
+      "tags": [
+        "oro",
+        "gold",
+        "estancado",
+        "espera",
+        "polvo",
+        "aburrido",
+        "decada",
+        "perdida",
+        "lento",
+        "moody"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 41520
+    },
+    {
+      "id": "lib_008",
+      "file": "008_gold_sunrise_horizon.webp",
+      "path": "library/008_gold_sunrise_horizon.webp",
+      "cluster": "oro",
+      "mood": "hopeful",
+      "tags": [
+        "oro",
+        "gold",
+        "amanecer",
+        "auge",
+        "boom",
+        "crecimiento",
+        "brillo",
+        "horizonte",
+        "futuro",
+        "hopeful"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 90712
+    },
+    {
+      "id": "lib_009",
+      "file": "009_gold_investor_admiring.webp",
+      "path": "library/009_gold_investor_admiring.webp",
+      "cluster": "oro",
+      "mood": "warm",
+      "tags": [
+        "oro",
+        "gold",
+        "inversionista",
+        "hombre",
+        "feliz",
+        "orgullo",
+        "refugio",
+        "riqueza",
+        "sonrisa",
+        "warm"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 64660
+    },
+    {
+      "id": "lib_010",
+      "file": "010_gold_falling_bars.webp",
+      "path": "library/010_gold_falling_bars.webp",
+      "cluster": "oro",
+      "mood": "tense",
+      "tags": [
+        "oro",
+        "gold",
+        "caida",
+        "desplome",
+        "crash",
+        "2013",
+        "perdida",
+        "riesgo",
+        "peligro",
+        "tense"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 28026
+    },
+    {
+      "id": "lib_011",
+      "file": "011_gold_safe_open.webp",
+      "path": "library/011_gold_safe_open.webp",
+      "cluster": "oro",
+      "mood": "warm",
+      "tags": [
+        "oro",
+        "gold",
+        "caja_fuerte",
+        "banco",
+        "seguridad",
+        "ahorro",
+        "proteccion",
+        "boveda",
+        "warm"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 43308
+    },
+    {
+      "id": "lib_012",
+      "file": "012_gold_river_glow.webp",
+      "path": "library/012_gold_river_glow.webp",
+      "cluster": "oro",
+      "mood": "vibrant",
+      "tags": [
+        "oro",
+        "gold",
+        "brillo",
+        "flujo",
+        "abundancia",
+        "boom",
+        "exito",
+        "riqueza",
+        "futuro",
+        "vibrant"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 46192
+    },
+    {
+      "id": "lib_016",
+      "file": "016_stock_exchange_facade.webp",
+      "path": "library/016_stock_exchange_facade.webp",
+      "cluster": "wall_street",
+      "mood": "warm",
+      "tags": [
+        "wall_street",
+        "bolsa",
+        "edificio",
+        "mercado",
+        "sp500",
+        "finanzas",
+        "historia",
+        "columnas",
+        "warm"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 82960
+    },
+    {
+      "id": "lib_018",
+      "file": "018_financial_skyline_dawn.webp",
+      "path": "library/018_financial_skyline_dawn.webp",
+      "cluster": "wall_street",
+      "mood": "hopeful",
+      "tags": [
+        "wall_street",
+        "ciudad",
+        "rascacielos",
+        "mercado",
+        "futuro",
+        "crecimiento",
+        "horizonte",
+        "finanzas",
+        "hopeful"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 99376
+    },
+    {
+      "id": "lib_019",
+      "file": "019_investor_looking_up_towers.webp",
+      "path": "library/019_investor_looking_up_towers.webp",
+      "cluster": "wall_street",
+      "mood": "contemplative",
+      "tags": [
+        "wall_street",
+        "inversionista",
+        "joven",
+        "rascacielos",
+        "bolsa",
+        "futuro",
+        "ambicion",
+        "ciudad",
+        "contemplative"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 74270
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
-import {COLORS} from '../theme';
+import {usePalette} from '../theme';
 
 const Cube: React.FC<{size: number; x: number; y: number; color: string; speed: number; phase: number}> = ({size, x, y, color, speed, phase}) => {
   const frame = useCurrentFrame();
@@ -29,29 +29,30 @@ const Cube: React.FC<{size: number; x: number; y: number; color: string; speed: 
 
 export const Background: React.FC = () => {
   const frame = useCurrentFrame();
+  const palette = usePalette();
   const shift = (frame * 4) % 120;
-  const hue = interpolate(Math.sin(frame / 90), [-1, 1], [-12, 12]);
+  const hue = interpolate(Math.sin(frame / 90), [-1, 1], [-10, 10]);
   return (
-    <AbsoluteFill style={{background: `linear-gradient(180deg, ${COLORS.bgTop} 0%, ${COLORS.bgBottom} 100%)`, overflow: 'hidden'}}>
+    <AbsoluteFill style={{background: `linear-gradient(180deg, ${palette.bgTop} 0%, ${palette.bgBottom} 100%)`, overflow: 'hidden'}}>
       <AbsoluteFill style={{filter: `hue-rotate(${hue}deg)`}}>
         {/* suelo 3D en cuadricula */}
         <div style={{position: 'absolute', left: -1080, right: -1080, bottom: -300, height: 1300, perspective: 900, perspectiveOrigin: '50% 0%'}}>
           <div style={{
             position: 'absolute', inset: 0, transform: 'rotateX(68deg)', transformOrigin: '50% 0%',
-            backgroundImage: 'linear-gradient(rgba(122,162,255,0.35) 3px, transparent 3px), linear-gradient(90deg, rgba(122,162,255,0.35) 3px, transparent 3px)',
+            backgroundImage: `linear-gradient(${palette.gridColor} 3px, transparent 3px), linear-gradient(90deg, ${palette.gridColor} 3px, transparent 3px)`,
             backgroundSize: '120px 120px', backgroundPosition: `0px ${shift}px`,
           }} />
         </div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 1100,
-          background: `linear-gradient(180deg, ${COLORS.bgTop} 55%, transparent 100%)`, opacity: 0.6}} />
+          background: `linear-gradient(180deg, ${palette.bgTop} 55%, transparent 100%)`, opacity: 0.6}} />
         {/* brillo central */}
         <div style={{position: 'absolute', left: 140, top: 520, width: 800, height: 800, borderRadius: '50%',
-          background: 'radial-gradient(circle, rgba(255,210,63,0.18) 0%, transparent 65%)'}} />
+          background: `radial-gradient(circle, ${palette.glowColor} 0%, transparent 65%)`}} />
       </AbsoluteFill>
-      <Cube size={90} x={70} y={120} color="#FFD23F" speed={0.9} phase={0} />
-      <Cube size={60} x={930} y={150} color="#2EE59D" speed={-1.2} phase={40} />
-      <Cube size={70} x={920} y={1650} color="#FF5A6E" speed={1.1} phase={90} />
-      <Cube size={50} x={70} y={1700} color="#7AA2FF" speed={-0.8} phase={130} />
+      <Cube size={90} x={70} y={120} color={palette.cubeColors[0]} speed={0.9} phase={0} />
+      <Cube size={60} x={930} y={150} color={palette.cubeColors[1]} speed={-1.2} phase={40} />
+      <Cube size={70} x={920} y={1650} color={palette.cubeColors[2]} speed={1.1} phase={90} />
+      <Cube size={50} x={70} y={1700} color={palette.cubeColors[3]} speed={-0.8} phase={130} />
     </AbsoluteFill>
   );
 };

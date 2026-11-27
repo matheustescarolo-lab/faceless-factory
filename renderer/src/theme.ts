@@ -1,3 +1,4 @@
+import React, {createContext, useContext} from 'react';
 import {loadFont} from '@remotion/fonts';
 import {staticFile} from 'remotion';
 
@@ -19,6 +20,68 @@ export const COLORS = {
   white: '#FFFFFF',
   ink: '#0b0b1e',
 };
+
+export type TransitionStyle = 'slide' | 'zoom' | 'rise' | 'flip' | 'wipe' | 'fade_scale';
+export type SubtitleStyle = 'pill' | 'sharp' | 'outline' | 'glow';
+
+export type Palette = {
+  id: string;
+  name: string;
+  bgTop: string;
+  bgBottom: string;
+  gridColor: string;
+  glowColor: string;
+  cubeColors: [string, string, string, string];
+  accent: string;
+  win: string;
+  lose: string;
+  neutral: string;
+  crash: string;
+  white: string;
+  ink: string;
+  subtitleActive: string;
+  subtitleKeyword: string;
+  subtitleBg: string;
+  subtitleStyle: SubtitleStyle;
+  transition: TransitionStyle;
+};
+
+export const DEFAULT_PALETTE: Palette = {
+  id: 'midnight_emerald',
+  name: 'Midnight Emerald',
+  bgTop: COLORS.bgTop,
+  bgBottom: COLORS.bgBottom,
+  gridColor: 'rgba(122,162,255,0.35)',
+  glowColor: 'rgba(255,210,63,0.18)',
+  cubeColors: ['#FFD23F', '#2EE59D', '#FF5A6E', '#7AA2FF'],
+  accent: COLORS.accent,
+  win: COLORS.win,
+  lose: COLORS.lose,
+  neutral: COLORS.neutral,
+  crash: COLORS.lose,
+  white: COLORS.white,
+  ink: COLORS.ink,
+  subtitleActive: COLORS.accent,
+  subtitleKeyword: COLORS.win,
+  subtitleBg: 'rgba(5,5,12,0.42)',
+  subtitleStyle: 'pill',
+  transition: 'slide',
+};
+
+export const resolvePalette = (raw?: Partial<Palette> | null): Palette => {
+  if (!raw || typeof raw !== 'object') return DEFAULT_PALETTE;
+  const cubes = Array.isArray(raw.cubeColors) && raw.cubeColors.length >= 4
+    ? ([raw.cubeColors[0], raw.cubeColors[1], raw.cubeColors[2], raw.cubeColors[3]] as [string, string, string, string])
+    : DEFAULT_PALETTE.cubeColors;
+  return {
+    ...DEFAULT_PALETTE,
+    ...raw,
+    cubeColors: cubes,
+  };
+};
+
+export const ThemeContext = createContext<Palette>(DEFAULT_PALETTE);
+export const usePalette = () => useContext(ThemeContext);
 
 // Formato es-MX: 47,293.5
 export const formatNumber = (v: number, decimals = 0) => {

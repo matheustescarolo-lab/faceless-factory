@@ -1,33 +1,206 @@
 """Etapa 2.5: imagenes verticales 9:16 para las escenas "ai_3d_scene".
 
-IMAGE_PROVIDER (variable de entorno):
-  pollinations     -> imagenes IA gratis sin clave (image.pollinations.ai, modelo flux); si falla, fondo local.
-  none   (defecto) -> fondo 3D local gratis (estudio oscuro + personaje voxel del canal). Cero API.
-  gemini           -> google-genai (Imagen o gemini-*-image); autodetecta el modelo. Requiere facturacion.
-  auto             -> gemini si hay GEMINI_API_KEY, si falla cae a local.
-IMAGE_MODEL fuerza un modelo concreto. Cache global por hash del prompt en work/scenes/ (se reutiliza entre videos).
-Escribe scene["imagePath"] = "scenes/<archivo>.jpg" (relativo a work/; render.mjs lo copia a public/).
+Prioridad por defecto (IMAGE_PROVIDER=none o library):
+  1. Biblioteca local 3D Pixar (renderer/public/library/index.json): elige por mejor coincidencia
+     de tags (usando "visual_tags" del guion + contexto de escena, sin llamadas extra a Gemini).
+     Nunca repite una imagen usada en los ultimos 30 videos (data/used_media.json) ni dentro del mismo video.
+  2. Fallback: fondo 3D local con assets actuales (renderer/public/assets/*.png).
+
+IMAGE_PROVIDER=pollinations|gemini|auto conserva soporte para generacion online (con biblioteca y local como respaldo).
+Escribe scene["imagePath"] = "library/<archivo>.webp" o "scenes/<archivo>.jpg".
 """
 from __future__ import annotations
 
+import datetime as dt
 import hashlib
 import io
 import random
+import re
 import sys
+import unicodedata
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
-from common import ASSETS, WORK, env, load_json, log, save_json
+from common import ASSETS, RENDERER, ROOT, WORK, env, load_json, log, save_json
 
 STAGE = "2_5_visuals"
 SCENE_DIR = WORK / "scenes"
+LIBRARY_DIR = RENDERER / "public" / "library"
+LIBRARY_INDEX = LIBRARY_DIR / "index.json"
+USED_MEDIA = ROOT / "data" / "used_media.json"
+NO_REPEAT_WINDOW = 30
+MAX_MEDIA_HISTORY = 100
+
 W, H = 1242, 2208  # 9:16 con 15 % de margen para Ken Burns
 STYLE = ("Stylized 3D animation frame rendered in Blender Cycles / Octane, expressive minimalist 3D character, smooth matte "
          "clay and glossy materials, dramatic dark studio lighting with amber and emerald rim light, shallow depth of field, "
          "cinematic vertical 9:16 composition with empty space in the top third, ultra clean. Strictly NO text, NO letters, "
          "NO numbers, NO logos, NO watermark, NO charts, NO UI.")
 STYLE_VERSION = "v2"
+
+# Mapa ligero ingles -> español para aprovechar tambien image_prompt sin llamadas a LLM
+EN_TO_ES: dict[str, tuple[str, ...]] = {
+    "gold": ("oro", "lingotes"), "bullion": ("oro", "lingotes"), "vault": ("boveda", "banco"),
+    "bank": ("banco", "ahorro"), "piggy": ("alcancia", "ahorro"), "coin": ("monedas", "oro"),
+    "coins": ("monedas", "oro"), "cash": ("billetes", "dinero"), "money": ("dinero", "billetes"),
+    "bills": ("billetes", "dinero"), "bull": ("toro", "bolsa"), "bear": ("oso", "crisis"),
+    "wall": ("wall_street", "bolsa"), "street": ("wall_street", "ciudad"), "crash": ("desplome", "crisis", "caida"),
+    "collapse": ("desplome", "crisis"), "crisis": ("crisis", "panico"), "panic": ("panico", "miedo"),
+    "fear": ("miedo", "panico"), "storm": ("tormenta", "crisis"), "rain": ("lluvia", "triste"),
+    "cliff": ("abismo", "riesgo"), "briefcase": ("maletin", "dinero"), "seedling": ("semilla", "crecimiento"),
+    "tree": ("arbol", "crecimiento"), "rocket": ("cohete", "subida"), "bubble": ("burbuja", "puntocom"),
+    "mask": ("mascarilla", "pandemia"), "pandemic": ("pandemia", "2020"), "covid": ("pandemia", "2020"),
+    "empty": ("vacio", "soledad"), "hourglass": ("reloj_de_arena", "tiempo"), "clock": ("reloj", "tiempo"),
+    "calendar": ("calendario", "tiempo"), "house": ("casa", "hogar"), "home": ("casa", "hogar"),
+    "cart": ("carrito", "inflacion"), "grocery": ("supermercado", "inflacion"), "inflation": ("inflacion", "precios"),
+    "happy": ("feliz", "exito"), "smile": ("feliz", "sonrisa"), "smiling": ("feliz", "sonrisa"),
+    "calm": ("calma", "paciencia"), "peace": ("paz", "calma"), "older": ("mayor", "retiro"),
+    "sad": ("triste", "arrepentimiento"), "nervous": ("nervioso", "estres"), "sweat": ("estres", "panico"),
+    "sweating": ("estres", "panico"), "monitor": ("monitor", "puntocom"), "office": ("oficina", "decadas"),
+    "scale": ("balanza", "comparativa"), "rates": ("tasas", "interes"), "interest": ("tasas", "interes"),
+    "growth": ("crecimiento", "subida"), "rising": ("subida", "crecimiento"), "falling": ("caida", "desplome"),
+    "chart": ("grafica", "bolsa"), "skyline": ("ciudad", "rascacielos"), "tower": ("rascacielos", "ciudad"),
+    "sunrise": ("amanecer", "futuro"), "sunset": ("atardecer", "futuro"),
+}
+
+TENSE_WORDS = {"crisis", "panico", "desplome", "crash", "caida", "miedo", "perdida", "quiebra", "tormenta", "estres", "arrepentimiento", "triste", "riesgo", "burbuja", "inflacion"}
+POSITIVE_WORDS = {"feliz", "exito", "ganancia", "crecimiento", "subida", "riqueza", "amanecer", "paz", "retiro", "triunfo", "semilla", "arbol", "cohete", "oro", "victoria"}
+
+
+def _norm_token(s: str) -> str:
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode("ascii").lower()
+    return re.sub(r"[^a-z0-9_]+", " ", s).strip()
+
+
+def _tokenize(text: str) -> list[str]:
+    raw = _norm_token(text)
+    toks = [t for t in raw.split() if len(t) >= 2]
+    expanded = list(toks)
+    for t in toks:
+        if t in EN_TO_ES:
+            expanded.extend(EN_TO_ES[t])
+    return expanded
+
+
+def load_library() -> list[dict]:
+    idx = load_json(LIBRARY_INDEX, None)
+    if not idx or not isinstance(idx.get("images"), list):
+        return []
+    valid = []
+    for item in idx["images"]:
+        fn = item.get("file")
+        if fn and (LIBRARY_DIR / fn).exists():
+            valid.append(item)
+    return valid
+
+
+def load_used_media() -> dict:
+    data = load_json(USED_MEDIA, None) or {"window": NO_REPEAT_WINDOW, "videos": []}
+    data.setdefault("window", NO_REPEAT_WINDOW)
+    data.setdefault("videos", [])
+    return data
+
+
+def blocked_media_ids(used_data: dict, window: int = NO_REPEAT_WINDOW) -> set[str]:
+    recent = used_data.get("videos", [])[-window:]
+    blocked: set[str] = set()
+    for entry in recent:
+        for img_id in entry.get("images", []):
+            blocked.add(str(img_id))
+    return blocked
+
+
+def record_used_media(video_id: str, topic: str, palette_id: str | None, image_ids: list[str]) -> None:
+    data = load_used_media()
+    videos = data.get("videos", [])
+    videos.append({
+        "video_id": video_id,
+        "topic": topic,
+        "palette_id": palette_id,
+        "date": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+        "images": image_ids,
+    })
+    data["window"] = NO_REPEAT_WINDOW
+    data["videos"] = videos[-MAX_MEDIA_HISTORY:]
+    save_json(USED_MEDIA, data)
+
+
+def select_library_image(
+    scene: dict,
+    library: list[dict],
+    blocked: set[str],
+    used_in_video: set[str],
+    video_id: str,
+) -> dict | None:
+    """Elige la mejor imagen de la biblioteca por coincidencia de visual_tags + contexto sin repetir."""
+    candidates = [img for img in library if img.get("id") not in blocked and img.get("id") not in used_in_video]
+    if not candidates:
+        return None
+
+    vtags_raw = scene.get("visual_tags") or []
+    if isinstance(vtags_raw, str):
+        vtags_raw = [vtags_raw]
+    vtags: set[str] = set()
+    for t in vtags_raw:
+        nt = _norm_token(t).replace(" ", "_")
+        if nt:
+            vtags.add(nt)
+        for sub in _tokenize(t):
+            vtags.add(sub)
+
+    ctx_tokens = set(_tokenize(
+        f"{scene.get('headline', '')} {scene.get('image_prompt', '')} {scene.get('narration', '')}"
+    ))
+    all_q = vtags | ctx_tokens
+
+    want_tense = bool(all_q & TENSE_WORDS)
+    want_pos = bool(all_q & POSITIVE_WORDS)
+    rng = random.Random(f"{video_id}|{scene.get('id', '')}")
+
+    best_img = None
+    best_score = -1.0
+    for img in candidates:
+        img_tags = {_norm_token(t).replace(" ", "_") for t in img.get("tags", [])}
+        img_words = set()
+        for t in img.get("tags", []):
+            img_words.update(_norm_token(t).split())
+        cluster = _norm_token(img.get("cluster", "")).replace(" ", "_")
+        mood = _norm_token(img.get("mood", ""))
+
+        score = 0.0
+        # Coincidencia directa con visual_tags del guion (peso maximo)
+        for vt in vtags:
+            if vt in img_tags or vt in img_words:
+                score += 4.0
+            elif len(vt) >= 4 and any(vt in it or it in vt for it in img_words if len(it) >= 4):
+                score += 1.8
+            if vt == cluster:
+                score += 2.0
+
+        # Coincidencia con headline / image_prompt / narration
+        for ct in ctx_tokens:
+            if ct in img_tags or ct in img_words:
+                score += 1.2
+            elif len(ct) >= 5 and any(ct in it or it in ct for it in img_words if len(it) >= 5):
+                score += 0.5
+            if ct == cluster:
+                score += 1.5
+
+        # Afinidad emocional (mood)
+        if want_tense and not want_pos and mood in ("tense", "dramatic", "moody"):
+            score += 1.2
+        elif want_pos and not want_tense and mood in ("vibrant", "warm", "hopeful"):
+            score += 1.2
+
+        # Desempate determinista para dar variedad cuando hay puntajes similares
+        score += rng.uniform(0.0, 0.35)
+        if score > best_score:
+            best_score = score
+            best_img = img
+
+    return best_img
 
 
 # ------------------------------------------------------------------ util
@@ -39,12 +212,14 @@ def cover(img: Image.Image) -> Image.Image:
     return img.crop((l, t, l + W, t + H))
 
 
-# ------------------------------------------------------------------ proveedor local (gratis)
+# ------------------------------------------------------------------ proveedor local (fallback)
 KEYWORDS = [
-    ("bank", ("bank", "piggy", "vault", "lobby")), ("money_stack", ("cash", "coin", "money", "seedling", "briefcase")),
-    ("chart_crash", ("crash", "falling", "collapse", "storm")), ("chart_up", ("growth", "rising", "success")),
-    ("character_shocked", ("nervous", "sweat", "shock", "fear", "stress", "panic", "mask", "alone")),
-    ("character_happy", ("calm", "smile", "happy", "peace", "older", "proud")),
+    ("bank", ("bank", "piggy", "vault", "lobby", "banco", "alcancia")),
+    ("money_stack", ("cash", "coin", "money", "seedling", "briefcase", "dinero", "moneda", "oro", "billete")),
+    ("chart_crash", ("crash", "falling", "collapse", "storm", "caida", "desplome", "crisis")),
+    ("chart_up", ("growth", "rising", "success", "subida", "crecimiento", "exito")),
+    ("character_shocked", ("nervous", "sweat", "shock", "fear", "stress", "panic", "mask", "alone", "panico", "miedo")),
+    ("character_happy", ("calm", "smile", "happy", "peace", "older", "proud", "feliz", "calma")),
 ]
 
 
@@ -58,8 +233,8 @@ def pick_asset(prompt: str, seed: int) -> str:
 
 def local_render(prompt: str, seed: int) -> Image.Image:
     rnd = random.Random(seed)
-    warm = any(k in prompt.lower() for k in ("golden", "warm", "amber", "seedling", "calm", "smile"))
-    cold = any(k in prompt.lower() for k in ("blue", "night", "storm", "cold", "gloomy", "mask"))
+    warm = any(k in prompt.lower() for k in ("golden", "warm", "amber", "seedling", "calm", "smile", "oro"))
+    cold = any(k in prompt.lower() for k in ("blue", "night", "storm", "cold", "gloomy", "mask", "crisis"))
     top = (14, 12, 34) if not cold else (8, 14, 36)
     bot = (36, 18, 58) if not warm else (52, 30, 22)
     img = Image.new("RGB", (W, H))
@@ -73,18 +248,16 @@ def local_render(prompt: str, seed: int) -> Image.Image:
     rim2 = (46, 229, 157)
     g.ellipse([W * 0.05, H * 0.30, W * 0.95, H * 0.85], fill=tuple(int(c * 0.30) for c in rim1))
     g.ellipse([W * 0.55, H * 0.10, W * 1.30, H * 0.55], fill=tuple(int(c * 0.22) for c in rim2))
-    for _ in range(18):  # bokeh
+    for _ in range(18):
         r = rnd.randint(14, 60)
         x, y = rnd.randint(0, W), rnd.randint(0, int(H * 0.6))
         c = rnd.choice([rim1, rim2, (255, 255, 255)])
         g.ellipse([x - r, y - r, x + r, y + r], fill=tuple(int(v * rnd.uniform(0.15, 0.35)) for v in c))
     glow = glow.filter(ImageFilter.GaussianBlur(160))
     img = Image.fromarray(np.clip(np.asarray(img, dtype=np.int16) + np.asarray(glow, dtype=np.int16), 0, 255).astype(np.uint8))
-    # suelo con reflejo
     floor = Image.new("L", (W, H), 0)
     ImageDraw.Draw(floor).ellipse([W * 0.12, H * 0.74, W * 0.88, H * 0.84], fill=110)
     img.paste((0, 0, 0), (0, 0), floor.filter(ImageFilter.GaussianBlur(40)))
-    # personaje / objeto voxel del canal
     asset = Image.open(ASSETS / f"{pick_asset(prompt, seed)}.png").convert("RGBA")
     size = int(W * 0.78)
     asset = asset.resize((size, size), Image.LANCZOS)
@@ -93,7 +266,6 @@ def local_render(prompt: str, seed: int) -> Image.Image:
     pos = ((W - size) // 2, int(H * 0.40))
     img.paste(shadow.filter(ImageFilter.GaussianBlur(30)), (pos[0] + 30, pos[1] + 50), shadow.filter(ImageFilter.GaussianBlur(30)))
     img.paste(asset, pos, asset)
-    # profundidad de campo + vineta
     vign = Image.new("L", (W, H), 0)
     ImageDraw.Draw(vign).ellipse([-W * 0.25, -H * 0.05, W * 1.25, H * 1.05], fill=255)
     vign = vign.filter(ImageFilter.GaussianBlur(220))
@@ -153,7 +325,7 @@ def gemini_render(client, prompt: str) -> tuple[Image.Image, str]:
     raise RuntimeError(f"sin modelo de imagen util: {str(last)[:200]}")
 
 
-# ------------------------------------------------------------------ proveedor Pollinations (gratis, sin clave)
+# ------------------------------------------------------------------ proveedor Pollinations
 def pollinations_render(prompt: str, seed: int) -> Image.Image:
     import urllib.parse
 
@@ -186,23 +358,48 @@ def main() -> int:
         log(STAGE, "ERROR: falta work/storyboard.json")
         return 1
     provider = env("IMAGE_PROVIDER", "none").lower()
+    use_library = provider not in ("local_only",)
     key = env("GEMINI_API_KEY") or env("GOOGLE_API_KEY")
     client = None
     if provider in ("gemini", "auto") and key:
         from google import genai
         client = genai.Client(api_key=key)
     elif provider == "gemini":
-        log(STAGE, "IMAGE_PROVIDER=gemini pero falta GEMINI_API_KEY; uso local")
+        log(STAGE, "IMAGE_PROVIDER=gemini pero falta GEMINI_API_KEY; uso biblioteca/local")
     SCENE_DIR.mkdir(parents=True, exist_ok=True)
 
-    made = {"cache": 0, "gemini": 0, "local": 0}  # "gemini" = cualquier IA
+    library = load_library() if use_library else []
+    used_data = load_used_media()
+    blocked = blocked_media_ids(used_data, NO_REPEAT_WINDOW)
+    video_id = str(sb.get("topic_id") or hashlib.md5(sb.get("topic", "").encode()).hexdigest()[:10])
+    used_in_video: set[str] = set()
+    chosen_ids: list[str] = []
+
+    if library:
+        avail = sum(1 for img in library if img.get("id") not in blocked)
+        log(STAGE, f"biblioteca: {len(library)} imagenes ({avail} disponibles fuera de los ultimos {NO_REPEAT_WINDOW} videos)")
+
+    made = {"library": 0, "cache": 0, "gemini": 0, "local": 0}
     for scene in sb.get("scenes", []):
         if scene.get("visual_mode") != "ai_3d_scene":
             continue
         prompt = f"{scene.get('image_prompt') or scene.get('headline', '')}. {STYLE}"
         h = hashlib.md5(f"{STYLE_VERSION}|{prompt}".encode()).hexdigest()[:14]
         ai_path, local_path = SCENE_DIR / f"ai_{h}.jpg", SCENE_DIR / f"local_{h}.jpg"
-        if ai_path.exists():
+
+        # 1) Modo biblioteca local por defecto (none / library)
+        if use_library and provider in ("none", "library", "") and library:
+            picked = select_library_image(scene, library, blocked, used_in_video, video_id)
+            if picked is not None:
+                used_in_video.add(picked["id"])
+                chosen_ids.append(picked["id"])
+                scene["imagePath"] = f"library/{picked['file']}"
+                scene["image_source"] = f"library:{picked['id']}"
+                made["library"] += 1
+                continue
+
+        # 2) Cache o generacion online si IMAGE_PROVIDER lo pide
+        if ai_path.exists() and provider in ("pollinations", "gemini", "auto"):
             scene["imagePath"], scene["image_source"] = f"scenes/{ai_path.name}", "ai"
             made["cache"] += 1
             continue
@@ -214,7 +411,7 @@ def main() -> int:
                 log(STAGE, f"{scene['id']}: imagen IA (pollinations)")
                 continue
             except Exception as e:
-                log(STAGE, f"{scene['id']}: pollinations fallo ({e}); fondo local")
+                log(STAGE, f"{scene['id']}: pollinations fallo ({e}); respaldo biblioteca/local")
         if client is not None:
             try:
                 img, model = gemini_render(client, prompt)
@@ -224,16 +421,32 @@ def main() -> int:
                 log(STAGE, f"{scene['id']}: imagen IA ({model})")
                 continue
             except Exception as e:
-                log(STAGE, f"{scene['id']}: IA fallo ({str(e)[:120]}); fondo local")
+                log(STAGE, f"{scene['id']}: IA fallo ({str(e)[:120]}); respaldo biblioteca/local")
                 if env("REQUIRE_AI_IMAGES", "0") == "1":
                     return 1
+
+        # 3) Respaldo secundario de biblioteca (si online fallo)
+        if use_library and library:
+            picked = select_library_image(scene, library, blocked, used_in_video, video_id)
+            if picked is not None:
+                used_in_video.add(picked["id"])
+                chosen_ids.append(picked["id"])
+                scene["imagePath"] = f"library/{picked['file']}"
+                scene["image_source"] = f"library:{picked['id']}"
+                made["library"] += 1
+                continue
+
+        # 4) Fallback final: assets locales actuales
+        tag_hint = " ".join(scene.get("visual_tags") or [])
         if not local_path.exists():
-            local_render(prompt, int(h[:8], 16)).save(local_path, quality=90)
+            local_render(f"{tag_hint} {prompt}", int(h[:8], 16)).save(local_path, quality=90)
         scene["imagePath"], scene["image_source"] = f"scenes/{local_path.name}", "local"
         made["local"] += 1
 
+    palette_id = (sb.get("palette") or {}).get("id")
+    record_used_media(video_id, sb.get("topic", ""), palette_id, chosen_ids)
     save_json(WORK / "storyboard.json", sb)
-    log(STAGE, f"OK -> {made}")
+    log(STAGE, f"OK -> {made} (paleta={palette_id}, usados={chosen_ids})")
     return 0
 
 

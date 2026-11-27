@@ -367,6 +367,8 @@ def main() -> int:
         "scenes": [{k: s[k] for k in keys if s.get(k) is not None} for s in scenes],
         "words": words,
     }
+    if sb.get("palette"):
+        props["palette"] = sb["palette"]
     save_json(WORK / "props.json", props)
     sb["scenes"] = scenes
     sb["tts_engine"] = engine

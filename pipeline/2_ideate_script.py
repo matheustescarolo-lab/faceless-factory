@@ -15,6 +15,7 @@ import sys
 from pathlib import Path
 
 from common import ROOT, WORK, env, gemini_generate, load_config, load_json, log, parse_json_loose, save_json
+from palettes import pick_palette
 
 STAGE = "2_ideate"
 MARKET = load_json(ROOT / "pipeline" / "data" / "market_annual.json", {})
@@ -126,7 +127,7 @@ def series_last_month(spec: dict) -> str:
     return LAST_MONTH
 
 
-def simulate_monthly(ds: dict) -> dict:
+def simulate_monthly(ds: dict, crash_color: str = CRASH) -> dict:
     """Simulacion mes a mes (aportes en el mes exacto). La grafica muestra el valor cada enero + el ultimo mes."""
     spec_a = ds.get("a", {"series": "sp500_tr"})
     spec_b = ds.get("b", {"series": "tbill_3m"})
@@ -179,7 +180,7 @@ def simulate_monthly(ds: dict) -> dict:
                 continue
             idx = min(len(pts) - 1, max(1, next((i for i, p in enumerate(pts) if p >= tm), len(pts) - 1)))
             markers.append({"key": key, "year": ev["year"], "index": idx, "label": f"{ev['label']} {ev['drawdown_pct']:.0f}%",
-                            "drawdown_pct": ev["drawdown_pct"], "value_a": round(path_a[tm], 2), "trough_month": tm, "color": CRASH})
+                            "drawdown_pct": ev["drawdown_pct"], "value_a": round(path_a[tm], 2), "trough_month": tm, "color": crash_color})
         markers.sort(key=lambda m: m["index"])
     fa, fb = path_a[end_m], path_b[end_m]
     years = round(len(months) / 12, 1)
@@ -224,11 +225,11 @@ def simulate_monthly(ds: dict) -> dict:
             "source": src, "chart_source": chart_src}
 
 
-def compute_dataset(ds: dict) -> dict:
+def compute_dataset(ds: dict, crash_color: str = CRASH) -> dict:
     kind = ds.get("kind", "compound_compare")
     out = {"id": ds.get("id", "d1"), "kind": kind}
     if kind == "compound_compare":
-        out.update(simulate_monthly(ds))
+        out.update(simulate_monthly(ds, crash_color=crash_color))
     elif kind == "values_compare":
         items = [{"label": str(i.get("label")), "value": float(i.get("value", 0))} for i in ds.get("items", [])][:5]
         if len(items) < 2:
@@ -329,6 +330,7 @@ si un nombre propio es inglés (S&P 500, Wall Street, Lehman), úsalo poco. Punt
 Cada escena:
 - "visual_mode": "ai_3d_scene" (emocion/narrativa) o "full_chart" (dato). Alterna; nunca 3 iguales seguidas; >=4 full_chart.
 - ai_3d_scene: "image_prompt" en INGLES describiendo personaje, accion, entorno, emocion (sin texto en la imagen),
+  "visual_tags": lista de 4-6 palabras clave en español minúsculas describiendo objetos/emoción/época de la escena (ej. ["oro", "boveda", "refugio", "riqueza"] o ["panico", "crisis", "desplome", "tormenta"]),
   "camera_motion" uno de {CAMERA}, "overlay_type" uno de {OVERLAYS} y "overlay_data" ({{"text": "..."}} o {{"metric": "d1.CLAVE", "label": "..."}}).
 - full_chart: "type" uno de {CHART_TYPES}; line_chart con "focus_year" (año hasta donde se dibuja) ; stat con "metric": "d1.CLAVE" y "label".
 - "sfx" uno de {SFX}; "headline": 2-4 palabras MAYUSCULAS; "narration": texto hablado.
@@ -341,7 +343,7 @@ Devuelve SOLO JSON:
    "event_markers": ["gulf_war_1990", "dotcom_2000"]}}],
  "title": "titulo SEO max 70 caracteres", "caption": "caption con 1-2 emojis y pregunta final",
  "hashtags": ["#finanzas", "#inversion"],
- "scenes": [{{"visual_mode": "ai_3d_scene", "image_prompt": "...", "camera_motion": "zoom_in", "overlay_type": "year",
+ "scenes": [{{"visual_mode": "ai_3d_scene", "image_prompt": "...", "visual_tags": ["crisis", "panico", "tormenta", "inversionista"], "camera_motion": "zoom_in", "overlay_type": "year",
    "overlay_data": {{"text": "1990"}}, "sfx": "impact", "headline": "EL PEOR INVERSOR", "narration": "..."}},
   {{"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2002, "sfx": "whoosh",
    "headline": "PUNTOCOM", "narration": "... {{d1.m2_value}} ..."}}]}}
@@ -378,19 +380,22 @@ def resolve_metric(ref: str, ds_by_id: dict, missing: list[str] | None = None) -
     return ds, key
 
 
-def chart_data(scene: dict, ds: dict, prev_focus: dict) -> dict:
+def chart_data(scene: dict, ds: dict, prev_focus: dict, palette: dict | None = None) -> dict:
     t = scene["type"]
     cur = ds.get("currency", "$")
+    c_win = (palette or {}).get("win", WIN)
+    c_lose = (palette or {}).get("lose", LOSE)
+    c_neutral = (palette or {}).get("neutral", NEUTRAL)
     if ds["kind"] != "compound_compare":
         top = max(i["value"] for i in ds["items"])
         scene["type"] = "bar_chart" if t == "line_chart" else t
         return {"prefix": "", "suffix": f" {ds.get('unit', '')}".rstrip(),
-                "bars": [{"label": i["label"], "value": i["value"], "color": WIN if i["value"] == top else NEUTRAL} for i in ds["items"]]}
+                "bars": [{"label": i["label"], "value": i["value"], "color": c_win if i["value"] == top else c_neutral} for i in ds["items"]]}
     m = ds["metrics"]
-    ca, cb = (WIN, LOSE) if m["final_a"] >= m["final_b"] else (LOSE, WIN)
+    ca, cb = (c_win, c_lose) if m["final_a"] >= m["final_b"] else (c_lose, c_win)
     if t == "bar_chart":
         return {"prefix": cur, "suffix": "", "bars": [
-            {"label": "Aportado", "value": round_like_voice(m["invested"]), "color": NEUTRAL},
+            {"label": "Aportado", "value": round_like_voice(m["invested"]), "color": c_neutral},
             {"label": ds["b"]["label"], "value": round_like_voice(m["final_b"]), "color": cb},
             {"label": ds["a"]["label"], "value": round_like_voice(m["final_a"]), "color": ca}]}
     n = len(ds["labels"]) - 1
@@ -407,7 +412,7 @@ def chart_data(scene: dict, ds: dict, prev_focus: dict) -> dict:
             "source": ds.get("chart_source") or ("Datos mensuales con dividendos · Shiller (Yale) y NYU Stern" if ds.get("verified") else "Cifras ilustrativas")}
 
 
-def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict) -> tuple[dict, list[str]]:
+def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict, palette: dict | None = None, topic_id: str = "") -> tuple[dict, list[str]]:
     ds_by_id = {d["id"]: d for d in datasets}
     missing: list[str] = []
     scenes, prev_focus = [], {}
@@ -423,6 +428,11 @@ def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict) -> tuple[
         if vm == "ai_3d_scene":
             sc["type"] = "scene3d"
             sc["image_prompt"] = str(s.get("image_prompt") or s.get("ai_prompt") or sc["headline"]).strip()
+            raw_tags = s.get("visual_tags")
+            if isinstance(raw_tags, list):
+                sc["visual_tags"] = [str(t).strip().lower() for t in raw_tags if str(t).strip()][:8]
+            elif isinstance(raw_tags, str) and raw_tags.strip():
+                sc["visual_tags"] = [t.strip().lower() for t in re.split(r"[,;]+", raw_tags) if t.strip()][:8]
             sc["camera_motion"] = s.get("camera_motion") if s.get("camera_motion") in CAMERA else CAMERA[i % len(CAMERA)]
             ot = s.get("overlay_type") if s.get("overlay_type") in OVERLAYS else "none"
             od = s.get("overlay_data") or {}
@@ -442,14 +452,15 @@ def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict) -> tuple[
             else:
                 sc["focus_year"] = s.get("focus_year")
                 ds = ds_by_id.get(s.get("dataset")) or datasets[0]
-                sc["data"] = chart_data(sc, ds, prev_focus)
+                sc["data"] = chart_data(sc, ds, prev_focus, palette=palette)
         scenes.append(sc)
-    sb = {"topic": topic["topic"], "language": topic.get("language", "es"),
+    sb = {"topic": topic["topic"], "topic_id": topic_id, "language": topic.get("language", "es"),
           "case_study": raw.get("case_study", ""), "angle": raw.get("angle", ""),
           "title": fill(str(raw.get("title") or topic["topic"]), ds_by_id, missing)[:100],
           "caption": fill(raw.get("caption", ""), ds_by_id, missing),
           "hashtags": [h if h.startswith("#") else f"#{h}" for h in raw.get("hashtags", [])][:10],
           "brand_handle": cfg.get("video", {}).get("brand_handle", ""),
+          "palette": palette,
           "datasets": datasets, "scenes": scenes}
     return sb, missing
 
@@ -503,20 +514,20 @@ def fallback_raw() -> dict:
           "event_markers": ["gulf_war_1990", "dotcom_2000", "gfc_2008", "covid_2020"]}
     P = "Stylized 3D clay character, a nervous middle-aged office worker in a grey suit, "
     scenes = [
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "clutching a briefcase of cash at the edge of a cliff at night, red storm clouds", "camera_motion": "zoom_in", "overlay_type": "text", "overlay_data": {"text": "EL PEOR TIMING"}, "sfx": "impact", "headline": "EL PEOR INVERSOR", "narration": "Este hombre invirtió justo antes de cada desplome. Y aun así le ganó al banco."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "signing papers at a desk under a single lamp, early nineties office", "camera_motion": "pan_right", "overlay_type": "year", "overlay_data": {"text": "1990"}, "sfx": "whoosh", "headline": "LA REGLA", "narration": "Su regla: diez mil dólares al S&P 500 y jamás vender."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "clutching a briefcase of cash at the edge of a cliff at night, red storm clouds", "visual_tags": ["crisis", "panico", "tormenta", "abismo", "maletin"], "camera_motion": "zoom_in", "overlay_type": "text", "overlay_data": {"text": "EL PEOR TIMING"}, "sfx": "impact", "headline": "EL PEOR INVERSOR", "narration": "Este hombre invirtió justo antes de cada desplome. Y aun así le ganó al banco."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "signing papers at a desk under a single lamp, early nineties office", "visual_tags": ["1990s", "oficina", "lampara", "ahorro", "estrategia"], "camera_motion": "pan_right", "overlay_type": "year", "overlay_data": {"text": "1990"}, "sfx": "whoosh", "headline": "LA REGLA", "narration": "Su regla: diez mil dólares al S&P 500 y jamás vender."},
         {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 1990, "sfx": "impact", "headline": "GUERRA DEL GOLFO", "narration": "Julio de 1990: compra en el máximo. Llega la Guerra del Golfo y todo cae."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "staring at a glowing monitor, sweating, green light on his face, late nineties office", "camera_motion": "zoom_out", "overlay_type": "year", "overlay_data": {"text": "2000"}, "sfx": "riser", "headline": "OTRA VEZ", "narration": "Marzo de 2000: otros diez mil, en la cima de la burbuja puntocom."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "staring at a glowing monitor, sweating, green light on his face, late nineties office", "visual_tags": ["2000", "puntocom", "burbuja", "monitor", "nervioso"], "camera_motion": "zoom_out", "overlay_type": "year", "overlay_data": {"text": "2000"}, "sfx": "riser", "headline": "OTRA VEZ", "narration": "Marzo de 2000: otros diez mil, en la cima de la burbuja puntocom."},
         {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2002, "sfx": "impact", "headline": "PUNTOCOM", "narration": "El índice cae casi a la mitad. Su cuenta baja a {d1.m2_value}."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "walking past a closed bank with boarded windows, falling autumn leaves, gloomy street", "camera_motion": "pan_left", "overlay_type": "year", "overlay_data": {"text": "2007"}, "sfx": "whoosh", "headline": "TERCERA COMPRA", "narration": "Octubre de 2007: compra otra vez, justo antes de la crisis financiera."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "walking past a closed bank with boarded windows, falling autumn leaves, gloomy street", "visual_tags": ["2008", "crisis", "banco", "quiebra", "lluvia"], "camera_motion": "pan_left", "overlay_type": "year", "overlay_data": {"text": "2007"}, "sfx": "whoosh", "headline": "TERCERA COMPRA", "narration": "Octubre de 2007: compra otra vez, justo antes de la crisis financiera."},
         {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2009, "sfx": "impact", "headline": "CRISIS 2008", "narration": "Lehman quiebra y su cartera queda en {d1.m3_value}. No vende."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "wearing a face mask, alone in an empty city square, pigeons flying, eerie calm", "camera_motion": "zoom_in", "overlay_type": "year", "overlay_data": {"text": "2020"}, "sfx": "whoosh", "headline": "PANDEMIA", "narration": "Febrero de 2020, cuarta compra. Llega la pandemia."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "wearing a face mask, alone in an empty city square, pigeons flying, eerie calm", "visual_tags": ["pandemia", "2020", "covid", "mascarilla", "vacio"], "camera_motion": "zoom_in", "overlay_type": "year", "overlay_data": {"text": "2020"}, "sfx": "whoosh", "headline": "PANDEMIA", "narration": "Febrero de 2020, cuarta compra. Llega la pandemia."},
         {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "focus_year": 2020, "sfx": "impact", "headline": "COVID", "narration": "La bolsa se desploma un tercio en un mes. Él no toca nada."},
         {"visual_mode": "full_chart", "type": "line_chart", "dataset": "d1", "sfx": "riser", "headline": "HOY", "narration": "Aportó {d1.invested} en total. Hoy tiene {d1.final_a}."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "standing in a sleepy bank lobby holding a tiny piggy bank, cold blue light, dusty counters", "camera_motion": "pan_up", "overlay_type": "stat", "overlay_data": {"metric": "d1.final_b|screen", "label": "en el banco"}, "sfx": "pop", "headline": "Y EL BANCO", "narration": "Ese mismo dinero en el banco serían apenas {d1.final_b}."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "standing in a sleepy bank lobby holding a tiny piggy bank, cold blue light, dusty counters", "visual_tags": ["banco", "alcancia", "ahorro", "lento", "aburrido"], "camera_motion": "pan_up", "overlay_type": "stat", "overlay_data": {"metric": "d1.final_b|screen", "label": "en el banco"}, "sfx": "pop", "headline": "Y EL BANCO", "narration": "Ese mismo dinero en el banco serían apenas {d1.final_b}."},
         {"visual_mode": "full_chart", "type": "bar_chart", "dataset": "d1", "sfx": "pop", "headline": "MISMO DINERO", "narration": "Mismas fechas, mismo dinero, otra decisión."},
         {"visual_mode": "full_chart", "type": "stat", "metric": "d1.a_vs_b_pct", "label": "más que el banco", "sfx": "ding", "headline": "LA DIFERENCIA", "narration": "Le ganó por {d1.a_vs_b_pct} comprando siempre en el pico."},
-        {"visual_mode": "ai_3d_scene", "image_prompt": P + "now older with grey hair, holding a glowing green seedling growing from a stack of coins, warm rim light", "camera_motion": "zoom_out", "overlay_type": "stat", "overlay_data": {"metric": "d1.multiple_a", "label": "su dinero"}, "sfx": "ding", "headline": "LA LECCIÓN", "narration": "El problema nunca fue cuándo entró. Fue cuánto tiempo se quedó."},
+        {"visual_mode": "ai_3d_scene", "image_prompt": P + "now older with grey hair, holding a glowing green seedling growing from a stack of coins, warm rim light", "visual_tags": ["semilla", "interes_compuesto", "mayor", "exito", "monedas", "paciencia"], "camera_motion": "zoom_out", "overlay_type": "stat", "overlay_data": {"metric": "d1.multiple_a", "label": "su dinero"}, "sfx": "ding", "headline": "LA LECCIÓN", "narration": "El problema nunca fue cuándo entró. Fue cuánto tiempo se quedó."},
     ]
     return {"case_study": "Inversor que compra el S&P 500 en los picos de 1990, 2000, 2007 y 2020",
             "angle": "El peor timing de la historia y aun así le gana al banco", "datasets": [ds],
@@ -527,13 +538,15 @@ def fallback_raw() -> dict:
 
 # ============================================================== main
 def build(raw: dict, topic: dict, cfg: dict) -> tuple[dict, list[str]]:
-    datasets = [compute_dataset(d) for d in raw.get("datasets", [])[:2]]
+    topic_id = str(topic.get("queue_id") or topic.get("id") or hashlib.md5(topic["topic"].encode()).hexdigest()[:10])
+    palette = pick_palette(topic_id, topic["topic"])
+    datasets = [compute_dataset(d, crash_color=palette["crash"]) for d in raw.get("datasets", [])[:2]]
     if not datasets:
         raise ValueError("sin datasets")
     for s in raw.get("scenes", []):
         s_raw = str(s.get("narration", ""))
         s["_raw"] = s_raw
-    sb, missing = normalize(raw, datasets, topic, cfg)
+    sb, missing = normalize(raw, datasets, topic, cfg, palette=palette, topic_id=topic_id)
     for s, r in zip(sb["scenes"], raw.get("scenes", [])):
         s["_raw"] = r.get("_raw", "")
     problems = validate(sb, missing)
