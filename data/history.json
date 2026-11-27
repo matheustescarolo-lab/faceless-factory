@@ -44,6 +44,23 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-11-27T18:28:48+00:00",
+      "topic": "Oro contra S&P 500 desde 1985: quién ganó de verdad",
+      "title": "Oro vs S&P 500 desde 1985: quién ganó de verdad",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 56.9,
+      "vision_score": 8,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "6hX3WCo3rek"
+        },
+        "errors": {}
+      }
     }
   ]
 }
