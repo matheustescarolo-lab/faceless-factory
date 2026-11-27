@@ -79,7 +79,7 @@ export const LineChartScene: React.FC<{scene: Scene; durationFrames: number}> = 
                 <div style={{width: 28, height: 28, background: s.color, borderRadius: 6, border: '3px solid #0b0b1e'}} />{s.name}
               </div>
               <div style={{fontWeight: 900, fontSize: 58, color: s.color, WebkitTextStroke: '8px #0b0b1e', paintOrder: 'stroke fill'}}>
-                {prefix}{formatNumber(valueAt(s.values, pos), 0)}{suffix}
+                {prefix}{formatNumber(valueAt(s.values, pos) >= 10000 ? Math.round(valueAt(s.values, pos) / 1000) * 1000 : valueAt(s.values, pos), 0)}{suffix}
               </div>
             </div>
           ))}

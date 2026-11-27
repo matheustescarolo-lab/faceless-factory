@@ -321,9 +321,9 @@ def chart_data(scene: dict, ds: dict, prev_focus: dict) -> dict:
     ca, cb = (WIN, LOSE) if m["final_a"] >= m["final_b"] else (LOSE, WIN)
     if t == "bar_chart":
         return {"prefix": cur, "suffix": "", "bars": [
-            {"label": "Aportado", "value": m["invested"], "color": NEUTRAL},
-            {"label": ds["b"]["label"], "value": m["final_b"], "color": cb},
-            {"label": ds["a"]["label"], "value": m["final_a"], "color": ca}]}
+            {"label": "Aportado", "value": round_like_voice(m["invested"]), "color": NEUTRAL},
+            {"label": ds["b"]["label"], "value": round_like_voice(m["final_b"]), "color": cb},
+            {"label": ds["a"]["label"], "value": round_like_voice(m["final_a"]), "color": ca}]}
     n = len(ds["labels"]) - 1
     fy = scene.get("focus_year")
     focus = n if not fy else max(1, min(n, int(fy) - ds["start_year"] + 1))
@@ -335,7 +335,7 @@ def chart_data(scene: dict, ds: dict, prev_focus: dict) -> dict:
             "series": [{"name": ds["a"]["label"], "values": ds["a"]["values"], "color": ca},
                        {"name": ds["b"]["label"], "values": ds["b"]["values"], "color": cb}],
             "event_markers": ds["event_markers"], "reveal_from": start, "focus_index": focus,
-            "source": "Rend. anual con dividendos · Fuente: NYU Stern (Damodaran)" if ds.get("verified") else "Cifras ilustrativas"}
+            "source": "Datos mensuales con dividendos · Shiller (Yale) y NYU Stern" if ds.get("verified") else "Cifras ilustrativas"}
 
 
 def normalize(raw: dict, datasets: list[dict], topic: dict, cfg: dict) -> tuple[dict, list[str]]:

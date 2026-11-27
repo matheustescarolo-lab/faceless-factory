@@ -53,6 +53,36 @@ const Overlay: React.FC<{scene: Scene}> = ({scene}) => {
   );
 };
 
+/** Particulas de luz flotando (bokeh) + barrido de luz + grano: da vida a la imagen fija. */
+const Atmosphere: React.FC<{seed: string; durationFrames: number}> = ({seed, durationFrames}) => {
+  const frame = useCurrentFrame();
+  let h = 0;
+  for (const ch of seed) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const rnd = (i: number) => {
+    const x = Math.sin(h * 0.001 + i * 12.9898) * 43758.5453;
+    return x - Math.floor(x);
+  };
+  const sweep = interpolate(frame, [0, durationFrames], [-40, 140], {extrapolateRight: 'clamp'});
+  return (
+    <AbsoluteFill style={{pointerEvents: 'none'}}>
+      {Array.from({length: 18}).map((_, i) => {
+        const x = rnd(i) * 1080;
+        const y0 = rnd(i + 50) * 1920;
+        const size = 6 + rnd(i + 100) * 22;
+        const speed = 0.4 + rnd(i + 150) * 1.2;
+        const y = ((y0 - frame * speed) % 1920 + 1920) % 1920;
+        const o = 0.15 + 0.35 * Math.abs(Math.sin(frame / (20 + rnd(i + 200) * 30) + i));
+        const warm = rnd(i + 250) > 0.5;
+        return <div key={i} style={{position: 'absolute', left: x, top: y, width: size, height: size, borderRadius: '50%',
+          background: warm ? 'rgba(255,190,90,0.9)' : 'rgba(120,255,200,0.9)', opacity: o, filter: `blur(${size / 4}px)`}} />;
+      })}
+      <AbsoluteFill style={{background: `linear-gradient(115deg, rgba(255,255,255,0) ${sweep - 20}%, rgba(255,230,180,0.10) ${sweep}%, rgba(255,255,255,0) ${sweep + 20}%)`}} />
+      <AbsoluteFill style={{opacity: 0.07, mixBlendMode: 'overlay',
+        backgroundImage: `repeating-radial-gradient(circle at ${(frame * 37) % 100}% ${(frame * 53) % 100}%, #fff 0 1px, transparent 1px 3px)`}} />
+    </AbsoluteFill>
+  );
+};
+
 export const Scene3D: React.FC<{scene: Scene; durationFrames: number}> = ({scene, durationFrames}) => {
   const frame = useCurrentFrame();
   const [a, b] = MOTIONS[scene.camera_motion ?? 'zoom_in'] ?? MOTIONS.zoom_in;
@@ -66,6 +96,7 @@ export const Scene3D: React.FC<{scene: Scene; durationFrames: number}> = ({scene
         <Img src={staticFile(scene.imagePath)} style={{width: '100%', height: '100%', objectFit: 'cover',
           transform: `translate(${tx}%, ${ty}%) scale(${sc})`, transformOrigin: '50% 45%'}} />
       ) : null}
+      <Atmosphere seed={scene.id + (scene.imagePath ?? '')} durationFrames={durationFrames} />
       {/* degradados de legibilidad arriba (titular) y abajo (subtitulos) */}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(5,5,12,0.78) 0%, rgba(5,5,12,0) 34%, rgba(5,5,12,0) 58%, rgba(5,5,12,0.72) 100%)'}} />
       <Headline text={scene.headline} top={230} size={90} />
