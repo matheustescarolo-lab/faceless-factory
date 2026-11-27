@@ -13,6 +13,20 @@
       "upload": {
         "error": "ninguna plataforma publico: {'youtube': '401 Client Error: Unauthorized for url: https://oauth2.googleapis.com/token'}"
       }
+    },
+    {
+      "date": "2026-11-27T00:39:10+00:00",
+      "topic": "El inversionista que compró el S&P 500 justo antes de cada crash y aun así le ganó al banco",
+      "title": "El peor inversor de la historia que venció al banco",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 56.1,
+      "vision_score": 8,
+      "published": false,
+      "upload": {
+        "error": "ninguna plataforma publico: {'youtube': '401 Client Error: Unauthorized for url: https://oauth2.googleapis.com/token'}"
+      }
     }
   ]
 }
