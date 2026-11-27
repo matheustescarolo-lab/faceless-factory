@@ -644,7 +644,7 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
             allowed |= set(range(int(y0), int(y1) + 1))
         for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", str(e.get("label", ""))):
             allowed.add(int(y))
-    said = {int(y) for s in sc for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b", s["narration"])}
+    said = {int(y) for s in sc for y in re.findall(r"\b(19[89]\d|20[0-2]\d)\b(?!%)", s["narration"])}
     if sb.get("datasets") and sb["datasets"][0].get("kind") == "compound_compare" and said - allowed:
         problems.append(f"años en la narración que no están en los datos: {sorted(said - allowed)}")
     if re.search(r"\d[\d,.]*\s*(%|d[oó]lares|mil)", re.sub(PH, "", " ".join(s.get("_raw", "") for s in sc))):

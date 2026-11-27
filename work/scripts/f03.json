@@ -1,0 +1,254 @@
+{
+  "id": "f03",
+  "topic": "El poder oculto de los dividendos: S&P 500 con dividendos vs solo precio",
+  "category": "dividendos_reinvertidos",
+  "script_type": "factual_verified",
+  "case_study": "Diez mil dólares en el S&P 500 desde 1960: solo precio contra dividendos reinvertidos",
+  "angle": "El 85% del retorno acumulado del S&P 500 desde 1960 vino de reinvertir dividendos",
+  "title": "El poder oculto de los dividendos en el S&P 500",
+  "caption": "Casi todos miran solo el precio del índice y olvidan el 85% del resultado 📈 ¿Reinvirtes tus dividendos?",
+  "hashtags": [
+    "#finanzas",
+    "#sp500",
+    "#dividendos",
+    "#inversion",
+    "#interescompuesto"
+  ],
+  "facts": [
+    {
+      "claim": "Inversión inicial de ejemplo en el S&P 500 en 1960",
+      "value": "10,000 dólares en 1960",
+      "source_url": "https://www.hartfordfunds.com/insights/market-perspectives/equity/the-power-of-dividends.html"
+    },
+    {
+      "claim": "Valor final solo precio de 1960 a 2025 sin dividendos",
+      "value": "1,143,013 dólares en 2025",
+      "source_url": "https://www.hartfordfunds.com/insights/market-perspectives/equity/the-power-of-dividends.html"
+    },
+    {
+      "claim": "Valor final con dividendos reinvertidos de 1960 a 2025",
+      "value": "7,580,231 dólares",
+      "source_url": "https://www.hartfordfunds.com/insights/market-perspectives/equity/the-power-of-dividends.html"
+    },
+    {
+      "claim": "Porcentaje del retorno acumulado del S&P 500 desde 1960 atribuible a dividendos reinvertidos",
+      "value": "85%",
+      "source_url": "https://www.hartfordfunds.com/insights/market-perspectives/equity/the-power-of-dividends.html"
+    },
+    {
+      "claim": "Aporte promedio de dividendos al retorno total por década desde 1940",
+      "value": "33% desde 1940",
+      "source_url": "https://www.hartfordfunds.com/insights/market-perspectives/equity/the-power-of-dividends.html"
+    },
+    {
+      "claim": "En 1990 el precio cayó 6.56% pero con dividendos la caída fue solo 3.10%",
+      "value": "1990: -6.56% vs -3.10%",
+      "source_url": "https://www.slickcharts.com/sp500/returns"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MOTOR OCULTO",
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "visual_tags": [
+        "dividendos",
+        "crecimiento",
+        "semilla",
+        "bolsa",
+        "oro"
+      ],
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "NO ES SOLO PRECIO"
+      },
+      "narration": "Cuando ves subir al S&P 500 en las noticias, te falta la mayor parte de la historia.",
+      "_raw": "Cuando ves subir al S&P 500 en las noticias, te falta la mayor parte de la historia."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS ÍNDICES",
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "visual_tags": [
+        "comparativa",
+        "balanza",
+        "bolsa",
+        "sp500",
+        "decision"
+      ],
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1960"
+      },
+      "narration": "La prensa muestra solo el precio. Pero las empresas reparten dividendos cada trimestre.",
+      "_raw": "La prensa muestra solo el precio. Pero las empresas reparten dividendos cada trimestre."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL EXPERIMENTO",
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "visual_tags": [
+        "monedas",
+        "capital",
+        "inicio",
+        "inversion",
+        "dinero"
+      ],
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 10000,
+        "prefix": "$",
+        "label": "en 1960"
+      },
+      "narration": "Hartford Funds comparó 10,000 dólares invertidos en 1960 bajo dos reglas distintas.",
+      "_raw": "Hartford Funds comparó 10,000 dólares invertidos en 1960 bajo dos reglas distintas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMERA REGLA",
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "visual_tags": [
+        "ahorro",
+        "lento",
+        "efectivo",
+        "banco",
+        "estancado"
+      ],
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SOLO PRECIO"
+      },
+      "narration": "El primer inversor gasta sus dividendos y depende únicamente de que suba el precio.",
+      "_raw": "El primer inversor gasta sus dividendos y depende únicamente de que suba el precio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEGUNDA REGLA",
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "visual_tags": [
+        "bola_de_nieve",
+        "interes_compuesto",
+        "dividendos",
+        "crecimiento"
+      ],
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REINVERTIR"
+      },
+      "narration": "El segundo usa cada dividendo para comprar más acciones, generando dividendos nuevos.",
+      "_raw": "El segundo usa cada dividendo para comprar más acciones, generando dividendos nuevos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "value": 33,
+      "suffix": "%",
+      "label": "del retorno desde 1940",
+      "sfx": "pop",
+      "headline": "CADA DÉCADA",
+      "narration": "Desde 1940, los dividendos aportaron un promedio de 33% del retorno total.",
+      "_raw": "Desde 1940, los dividendos aportaron un promedio de 33% del retorno total."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN AÑOS MALOS",
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "visual_tags": [
+        "crisis",
+        "tormenta",
+        "escudo",
+        "proteccion",
+        "1990"
+      ],
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1990"
+      },
+      "narration": "Incluso en años malos amortiguan el golpe y compran participaciones más baratas.",
+      "_raw": "Incluso en años malos amortiguan el golpe y compran participaciones más baratas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AMORTIGUADOR",
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "visual_tags": [
+        "caida",
+        "desplome",
+        "bolsa",
+        "balanza",
+        "escudo"
+      ],
+      "overlay_type": "none",
+      "narration": "En 1990 el precio bajó 6.56%, pero con dividendos cayó apenas 3.10%.",
+      "_raw": "En 1990 el precio bajó 6.56%, pero con dividendos cayó apenas 3.10%."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "prefix": "$",
+      "suffix": "",
+      "bars": [
+        {
+          "label": "Solo precio",
+          "value": 1143013
+        },
+        {
+          "label": "Con dividendos",
+          "value": 7580231
+        }
+      ],
+      "sfx": "impact",
+      "headline": "EL RESULTADO EN 2025",
+      "narration": "Para 2025, solo el precio llevó esos 10,000 dólares a 1,143,013 dólares.",
+      "_raw": "Para 2025, solo el precio llevó esos 10,000 dólares a 1,143,013 dólares."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "value": 7580231,
+      "prefix": "$",
+      "label": "con dividendos",
+      "sfx": "riser",
+      "headline": "EL GIRO REAL",
+      "narration": "Pero reinvirtiendo dividendos, esa misma cuenta escaló hasta 7,580,231 dólares.",
+      "_raw": "Pero reinvirtiendo dividendos, esa misma cuenta escaló hasta 7,580,231 dólares."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "value": 85,
+      "suffix": "%",
+      "label": "vino de dividendos",
+      "sfx": "ding",
+      "headline": "DATO CLAVE",
+      "narration": "El 85% del retorno total acumulado desde 1960 nació de dividendos reinvertidos.",
+      "_raw": "El 85% del retorno total acumulado desde 1960 nació de dividendos reinvertidos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "visual_tags": [
+        "arbol",
+        "interes_compuesto",
+        "riqueza",
+        "paciencia",
+        "futuro"
+      ],
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "narration": "El precio hace el ruido, pero los dividendos construyen la fortuna. Guárdalo y comenta.",
+      "_raw": "El precio hace el ruido, pero los dividendos construyen la fortuna. Guárdalo y comenta."
+    }
+  ]
+}

@@ -1247,6 +1247,115 @@
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
       "category": "comparativas_decadas"
+    },
+    {
+      "id": "f01",
+      "category": "bonos_vs_acciones",
+      "topic": "El mito de guardar dinero seguro: T-bills vs S&P 500 con dividendos",
+      "angle_hint": "Cuatro décadas desde 1985 muestran el enorme costo real de quedarse en bonos del Tesoro",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f02",
+      "category": "crisis_historicas",
+      "topic": "Invertir justo antes del crash de 1987: cuánto tardó en recuperarse",
+      "angle_hint": "Comprar en agosto de 1987 antes del desplome de 33.5% y ver la recuperación mensual real",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f03",
+      "category": "dividendos_reinvertidos",
+      "topic": "El poder oculto de los dividendos: S&P 500 con dividendos vs solo precio",
+      "angle_hint": "Desde 1960 el 85% del retorno total del S&P 500 vino de dividendos reinvertidos según Hartford Funds / S&P",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "script_type": "factual_verified"
+    },
+    {
+      "id": "f06",
+      "category": "crisis_historicas",
+      "topic": "2008: cuando el pánico transfirió riqueza a los pacientes",
+      "angle_hint": "Soportar el desplome de 56.8% en el S&P 500 multiplicó el capital frente a los bonos del Tesoro",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f08",
+      "category": "tasas_e_inflacion_2022",
+      "topic": "2022: quién resistió mejor entre T-bills, oro y acciones",
+      "angle_hint": "Desde enero de 2022 el oro lideró con claridad al S&P 500 y a los bonos del Tesoro hasta 2025",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f10",
+      "category": "oro_vs_mercado",
+      "topic": "Oro en crisis: cuándo protegió y cuándo falló (1987-2022)",
+      "angle_hint": "El oro subió en 1987, 2008 y 2020 pero cayó en 1990 y 2000; en largo plazo el S&P 500 dominó",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f11",
+      "category": "bonos_vs_acciones",
+      "topic": "T-bills: cuándo tienen sentido y cuándo cuestan oportunidad",
+      "angle_hint": "Ganaron al S&P 500 en 2000-2009 pero en 25 años quedaron muy atrás de la bolsa",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f12",
+      "category": "comparativas_decadas",
+      "topic": "La década perdida 2000-2010: el oro brilló, el S&P sufrió",
+      "angle_hint": "Arrancar en el año 2000 dio al oro una ventaja histórica que conservó incluso hasta 2025",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f13",
+      "category": "crisis_historicas",
+      "topic": "Recuperación en V vs lenta: 2020 frente a 2008",
+      "angle_hint": "Dos caídas brutales del S&P 500 con tiempos de recuperación totalmente opuestos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f16",
+      "category": "oro_vs_mercado",
+      "topic": "S&P 500 vs oro en 30 años: la brecha que nadie imagina",
+      "angle_hint": "Entre 1995 y 2025 el S&P 500 más que duplicó al oro con dividendos reinvertidos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f17",
+      "category": "crisis_historicas",
+      "topic": "Qué tienen en común todas las crisis de 1987 a 2022",
+      "angle_hint": "Seis desplomes históricos de 20% a 57% y un mismo patrón de recuperación en el S&P 500",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f19",
+      "category": "timing_mercado",
+      "topic": "Un solo activo para sobrevivir a 3 crisis seguidas: datos reales",
+      "angle_hint": "Aportar justo antes de 2000, 2008 y 2020 en el S&P 500 contra guardar ese dinero en el banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
     }
   ]
 }

@@ -1,0 +1,248 @@
+{
+  "id": "seed11",
+  "topic": "El interés compuesto explicado con 10 mil dólares y 35 años",
+  "category": "interes_compuesto",
+  "script_type": "finance_dataset",
+  "case_study": "Lo que pasa en los últimos 10 años lo cambia todo",
+  "angle": "Lo que pasa en los últimos 10 años lo cambia todo",
+  "datasets": [
+    {
+      "id": "d1",
+      "kind": "compound_compare",
+      "principal": 10000,
+      "currency": "$",
+      "start_year": 1990,
+      "end_year": 2025,
+      "a": {
+        "series": "sp500_tr",
+        "label": "S&P 500"
+      },
+      "b": {
+        "series": "tbill_3m",
+        "label": "Banco"
+      },
+      "contributions": [],
+      "event_markers": [
+        "gulf_war_1990",
+        "dotcom_2000",
+        "gfc_2008",
+        "covid_2020"
+      ]
+    }
+  ],
+  "title": "El interés compuesto explicado con 10 mil dólares y 35 años",
+  "caption": "El interés compuesto explicado con 10 mil dólares y 35 años 📊 ¿Qué opción habrías elegido tú?",
+  "hashtags": [
+    "#finanzas",
+    "#inversion",
+    "#sp500",
+    "#dinero",
+    "#datos"
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DATOS REALES",
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "Low poly 3D symbolic scene for El interés compuesto explicado con 10 mil dólares y 35 años",
+      "visual_tags": [
+        "banco",
+        "boveda",
+        "bolsa",
+        "decision"
+      ],
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SIN ADIVINAR"
+      },
+      "narration": "Dejar tu dinero quieto desde 1990 da calma, pero sale carísimo.",
+      "_raw": "Dejar tu dinero quieto desde 1990 da calma, pero sale carísimo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LAS REGLAS",
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "image_prompt": "Low poly 3D geometric calendar and coins for year 1990",
+      "visual_tags": [
+        "calendario",
+        "tiempo",
+        "estrategia",
+        "inicio"
+      ],
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1990"
+      },
+      "narration": "Comparamos S&P 500 con dividendos contra Banco desde 1990.",
+      "_raw": "Comparamos S&P 500 con dividendos contra Banco desde 1990."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "line_chart",
+      "dataset": "d1",
+      "focus_year": 2000,
+      "sfx": "whoosh",
+      "headline": "DESDE 1990",
+      "narration": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden.",
+      "_raw": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CAPITAL",
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "image_prompt": "Low poly 3D clean stacks of coins and glowing shield on dark obsidian",
+      "visual_tags": [
+        "reloj_de_arena",
+        "tiempo",
+        "calendario",
+        "paciencia"
+      ],
+      "overlay_type": "stat",
+      "overlay_data": {
+        "metric": "d1.invested|screen",
+        "label": "capital total"
+      },
+      "narration": "Con {d1.invested} iniciales, la diferencia de tasa cambia el destino.",
+      "_raw": "Con {d1.invested} iniciales, la diferencia de tasa cambia el destino."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "line_chart",
+      "dataset": "d1",
+      "focus_year": 2012,
+      "sfx": "impact",
+      "headline": "PUNTO CLAVE",
+      "narration": "Otra caída de {d1.m2_drop_pct}, pero quien aguanta sigue acumulando.",
+      "_raw": "Otra caída de {d1.m2_drop_pct}, pero quien aguanta sigue acumulando."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA DISCIPLINA",
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "image_prompt": "Low poly 3D lighthouse shining through dark geometric storm",
+      "visual_tags": [
+        "recuperacion",
+        "crecimiento",
+        "subida",
+        "paciencia"
+      ],
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SIN VENDER"
+      },
+      "narration": "Sin tocar la cuenta ni perseguir modas, el tiempo hizo el trabajo.",
+      "_raw": "Sin tocar la cuenta ni perseguir modas, el tiempo hizo el trabajo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "line_chart",
+      "dataset": "d1",
+      "sfx": "riser",
+      "headline": "HASTA 2026",
+      "narration": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}.",
+      "_raw": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MIENTRAS BANCO",
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "image_prompt": "Minimalist low poly vault and piggy bank under cool slate light",
+      "visual_tags": [
+        "banco",
+        "alcancia",
+        "boveda",
+        "ahorro"
+      ],
+      "overlay_type": "stat",
+      "overlay_data": {
+        "metric": "d1.final_b|screen",
+        "label": "en banco"
+      },
+      "narration": "Mismas fechas y mismo capital: Banco quedó en {d1.final_b}.",
+      "_raw": "Mismas fechas y mismo capital: Banco quedó en {d1.final_b}."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "dataset": "d1",
+      "sfx": "pop",
+      "headline": "MISMO DINERO",
+      "narration": "Compara {d1.invested} en S&P 500 frente a Banco.",
+      "_raw": "Compara {d1.invested} en S&P 500 frente a Banco."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DATO CLAVE",
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "Low poly glowing emerald trophy and brass scale under dramatic rim light",
+      "visual_tags": [
+        "ganador",
+        "balanza",
+        "sorpresa",
+        "bolsa"
+      ],
+      "overlay_type": "stat",
+      "overlay_data": {
+        "metric": "d1.diff_abs|screen",
+        "label": "de diferencia"
+      },
+      "narration": "Al cerrar 2026, la ventaja real de S&P 500 llegó a {d1.diff_abs}.",
+      "_raw": "Al cerrar 2026, la ventaja real de S&P 500 llegó a {d1.diff_abs}."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "metric": "d1.a_vs_b_pct",
+      "label": "ventaja de s&p 500",
+      "sfx": "ding",
+      "headline": "LA BRECHA",
+      "narration": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos.",
+      "_raw": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MULTIPLICADOR",
+      "sfx": "pop",
+      "camera_motion": "zoom_out",
+      "image_prompt": "Low poly emerald crystal tree growing out of gold coins under dramatic rim light",
+      "visual_tags": [
+        "arbol",
+        "interes_compuesto",
+        "exito",
+        "futuro"
+      ],
+      "overlay_type": "stat",
+      "overlay_data": {
+        "metric": "d1.multiple_a",
+        "label": "en s&p 500"
+      },
+      "narration": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada.",
+      "_raw": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "sfx": "ding",
+      "camera_motion": "pan_down",
+      "image_prompt": "Low poly golden compass glowing on dark obsidian pedestal",
+      "visual_tags": [
+        "brujula",
+        "estrategia",
+        "paciencia",
+        "futuro"
+      ],
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "narration": "La paciencia cobra mejor que el pánico. Guárdalo y comenta tu opinión.",
+      "_raw": "La paciencia cobra mejor que el pánico. Guárdalo y comenta tu opinión."
+    }
+  ]
+}
