@@ -56,18 +56,30 @@ def youtube_upload(video: Path, title: str, description: str, tags: list[str]) -
     return {"youtube": vid}
 
 
+def _ig_check(r, paso: str) -> None:
+    """Como raise_for_status, pero incluye el mensaje de error de Meta (sin el token)."""
+    if not r.ok:
+        raise RuntimeError(f"Instagram ({paso}) {r.status_code}: {r.text[:500]}")
+
+
 def instagram_upload(video: Path, caption: str) -> dict:
     uid, token = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
     c = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "upload_type": "resumable",
                                                     "caption": caption[:2200], "share_to_feed": "true",
                                                     "access_token": token}, timeout=60)
-    c.raise_for_status()
+    _ig_check(c, "crear contenedor")
     cid = c.json()["id"]
-    with open(video, "rb") as fh:
+    data = video.read_bytes()
+    for intento in range(3):  # el contenedor a veces no acepta la subida en los primeros segundos
+        time.sleep(5 + 10 * intento)
         up = requests.post(f"https://rupload.facebook.com/ig-api-upload/v23.0/{cid}",
                            headers={"Authorization": f"OAuth {token}", "offset": "0",
-                                    "file_size": str(video.stat().st_size)}, data=fh, timeout=900)
-    up.raise_for_status()
+                                    "file_size": str(len(data)),
+                                    "Content-Type": "application/octet-stream"}, data=data, timeout=900)
+        if up.ok:
+            break
+        log(STAGE, f"Instagram subida intento {intento + 1} fallo: {up.status_code} {up.text[:400]}")
+    _ig_check(up, "subir video")
     for _ in range(60):  # procesamiento en Instagram (hasta ~10 min)
         st = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60).json()
         if st.get("status_code") == "FINISHED":
@@ -76,7 +88,7 @@ def instagram_upload(video: Path, caption: str) -> dict:
             raise RuntimeError(f"Instagram proceso con error: {st}")
         time.sleep(10)
     pub = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
-    pub.raise_for_status()
+    _ig_check(pub, "publicar")
     log(STAGE, f"Instagram OK: media {pub.json()['id']}")
     return {"instagram": pub.json()["id"]}
 
