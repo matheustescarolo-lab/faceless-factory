@@ -83,9 +83,17 @@
       "category": "autos",
       "angle_hint": "Su carga aerodinámica supera su peso desde 160 km/h y llega al doble a 240 km/h",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "done",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "started_at": "2026-11-28T16:08:02+00:00",
+      "finished_at": "2026-11-28T16:12:27+00:00",
+      "error": null,
+      "output": "output/20261128_1608_por-que-un-auto-de-formula-1-podria-cond.mp4",
+      "log": "output/logs/20261128_1608_por-que-un-auto-de-formula-1-podria-cond.log",
+      "title": "¿Puede un Fórmula 1 manejar boca abajo en un túnel?",
+      "duration": 52.6,
+      "published": true
     },
     {
       "id": "nf01",

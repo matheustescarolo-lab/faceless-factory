@@ -78,6 +78,25 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-11-28T16:12:27+00:00",
+      "topic": "Por qué un auto de Fórmula 1 podría conducir boca abajo en un túnel",
+      "title": "¿Puede un Fórmula 1 manejar boca abajo en un túnel?",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 52.6,
+      "vision_score": null,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "wF9qjmFHTGY"
+        },
+        "errors": {
+          "instagram": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v23.0/18085902767418963"
+        }
+      }
     }
   ]
 }

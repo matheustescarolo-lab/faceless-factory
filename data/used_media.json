@@ -16,6 +16,22 @@
         "lib_012",
         "lib_019"
       ]
+    },
+    {
+      "video_id": "cr01",
+      "topic": "Por qué un auto de Fórmula 1 podría conducir boca abajo en un túnel",
+      "palette_id": "gold_horizon_obsidian",
+      "date": "2026-11-28T16:08:02+00:00",
+      "images": [
+        "lib_190",
+        "lib_191",
+        "lib_192",
+        "lib_193",
+        "lib_194",
+        "lib_195",
+        "lib_196",
+        "lib_197"
+      ]
     }
   ]
 }
