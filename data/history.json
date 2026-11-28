@@ -61,6 +61,23 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-11-28T00:11:09+00:00",
+      "topic": "El ahorrador que dejó todo en el banco desde 2000",
+      "title": "El ahorrador que dejó todo en el banco desde 2000",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 55.8,
+      "vision_score": null,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "Oaf0SxFUUy0"
+        },
+        "errors": {}
+      }
     }
   ]
 }

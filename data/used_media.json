@@ -1,4 +1,21 @@
 {
   "window": 30,
-  "videos": []
+  "videos": [
+    {
+      "video_id": "seed05",
+      "topic": "El ahorrador que dejó todo en el banco desde 2000",
+      "palette_id": "arctic_cobalt",
+      "date": "2026-11-28T00:07:48+00:00",
+      "images": [
+        "lib_011",
+        "lib_003",
+        "lib_002",
+        "lib_008",
+        "lib_001",
+        "lib_004",
+        "lib_012",
+        "lib_019"
+      ]
+    }
+  ]
 }
