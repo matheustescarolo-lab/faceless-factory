@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "3D Pixar cinematic vertical 9:16",
-  "count": 14,
+  "count": 26,
   "images": [
     {
       "id": "lib_001",
@@ -321,6 +321,261 @@
       "height": 1376,
       "bytes": 74270,
       "style": "pixar"
+    },
+    {
+      "id": "lib_021",
+      "file": "021_lp_bull_emerald.webp",
+      "path": "library/021_lp_bull_emerald.webp",
+      "cluster": "finanzas",
+      "mood": "vibrant",
+      "tags": [
+        "toro",
+        "bolsa",
+        "sp500",
+        "alcista",
+        "subida",
+        "mercado",
+        "crecimiento",
+        "finanzas",
+        "vibrant",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 37754,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_033",
+      "file": "033_lp_shopping_cart.webp",
+      "path": "library/033_lp_shopping_cart.webp",
+      "cluster": "economia",
+      "mood": "tense",
+      "tags": [
+        "inflacion",
+        "precios",
+        "carrito",
+        "supermercado",
+        "caro",
+        "economia",
+        "poder_adquisitivo",
+        "tense",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 41968,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_058",
+      "file": "058_lp_skyscraper_cluster.webp",
+      "path": "library/058_lp_skyscraper_cluster.webp",
+      "cluster": "negocios",
+      "mood": "vibrant",
+      "tags": [
+        "empresas",
+        "bolsa",
+        "wall_street",
+        "negocios",
+        "mercado",
+        "ciudad",
+        "vibrant",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 62272,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_061",
+      "file": "061_lp_atom_orbit.webp",
+      "path": "library/061_lp_atom_orbit.webp",
+      "cluster": "ciencia",
+      "mood": "vibrant",
+      "tags": [
+        "atomo",
+        "ciencia",
+        "fisica",
+        "energia",
+        "materia",
+        "cuantica",
+        "vibrant",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 41852,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_063",
+      "file": "063_lp_planet_saturn.webp",
+      "path": "library/063_lp_planet_saturn.webp",
+      "cluster": "ciencia",
+      "mood": "vibrant",
+      "tags": [
+        "espacio",
+        "planeta",
+        "universo",
+        "astronomia",
+        "ciencia",
+        "saturno",
+        "vibrant",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 22664,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_089",
+      "file": "089_lp_microchip_glow.webp",
+      "path": "library/089_lp_microchip_glow.webp",
+      "cluster": "tecnologia",
+      "mood": "vibrant",
+      "tags": [
+        "chip",
+        "procesador",
+        "tecnologia",
+        "computadora",
+        "ia",
+        "silicio",
+        "vibrant",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 34014,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_113",
+      "file": "113_lp_brain_glow.webp",
+      "path": "library/113_lp_brain_glow.webp",
+      "cluster": "psicologia",
+      "mood": "vibrant",
+      "tags": [
+        "cerebro",
+        "mente",
+        "psicologia",
+        "neurociencia",
+        "pensamiento",
+        "memoria",
+        "vibrant",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 30178,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_137",
+      "file": "137_lp_pyramid_egypt.webp",
+      "path": "library/137_lp_pyramid_egypt.webp",
+      "cluster": "historia",
+      "mood": "warm",
+      "tags": [
+        "egipto",
+        "piramide",
+        "historia",
+        "antiguo",
+        "arquitectura",
+        "maravilla",
+        "warm",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 34562,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_161",
+      "file": "161_lp_heart_pulse.webp",
+      "path": "library/161_lp_heart_pulse.webp",
+      "cluster": "salud",
+      "mood": "vibrant",
+      "tags": [
+        "corazon",
+        "salud",
+        "circulacion",
+        "vida",
+        "energia",
+        "cuerpo",
+        "vibrant",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 45136,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_162",
+      "file": "162_lp_lungs_breath.webp",
+      "path": "library/162_lp_lungs_breath.webp",
+      "cluster": "salud",
+      "mood": "hopeful",
+      "tags": [
+        "pulmones",
+        "respiracion",
+        "salud",
+        "oxigeno",
+        "calma",
+        "cuerpo",
+        "hopeful",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 26340,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_183",
+      "file": "183_lp_container_crane.webp",
+      "path": "library/183_lp_container_crane.webp",
+      "cluster": "negocios",
+      "mood": "warm",
+      "tags": [
+        "logistica",
+        "comercio",
+        "negocios",
+        "industria",
+        "eficiencia",
+        "economia",
+        "warm",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 36290,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_189",
+      "file": "189_lp_skyscraper_blueprint.webp",
+      "path": "library/189_lp_skyscraper_blueprint.webp",
+      "cluster": "curiosidades",
+      "mood": "cool",
+      "tags": [
+        "arquitectura",
+        "ingenieria",
+        "curiosidades",
+        "edificio",
+        "altura",
+        "diseno",
+        "cool",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 29536,
+      "style": "low_poly"
     }
   ],
   "styles": [
