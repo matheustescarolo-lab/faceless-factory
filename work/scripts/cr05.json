@@ -1,0 +1,236 @@
+{
+  "id": "cr05",
+  "category": "aviacion",
+  "script_type": "factual_verified",
+  "topic": "Por qué las ventanas de los aviones son ovaladas y nunca cuadradas",
+  "angle_hint": "En 1954 dos jets Comet se partieron en el aire por fatiga del metal en esquinas de 90 grados",
+  "title": "La tragedia de 1954 que volvió ovaladas todas las ventanas de avión",
+  "caption": "Una esquina de 90 grados concentra la presión como un cuchillo en el aluminio ✈️",
+  "hashtags": [
+    "#aviacion",
+    "#historia",
+    "#ingenieria",
+    "#aviones",
+    "#fisica"
+  ],
+  "facts": [
+    {
+      "claim": "El de Havilland Comet debutó en 1952 como primer avión comercial a reacción volando cerca de 35,000 pies",
+      "value": "1952 y 35,000 pies",
+      "source_url": "https://www.britannica.com/technology/Comet-aircraft"
+    },
+    {
+      "claim": "En 1954 dos aviones Comet se desintegraron en vuelo por fatiga del metal originada en esquinas cuadradas de 90 grados",
+      "value": "1954, 2 aviones, 90 grados",
+      "source_url": "https://www.britannica.com/technology/Comet-aircraft"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VENTANAS OVALADAS",
+      "narration": "Las ventanas de avión nunca son cuadradas por una tragedia aérea que cambió todo.",
+      "image_prompt": "Low poly 3D symbolic visual for ventanas ovaladas",
+      "visual_tags": [
+        "ventana",
+        "avion",
+        "aviacion",
+        "historia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DISEÑO VITAL"
+      },
+      "_raw": "Las ventanas de avión nunca son cuadradas por una tragedia aérea que cambió todo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER JET",
+      "narration": "En 1952 el Comet británico inauguró la era de los aviones comerciales a reacción.",
+      "image_prompt": "Low poly 3D symbolic visual for primer jet",
+      "visual_tags": [
+        "jet",
+        "1952",
+        "historia",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1952"
+      },
+      "_raw": "En 1952 el Comet británico inauguró la era de los aviones comerciales a reacción."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "GRAN ALTITUD",
+      "narration": "Volaba mucho más alto que los aviones de hélice: cerca de 35,000 pies.",
+      "value": 35000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "pies de altura",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Volaba mucho más alto que los aviones de hélice: cerca de 35,000 pies."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMO UN GLOBO",
+      "narration": "Para que pudieras respirar arriba, la cabina se presurizaba e inflaba en cada vuelo.",
+      "image_prompt": "Low poly 3D symbolic visual for como un globo",
+      "visual_tags": [
+        "presion",
+        "cabina",
+        "fisica",
+        "aviacion"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Para que pudieras respirar arriba, la cabina se presurizaba e inflaba en cada vuelo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRAGEDIA EN 1954",
+      "narration": "En 1954, dos aviones Comet se partieron misteriosamente en pleno cielo sin aviso.",
+      "image_prompt": "Low poly 3D symbolic visual for tragedia en 1954",
+      "visual_tags": [
+        "tormenta",
+        "1954",
+        "crisis",
+        "aviacion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1954"
+      },
+      "_raw": "En 1954, dos aviones Comet se partieron misteriosamente en pleno cielo sin aviso."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRUEBA EN AGUA",
+      "narration": "Los ingenieros sumergieron un fuselaje entero en un tanque gigante simulando miles de vuelos.",
+      "image_prompt": "Low poly 3D symbolic visual for prueba en agua",
+      "visual_tags": [
+        "agua",
+        "laboratorio",
+        "ingenieria",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Los ingenieros sumergieron un fuselaje entero en un tanque gigante simulando miles de vuelos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CULPABLE",
+      "narration": "Descubrieron grietas diminutas naciendo justo en las esquinas de las aberturas cuadradas.",
+      "image_prompt": "Low poly 3D symbolic visual for el culpable",
+      "visual_tags": [
+        "grieta",
+        "metal",
+        "fatiga",
+        "aviacion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Descubrieron grietas diminutas naciendo justo en las esquinas de las aberturas cuadradas."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ESQUINA MORTAL",
+      "narration": "En un ángulo recto de 90 grados la tensión del metal se acumula peligrosamente.",
+      "value": 90,
+      "prefix": "",
+      "suffix": "°",
+      "decimals": 0,
+      "label": "grados críticos",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "En un ángulo recto de 90 grados la tensión del metal se acumula peligrosamente."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FATIGA DEL METAL",
+      "narration": "Con cada despegue y aterrizaje, esa fisura invisible crecía hasta rasgar el fuselaje.",
+      "image_prompt": "Low poly 3D symbolic visual for fatiga del metal",
+      "visual_tags": [
+        "metal",
+        "fisica",
+        "riesgo",
+        "aviacion"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con cada despegue y aterrizaje, esa fisura invisible crecía hasta rasgar el fuselaje."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CURVA SALVA",
+      "narration": "Al redondear los bordes, la tensión fluye suavemente alrededor del marco sin concentrarse.",
+      "image_prompt": "Low poly 3D symbolic visual for la curva salva",
+      "visual_tags": [
+        "ventana",
+        "curva",
+        "ingenieria",
+        "aviacion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al redondear los bordes, la tensión fluye suavemente alrededor del marco sin concentrarse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REGLA UNIVERSAL",
+      "narration": "Desde entonces, toda cabina presurizada lleva ventanas ovaladas y pruebas estrictas de fatiga.",
+      "image_prompt": "Low poly 3D symbolic visual for regla universal",
+      "visual_tags": [
+        "avion",
+        "seguridad",
+        "aviacion",
+        "diseno"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Desde entonces, toda cabina presurizada lleva ventanas ovaladas y pruebas estrictas de fatiga."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "En ingeniería, una curva de milímetros separa la seguridad del desastre. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "ingenieria",
+        "curiosidades",
+        "aviacion"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "En ingeniería, una curva de milímetros separa la seguridad del desastre. Guárdalo."
+    }
+  ]
+}

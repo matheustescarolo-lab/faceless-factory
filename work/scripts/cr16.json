@@ -1,0 +1,233 @@
+{
+  "id": "cr16",
+  "category": "lugares",
+  "script_type": "factual_verified",
+  "topic": "El Salar de Uyuni: el espejo natural más grande del planeta que usan para calibrar satélites",
+  "angle_hint": "10,582 km² en Bolivia con menos de 1 metro de desnivel, usado por la NASA para calibrar altímetros",
+  "title": "El espejo natural en Bolivia que la NASA usa para calibrar satélites",
+  "caption": "10,582 km² tan planos que su desnivel no llega ni a 1 metro 🇧🇴🛰️",
+  "hashtags": [
+    "#lugares",
+    "#bolivia",
+    "#nasa",
+    "#geografia",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "El Salar de Uyuni en Bolivia cubre aproximadamente 10,582 km² a unos 3,656 metros de altitud",
+      "value": "10,582 km² y 3,656 m",
+      "source_url": "https://earthobservatory.nasa.gov/images/84853/salar-de-uyuni-bolivia"
+    },
+    {
+      "claim": "Su superficie es tan plana que varía menos de 1 metro de elevación en toda su extensión",
+      "value": "1 metro",
+      "source_url": "https://earthobservatory.nasa.gov/images/84853/salar-de-uyuni-bolivia"
+    },
+    {
+      "claim": "Agencias como la NASA y la ESA lo han usado para calibrar altímetros láser de satélites como ICESat",
+      "value": "NASA ICESat",
+      "source_url": "https://earthobservatory.nasa.gov/images/84853/salar-de-uyuni-bolivia"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESPEJO DEL CIELO",
+      "narration": "En Bolivia hay un desierto de sal tan plano que la NASA lo calibra desde órbita.",
+      "image_prompt": "Low poly 3D symbolic visual for espejo del cielo",
+      "visual_tags": [
+        "salar",
+        "espejo",
+        "bolivia",
+        "lugares"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SALAR DE UYUNI"
+      },
+      "_raw": "En Bolivia hay un desierto de sal tan plano que la NASA lo calibra desde órbita."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "GRAN ALTITUD",
+      "narration": "El Salar de Uyuni descansa en los Andes a 3,656 metros de altura.",
+      "value": 3656,
+      "prefix": "",
+      "suffix": " m",
+      "decimals": 0,
+      "label": "metros altura",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "El Salar de Uyuni descansa en los Andes a 3,656 metros de altura."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LAGO PREHISTÓRICO",
+      "narration": "Hace milenios fue un inmenso lago salado que al secarse dejó una costra blanca.",
+      "image_prompt": "Low poly 3D symbolic visual for lago prehistórico",
+      "visual_tags": [
+        "sal",
+        "cristal",
+        "geologia",
+        "lugares"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hace milenios fue un inmenso lago salado que al secarse dejó una costra blanca."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "EXTENSIÓN BRUTAL",
+      "narration": "Es el salar más grande del planeta con 10,582 kilómetros cuadrados.",
+      "value": 10582,
+      "prefix": "",
+      "suffix": " km²",
+      "decimals": 0,
+      "label": "km² de sal",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Es el salar más grande del planeta con 10,582 kilómetros cuadrados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PLANO COMO MESA",
+      "narration": "Pero lo más llamativo no es su tamaño, sino su nivelación casi perfecta.",
+      "image_prompt": "Low poly 3D symbolic visual for plano como mesa",
+      "visual_tags": [
+        "nivel",
+        "geometria",
+        "horizonte",
+        "lugares"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero lo más llamativo no es su tamaño, sino su nivelación casi perfecta."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DESNIVEL MÍNIMO",
+      "narration": "En toda esa extensión gigantesca, la altura varía menos de 1 metro.",
+      "value": 1,
+      "prefix": "",
+      "suffix": " m",
+      "decimals": 0,
+      "label": "metro máximo",
+      "raw": false,
+      "sfx": "impact",
+      "_raw": "En toda esa extensión gigantesca, la altura varía menos de 1 metro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO ESPEJO",
+      "narration": "Con una capa fina de lluvia se vuelve el mayor espejo natural del planeta.",
+      "image_prompt": "Low poly 3D symbolic visual for efecto espejo",
+      "visual_tags": [
+        "agua",
+        "reflejo",
+        "cielo",
+        "lugares"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con una capa fina de lluvia se vuelve el mayor espejo natural del planeta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "OBJETIVO ESPACIAL",
+      "narration": "Esa planicie brillante es el blanco perfecto para satélites que miden la Tierra.",
+      "image_prompt": "Low poly 3D symbolic visual for objetivo espacial",
+      "visual_tags": [
+        "satelite",
+        "orbita",
+        "espacio",
+        "lugares"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa planicie brillante es el blanco perfecto para satélites que miden la Tierra."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LÁSERES DE LA NASA",
+      "narration": "Misiones como ICESat rebotan pulsos láser contra el salar para calibrarse.",
+      "image_prompt": "Low poly 3D symbolic visual for láseres de la nasa",
+      "visual_tags": [
+        "laser",
+        "nasa",
+        "tecnologia",
+        "lugares"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Misiones como ICESat rebotan pulsos láser contra el salar para calibrarse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRECISIÓN CENTIMÉTRICA",
+      "narration": "Con su altura exacta ajustan instrumentos que vigilan océanos y glaciares.",
+      "image_prompt": "Low poly 3D symbolic visual for precisión centimétrica",
+      "visual_tags": [
+        "glaciar",
+        "planeta",
+        "ciencia",
+        "lugares"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con su altura exacta ajustan instrumentos que vigilan océanos y glaciares."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TESORO NATURAL",
+      "narration": "Un paisaje que parece otro planeta ayuda a medir con precisión el nuestro.",
+      "image_prompt": "Low poly 3D symbolic visual for tesoro natural",
+      "visual_tags": [
+        "salar",
+        "bolivia",
+        "naturaleza",
+        "lugares"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un paisaje que parece otro planeta ayuda a medir con precisión el nuestro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La mejor regla de calibración espacial la fabricó la naturaleza. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "salar",
+        "curiosidades",
+        "lugares"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "La mejor regla de calibración espacial la fabricó la naturaleza. Guárdalo."
+    }
+  ]
+}

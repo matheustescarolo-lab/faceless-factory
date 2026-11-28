@@ -54,6 +54,11 @@ CATEGORY_PALETTES: dict[str, list[str]] = {
     "salud": ["forest_jade", "velvet_teal", "neon_midnight_cyan", "dark_tech_emerald"],
     "negocios": ["dark_tech_emerald", "gold_horizon_obsidian", "midnight_emerald", "graphite_cyan"],
     "curiosidades": ["neon_midnight_cyan", "royal_violet", "indigo_sunset", "velvet_teal"],
+    "autos": ["crisis_crimson_slate", "gold_horizon_obsidian", "neon_midnight_cyan", "copper_dusk"],
+    "aviacion": ["arctic_cobalt", "neon_midnight_cyan", "deep_ocean", "graphite_cyan"],
+    "motos": ["crimson_slate", "copper_dusk", "crisis_crimson_slate", "indigo_sunset"],
+    "lugares": ["forest_jade", "gold_horizon_obsidian", "deep_ocean", "velvet_teal"],
+    "fenomenos": ["royal_violet", "neon_midnight_cyan", "indigo_sunset", "arctic_cobalt"],
 }
 
 

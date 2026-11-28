@@ -1,0 +1,240 @@
+{
+  "id": "cr09",
+  "category": "motos",
+  "script_type": "factual_verified",
+  "topic": "El misterio físico de por qué una moto sin piloto sigue rodando sin caerse",
+  "angle_hint": "En 2011 un estudio de Cornell publicado en Science probó que no basta el efecto giroscópico",
+  "title": "Por qué una moto sin piloto no se cae (y el mito roto en 2011)",
+  "caption": "Creíamos que era solo el efecto giroscópico hasta que construyeron una bici sin él 🏍️",
+  "hashtags": [
+    "#motos",
+    "#fisica",
+    "#ciencia",
+    "#ingenieria",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "En 2011 investigadores de Cornell y TU Delft publicaron en Science un estudio sobre la autoestabilidad de vehículos de 2 ruedas",
+      "value": "2011 y 2 ruedas",
+      "source_url": "https://news.cornell.edu/stories/2011/04/researchers-show-how-bicycle-balances-itself"
+    },
+    {
+      "claim": "Anularon por completo el efecto giroscópico con ruedas contrarrotatorias y eliminaron el avance positivo de la horquilla, y aun así el vehículo se mantuvo en pie solo",
+      "value": "0 efecto giroscópico",
+      "source_url": "https://news.cornell.edu/stories/2011/04/researchers-show-how-bicycle-balances-itself"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOLA Y EN PIE",
+      "narration": "Si empujas una moto sin nadie encima, sigue rodando sola sin caerse.",
+      "image_prompt": "Low poly 3D symbolic visual for sola y en pie",
+      "visual_tags": [
+        "moto",
+        "equilibrio",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AUTOEQUILIBRIO"
+      },
+      "_raw": "Si empujas una moto sin nadie encima, sigue rodando sola sin caerse."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA TEORÍA CLÁSICA",
+      "narration": "Durante un siglo los libros culparon solo al efecto giroscópico de las ruedas.",
+      "image_prompt": "Low poly 3D symbolic visual for la teoría clásica",
+      "visual_tags": [
+        "rueda",
+        "giroscopio",
+        "libro",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Durante un siglo los libros culparon solo al efecto giroscópico de las ruedas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL SEGUNDO MITO",
+      "narration": "También lo atribuían al ángulo de la horquilla, como las ruedas de un carrito.",
+      "image_prompt": "Low poly 3D symbolic visual for el segundo mito",
+      "visual_tags": [
+        "horquilla",
+        "suspension",
+        "geometria",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "También lo atribuían al ángulo de la horquilla, como las ruedas de un carrito."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTUDIO DE 2011",
+      "narration": "En 2011 científicos de Cornell y Delft pusieron esas ideas a prueba.",
+      "image_prompt": "Low poly 3D symbolic visual for estudio de 2011",
+      "visual_tags": [
+        "2011",
+        "laboratorio",
+        "ciencia",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2011"
+      },
+      "_raw": "En 2011 científicos de Cornell y Delft pusieron esas ideas a prueba."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PROTOTIPO EXTREMO",
+      "narration": "Construyeron un vehículo de 2 ruedas para anular ambas teorías juntas.",
+      "image_prompt": "Low poly 3D symbolic visual for prototipo extremo",
+      "visual_tags": [
+        "prototipo",
+        "ingenieria",
+        "ruedas",
+        "motos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Construyeron un vehículo de 2 ruedas para anular ambas teorías juntas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERO GIROSCOPIO",
+      "narration": "Añadieron discos girando al revés para dejar en 0 el efecto giroscópico.",
+      "image_prompt": "Low poly 3D symbolic visual for cero giroscopio",
+      "visual_tags": [
+        "discos",
+        "rotacion",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Añadieron discos girando al revés para dejar en 0 el efecto giroscópico."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIN AVANCE",
+      "narration": "Además invirtieron la horquilla delantera para quitarle el efecto carrito.",
+      "image_prompt": "Low poly 3D symbolic visual for sin avance",
+      "visual_tags": [
+        "geometria",
+        "horquilla",
+        "experimento",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Además invirtieron la horquilla delantera para quitarle el efecto carrito."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RESULTADO",
+      "narration": "La empujaron de lado esperando verla caer y ocurrió lo impensable.",
+      "image_prompt": "Low poly 3D symbolic visual for el resultado",
+      "visual_tags": [
+        "sorpresa",
+        "equilibrio",
+        "ciencia",
+        "motos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La empujaron de lado esperando verla caer y ocurrió lo impensable."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIGUIÓ DE PIE",
+      "narration": "Sin efecto giroscópico, corrigió el manillar sola y recuperó el equilibrio.",
+      "image_prompt": "Low poly 3D symbolic visual for siguió de pie",
+      "visual_tags": [
+        "manillar",
+        "moto",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin efecto giroscópico, corrigió el manillar sola y recuperó el equilibrio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL SECRETO REAL",
+      "narration": "La clave está en cómo se reparte la masa adelante hacia la caída.",
+      "image_prompt": "Low poly 3D symbolic visual for el secreto real",
+      "visual_tags": [
+        "masa",
+        "balanza",
+        "gravedad",
+        "motos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La clave está en cómo se reparte la masa adelante hacia la caída."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ATRAPA LA CAÍDA",
+      "narration": "Al inclinarse, el frente vira hacia ese lado y mete las ruedas debajo.",
+      "image_prompt": "Low poly 3D symbolic visual for atrapa la caída",
+      "visual_tags": [
+        "curva",
+        "moto",
+        "estabilidad",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al inclinarse, el frente vira hacia ese lado y mete las ruedas debajo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "No es solo giroscopio: su geometría atrapa la caída. Comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "moto",
+        "curiosidades",
+        "ciencia",
+        "motos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "No es solo giroscopio: su geometría atrapa la caída. Comenta si lo sabías."
+    }
+  ]
+}

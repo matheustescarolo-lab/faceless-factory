@@ -1,0 +1,237 @@
+{
+  "id": "cr02",
+  "category": "autos",
+  "script_type": "factual_verified",
+  "topic": "Por qué los frenos de un coche de carreras se ponen al rojo vivo y no se derriten",
+  "angle_hint": "Discos carbono-carbono a 1,000 °C que detienen un auto de 300 km/h en menos de 100 metros",
+  "title": "Por qué los frenos de F1 arden a 1,000 °C sin derretirse",
+  "caption": "Si están fríos casi ni frenan: el secreto térmico de los discos carbono-carbono 🔥",
+  "hashtags": [
+    "#autos",
+    "#frenos",
+    "#formula1",
+    "#ingenieria",
+    "#fisica"
+  ],
+  "facts": [
+    {
+      "claim": "Los frenos carbono-carbono de Fórmula 1 superan los 1,000 °C bajo frenada fuerte",
+      "value": "1,000 °C",
+      "source_url": "https://www.brembo.com/en/company/news/f1-braking-systems"
+    },
+    {
+      "claim": "Detienen el auto desde 300 km/h en 60 a 100 metros y 2 a 3 segundos generando 5G a 6G de desaceleración",
+      "value": "300 km/h, 100 m, 2 a 3 s, 5G",
+      "source_url": "https://www.formula1.com/en/latest/tags/technical.html"
+    },
+    {
+      "claim": "Por debajo de 350 °C los frenos carbono-carbono pierden casi toda su fricción",
+      "value": "350 °C",
+      "source_url": "https://www.brembo.com/en/company/news/f1-braking-systems"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL ROJO VIVO",
+      "narration": "Los frenos de un Fórmula 1 brillan como lava y no se derriten.",
+      "image_prompt": "Low poly 3D symbolic visual for al rojo vivo",
+      "visual_tags": [
+        "freno",
+        "disco",
+        "calor",
+        "autos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "1,000 °C"
+      },
+      "_raw": "Los frenos de un Fórmula 1 brillan como lava y no se derriten."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FRENAR DESDE 300",
+      "narration": "Al final de una recta pasan de 300 kilómetros por hora casi a cero.",
+      "image_prompt": "Low poly 3D symbolic visual for frenar desde 300",
+      "visual_tags": [
+        "velocidad",
+        "carreras",
+        "f1",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al final de una recta pasan de 300 kilómetros por hora casi a cero."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DESACELERACIÓN",
+      "narration": "El piloto soporta 5 veces su propio peso empujándolo hacia el volante.",
+      "value": 5,
+      "prefix": "",
+      "suffix": " G",
+      "decimals": 0,
+      "label": "fuerzas G",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "El piloto soporta 5 veces su propio peso empujándolo hacia el volante."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ENERGÍA EN CALOR",
+      "narration": "Toda esa energía cinética se transforma en calor en apenas dos segundos.",
+      "image_prompt": "Low poly 3D symbolic visual for energía en calor",
+      "visual_tags": [
+        "calor",
+        "friccion",
+        "fisica",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Toda esa energía cinética se transforma en calor en apenas dos segundos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ACERO IMPOSIBLE",
+      "narration": "Un disco de hierro o acero común se deformaría al instante bajo ese castigo.",
+      "image_prompt": "Low poly 3D symbolic visual for acero imposible",
+      "visual_tags": [
+        "metal",
+        "freno",
+        "mecanica",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un disco de hierro o acero común se deformaría al instante bajo ese castigo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CARBONO-CARBONO",
+      "narration": "Por eso usan carbono reforzado con matriz de carbono, ligero y casi indestructible.",
+      "image_prompt": "Low poly 3D symbolic visual for carbono-carbono",
+      "visual_tags": [
+        "carbono",
+        "ingenieria",
+        "tecnologia",
+        "autos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Por eso usan carbono reforzado con matriz de carbono, ligero y casi indestructible."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "VENTANA TÉRMICA",
+      "narration": "Mira el rango mínimo para funcionar frente a su pico real en curva.",
+      "bars": [
+        {
+          "label": "Mínimo °C",
+          "value": 350
+        },
+        {
+          "label": "Pico °C",
+          "value": 1000
+        }
+      ],
+      "prefix": "",
+      "suffix": " °C",
+      "sfx": "impact",
+      "_raw": "Mira el rango mínimo para funcionar frente a su pico real en curva."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "TEMPERATURA PICO",
+      "narration": "En frenadas fuertes cada disco supera los 1,000 grados centígrados.",
+      "value": 1000,
+      "prefix": "",
+      "suffix": " °C",
+      "decimals": 0,
+      "label": "grados °C",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "En frenadas fuertes cada disco supera los 1,000 grados centígrados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PARADOJA FRÍA",
+      "narration": "Lo más loco es que por debajo de 350 grados casi no tienen agarre.",
+      "image_prompt": "Low poly 3D symbolic visual for la paradoja fría",
+      "visual_tags": [
+        "hielo",
+        "temperatura",
+        "paradoja",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Lo más loco es que por debajo de 350 grados casi no tienen agarre."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AIRE A PRESIÓN",
+      "narration": "Cientos de microductos inyectan aire frío para evitar que el carbono se oxide.",
+      "image_prompt": "Low poly 3D symbolic visual for aire a presión",
+      "visual_tags": [
+        "aire",
+        "ventilacion",
+        "ingenieria",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cientos de microductos inyectan aire frío para evitar que el carbono se oxide."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DISTANCIA MÍNIMA",
+      "narration": "Así logran detenerse desde 300 kilómetros por hora en menos de 100 metros.",
+      "value": 100,
+      "prefix": "",
+      "suffix": " m",
+      "decimals": 0,
+      "label": "metros",
+      "raw": false,
+      "sfx": "ding",
+      "_raw": "Así logran detenerse desde 300 kilómetros por hora en menos de 100 metros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "En un coche normal el calor arruina el freno; aquí lo despierta. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "freno",
+        "carreras",
+        "curiosidades",
+        "autos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "En un coche normal el calor arruina el freno; aquí lo despierta. Guárdalo."
+    }
+  ]
+}

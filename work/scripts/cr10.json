@@ -1,0 +1,239 @@
+{
+  "id": "cr10",
+  "category": "motos",
+  "script_type": "factual_verified",
+  "topic": "El truco del contramanillar: por qué giras a la izquierda para doblar a la derecha",
+  "angle_hint": "Desde 20 km/h empujar el manillar derecho hace caer la moto a la derecha para tomar la curva",
+  "title": "Contramanillar: por qué en moto giras al revés para doblar",
+  "caption": "Arriba de 20 km/h empujas a la derecha para ir a la derecha: física pura sobre 2 ruedas 🏍️",
+  "hashtags": [
+    "#motos",
+    "#contramanillar",
+    "#fisica",
+    "#motociclismo",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Por encima de 20 a 30 km/h el contramanillar es el mecanismo físico principal para inclinar y girar una moto",
+      "value": "20 a 30 km/h",
+      "source_url": "https://www.cycleworld.com/"
+    },
+    {
+      "claim": "Empujar el manillar derecho apunta brevemente la rueda a la izquierda, desplazando el contacto y haciendo inclinar la moto hacia la derecha",
+      "value": "empuja derecha, gira derecha",
+      "source_url": "https://www.cycleworld.com/"
+    },
+    {
+      "claim": "A 100 km/h mover solo el peso del cuerpo resulta insuficiente para cambiar de trayectoria con rapidez",
+      "value": "100 km/h",
+      "source_url": "https://www.cycleworld.com/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GIRAR AL REVÉS",
+      "narration": "Para doblar a la derecha en moto rápida, giras primero el manillar a la izquierda.",
+      "image_prompt": "Low poly 3D symbolic visual for girar al revés",
+      "visual_tags": [
+        "manillar",
+        "moto",
+        "curva",
+        "motos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CONTRAMANILLAR"
+      },
+      "_raw": "Para doblar a la derecha en moto rápida, giras primero el manillar a la izquierda."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SUENA IMPOSIBLE",
+      "narration": "Suena totalmente al revés, pero cada motociclista lo hace casi sin notarlo.",
+      "image_prompt": "Low poly 3D symbolic visual for suena imposible",
+      "visual_tags": [
+        "casco",
+        "conduccion",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Suena totalmente al revés, pero cada motociclista lo hace casi sin notarlo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DESDE 20 KM/H",
+      "narration": "Arriba de 20 kilómetros por hora, girar directo deja de funcionar.",
+      "value": 20,
+      "prefix": "",
+      "suffix": " km/h",
+      "decimals": 0,
+      "label": "km/h umbral",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Arriba de 20 kilómetros por hora, girar directo deja de funcionar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INERCIA RECTA",
+      "narration": "La moto y el piloto quieren seguir en línea recta por inercia.",
+      "image_prompt": "Low poly 3D symbolic visual for inercia recta",
+      "visual_tags": [
+        "flecha",
+        "velocidad",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La moto y el piloto quieren seguir en línea recta por inercia."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EMPUJA DERECHA",
+      "narration": "Al empujar el puño derecho adelante, la rueda apunta un instante a la izquierda.",
+      "image_prompt": "Low poly 3D symbolic visual for empuja derecha",
+      "visual_tags": [
+        "manillar",
+        "rueda",
+        "control",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al empujar el puño derecho adelante, la rueda apunta un instante a la izquierda."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BASE DESPLAZADA",
+      "narration": "Al correrse las ruedas a la izquierda, la moto cae inclinada hacia la derecha.",
+      "image_prompt": "Low poly 3D symbolic visual for base desplazada",
+      "visual_tags": [
+        "inclinacion",
+        "gravedad",
+        "moto",
+        "motos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al correrse las ruedas a la izquierda, la moto cae inclinada hacia la derecha."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CURVA PERFECTA",
+      "narration": "Ya inclinada, la geometría alinea la rueda y trazas la curva limpia.",
+      "image_prompt": "Low poly 3D symbolic visual for la curva perfecta",
+      "visual_tags": [
+        "curva",
+        "asfalto",
+        "carreras",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ya inclinada, la geometría alinea la rueda y trazas la curva limpia."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN CARRETERA",
+      "narration": "En autopista, mover solo el cuerpo apenas desvía una moto pesada.",
+      "image_prompt": "Low poly 3D symbolic visual for en carretera",
+      "visual_tags": [
+        "carretera",
+        "velocidad",
+        "moto",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En autopista, mover solo el cuerpo apenas desvía una moto pesada."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ALTA VELOCIDAD",
+      "narration": "A 100 kilómetros por hora el contramanillar es lo único que esquiva a tiempo.",
+      "value": 100,
+      "prefix": "",
+      "suffix": " km/h",
+      "decimals": 0,
+      "label": "km/h autopista",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "A 100 kilómetros por hora el contramanillar es lo único que esquiva a tiempo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "UMBRAL VS AUTOPISTA",
+      "narration": "Desde ciudad hasta autopista, la física manda sobre el instinto.",
+      "bars": [
+        {
+          "label": "Inicio",
+          "value": 20
+        },
+        {
+          "label": "Autopista",
+          "value": 100
+        }
+      ],
+      "prefix": "",
+      "suffix": " km/h",
+      "sfx": "impact",
+      "_raw": "Desde ciudad hasta autopista, la física manda sobre el instinto."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REGLA DE ORO",
+      "narration": "Las escuelas lo resumen en cuatro palabras: empuja derecha, ve derecha.",
+      "image_prompt": "Low poly 3D symbolic visual for regla de oro",
+      "visual_tags": [
+        "brujula",
+        "regla",
+        "seguridad",
+        "motos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Las escuelas lo resumen en cuatro palabras: empuja derecha, ve derecha."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Dominar el contramanillar te salva en curvas cerradas. Comenta si ya lo aplicas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "moto",
+        "curiosidades",
+        "motos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Dominar el contramanillar te salva en curvas cerradas. Comenta si ya lo aplicas."
+    }
+  ]
+}

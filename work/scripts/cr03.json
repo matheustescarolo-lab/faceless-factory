@@ -1,0 +1,242 @@
+{
+  "id": "cr03",
+  "category": "autos",
+  "script_type": "factual_verified",
+  "topic": "El invento que Volvo regaló gratis en 1959 y salvó más de un millón de vidas",
+  "angle_hint": "Nils Bohlin creó el cinturón de tres puntos y Volvo liberó la patente gratis para toda la industria",
+  "title": "La patente que Volvo regaló gratis y salvó 1 millón de vidas",
+  "caption": "Pudieron cobrar regalías a cada marca del planeta y decidieron regalarla en 1959 🚗",
+  "hashtags": [
+    "#autos",
+    "#historia",
+    "#seguridad",
+    "#ingenieria",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "En 1959 el ingeniero Nils Bohlin perfeccionó en Volvo el cinturón de seguridad de tres puntos",
+      "value": "1959 y 3 puntos",
+      "source_url": "https://www.volvogroup.com/en/about-us/heritage/the-three-point-seat-belt.html"
+    },
+    {
+      "claim": "Antes predominaban cinturones de 2 puntos solo en la cintura que provocaban lesiones internas",
+      "value": "2 puntos",
+      "source_url": "https://www.volvogroup.com/en/about-us/heritage/the-three-point-seat-belt.html"
+    },
+    {
+      "claim": "Volvo dejó la patente abierta sin costo para toda la industria y se estima que ha salvado más de 1 millón de vidas",
+      "value": "1 millón (1,000,000) de vidas",
+      "source_url": "https://www.volvogroup.com/en/about-us/heritage/the-three-point-seat-belt.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN REGALO HISTÓRICO",
+      "narration": "Una marca de autos inventó algo multimillonario y decidió regalarlo a sus rivales.",
+      "image_prompt": "Low poly 3D symbolic visual for un regalo histórico",
+      "visual_tags": [
+        "cinturon",
+        "regalo",
+        "historia",
+        "autos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PATENTE ABIERTA"
+      },
+      "_raw": "Una marca de autos inventó algo multimillonario y decidió regalarlo a sus rivales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AÑO 1959",
+      "narration": "En 1959 el ingeniero sueco Nils Bohlin resolvió un problema mortal al volante.",
+      "image_prompt": "Low poly 3D symbolic visual for año 1959",
+      "visual_tags": [
+        "calendario",
+        "1959",
+        "ingenieria",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1959"
+      },
+      "_raw": "En 1959 el ingeniero sueco Nils Bohlin resolvió un problema mortal al volante."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS PUNTOS",
+      "narration": "Antes los autos solo traían una correa de 2 puntos cruzando el abdomen.",
+      "image_prompt": "Low poly 3D symbolic visual for dos puntos",
+      "visual_tags": [
+        "seguridad",
+        "choque",
+        "clasico",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Antes los autos solo traían una correa de 2 puntos cruzando el abdomen."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DE AVIONES A AUTOS",
+      "narration": "Bohlin había diseñado asientos eyectables de combate y entendió cómo frenar el cuerpo.",
+      "image_prompt": "Low poly 3D symbolic visual for de aviones a autos",
+      "visual_tags": [
+        "asiento",
+        "aviacion",
+        "ingenieria",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Bohlin había diseñado asientos eyectables de combate y entendió cómo frenar el cuerpo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "TRES ANCLAJES",
+      "narration": "Su diseño sujetaba pecho y cadera con 3 puntos en un solo movimiento.",
+      "value": 3,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "puntos de anclaje",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Su diseño sujetaba pecho y cadera con 3 puntos en un solo movimiento."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FÍSICA DEL IMPACTO",
+      "narration": "Repartió la fuerza del choque sobre los huesos más resistentes del torso humano.",
+      "image_prompt": "Low poly 3D symbolic visual for física del impacto",
+      "visual_tags": [
+        "escudo",
+        "proteccion",
+        "fisica",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Repartió la fuerza del choque sobre los huesos más resistentes del torso humano."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA DECISIÓN",
+      "narration": "Volvo registró la patente, pero anunció algo inédito en el mundo corporativo.",
+      "image_prompt": "Low poly 3D symbolic visual for la decisión",
+      "visual_tags": [
+        "contrato",
+        "decision",
+        "negocios",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Volvo registró la patente, pero anunció algo inédito en el mundo corporativo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERO REGALÍAS",
+      "narration": "Dejó la patente completamente abierta para que cualquier fabricante la copiara gratis.",
+      "image_prompt": "Low poly 3D symbolic visual for cero regalías",
+      "visual_tags": [
+        "mundo",
+        "llave",
+        "seguridad",
+        "autos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Dejó la patente completamente abierta para que cualquier fabricante la copiara gratis."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "ANTES VS DESPUÉS",
+      "narration": "Un solo anclaje extra en el hombro cambió para siempre la seguridad vial.",
+      "bars": [
+        {
+          "label": "Antes",
+          "value": 2
+        },
+        {
+          "label": "Bohlin",
+          "value": 3
+        }
+      ],
+      "prefix": "",
+      "suffix": " pts",
+      "sfx": "impact",
+      "_raw": "Un solo anclaje extra en el hombro cambió para siempre la seguridad vial."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "VIDAS SALVADAS",
+      "narration": "Se estima que ese gesto ha salvado más de 1 millón de vidas.",
+      "value": 1000000,
+      "prefix": "+",
+      "suffix": "",
+      "decimals": 0,
+      "label": "vidas salvadas",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Se estima que ese gesto ha salvado más de 1 millón de vidas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTÁNDAR GLOBAL",
+      "narration": "Hoy prácticamente cada vehículo de pasajeros en el planeta usa exactamente esa geometría.",
+      "image_prompt": "Low poly 3D symbolic visual for estándar global",
+      "visual_tags": [
+        "coche",
+        "planeta",
+        "seguridad",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hoy prácticamente cada vehículo de pasajeros en el planeta usa exactamente esa geometría."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "A veces compartir una idea vale mucho más que cobrarla. Comenta si lo sabías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "historia",
+        "curiosidades",
+        "autos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "A veces compartir una idea vale mucho más que cobrarla. Comenta si lo sabías."
+    }
+  ]
+}

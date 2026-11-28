@@ -78,11 +78,41 @@
       "published": true
     },
     {
+      "id": "cr01",
+      "topic": "Por qué un auto de Fórmula 1 podría conducir boca abajo en un túnel",
+      "category": "autos",
+      "angle_hint": "Su carga aerodinámica supera su peso desde 160 km/h y llega al doble a 240 km/h",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
       "id": "nf01",
       "category": "ciencia",
       "script_type": "factual_verified",
       "topic": "El mito del 10% del cerebro: cuánto consume realmente en reposo",
       "angle_hint": "Pesa apenas 2% del cuerpo pero consume 20% de toda tu energía en reposo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr05",
+      "topic": "Por qué las ventanas de los aviones son ovaladas y nunca cuadradas",
+      "category": "aviacion",
+      "angle_hint": "En 1954 dos jets Comet se partieron en el aire por fatiga del metal en esquinas de 90 grados",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf02",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "La Biblioteca de Alejandría no desapareció en un solo incendio",
+      "angle_hint": "Sufrió siglos de declive: purga en 145 a.C., fuego en 48 a.C., guerra en 272 y cierre en 391",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
@@ -97,11 +127,51 @@
       "category": "crisis_historicas"
     },
     {
-      "id": "nf02",
-      "category": "historia",
+      "id": "nf03",
+      "category": "psicologia",
       "script_type": "factual_verified",
-      "topic": "La Biblioteca de Alejandría no desapareció en un solo incendio",
-      "angle_hint": "Sufrió siglos de declive: purga en 145 a.C., fuego en 48 a.C., guerra en 272 y cierre en 391",
+      "topic": "El sesgo de supervivencia: la lección de los aviones de la Segunda Guerra",
+      "angle_hint": "En 1943 Abraham Wald demostró que el blindaje debía ir donde NO había agujeros de bala",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr13",
+      "topic": "El Punto Nemo: el lugar del océano donde los humanos más cercanos están en el espacio",
+      "category": "lugares",
+      "angle_hint": "A 2,688 km de la isla más cercana vs 400 km de los astronautas de la Estación Espacial",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf05",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "La paradoja del agua y los diamantes que desconcertó a los economistas",
+      "angle_hint": "Adam Smith la planteó en 1776 y la utilidad marginal de 1870 explicó por qué el precio depende de la escasez",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr17",
+      "topic": "Por qué un rayo es cinco veces más caliente que la superficie del Sol",
+      "category": "fenomenos",
+      "angle_hint": "El canal de plasma del rayo alcanza ~30,000 °C frente a ~5,500 °C de la superficie solar",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf04",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "Por qué el GPS fallaría kilómetros al día sin la relatividad de Einstein",
+      "angle_hint": "Gravedad (+45 microsegundos) menos velocidad (-7) = +38 microsegundos diarios (~11 km de error)",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
@@ -116,11 +186,51 @@
       "category": "oro_vs_mercado"
     },
     {
-      "id": "nf03",
-      "category": "psicologia",
+      "id": "nf06",
+      "category": "salud",
       "script_type": "factual_verified",
-      "topic": "El sesgo de supervivencia: la lección de los aviones de la Segunda Guerra",
-      "angle_hint": "En 1943 Abraham Wald demostró que el blindaje debía ir donde NO había agujeros de bala",
+      "topic": "Qué ocurre en tu cerebro durante el sueño profundo",
+      "angle_hint": "Estudio de 2013 en Science (NIH): el espacio entre neuronas se expande 60% para limpiar desechos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr09",
+      "topic": "El misterio físico de por qué una moto sin piloto sigue rodando sin caerse",
+      "category": "motos",
+      "angle_hint": "En 2011 un estudio de Cornell publicado en Science probó que no basta el efecto giroscópico",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf08",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "Por qué la miel natural de tumbas egipcias no se echa a perder",
+      "angle_hint": "Menos de 18% de humedad, pH ácido de 3 a 4.5 y peróxido enzimático conservan miel 3,000 años",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr02",
+      "topic": "Por qué los frenos de un coche de carreras se ponen al rojo vivo y no se derriten",
+      "category": "autos",
+      "angle_hint": "Discos carbono-carbono a 1,000 °C que detienen un auto de 300 km/h en menos de 100 metros",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf07",
+      "category": "negocios",
+      "script_type": "factual_verified",
+      "topic": "Cómo el contenedor metálico de 1956 cambió el comercio mundial",
+      "angle_hint": "Malcolm McLean bajó el costo portuario de $5.83 a $0.16 por tonelada (-95%)",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
@@ -135,11 +245,51 @@
       "category": "timing_mercado"
     },
     {
-      "id": "nf05",
-      "category": "economia",
+      "id": "nf09",
+      "category": "ciencia",
       "script_type": "factual_verified",
-      "topic": "La paradoja del agua y los diamantes que desconcertó a los economistas",
-      "angle_hint": "Adam Smith la planteó en 1776 y la utilidad marginal de 1870 explicó por qué el precio depende de la escasez",
+      "topic": "Cuántos árboles hay en la Tierra frente a las estrellas de la Vía Láctea",
+      "angle_hint": "Estudio de Nature 2015: ~3 billones de árboles en la Tierra vs 100 a 400 mil millones de estrellas en la Vía Láctea",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr06",
+      "topic": "Por qué las cajas negras de los aviones en realidad son color naranja brillante",
+      "category": "aviacion",
+      "angle_hint": "Resisten 1,100 °C por 1 hora, impactos de 3,400 G y emiten pulso submarino durante 30 días",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf10",
+      "category": "historia",
+      "script_type": "factual_verified",
+      "topic": "La burbuja de los tulipanes de 1637: mito contra realidad histórica",
+      "angle_hint": "La historiadora Anne Goldgar halló solo 37 compradores sobre 300 florines y 0 quiebras documentadas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr14",
+      "topic": "Qué pasaría si hundieras el Monte Everest dentro de la Fosa de las Marianas",
+      "category": "lugares",
+      "angle_hint": "La fosa alcanza ~10,935 m y el Everest mide 8,849 m: sobran más de 2,000 metros de agua encima",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf11",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El efecto Dunning-Kruger: por qué quien sabe menos confía más",
+      "angle_hint": "Estudio original de Cornell 1999: quienes quedaron en percentil 12 creyeron estar en percentil 62",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
@@ -154,11 +304,51 @@
       "category": "interes_compuesto"
     },
     {
-      "id": "nf04",
+      "id": "nf12",
       "category": "tecnologia",
       "script_type": "factual_verified",
-      "topic": "Por qué el GPS fallaría kilómetros al día sin la relatividad de Einstein",
-      "angle_hint": "Gravedad (+45 microsegundos) menos velocidad (-7) = +38 microsegundos diarios (~11 km de error)",
+      "topic": "El 99% del internet internacional no viaja por satélites, sino bajo el mar",
+      "angle_hint": "Según NOAA y TeleGeography, más del 99% de la capacidad intercontinental cruza cables submarinos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr18",
+      "topic": "Por qué las auroras boreales brillan en verde, rojo y violeta en el cielo ártico",
+      "category": "fenomenos",
+      "angle_hint": "Partículas solares chocan con oxígeno a 100 km (verde), oxígeno a 200 km (rojo) y nitrógeno (<100 km, violeta)",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf13",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "topic": "La enfermedad holandesa: cuando encontrar gas o petróleo frena a un país",
+      "angle_hint": "Tras hallar gas en Groningen en 1959, el florín se encareció y golpeó a la industria; The Economist lo bautizó en 1977",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr10",
+      "topic": "El truco del contramanillar: por qué giras a la izquierda para doblar a la derecha",
+      "category": "motos",
+      "angle_hint": "Desde 20 km/h empujar el manillar derecho hace caer la moto a la derecha para tomar la curva",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf14",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "topic": "Cómo la luz matutina sincroniza el reloj biológico humano",
+      "angle_hint": "El núcleo supraquiasmático tiene ~20,000 neuronas que coordinan ciclos de 24 horas vía retina",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
@@ -173,11 +363,51 @@
       "category": "crisis_historicas"
     },
     {
-      "id": "nf06",
-      "category": "salud",
+      "id": "nf15",
+      "category": "negocios",
       "script_type": "factual_verified",
-      "topic": "Qué ocurre en tu cerebro durante el sueño profundo",
-      "angle_hint": "Estudio de 2013 en Science (NIH): el espacio entre neuronas se expande 60% para limpiar desechos",
+      "topic": "Por qué las aerolíneas venden más boletos que asientos disponibles",
+      "angle_hint": "Entre 5% y 15% de pasajeros no se presentan; la sobreventa optimiza ocupación y el DOT audita rechazos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr03",
+      "topic": "El invento que Volvo regaló gratis en 1959 y salvó más de un millón de vidas",
+      "category": "autos",
+      "angle_hint": "Nils Bohlin creó el cinturón de tres puntos y Volvo liberó la patente gratis para toda la industria",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf16",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "topic": "La paradoja del cumpleaños: por qué 23 personas bastan para coincidir",
+      "angle_hint": "Con 23 personas existen 253 pares posibles, elevando la probabilidad de coincidencia al 50.7%",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr07",
+      "topic": "Qué pasa de verdad cuando un rayo golpea a un avión en pleno vuelo",
+      "category": "aviacion",
+      "angle_hint": "Cada avión recibe 1 a 2 rayos al año y el fuselaje actúa como jaula de Faraday",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf17",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "topic": "Por qué el universo observable mide 93 mil millones de años luz si tiene 13.8 mil millones",
+      "angle_hint": "El espacio mismo se expande: la luz viajó 13.8 mil millones de años y su origen ya está a 46.5 mil millones",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
@@ -192,11 +422,51 @@
       "category": "interes_compuesto"
     },
     {
-      "id": "nf08",
-      "category": "curiosidades",
+      "id": "nf18",
+      "category": "historia",
       "script_type": "factual_verified",
-      "topic": "Por qué la miel natural de tumbas egipcias no se echa a perder",
-      "angle_hint": "Menos de 18% de humedad, pH ácido de 3 a 4.5 y peróxido enzimático conservan miel 3,000 años",
+      "topic": "El Imperio Romano y la devaluación silenciosa del denario de plata",
+      "angle_hint": "De 95% plata bajo Augusto a menos de 5% en el siglo III: inflación antigua y pérdida de confianza",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr15",
+      "topic": "Por qué el Canal de Panamá tiene que elevar barcos 26 metros sobre el mar",
+      "category": "lugares",
+      "angle_hint": "Inaugurado en 1914, mide 82 km, sube barcos al Lago Gatún por gravedad y ahorra 13,000 km",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf19",
+      "category": "psicologia",
+      "script_type": "factual_verified",
+      "topic": "El sesgo del costo hundido: por qué cuesta tanto abandonar algo malo",
+      "angle_hint": "Estudio Arkes y Blumer 1985: el 85% siguió un proyecto condenado solo por recordar el dinero ya gastado",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T20:16:53+00:00"
+    },
+    {
+      "id": "cr19",
+      "topic": "Por qué el hielo flota en el agua y sin esa rareza la vida marina se habría congelado",
+      "category": "fenomenos",
+      "angle_hint": "Al congelarse el agua se expande ~9% bajando su densidad a 0.917 g/cm³ y aislando el fondo",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "nf20",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "Cuánta potencia tenía la computadora del Apolo 11 frente a un celular actual",
+      "angle_hint": "En 1969 el AGC aterrizó en la Luna con apenas 4 KB de RAM y 72 KB de ROM a 2 MHz",
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:16:53+00:00"
@@ -211,253 +481,6 @@
       "category": "bonos_vs_acciones"
     },
     {
-      "id": "nf07",
-      "category": "negocios",
-      "script_type": "factual_verified",
-      "topic": "Cómo el contenedor metálico de 1956 cambió el comercio mundial",
-      "angle_hint": "Malcolm McLean bajó el costo portuario de $5.83 a $0.16 por tonelada (-95%)",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "seed13",
-      "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
-      "angle_hint": "El pánico de una semana que costó años",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-26T00:00:00+00:00",
-      "category": "errores_inversionistas"
-    },
-    {
-      "id": "nf09",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "Cuántos árboles hay en la Tierra frente a las estrellas de la Vía Láctea",
-      "angle_hint": "Estudio de Nature 2015: ~3 billones de árboles en la Tierra vs 100 a 400 mil millones de estrellas en la Vía Láctea",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "seed14",
-      "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
-      "angle_hint": "Banco vs bolsa en una sola cuenta mental",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-26T00:00:00+00:00",
-      "category": "interes_compuesto"
-    },
-    {
-      "id": "nf10",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "La burbuja de los tulipanes de 1637: mito contra realidad histórica",
-      "angle_hint": "La historiadora Anne Goldgar halló solo 37 compradores sobre 300 florines y 0 quiebras documentadas",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "seed15",
-      "topic": "El peor día para invertir en la historia moderna de la bolsa",
-      "angle_hint": "Lunes Negro de 1987 y lo que vino después",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-26T00:00:00+00:00",
-      "category": "timing_mercado"
-    },
-    {
-      "id": "nf11",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "El efecto Dunning-Kruger: por qué quien sabe menos confía más",
-      "angle_hint": "Estudio original de Cornell 1999: quienes quedaron en percentil 12 creyeron estar en percentil 62",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "seed16",
-      "topic": "Por qué 2022 asustó a todos y 2023 lo borró",
-      "angle_hint": "Inflación, tasas y la memoria corta del mercado",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-26T00:00:00+00:00",
-      "category": "tasas_e_inflacion_2022"
-    },
-    {
-      "id": "nf12",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "El 99% del internet internacional no viaja por satélites, sino bajo el mar",
-      "angle_hint": "Según NOAA y TeleGeography, más del 99% de la capacidad intercontinental cruza cables submarinos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v01",
-      "category": "crisis_historicas",
-      "topic": "La Guerra del Golfo de 1990: el desplome de tres meses que detonó una década récord",
-      "angle_hint": "Caída de casi 20% en 1990 seguida por el mayor auge del S&P 500 en los noventa frente al banco",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf13",
-      "category": "economia",
-      "script_type": "factual_verified",
-      "topic": "La enfermedad holandesa: cuando encontrar gas o petróleo frena a un país",
-      "angle_hint": "Tras hallar gas en Groningen en 1959, el florín se encareció y golpeó a la industria; The Economist lo bautizó en 1977",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v03",
-      "category": "interes_compuesto",
-      "topic": "Qué pasa si inviertes 5 mil dólares una sola vez en 1985 y no vuelves a tocarlos",
-      "angle_hint": "El experimento de olvidar tu cartera en el S&P 500 con dividendos reinvertidos frente al banco",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf14",
-      "category": "salud",
-      "script_type": "factual_verified",
-      "topic": "Cómo la luz matutina sincroniza el reloj biológico humano",
-      "angle_hint": "El núcleo supraquiasmático tiene ~20,000 neuronas que coordinan ciclos de 24 horas vía retina",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v02",
-      "category": "oro_vs_mercado",
-      "topic": "Oro contra el banco desde 1985: el refugio silencioso que arrasó al ahorro seguro",
-      "angle_hint": "Comparativa directa entre oro y bonos del Tesoro a 3 meses durante cuatro décadas",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf15",
-      "category": "negocios",
-      "script_type": "factual_verified",
-      "topic": "Por qué las aerolíneas venden más boletos que asientos disponibles",
-      "angle_hint": "Entre 5% y 15% de pasajeros no se presentan; la sobreventa optimiza ocupación y el DOT audita rechazos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v04",
-      "category": "bonos_vs_acciones",
-      "topic": "Los años en que el banco pagó casi cero: 2009-2015 y 2020-2021",
-      "angle_hint": "De 2009 a 2015 los bonos del Tesoro a 3 meses pagaron menos de 0.2% anual y volvieron cerca de cero en 2020-2021 frente al S&P 500",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf16",
-      "category": "curiosidades",
-      "script_type": "factual_verified",
-      "topic": "La paradoja del cumpleaños: por qué 23 personas bastan para coincidir",
-      "angle_hint": "Con 23 personas existen 253 pares posibles, elevando la probabilidad de coincidencia al 50.7%",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v06",
-      "category": "ahorro_periodico",
-      "topic": "Invertir mil dólares cada enero desde 2000: S&P 500 contra oro",
-      "angle_hint": "Dos ahorradores constantes arrancan en el año de la burbuja puntocom y compiten hasta el cierre de 2025 con datos reales",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf17",
-      "category": "ciencia",
-      "script_type": "factual_verified",
-      "topic": "Por qué el universo observable mide 93 mil millones de años luz si tiene 13.8 mil millones",
-      "angle_hint": "El espacio mismo se expande: la luz viajó 13.8 mil millones de años y su origen ya está a 46.5 mil millones",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v05",
-      "category": "timing_mercado",
-      "topic": "El inversionista que solo compró S&P 500 después de cada gran desplome desde 1990",
-      "angle_hint": "Aportar en los años posteriores a cada caída (1991, 2003, 2009 y 2023) frente a dejar el dinero en el banco",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf18",
-      "category": "historia",
-      "script_type": "factual_verified",
-      "topic": "El Imperio Romano y la devaluación silenciosa del denario de plata",
-      "angle_hint": "De 95% plata bajo Augusto a menos de 5% en el siglo III: inflación antigua y pérdida de confianza",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v08",
-      "category": "dividendos_reinvertidos",
-      "topic": "La década perdida del S&P 500 (2000-2009) y el giro que nadie vio venir después",
-      "angle_hint": "Quien abandonó tras diez años frustrantes se perdió el despegue compuesto con dividendos reinvertidos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf19",
-      "category": "psicologia",
-      "script_type": "factual_verified",
-      "topic": "El sesgo del costo hundido: por qué cuesta tanto abandonar algo malo",
-      "angle_hint": "Estudio Arkes y Blumer 1985: el 85% siguió un proyecto condenado solo por recordar el dinero ya gastado",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v07",
-      "category": "errores_inversionistas",
-      "topic": "El error de comprar oro en 2011 cuando todos decían que nunca bajaría",
-      "angle_hint": "Entrar tras diez años de euforia dorada y comparar lo que rindió frente al S&P 500 hasta hoy",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
-      "id": "nf20",
-      "category": "tecnologia",
-      "script_type": "factual_verified",
-      "topic": "Cuánta potencia tenía la computadora del Apolo 11 frente a un celular actual",
-      "angle_hint": "En 1969 el AGC aterrizó en la Luna con apenas 4 KB de RAM y 72 KB de ROM a 2 MHz",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
-    },
-    {
-      "id": "v09",
-      "category": "tasas_e_inflacion_2022",
-      "topic": "Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió contra la bolsa",
-      "angle_hint": "Comparar bonos del Tesoro a 3 meses contra el S&P 500 desde 2022 tras el golpe de tasas",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
       "id": "nf21",
       "category": "ciencia",
       "script_type": "factual_verified",
@@ -468,13 +491,14 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v10",
-      "category": "comparativas_decadas",
-      "topic": "Qué hubiera pasado si invertías 10 mil dólares el mes antes de la pandemia en 2020",
-      "angle_hint": "Comprar en febrero de 2020, soportar el desplome de marzo y comparar S&P 500 contra el banco hasta hoy",
+      "id": "cr11",
+      "topic": "Cómo inclinan una MotoGP a 64 grados sin salir volando del asfalto",
+      "category": "motos",
+      "angle_hint": "A 64° soportan 2.05G laterales sobre slicks a 100 °C con un parche del tamaño de una tarjeta",
+      "script_type": "factual_verified",
       "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "added_at": "2026-11-27",
+      "attempts": 0
     },
     {
       "id": "nf22",
@@ -487,13 +511,14 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v11",
-      "category": "crisis_historicas",
-      "topic": "Tres años seguidos perdiendo dinero: sobrevivir a 2000, 2001 y 2002 en la bolsa",
-      "angle_hint": "El desgaste emocional de tres años rojos consecutivos en el S&P 500 y la recompensa de no rendirse",
+      "id": "cr04",
+      "topic": "Por qué el espejo retrovisor tiene esa pequeña palanca que casi nadie entiende",
+      "category": "autos",
+      "angle_hint": "Es un prisma de vidrio en cuña: de día refleja ~90% y de noche apenas ~4% por física óptica",
+      "script_type": "factual_verified",
       "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "added_at": "2026-11-27",
+      "attempts": 0
     },
     {
       "id": "nf23",
@@ -506,13 +531,13 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v12",
-      "category": "oro_vs_mercado",
-      "topic": "Oro contra S&P 500 desde 2020: el duelo inesperado de los últimos seis años",
-      "angle_hint": "Con el salto histórico del oro en 2024 y 2025, el metal terminó superando al S&P 500 desde la pandemia",
+      "id": "seed13",
+      "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
+      "angle_hint": "El pánico de una semana que costó años",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-26T00:00:00+00:00",
+      "category": "errores_inversionistas"
     },
     {
       "id": "nf24",
@@ -525,13 +550,14 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v13",
-      "category": "interes_compuesto",
-      "topic": "Invertir en 1995 contra invertir en 2005: cuánto cuesta esperar diez años",
-      "angle_hint": "El mismo aporte inicial en el S&P 500 con dividendos reinvertidos, pero una década entera de diferencia",
+      "id": "cr08",
+      "topic": "Por qué los aviones curvan hacia el Polo Norte en lugar de ir recto en el mapa",
+      "category": "aviacion",
+      "angle_hint": "En una esfera la ruta más corta es un círculo máximo; el mapa Mercator de 1569 la distorsiona",
+      "script_type": "factual_verified",
       "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "added_at": "2026-11-27",
+      "attempts": 0
     },
     {
       "id": "nf25",
@@ -544,13 +570,14 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v15",
-      "category": "timing_mercado",
-      "topic": "Comprar en el fondo de marzo de 2009 contra comprar en el pico de 2007",
-      "angle_hint": "La brecha real entre el mejor y el peor mes de la crisis de 2008 en el S&P 500",
+      "id": "cr16",
+      "topic": "El Salar de Uyuni: el espejo natural más grande del planeta que usan para calibrar satélites",
+      "category": "lugares",
+      "angle_hint": "10,582 km² en Bolivia con menos de 1 metro de desnivel, usado por la NASA para calibrar altímetros",
+      "script_type": "factual_verified",
       "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "added_at": "2026-11-27",
+      "attempts": 0
     },
     {
       "id": "nf26",
@@ -563,13 +590,13 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v14",
-      "category": "bonos_vs_acciones",
-      "topic": "El ahorrador que eligió bonos del Tesoro en 1985 cuando pagaban casi 8%",
-      "angle_hint": "Parecía una tasa imbatible sin sobresaltos, pero en cuatro décadas el S&P 500 lo dejó muy atrás",
+      "id": "seed14",
+      "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
+      "angle_hint": "Banco vs bolsa en una sola cuenta mental",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-26T00:00:00+00:00",
+      "category": "interes_compuesto"
     },
     {
       "id": "nf27",
@@ -582,13 +609,14 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v16",
-      "category": "ahorro_periodico",
-      "topic": "Ahorrar 500 dólares cada enero desde 1985 en el banco contra invertirlos en el S&P 500",
-      "angle_hint": "Más de cuarenta aportes anuales modestos que muestran la distancia brutal entre liquidez y crecimiento compuesto",
+      "id": "cr20",
+      "topic": "Por qué un tsunami viaja como un avión y en mar abierto casi ni se siente",
+      "category": "fenomenos",
+      "angle_hint": "En océano profundo corre a 800 km/h con menos de 1 m de altura y al frenar en la costa sube hasta 30 m",
+      "script_type": "factual_verified",
       "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "added_at": "2026-11-27",
+      "attempts": 0
     },
     {
       "id": "nf28",
@@ -601,13 +629,14 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v17",
-      "category": "errores_inversionistas",
-      "topic": "Cambiar de bando en 2013: el año en que el oro se desplomó y el S&P 500 explotó",
-      "angle_hint": "Por qué perseguir al activo ganador de la década anterior suele castigar justo cuando cambia el ciclo",
+      "id": "cr12",
+      "topic": "Por qué las llantas de moto son redondas y las de coche son planas",
+      "category": "motos",
+      "angle_hint": "Al inclinarse, una llanta curva actúa como un cono rodante que empuja la moto dentro de la curva",
+      "script_type": "factual_verified",
       "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "added_at": "2026-11-27",
+      "attempts": 0
     },
     {
       "id": "nf29",
@@ -620,13 +649,13 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v18",
-      "category": "dividendos_reinvertidos",
-      "topic": "Qué logró un solo aporte de 10 mil dólares en el S&P 500 desde 1995 con dividendos",
-      "angle_hint": "Treinta años de reinversión continua atravesando cuatro desplomes sin agregar un solo dólar extra",
+      "id": "seed15",
+      "topic": "El peor día para invertir en la historia moderna de la bolsa",
+      "angle_hint": "Lunes Negro de 1987 y lo que vino después",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-26T00:00:00+00:00",
+      "category": "timing_mercado"
     },
     {
       "id": "nf30",
@@ -639,15 +668,6 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "v19",
-      "category": "tasas_e_inflacion_2022",
-      "topic": "El susto de 2018 y el desplome de 2022: cuando subir tasas sacude al S&P 500",
-      "angle_hint": "Dos años rojos disparados por tasas altas que parecían el fin y terminaron siendo solo pausas",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
-    },
-    {
       "id": "nf32",
       "category": "tecnologia",
       "script_type": "factual_verified",
@@ -656,15 +676,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "v20",
-      "category": "comparativas_decadas",
-      "topic": "Si hubieras invertido 10 mil dólares en el año 2000 en oro en vez del S&P 500",
-      "angle_hint": "El raro punto de partida donde el oro superó al S&P 500 por más del doble en 25 años",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf31",
@@ -677,13 +688,13 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "q001",
-      "topic": "Qué pasó con 10 mil dólares invertidos justo el mes antes del Lunes Negro de 1987",
-      "angle_hint": "Caída de 33.5% en pocos meses seguida por una recuperación histórica del S&P 500 frente al banco hasta hoy",
+      "id": "seed16",
+      "topic": "Por qué 2022 asustó a todos y 2023 lo borró",
+      "angle_hint": "Inflación, tasas y la memoria corta del mercado",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "created_at": "2026-11-26T00:00:00+00:00",
+      "category": "tasas_e_inflacion_2022"
     },
     {
       "id": "nf33",
@@ -696,15 +707,6 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "q011",
-      "topic": "La época en que el oro perdió dinero durante quince años seguidos: 1985 a 1999",
-      "angle_hint": "Entre 1985 y 1999 el oro cayó por debajo de los 10 mil iniciales mientras el S&P 500 se multiplicó más de trece veces",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
-    },
-    {
       "id": "nf34",
       "category": "salud",
       "script_type": "factual_verified",
@@ -713,15 +715,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "q002",
-      "topic": "La crisis de 2008 duró 17 meses de terror: cuánto tardó en recuperarse quien no vendió",
-      "angle_hint": "Del pico de octubre de 2007 al mínimo de marzo de 2009 el S&P 500 cayó 56.8%, pero en pocos años marcó nuevos récords",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
     },
     {
       "id": "nf35",
@@ -734,13 +727,13 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "q012",
-      "topic": "Oro contra S&P 500 desde 2007: el empate casi exacto que nadie imaginaba",
-      "angle_hint": "Diez mil dólares desde 2007 en oro o en S&P 500 terminan casi empatados en 2025, ambos muy lejos del banco",
+      "id": "v01",
+      "category": "crisis_historicas",
+      "topic": "La Guerra del Golfo de 1990: el desplome de tres meses que detonó una década récord",
+      "angle_hint": "Caída de casi 20% en 1990 seguida por el mayor auge del S&P 500 en los noventa frente al banco",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf36",
@@ -753,15 +746,6 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "q003",
-      "topic": "Los seis grandes desplomes del S&P 500 desde 1985 y cuánto ganaron quienes aguantaron",
-      "angle_hint": "De 1987 a 2022 hubo caídas de 20% a 57%, y aun así la bolsa multiplicó casi por cien el dinero frente al banco",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
-    },
-    {
       "id": "nf37",
       "category": "ciencia",
       "script_type": "factual_verified",
@@ -770,15 +754,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "q013",
-      "topic": "Qué pasó si compraste oro en 2002 justo antes de su década más explosiva",
-      "angle_hint": "Del 2002 al 2025 el oro superó al S&P 500 con el empujón final de 2024 y 2025",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
     },
     {
       "id": "nf38",
@@ -791,13 +766,13 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "q014",
-      "topic": "El desplome olvidado del oro en 2013: menos 27% en un solo año mientras la bolsa volaba",
-      "angle_hint": "En 2013 el oro se hundió 27.6% y el S&P 500 subió 32.1%, mostrando cómo cambian los ciclos",
+      "id": "v03",
+      "category": "interes_compuesto",
+      "topic": "Qué pasa si inviertes 5 mil dólares una sola vez en 1985 y no vuelves a tocarlos",
+      "angle_hint": "El experimento de olvidar tu cartera en el S&P 500 con dividendos reinvertidos frente al banco",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf39",
@@ -810,15 +785,6 @@
       "created_at": "2026-11-27T20:19:19+00:00"
     },
     {
-      "id": "q004",
-      "topic": "Por qué la caída de marzo de 2020 fue la más rápida y la recuperación más feroz",
-      "angle_hint": "El S&P 500 perdió casi 34% en semanas, cerró 2020 con +18% y dejó atrás al banco",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
-    },
-    {
       "id": "nf40",
       "category": "tecnologia",
       "script_type": "factual_verified",
@@ -827,15 +793,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:19+00:00"
-    },
-    {
-      "id": "q005",
-      "topic": "Invertir 10 mil dólares en plena recesión de 1990 cuando todos temían una guerra larga",
-      "angle_hint": "La Guerra del Golfo asustó al mercado en 1990, pero el S&P 500 respondió con +30% en 1991 y una década dorada",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
     },
     {
       "id": "nf41",
@@ -848,13 +805,13 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "q015",
-      "topic": "Oro contra el banco desde el año 2000: la paliza silenciosa del metal dorado",
-      "angle_hint": "Desde 2000 el oro multiplicó casi por quince el dinero mientras el banco ni siquiera llegó a duplicarlo",
+      "id": "v02",
+      "category": "oro_vs_mercado",
+      "topic": "Oro contra el banco desde 1985: el refugio silencioso que arrasó al ahorro seguro",
+      "angle_hint": "Comparativa directa entre oro y bonos del Tesoro a 3 meses durante cuatro décadas",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf42",
@@ -867,15 +824,6 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "q016",
-      "topic": "Por qué el oro brilló en la década perdida de 2000 a 2009 cuando la bolsa cayó",
-      "angle_hint": "Mientras el S&P 500 cerró la década en negativo, el oro multiplicó casi por cuatro el capital",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
-    },
-    {
       "id": "nf44",
       "category": "tecnologia",
       "script_type": "factual_verified",
@@ -884,15 +832,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:23+00:00"
-    },
-    {
-      "id": "q006",
-      "topic": "Qué pasó con tu dinero si entraste al S&P 500 en 2001 en medio del derrumbe puntocom",
-      "angle_hint": "Aunque 2002 todavía cayó casi 22%, mantener hasta hoy multiplicó varias veces el capital frente al banco",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
     },
     {
       "id": "nf43",
@@ -905,13 +844,13 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "q007",
-      "topic": "Sobrevivir al año 2008 sin tocar el botón de vender: S&P 500 contra el banco hasta hoy",
-      "angle_hint": "Quien entró en 2007 y aguantó un desplome de más de la mitad terminó multiplicando su dinero varias veces más que el banco",
+      "id": "v04",
+      "category": "bonos_vs_acciones",
+      "topic": "Los años en que el banco pagó casi cero: 2009-2015 y 2020-2021",
+      "angle_hint": "De 2009 a 2015 los bonos del Tesoro a 3 meses pagaron menos de 0.2% anual y volvieron cerca de cero en 2020-2021 frente al S&P 500",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf45",
@@ -924,15 +863,6 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "q017",
-      "topic": "Si invertías 10 mil dólares en oro en 1990 y esperabas diez años: la decepción de los noventa",
-      "angle_hint": "De 1990 a 1999 el oro perdió casi un tercio de su valor mientras el S&P 500 multiplicó por cinco el capital",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
-    },
-    {
       "id": "nf46",
       "category": "salud",
       "script_type": "factual_verified",
@@ -941,15 +871,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:23+00:00"
-    },
-    {
-      "id": "q009",
-      "topic": "Las dos peores crisis del siglo XXI juntas: sobrevivir a 2000 y 2008 sin salir del S&P 500",
-      "angle_hint": "Quien resistió dos desplomes de casi 50% terminó con mucho más dinero que dejándolo seguro en bonos del Tesoro",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
     },
     {
       "id": "nf47",
@@ -962,13 +883,13 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "q018",
-      "topic": "El salto histórico del oro en 2024 y 2025: cómo dio vuelta al duelo desde 2018",
-      "angle_hint": "Con +26% en 2024 y +66% en 2025, el oro terminó superando al S&P 500 para quien empezó en 2018",
+      "id": "v06",
+      "category": "ahorro_periodico",
+      "topic": "Invertir mil dólares cada enero desde 2000: S&P 500 contra oro",
+      "angle_hint": "Dos ahorradores constantes arrancan en el año de la burbuja puntocom y compiten hasta el cierre de 2025 con datos reales",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf48",
@@ -981,15 +902,6 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "f01",
-      "category": "bonos_vs_acciones",
-      "topic": "El mito de guardar dinero seguro: T-bills vs S&P 500 con dividendos",
-      "angle_hint": "Cuatro décadas desde 1985 muestran el enorme costo real de quedarse en bonos del Tesoro",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
       "id": "nf50",
       "category": "historia",
       "script_type": "factual_verified",
@@ -998,15 +910,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:23+00:00"
-    },
-    {
-      "id": "f02",
-      "category": "crisis_historicas",
-      "topic": "Invertir justo antes del crash de 1987: cuánto tardó en recuperarse",
-      "angle_hint": "Comprar en agosto de 1987 antes del desplome de 33.5% y ver la recuperación mensual real",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
     },
     {
       "id": "nf49",
@@ -1019,14 +922,13 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "f03",
-      "category": "dividendos_reinvertidos",
-      "topic": "El poder oculto de los dividendos: S&P 500 con dividendos vs solo precio",
-      "angle_hint": "Desde 1960 el 85% del retorno total del S&P 500 vino de dividendos reinvertidos según Hartford Funds / S&P",
+      "id": "v05",
+      "category": "timing_mercado",
+      "topic": "El inversionista que solo compró S&P 500 después de cada gran desplome desde 1990",
+      "angle_hint": "Aportar en los años posteriores a cada caída (1991, 2003, 2009 y 2023) frente a dejar el dinero en el banco",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00",
-      "script_type": "factual_verified"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf51",
@@ -1039,15 +941,6 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "f06",
-      "category": "crisis_historicas",
-      "topic": "2008: cuando el pánico transfirió riqueza a los pacientes",
-      "angle_hint": "Soportar el desplome de 56.8% en el S&P 500 multiplicó el capital frente a los bonos del Tesoro",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
       "id": "nf52",
       "category": "tecnologia",
       "script_type": "factual_verified",
@@ -1056,15 +949,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:23+00:00"
-    },
-    {
-      "id": "f08",
-      "category": "tasas_e_inflacion_2022",
-      "topic": "2022: quién resistió mejor entre T-bills, oro y acciones",
-      "angle_hint": "Desde enero de 2022 el oro lideró con claridad al S&P 500 y a los bonos del Tesoro hasta 2025",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
     },
     {
       "id": "nf53",
@@ -1077,13 +961,13 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "f10",
-      "category": "oro_vs_mercado",
-      "topic": "Oro en crisis: cuándo protegió y cuándo falló (1987-2022)",
-      "angle_hint": "El oro subió en 1987, 2008 y 2020 pero cayó en 1990 y 2000; en largo plazo el S&P 500 dominó",
+      "id": "v08",
+      "category": "dividendos_reinvertidos",
+      "topic": "La década perdida del S&P 500 (2000-2009) y el giro que nadie vio venir después",
+      "angle_hint": "Quien abandonó tras diez años frustrantes se perdió el despegue compuesto con dividendos reinvertidos",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf54",
@@ -1096,15 +980,6 @@
       "created_at": "2026-11-27T20:19:23+00:00"
     },
     {
-      "id": "f11",
-      "category": "bonos_vs_acciones",
-      "topic": "T-bills: cuándo tienen sentido y cuándo cuestan oportunidad",
-      "angle_hint": "Ganaron al S&P 500 en 2000-2009 pero en 25 años quedaron muy atrás de la bolsa",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
       "id": "nf55",
       "category": "negocios",
       "script_type": "factual_verified",
@@ -1113,15 +988,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:23+00:00"
-    },
-    {
-      "id": "f12",
-      "category": "comparativas_decadas",
-      "topic": "La década perdida 2000-2010: el oro brilló, el S&P sufrió",
-      "angle_hint": "Arrancar en el año 2000 dio al oro una ventaja histórica que conservó incluso hasta 2025",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
     },
     {
       "id": "nf56",
@@ -1134,13 +1000,13 @@
       "created_at": "2026-11-27T20:19:24+00:00"
     },
     {
-      "id": "f13",
-      "category": "crisis_historicas",
-      "topic": "Recuperación en V vs lenta: 2020 frente a 2008",
-      "angle_hint": "Dos caídas brutales del S&P 500 con tiempos de recuperación totalmente opuestos",
+      "id": "v07",
+      "category": "errores_inversionistas",
+      "topic": "El error de comprar oro en 2011 cuando todos decían que nunca bajaría",
+      "angle_hint": "Entrar tras diez años de euforia dorada y comparar lo que rindió frente al S&P 500 hasta hoy",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf57",
@@ -1153,15 +1019,6 @@
       "created_at": "2026-11-27T20:19:24+00:00"
     },
     {
-      "id": "f16",
-      "category": "oro_vs_mercado",
-      "topic": "S&P 500 vs oro en 30 años: la brecha que nadie imagina",
-      "angle_hint": "Entre 1995 y 2025 el S&P 500 más que duplicó al oro con dividendos reinvertidos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
-    },
-    {
       "id": "nf58",
       "category": "historia",
       "script_type": "factual_verified",
@@ -1170,15 +1027,6 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:24+00:00"
-    },
-    {
-      "id": "f17",
-      "category": "crisis_historicas",
-      "topic": "Qué tienen en común todas las crisis de 1987 a 2022",
-      "angle_hint": "Seis desplomes históricos de 20% a 57% y un mismo patrón de recuperación en el S&P 500",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
     },
     {
       "id": "nf59",
@@ -1191,13 +1039,13 @@
       "created_at": "2026-11-27T20:19:24+00:00"
     },
     {
-      "id": "f19",
-      "category": "timing_mercado",
-      "topic": "Un solo activo para sobrevivir a 3 crisis seguidas: datos reales",
-      "angle_hint": "Aportar justo antes de 2000, 2008 y 2020 en el S&P 500 contra guardar ese dinero en el banco",
+      "id": "v09",
+      "category": "tasas_e_inflacion_2022",
+      "topic": "Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió contra la bolsa",
+      "angle_hint": "Comparar bonos del Tesoro a 3 meses contra el S&P 500 desde 2022 tras el golpe de tasas",
       "status": "pending",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00"
     },
     {
       "id": "nf60",
@@ -1208,6 +1056,358 @@
       "status": "pending",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:24+00:00"
+    },
+    {
+      "id": "v10",
+      "category": "comparativas_decadas",
+      "topic": "Qué hubiera pasado si invertías 10 mil dólares el mes antes de la pandemia en 2020",
+      "angle_hint": "Comprar en febrero de 2020, soportar el desplome de marzo y comparar S&P 500 contra el banco hasta hoy",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v11",
+      "category": "crisis_historicas",
+      "topic": "Tres años seguidos perdiendo dinero: sobrevivir a 2000, 2001 y 2002 en la bolsa",
+      "angle_hint": "El desgaste emocional de tres años rojos consecutivos en el S&P 500 y la recompensa de no rendirse",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v12",
+      "category": "oro_vs_mercado",
+      "topic": "Oro contra S&P 500 desde 2020: el duelo inesperado de los últimos seis años",
+      "angle_hint": "Con el salto histórico del oro en 2024 y 2025, el metal terminó superando al S&P 500 desde la pandemia",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v13",
+      "category": "interes_compuesto",
+      "topic": "Invertir en 1995 contra invertir en 2005: cuánto cuesta esperar diez años",
+      "angle_hint": "El mismo aporte inicial en el S&P 500 con dividendos reinvertidos, pero una década entera de diferencia",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v15",
+      "category": "timing_mercado",
+      "topic": "Comprar en el fondo de marzo de 2009 contra comprar en el pico de 2007",
+      "angle_hint": "La brecha real entre el mejor y el peor mes de la crisis de 2008 en el S&P 500",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v14",
+      "category": "bonos_vs_acciones",
+      "topic": "El ahorrador que eligió bonos del Tesoro en 1985 cuando pagaban casi 8%",
+      "angle_hint": "Parecía una tasa imbatible sin sobresaltos, pero en cuatro décadas el S&P 500 lo dejó muy atrás",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v16",
+      "category": "ahorro_periodico",
+      "topic": "Ahorrar 500 dólares cada enero desde 1985 en el banco contra invertirlos en el S&P 500",
+      "angle_hint": "Más de cuarenta aportes anuales modestos que muestran la distancia brutal entre liquidez y crecimiento compuesto",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v17",
+      "category": "errores_inversionistas",
+      "topic": "Cambiar de bando en 2013: el año en que el oro se desplomó y el S&P 500 explotó",
+      "angle_hint": "Por qué perseguir al activo ganador de la década anterior suele castigar justo cuando cambia el ciclo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v18",
+      "category": "dividendos_reinvertidos",
+      "topic": "Qué logró un solo aporte de 10 mil dólares en el S&P 500 desde 1995 con dividendos",
+      "angle_hint": "Treinta años de reinversión continua atravesando cuatro desplomes sin agregar un solo dólar extra",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v19",
+      "category": "tasas_e_inflacion_2022",
+      "topic": "El susto de 2018 y el desplome de 2022: cuando subir tasas sacude al S&P 500",
+      "angle_hint": "Dos años rojos disparados por tasas altas que parecían el fin y terminaron siendo solo pausas",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "v20",
+      "category": "comparativas_decadas",
+      "topic": "Si hubieras invertido 10 mil dólares en el año 2000 en oro en vez del S&P 500",
+      "angle_hint": "El raro punto de partida donde el oro superó al S&P 500 por más del doble en 25 años",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T04:45:00+00:00"
+    },
+    {
+      "id": "q001",
+      "topic": "Qué pasó con 10 mil dólares invertidos justo el mes antes del Lunes Negro de 1987",
+      "angle_hint": "Caída de 33.5% en pocos meses seguida por una recuperación histórica del S&P 500 frente al banco hasta hoy",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q011",
+      "topic": "La época en que el oro perdió dinero durante quince años seguidos: 1985 a 1999",
+      "angle_hint": "Entre 1985 y 1999 el oro cayó por debajo de los 10 mil iniciales mientras el S&P 500 se multiplicó más de trece veces",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "q002",
+      "topic": "La crisis de 2008 duró 17 meses de terror: cuánto tardó en recuperarse quien no vendió",
+      "angle_hint": "Del pico de octubre de 2007 al mínimo de marzo de 2009 el S&P 500 cayó 56.8%, pero en pocos años marcó nuevos récords",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q012",
+      "topic": "Oro contra S&P 500 desde 2007: el empate casi exacto que nadie imaginaba",
+      "angle_hint": "Diez mil dólares desde 2007 en oro o en S&P 500 terminan casi empatados en 2025, ambos muy lejos del banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "q003",
+      "topic": "Los seis grandes desplomes del S&P 500 desde 1985 y cuánto ganaron quienes aguantaron",
+      "angle_hint": "De 1987 a 2022 hubo caídas de 20% a 57%, y aun así la bolsa multiplicó casi por cien el dinero frente al banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q013",
+      "topic": "Qué pasó si compraste oro en 2002 justo antes de su década más explosiva",
+      "angle_hint": "Del 2002 al 2025 el oro superó al S&P 500 con el empujón final de 2024 y 2025",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "q014",
+      "topic": "El desplome olvidado del oro en 2013: menos 27% en un solo año mientras la bolsa volaba",
+      "angle_hint": "En 2013 el oro se hundió 27.6% y el S&P 500 subió 32.1%, mostrando cómo cambian los ciclos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "q004",
+      "topic": "Por qué la caída de marzo de 2020 fue la más rápida y la recuperación más feroz",
+      "angle_hint": "El S&P 500 perdió casi 34% en semanas, cerró 2020 con +18% y dejó atrás al banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q005",
+      "topic": "Invertir 10 mil dólares en plena recesión de 1990 cuando todos temían una guerra larga",
+      "angle_hint": "La Guerra del Golfo asustó al mercado en 1990, pero el S&P 500 respondió con +30% en 1991 y una década dorada",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q015",
+      "topic": "Oro contra el banco desde el año 2000: la paliza silenciosa del metal dorado",
+      "angle_hint": "Desde 2000 el oro multiplicó casi por quince el dinero mientras el banco ni siquiera llegó a duplicarlo",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "q016",
+      "topic": "Por qué el oro brilló en la década perdida de 2000 a 2009 cuando la bolsa cayó",
+      "angle_hint": "Mientras el S&P 500 cerró la década en negativo, el oro multiplicó casi por cuatro el capital",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "q006",
+      "topic": "Qué pasó con tu dinero si entraste al S&P 500 en 2001 en medio del derrumbe puntocom",
+      "angle_hint": "Aunque 2002 todavía cayó casi 22%, mantener hasta hoy multiplicó varias veces el capital frente al banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q007",
+      "topic": "Sobrevivir al año 2008 sin tocar el botón de vender: S&P 500 contra el banco hasta hoy",
+      "angle_hint": "Quien entró en 2007 y aguantó un desplome de más de la mitad terminó multiplicando su dinero varias veces más que el banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q017",
+      "topic": "Si invertías 10 mil dólares en oro en 1990 y esperabas diez años: la decepción de los noventa",
+      "angle_hint": "De 1990 a 1999 el oro perdió casi un tercio de su valor mientras el S&P 500 multiplicó por cinco el capital",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "q009",
+      "topic": "Las dos peores crisis del siglo XXI juntas: sobrevivir a 2000 y 2008 sin salir del S&P 500",
+      "angle_hint": "Quien resistió dos desplomes de casi 50% terminó con mucho más dinero que dejándolo seguro en bonos del Tesoro",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "crisis_historicas"
+    },
+    {
+      "id": "q018",
+      "topic": "El salto histórico del oro en 2024 y 2025: cómo dio vuelta al duelo desde 2018",
+      "angle_hint": "Con +26% en 2024 y +66% en 2025, el oro terminó superando al S&P 500 para quien empezó en 2018",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:07:48+00:00",
+      "category": "oro_vs_mercado"
+    },
+    {
+      "id": "f01",
+      "category": "bonos_vs_acciones",
+      "topic": "El mito de guardar dinero seguro: T-bills vs S&P 500 con dividendos",
+      "angle_hint": "Cuatro décadas desde 1985 muestran el enorme costo real de quedarse en bonos del Tesoro",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f02",
+      "category": "crisis_historicas",
+      "topic": "Invertir justo antes del crash de 1987: cuánto tardó en recuperarse",
+      "angle_hint": "Comprar en agosto de 1987 antes del desplome de 33.5% y ver la recuperación mensual real",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f03",
+      "category": "dividendos_reinvertidos",
+      "topic": "El poder oculto de los dividendos: S&P 500 con dividendos vs solo precio",
+      "angle_hint": "Desde 1960 el 85% del retorno total del S&P 500 vino de dividendos reinvertidos según Hartford Funds / S&P",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "script_type": "factual_verified"
+    },
+    {
+      "id": "f06",
+      "category": "crisis_historicas",
+      "topic": "2008: cuando el pánico transfirió riqueza a los pacientes",
+      "angle_hint": "Soportar el desplome de 56.8% en el S&P 500 multiplicó el capital frente a los bonos del Tesoro",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f08",
+      "category": "tasas_e_inflacion_2022",
+      "topic": "2022: quién resistió mejor entre T-bills, oro y acciones",
+      "angle_hint": "Desde enero de 2022 el oro lideró con claridad al S&P 500 y a los bonos del Tesoro hasta 2025",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f10",
+      "category": "oro_vs_mercado",
+      "topic": "Oro en crisis: cuándo protegió y cuándo falló (1987-2022)",
+      "angle_hint": "El oro subió en 1987, 2008 y 2020 pero cayó en 1990 y 2000; en largo plazo el S&P 500 dominó",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f11",
+      "category": "bonos_vs_acciones",
+      "topic": "T-bills: cuándo tienen sentido y cuándo cuestan oportunidad",
+      "angle_hint": "Ganaron al S&P 500 en 2000-2009 pero en 25 años quedaron muy atrás de la bolsa",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f12",
+      "category": "comparativas_decadas",
+      "topic": "La década perdida 2000-2010: el oro brilló, el S&P sufrió",
+      "angle_hint": "Arrancar en el año 2000 dio al oro una ventaja histórica que conservó incluso hasta 2025",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f13",
+      "category": "crisis_historicas",
+      "topic": "Recuperación en V vs lenta: 2020 frente a 2008",
+      "angle_hint": "Dos caídas brutales del S&P 500 con tiempos de recuperación totalmente opuestos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f16",
+      "category": "oro_vs_mercado",
+      "topic": "S&P 500 vs oro en 30 años: la brecha que nadie imagina",
+      "angle_hint": "Entre 1995 y 2025 el S&P 500 más que duplicó al oro con dividendos reinvertidos",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f17",
+      "category": "crisis_historicas",
+      "topic": "Qué tienen en común todas las crisis de 1987 a 2022",
+      "angle_hint": "Seis desplomes históricos de 20% a 57% y un mismo patrón de recuperación en el S&P 500",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
+    },
+    {
+      "id": "f19",
+      "category": "timing_mercado",
+      "topic": "Un solo activo para sobrevivir a 3 crisis seguidas: datos reales",
+      "angle_hint": "Aportar justo antes de 2000, 2008 y 2020 en el S&P 500 contra guardar ese dinero en el banco",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-11-27T19:52:53+00:00"
     },
     {
       "id": "q008",

@@ -1,0 +1,236 @@
+{
+  "id": "cr20",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "topic": "Por qué un tsunami viaja como un avión y en mar abierto casi ni se siente",
+  "angle_hint": "En océano profundo corre a 800 km/h con menos de 1 m de altura y al frenar en la costa sube hasta 30 m",
+  "title": "Por qué un tsunami corre a 800 km/h y en alta mar ni se nota",
+  "caption": "Menos de 1 metro en océano abierto, pero al tocar fondo se levanta hasta 30 metros 🌊⚡",
+  "hashtags": [
+    "#fenomenos",
+    "#tsunami",
+    "#oceano",
+    "#fisica",
+    "#ciencia"
+  ],
+  "facts": [
+    {
+      "claim": "En océano profundo (~4,000 m) un tsunami viaja a más de 800 km/h, comparable a un avión comercial",
+      "value": "800 km/h y 4,000 m",
+      "source_url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis"
+    },
+    {
+      "claim": "En mar abierto su altura suele ser menor a 1 metro y los barcos apenas lo perciben",
+      "value": "1 metro",
+      "source_url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis"
+    },
+    {
+      "claim": "Al llegar a aguas poco profundas frena a 30-50 km/h y la energía comprimida puede levantar muros de hasta 30 metros",
+      "value": "30 a 50 km/h y 30 metros",
+      "source_url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INVISIBLE EN ALTA MAR",
+      "narration": "Un barco en medio del océano puede cruzar un tsunami sin notarlo.",
+      "image_prompt": "Low poly 3D symbolic visual for invisible en alta mar",
+      "visual_tags": [
+        "tsunami",
+        "barco",
+        "oceano",
+        "fenomenos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "OLA INVISIBLE"
+      },
+      "_raw": "Un barco en medio del océano puede cruzar un tsunami sin notarlo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES OLEAJE COMÚN",
+      "narration": "Un tsunami no lo empuja el viento: mueve toda la columna de agua.",
+      "image_prompt": "Low poly 3D symbolic visual for no es oleaje común",
+      "visual_tags": [
+        "terremoto",
+        "placas",
+        "mar",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un tsunami no lo empuja el viento: mueve toda la columna de agua."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DESDE EL FONDO",
+      "narration": "Nace cuando un sismo desplaza agua desde 4,000 metros de profundidad.",
+      "image_prompt": "Low poly 3D symbolic visual for desde el fondo",
+      "visual_tags": [
+        "abismo",
+        "energia",
+        "geologia",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Nace cuando un sismo desplaza agua desde 4,000 metros de profundidad."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "VELOCIDAD DE JET",
+      "narration": "En mar profundo corre a más de 800 kilómetros por hora.",
+      "value": 800,
+      "prefix": "",
+      "suffix": " km/h",
+      "decimals": 0,
+      "label": "km/h en alta mar",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "En mar profundo corre a más de 800 kilómetros por hora."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CASI PLANA",
+      "narration": "Como su energía se reparte en kilómetros, apenas mide 1 metro.",
+      "value": 1,
+      "prefix": "",
+      "suffix": " m",
+      "decimals": 0,
+      "label": "metro en alta mar",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Como su energía se reparte en kilómetros, apenas mide 1 metro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL LLEGAR A COSTA",
+      "narration": "El peligro estalla cuando alcanza aguas poco profundas cerca de la orilla.",
+      "image_prompt": "Low poly 3D symbolic visual for al llegar a costa",
+      "visual_tags": [
+        "costa",
+        "ola",
+        "peligro",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El peligro estalla cuando alcanza aguas poco profundas cerca de la orilla."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FRENADO BRUSCO",
+      "narration": "El frente roza el fondo marino y frena hasta 50 kilómetros por hora.",
+      "image_prompt": "Low poly 3D symbolic visual for frenado brusco",
+      "visual_tags": [
+        "freno",
+        "arena",
+        "fisica",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El frente roza el fondo marino y frena hasta 50 kilómetros por hora."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ENERGÍA COMPRIMIDA",
+      "narration": "Pero la masa de agua detrás sigue empujando y se apila arriba.",
+      "image_prompt": "Low poly 3D symbolic visual for energía comprimida",
+      "visual_tags": [
+        "muro",
+        "presion",
+        "agua",
+        "fenomenos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero la masa de agua detrás sigue empujando y se apila arriba."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "ALTA MAR VS COSTA",
+      "narration": "La misma ola que pasaba inadvertida se multiplica al comprimirse.",
+      "bars": [
+        {
+          "label": "Alta mar",
+          "value": 1
+        },
+        {
+          "label": "Costa",
+          "value": 30
+        }
+      ],
+      "prefix": "",
+      "suffix": " m",
+      "sfx": "impact",
+      "_raw": "La misma ola que pasaba inadvertida se multiplica al comprimirse."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MURO DE AGUA",
+      "narration": "En bahías cerradas ese apilamiento levanta paredes de hasta 30 metros.",
+      "value": 30,
+      "prefix": "",
+      "suffix": " m",
+      "decimals": 0,
+      "label": "metros en costa",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "En bahías cerradas ese apilamiento levanta paredes de hasta 30 metros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MAREA IMPARABLE",
+      "narration": "No rompe como ola de surf: entra como marea imparable tierra adentro.",
+      "image_prompt": "Low poly 3D symbolic visual for marea imparable",
+      "visual_tags": [
+        "inundacion",
+        "oceano",
+        "naturaleza",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No rompe como ola de surf: entra como marea imparable tierra adentro."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Lo que parece calma esconde la energía de todo un océano. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "tsunami",
+        "curiosidades",
+        "fenomenos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Lo que parece calma esconde la energía de todo un océano. Guárdalo."
+    }
+  ]
+}

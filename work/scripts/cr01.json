@@ -1,0 +1,237 @@
+{
+  "id": "cr01",
+  "category": "autos",
+  "script_type": "factual_verified",
+  "topic": "Por qué un auto de Fórmula 1 podría conducir boca abajo en un túnel",
+  "angle_hint": "Su carga aerodinámica supera su peso desde 160 km/h y llega al doble a 240 km/h",
+  "title": "¿Puede un Fórmula 1 manejar boca abajo en un túnel?",
+  "caption": "La física dice que sí desde 160 km/h, pero hay un detalle que frena la prueba 🏎️ ¿Lo intentarías?",
+  "hashtags": [
+    "#autos",
+    "#formula1",
+    "#fisica",
+    "#ingenieria",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "El peso mínimo reglamentario de un monoplaza de Fórmula 1 ronda los 798 kg",
+      "value": "798 kg",
+      "source_url": "https://www.fia.com/regulation/category/110"
+    },
+    {
+      "claim": "Un Fórmula 1 iguala su propio peso en carga aerodinámica entre 130 y 160 km/h",
+      "value": "160 km/h",
+      "source_url": "https://www.formula1.com/en/latest/tags/technical.html"
+    },
+    {
+      "claim": "Entre 200 y 240 km/h la carga aerodinámica duplica su peso (~1,600 kg) y a velocidad máxima supera 3 veces su peso",
+      "value": "240 km/h y 1,600 kg (2 a 3 veces)",
+      "source_url": "https://www.formula1.com/en/latest/tags/technical.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BOCA ABAJO",
+      "narration": "Un auto de Fórmula 1 puede pegarse al techo de un túnel sin caer.",
+      "image_prompt": "Low poly 3D symbolic visual for boca abajo",
+      "visual_tags": [
+        "f1",
+        "tunel",
+        "aerodinamica",
+        "autos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FÍSICA PURA"
+      },
+      "_raw": "Un auto de Fórmula 1 puede pegarse al techo de un túnel sin caer."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ALAS INVERTIDAS",
+      "narration": "Sus alerones funcionan exactamente al revés que las alas de un avión comercial.",
+      "image_prompt": "Low poly 3D symbolic visual for alas invertidas",
+      "visual_tags": [
+        "aleron",
+        "aerodinamica",
+        "viento",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sus alerones funcionan exactamente al revés que las alas de un avión comercial."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EMPUJE HACIA ABAJO",
+      "narration": "En lugar de elevarlo, el aire lo aplasta con fuerza brutal contra el asfalto.",
+      "image_prompt": "Low poly 3D symbolic visual for empuje hacia abajo",
+      "visual_tags": [
+        "viento",
+        "flujo",
+        "velocidad",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En lugar de elevarlo, el aire lo aplasta con fuerza brutal contra el asfalto."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PESO DEL AUTO",
+      "narration": "Un monoplaza moderno pesa alrededor de 798 kilogramos con piloto incluido.",
+      "value": 798,
+      "prefix": "",
+      "suffix": " kg",
+      "decimals": 0,
+      "label": "kg de peso",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Un monoplaza moderno pesa alrededor de 798 kilogramos con piloto incluido."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PUNTO CLAVE",
+      "narration": "Al acelerar, la fuerza del aire crece mucho más rápido que la velocidad.",
+      "image_prompt": "Low poly 3D symbolic visual for el punto clave",
+      "visual_tags": [
+        "velocidad",
+        "carreras",
+        "fisica",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al acelerar, la fuerza del aire crece mucho más rápido que la velocidad."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "IGUALA SU PESO",
+      "narration": "A apenas 160 kilómetros por hora, el aire ya empuja tanto como su peso.",
+      "value": 160,
+      "prefix": "",
+      "suffix": " km/h",
+      "decimals": 0,
+      "label": "km/h umbral",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "A apenas 160 kilómetros por hora, el aire ya empuja tanto como su peso."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOBLE DE FUERZA",
+      "narration": "Si acelera hasta 240 kilómetros por hora, la carga aerodinámica duplica su masa.",
+      "image_prompt": "Low poly 3D symbolic visual for doble de fuerza",
+      "visual_tags": [
+        "tunel",
+        "velocidad",
+        "f1",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si acelera hasta 240 kilómetros por hora, la carga aerodinámica duplica su masa."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "PESO VS CARGA",
+      "narration": "Compara su peso real frente a la carga que genera a esa velocidad.",
+      "bars": [
+        {
+          "label": "Peso kg",
+          "value": 798
+        },
+        {
+          "label": "Carga kg",
+          "value": 1600
+        }
+      ],
+      "prefix": "",
+      "suffix": " kg",
+      "sfx": "impact",
+      "_raw": "Compara su peso real frente a la carga que genera a esa velocidad."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "EMPUJE TOTAL",
+      "narration": "A esa velocidad el aire ejerce unos 1,600 kilogramos contra el techo.",
+      "value": 1600,
+      "prefix": "",
+      "suffix": " kg",
+      "decimals": 0,
+      "label": "kg de carga",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "A esa velocidad el aire ejerce unos 1,600 kilogramos contra el techo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ NO SE HACE",
+      "narration": "Entonces por qué ningún equipo lo ha probado todavía en un túnel real.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué no se hace",
+      "visual_tags": [
+        "motor",
+        "mecanica",
+        "misterio",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Entonces por qué ningún equipo lo ha probado todavía en un túnel real."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL LÍMITE REAL",
+      "narration": "El problema no es la aerodinámica: boca abajo fallan aceite, refrigerante y combustible.",
+      "image_prompt": "Low poly 3D symbolic visual for el límite real",
+      "visual_tags": [
+        "motor",
+        "combustible",
+        "ingenieria",
+        "autos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El problema no es la aerodinámica: boca abajo fallan aceite, refrigerante y combustible."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La física le da el agarre, pero el motor pide gravedad. Comenta si lo verías.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "f1",
+        "ingenieria",
+        "curiosidades",
+        "autos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "La física le da el agarre, pero el motor pide gravedad. Comenta si lo verías."
+    }
+  ]
+}

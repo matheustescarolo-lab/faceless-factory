@@ -1,0 +1,234 @@
+{
+  "id": "cr19",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "topic": "Por qué el hielo flota en el agua y sin esa rareza la vida marina se habría congelado",
+  "angle_hint": "Al congelarse el agua se expande ~9% bajando su densidad a 0.917 g/cm³ y aislando el fondo",
+  "title": "La anomalía del hielo que salvó la vida en la Tierra",
+  "caption": "Casi todo se encoge al congelarse; el agua se expande 9% y por eso los mares no mueren 🧊🌍",
+  "hashtags": [
+    "#fenomenos",
+    "#agua",
+    "#ciencia",
+    "#fisica",
+    "#naturaleza"
+  ],
+  "facts": [
+    {
+      "claim": "Al congelarse los enlaces de hidrógeno forman una red hexagonal que expande el agua alrededor de 9%",
+      "value": "9%",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    },
+    {
+      "claim": "El agua líquida alcanza su densidad máxima de 1.00 g/cm³ a 4 °C, mientras que el hielo tiene 0.917 g/cm³",
+      "value": "1.00 vs 0.917 g/cm³ a 4 °C",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UNA RAREZA QUÍMICA",
+      "narration": "Que el hielo flote parece obvio, pero rompe una regla básica de la materia.",
+      "image_prompt": "Low poly 3D symbolic visual for una rareza química",
+      "visual_tags": [
+        "hielo",
+        "agua",
+        "quimica",
+        "fenomenos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ANOMALÍA VITAL"
+      },
+      "_raw": "Que el hielo flote parece obvio, pero rompe una regla básica de la materia."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CASI TODO SE HUNDE",
+      "narration": "En casi cualquier sustancia, su versión sólida pesa más y se hunde.",
+      "image_prompt": "Low poly 3D symbolic visual for casi todo se hunde",
+      "visual_tags": [
+        "bloque",
+        "densidad",
+        "fisica",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En casi cualquier sustancia, su versión sólida pesa más y se hunde."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL AGUA AL REVÉS",
+      "narration": "Pero el agua hace justo lo contrario cuando baja la temperatura.",
+      "image_prompt": "Low poly 3D symbolic visual for el agua al revés",
+      "visual_tags": [
+        "gota",
+        "frio",
+        "naturaleza",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero el agua hace justo lo contrario cuando baja la temperatura."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ENLACES DE HIDRÓGENO",
+      "narration": "Al congelarse, sus enlaces ordenan las moléculas en hexágonos separados.",
+      "image_prompt": "Low poly 3D symbolic visual for enlaces de hidrógeno",
+      "visual_tags": [
+        "cristal",
+        "hexagono",
+        "molecula",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al congelarse, sus enlaces ordenan las moléculas en hexágonos separados."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SE EXPANDE",
+      "narration": "Esa red cristalina deja huecos y hace crecer su volumen un 9%.",
+      "value": 9,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% de expansión",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Esa red cristalina deja huecos y hace crecer su volumen un 9%."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MENOS DENSO",
+      "narration": "Así el hielo baja su densidad a 0.917 frente a 1.00 del agua.",
+      "value": 0.917,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 3,
+      "label": "g/cm³ hielo",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Así el hielo baja su densidad a 0.917 frente a 1.00 del agua."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "DENSIDAD REAL",
+      "narration": "Esa pequeña diferencia mantiene el hielo flotando siempre en la superficie.",
+      "bars": [
+        {
+          "label": "Hielo",
+          "value": 0.917
+        },
+        {
+          "label": "Agua",
+          "value": 1.0
+        }
+      ],
+      "prefix": "",
+      "suffix": "",
+      "sfx": "impact",
+      "_raw": "Esa pequeña diferencia mantiene el hielo flotando siempre en la superficie."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AGUA A 4 GRADOS",
+      "narration": "El agua más densa ronda 4 grados centígrados y queda líquida abajo.",
+      "image_prompt": "Low poly 3D symbolic visual for agua a 4 grados",
+      "visual_tags": [
+        "lago",
+        "profundidad",
+        "agua",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El agua más densa ronda 4 grados centígrados y queda líquida abajo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESCUDO TÉRMICO",
+      "narration": "El hielo flotante funciona como manta aislante contra el frío extremo.",
+      "image_prompt": "Low poly 3D symbolic visual for escudo térmico",
+      "visual_tags": [
+        "iceberg",
+        "invierno",
+        "aislante",
+        "fenomenos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El hielo flotante funciona como manta aislante contra el frío extremo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI SE HUNDIERA",
+      "narration": "Si el hielo se hundiera, lagos y mares se congelarían desde el fondo.",
+      "image_prompt": "Low poly 3D symbolic visual for si se hundiera",
+      "visual_tags": [
+        "glaciar",
+        "extincion",
+        "oceano",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si el hielo se hundiera, lagos y mares se congelarían desde el fondo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VIDA A SALVO",
+      "narration": "Gracias a esa anomalía, peces y ecosistemas enteros sobreviven cada invierno.",
+      "image_prompt": "Low poly 3D symbolic visual for vida a salvo",
+      "visual_tags": [
+        "coral",
+        "vida",
+        "oceano",
+        "fenomenos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Gracias a esa anomalía, peces y ecosistemas enteros sobreviven cada invierno."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Un cubo de hielo flotando explica por qué existe vida aquí. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "hielo",
+        "curiosidades",
+        "fenomenos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Un cubo de hielo flotando explica por qué existe vida aquí. Guárdalo."
+    }
+  ]
+}

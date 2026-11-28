@@ -1,0 +1,233 @@
+{
+  "id": "cr11",
+  "category": "motos",
+  "script_type": "factual_verified",
+  "topic": "Cómo inclinan una MotoGP a 64 grados sin salir volando del asfalto",
+  "angle_hint": "A 64° soportan 2.05G laterales sobre slicks a 100 °C con un parche del tamaño de una tarjeta",
+  "title": "Cómo una MotoGP se inclina 64 grados sin resbalar",
+  "caption": "2 fuerzas G laterales sobre goma a 100 °C del tamaño de una tarjeta de crédito 🏍️🔥",
+  "hashtags": [
+    "#motos",
+    "#motogp",
+    "#fisica",
+    "#carreras",
+    "#ingenieria"
+  ],
+  "facts": [
+    {
+      "claim": "Una MotoGP alcanza ángulos de inclinación cercanos a 64 grados, generando aproximadamente 2.05G laterales",
+      "value": "64 grados y 2.05G",
+      "source_url": "https://www.motogp.com/"
+    },
+    {
+      "claim": "Los neumáticos slick de MotoGP operan alrededor de 100 °C (80 a 120 °C) para lograr máxima adherencia molecular",
+      "value": "100 °C (80 a 120 °C)",
+      "source_url": "https://www.motogp.com/"
+    },
+    {
+      "claim": "Un vehículo con coeficiente de fricción 1.0 se limitaría teóricamente a 45 grados de inclinación",
+      "value": "45 grados",
+      "source_url": "https://www.motogp.com/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ROZANDO EL ASFALTO",
+      "narration": "Los pilotos de MotoGP rozan el codo en el suelo sin salir disparados.",
+      "image_prompt": "Low poly 3D symbolic visual for rozando el asfalto",
+      "visual_tags": [
+        "motogp",
+        "curva",
+        "inclinacion",
+        "motos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "64 GRADOS"
+      },
+      "_raw": "Los pilotos de MotoGP rozan el codo en el suelo sin salir disparados."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "LÍMITE CLÁSICO",
+      "narration": "Con caucho normal de calle, la física limita la inclinación cerca de 45 grados.",
+      "value": 45,
+      "prefix": "",
+      "suffix": "°",
+      "decimals": 0,
+      "label": "grados límite",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Con caucho normal de calle, la física limita la inclinación cerca de 45 grados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ROMPIENDO LA REGLA",
+      "narration": "Sin embargo, en circuito estas máquinas tumban casi acostadas sobre la pista.",
+      "image_prompt": "Low poly 3D symbolic visual for rompiendo la regla",
+      "visual_tags": [
+        "carreras",
+        "pista",
+        "velocidad",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Sin embargo, en circuito estas máquinas tumban casi acostadas sobre la pista."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ÁNGULO EXTREMO",
+      "narration": "En curvas rápidas llegan a inclinarse hasta unos increíbles 64 grados.",
+      "value": 64,
+      "prefix": "",
+      "suffix": "°",
+      "decimals": 0,
+      "label": "grados MotoGP",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "En curvas rápidas llegan a inclinarse hasta unos increíbles 64 grados."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "CALLE VS MOTOGP",
+      "narration": "Mira la diferencia brutal entre el límite clásico y la élite mundial.",
+      "bars": [
+        {
+          "label": "Límite",
+          "value": 45
+        },
+        {
+          "label": "MotoGP",
+          "value": 64
+        }
+      ],
+      "prefix": "",
+      "suffix": "°",
+      "sfx": "impact",
+      "_raw": "Mira la diferencia brutal entre el límite clásico y la élite mundial."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "FUERZA LATERAL",
+      "narration": "Eso exige soportar más de 2.05 veces su peso empujándolos hacia afuera.",
+      "value": 2.05,
+      "prefix": "",
+      "suffix": " G",
+      "decimals": 2,
+      "label": "fuerzas G",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Eso exige soportar más de 2.05 veces su peso empujándolos hacia afuera."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL SECRETO ESTÁ EN LA GOMA",
+      "narration": "Todo ese agarre recae en un parche de goma del tamaño de una tarjeta.",
+      "image_prompt": "Low poly 3D symbolic visual for el secreto está en la goma",
+      "visual_tags": [
+        "neumatico",
+        "agarre",
+        "contacto",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Todo ese agarre recae en un parche de goma del tamaño de una tarjeta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIN DIBUJO",
+      "narration": "Usan neumáticos completamente lisos llamados slicks para maximizar cada milímetro de caucho.",
+      "image_prompt": "Low poly 3D symbolic visual for sin dibujo",
+      "visual_tags": [
+        "rueda",
+        "slick",
+        "ingenieria",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Usan neumáticos completamente lisos llamados slicks para maximizar cada milímetro de caucho."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CALOR EXACTO",
+      "narration": "El compuesto se vuelve pegajoso cuando trabaja cerca de los 100 grados centígrados.",
+      "value": 100,
+      "prefix": "",
+      "suffix": " °C",
+      "decimals": 0,
+      "label": "grados °C",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "El compuesto se vuelve pegajoso cuando trabaja cerca de los 100 grados centígrados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ADHESIÓN MOLECULAR",
+      "narration": "A esa temperatura la goma se adapta a los poros microscópicos del pavimento.",
+      "image_prompt": "Low poly 3D symbolic visual for adhesión molecular",
+      "visual_tags": [
+        "microscopio",
+        "calor",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "A esa temperatura la goma se adapta a los poros microscópicos del pavimento."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUERPO COLGADO",
+      "narration": "Además el piloto descuelga su cuerpo hacia adentro para bajar el centro de gravedad.",
+      "image_prompt": "Low poly 3D symbolic visual for cuerpo colgado",
+      "visual_tags": [
+        "piloto",
+        "equilibrio",
+        "curva",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Además el piloto descuelga su cuerpo hacia adentro para bajar el centro de gravedad."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "No desafían la física: exprimen la química del caucho al límite. Comenta qué te parece.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "motogp",
+        "curiosidades",
+        "motos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "No desafían la física: exprimen la química del caucho al límite. Comenta qué te parece."
+    }
+  ]
+}

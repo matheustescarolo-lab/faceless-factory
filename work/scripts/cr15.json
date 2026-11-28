@@ -1,0 +1,239 @@
+{
+  "id": "cr15",
+  "category": "lugares",
+  "script_type": "factual_verified",
+  "topic": "Por qué el Canal de Panamá tiene que elevar barcos 26 metros sobre el mar",
+  "angle_hint": "Inaugurado en 1914, mide 82 km, sube barcos al Lago Gatún por gravedad y ahorra 13,000 km",
+  "title": "Por qué el Canal de Panamá levanta barcos 26 metros sobre el mar",
+  "caption": "No usa bombas para subir barcos: el agua dulce de lluvia hace todo el trabajo 🚢🇵🇦",
+  "hashtags": [
+    "#lugares",
+    "#ingenieria",
+    "#panama",
+    "#historia",
+    "#barcos"
+  ],
+  "facts": [
+    {
+      "claim": "El Canal de Panamá mide aproximadamente 82 km y se inauguró en 1914",
+      "value": "82 km y 1914",
+      "source_url": "https://www.britannica.com/topic/Panama-Canal"
+    },
+    {
+      "claim": "Sus esclusas elevan los barcos 26 metros sobre el nivel del mar hasta el Lago Gatún usando agua dulce por gravedad",
+      "value": "26 metros",
+      "source_url": "https://pancanal.com/"
+    },
+    {
+      "claim": "Cruzarlo ahorra cerca de 13,000 km frente a rodear Sudamérica por el Cabo de Hornos",
+      "value": "13,000 km",
+      "source_url": "https://www.britannica.com/topic/Panama-Canal"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BARCOS EN LAS ALTURAS",
+      "narration": "El Canal de Panamá no es una zanja plana: levanta barcos gigantes sobre montañas.",
+      "image_prompt": "Low poly 3D symbolic visual for barcos en las alturas",
+      "visual_tags": [
+        "panama",
+        "barco",
+        "canal",
+        "lugares"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ASCENSOR DE AGUA"
+      },
+      "_raw": "El Canal de Panamá no es una zanja plana: levanta barcos gigantes sobre montañas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PRIMER INTENTO",
+      "narration": "El proyecto inicial quiso excavarlo al nivel del mar, pero selva y deslaves lo frenaron.",
+      "image_prompt": "Low poly 3D symbolic visual for el primer intento",
+      "visual_tags": [
+        "selva",
+        "montana",
+        "historia",
+        "lugares"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El proyecto inicial quiso excavarlo al nivel del mar, pero selva y deslaves lo frenaron."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INAUGURADO EN 1914",
+      "narration": "Finalmente abrió en 1914 con una solución genial: escaleras gigantes de agua.",
+      "image_prompt": "Low poly 3D symbolic visual for inaugurado en 1914",
+      "visual_tags": [
+        "1914",
+        "esclusas",
+        "ingenieria",
+        "lugares"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1914"
+      },
+      "_raw": "Finalmente abrió en 1914 con una solución genial: escaleras gigantes de agua."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ALTURA DEL LAGO",
+      "narration": "Las esclusas suben cada carguero 26 metros sobre el nivel del océano.",
+      "value": 26,
+      "prefix": "",
+      "suffix": " m",
+      "decimals": 0,
+      "label": "metros de altura",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Las esclusas suben cada carguero 26 metros sobre el nivel del océano."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LAGO GATÚN",
+      "narration": "Arriba los barcos navegan por el enorme Lago Gatún antes de bajar al otro océano.",
+      "image_prompt": "Low poly 3D symbolic visual for lago gatún",
+      "visual_tags": [
+        "lago",
+        "agua",
+        "barco",
+        "lugares"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Arriba los barcos navegan por el enorme Lago Gatún antes de bajar al otro océano."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERO BOMBAS",
+      "narration": "El truco brillante es que no usa motores para levantar el barco: solo gravedad.",
+      "image_prompt": "Low poly 3D symbolic visual for cero bombas",
+      "visual_tags": [
+        "gravedad",
+        "fisica",
+        "ingenieria",
+        "lugares"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El truco brillante es que no usa motores para levantar el barco: solo gravedad."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AGUA DE LLUVIA",
+      "narration": "Abren compuertas, entra agua dulce desde el lago superior y el barco flota hacia arriba.",
+      "image_prompt": "Low poly 3D symbolic visual for agua de lluvia",
+      "visual_tags": [
+        "compuerta",
+        "lluvia",
+        "agua",
+        "lugares"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Abren compuertas, entra agua dulce desde el lago superior y el barco flota hacia arriba."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ATAJO DE 82 KM",
+      "narration": "Todo el cruce entre el Atlántico y el Pacífico mide apenas 82 kilómetros.",
+      "value": 82,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km de canal",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Todo el cruce entre el Atlántico y el Pacífico mide apenas 82 kilómetros."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "CRUCE VS AHORRO",
+      "narration": "Mira lo corto que es el canal frente a la distancia que evita rodear.",
+      "bars": [
+        {
+          "label": "Canal",
+          "value": 82
+        },
+        {
+          "label": "Ahorro",
+          "value": 13000
+        }
+      ],
+      "prefix": "",
+      "suffix": " km",
+      "sfx": "impact",
+      "_raw": "Mira lo corto que es el canal frente a la distancia que evita rodear."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "DISTANCIA AHORRADA",
+      "narration": "Así cada carguero evita rodear Sudamérica y ahorra cerca de 13,000 kilómetros.",
+      "value": 13000,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km ahorrados",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Así cada carguero evita rodear Sudamérica y ahorra cerca de 13,000 kilómetros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMERCIO MUNDIAL",
+      "narration": "Esa obra redujo semanas de navegación peligrosa a unas pocas horas seguras.",
+      "image_prompt": "Low poly 3D symbolic visual for comercio mundial",
+      "visual_tags": [
+        "comercio",
+        "contenedor",
+        "planeta",
+        "lugares"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa obra redujo semanas de navegación peligrosa a unas pocas horas seguras."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Cuando no puedes cortar la montaña, haz que el agua te suba. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "panama",
+        "ingenieria",
+        "curiosidades",
+        "lugares"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Cuando no puedes cortar la montaña, haz que el agua te suba. Guárdalo."
+    }
+  ]
+}

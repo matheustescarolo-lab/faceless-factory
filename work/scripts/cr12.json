@@ -1,0 +1,237 @@
+{
+  "id": "cr12",
+  "category": "motos",
+  "script_type": "factual_verified",
+  "topic": "Por qué las llantas de moto son redondas y las de coche son planas",
+  "angle_hint": "Al inclinarse, una llanta curva actúa como un cono rodante que empuja la moto dentro de la curva",
+  "title": "Por qué las llantas de moto son redondas y las de coche planas",
+  "caption": "Al inclinar la moto, la llanta se comporta como un cono que dobla solo 🏍️🚗",
+  "hashtags": [
+    "#motos",
+    "#autos",
+    "#llantas",
+    "#fisica",
+    "#ingenieria"
+  ],
+  "facts": [
+    {
+      "claim": "Los coches se mantienen planos sobre 4 ruedas y usan neumáticos con huella rectangular plana para maximizar frenado y carga",
+      "value": "4 ruedas",
+      "source_url": "https://www.cycleworld.com/"
+    },
+    {
+      "claim": "Las motos de 2 ruedas se inclinan hasta 50 grados o más; su perfil redondeado mantiene el parche de contacto y genera camber thrust (efecto cono)",
+      "value": "2 ruedas y 50 grados",
+      "source_url": "https://www.cycleworld.com/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS FORMAS OPUESTAS",
+      "narration": "Te has fijado que una llanta de coche es plana y una de moto es redonda.",
+      "image_prompt": "Low poly 3D symbolic visual for dos formas opuestas",
+      "visual_tags": [
+        "llanta",
+        "comparativa",
+        "moto",
+        "motos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GEOMETRÍA PURA"
+      },
+      "_raw": "Te has fijado que una llanta de coche es plana y una de moto es redonda."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUATRO APOYOS",
+      "narration": "Un coche circula erguido sobre 4 ruedas sin inclinarse en curva.",
+      "image_prompt": "Low poly 3D symbolic visual for cuatro apoyos",
+      "visual_tags": [
+        "coche",
+        "ruedas",
+        "estabilidad",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Un coche circula erguido sobre 4 ruedas sin inclinarse en curva."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HUELLA RECTANGULAR",
+      "narration": "Su llanta plana apoya un rectángulo ancho para frenar mejor en recta.",
+      "image_prompt": "Low poly 3D symbolic visual for huella rectangular",
+      "visual_tags": [
+        "freno",
+        "asfalto",
+        "agarre",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Su llanta plana apoya un rectángulo ancho para frenar mejor en recta."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS RUEDAS INCLINADAS",
+      "narration": "Una moto de 2 ruedas debe acostarse para vencer la fuerza centrífuga.",
+      "image_prompt": "Low poly 3D symbolic visual for dos ruedas inclinadas",
+      "visual_tags": [
+        "moto",
+        "inclinacion",
+        "curva",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Una moto de 2 ruedas debe acostarse para vencer la fuerza centrífuga."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI FUERA PLANA",
+      "narration": "Con llanta plana de coche, al inclinarla apoyaría solo un borde filoso.",
+      "image_prompt": "Low poly 3D symbolic visual for si fuera plana",
+      "visual_tags": [
+        "riesgo",
+        "borde",
+        "caida",
+        "motos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Con llanta plana de coche, al inclinarla apoyaría solo un borde filoso."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "PERFIL REDONDEADO",
+      "narration": "Su curva conserva agarre constante incluso inclinada a 50 grados.",
+      "value": 50,
+      "prefix": "",
+      "suffix": "°",
+      "decimals": 0,
+      "label": "grados de apoyo",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Su curva conserva agarre constante incluso inclinada a 50 grados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL EFECTO CONO",
+      "narration": "Pero esa forma redonda esconde un truco físico todavía mejor.",
+      "image_prompt": "Low poly 3D symbolic visual for el efecto cono",
+      "visual_tags": [
+        "cono",
+        "geometria",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Pero esa forma redonda esconde un truco físico todavía mejor."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RADIOS DISTINTOS",
+      "narration": "Al inclinarse, el borde externo tiene mayor diámetro que el interno.",
+      "image_prompt": "Low poly 3D symbolic visual for radios distintos",
+      "visual_tags": [
+        "circulo",
+        "diametro",
+        "fisica",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al inclinarse, el borde externo tiene mayor diámetro que el interno."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMO UN VASO",
+      "narration": "Igual que un vaso cónico en una mesa, la llanta curva sola.",
+      "image_prompt": "Low poly 3D symbolic visual for como un vaso",
+      "visual_tags": [
+        "espiral",
+        "curva",
+        "mecanica",
+        "motos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Igual que un vaso cónico en una mesa, la llanta curva sola."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EMPUJE DE CAÍDA",
+      "narration": "Se llama empuje de caída y hace gran parte del giro por ti.",
+      "image_prompt": "Low poly 3D symbolic visual for empuje de caída",
+      "visual_tags": [
+        "ingenieria",
+        "moto",
+        "curva",
+        "motos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Se llama empuje de caída y hace gran parte del giro por ti."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "RUEDAS DE APOYO",
+      "narration": "Cada perfil obedece su física: estabilidad plana frente a giro inclinado.",
+      "bars": [
+        {
+          "label": "Moto",
+          "value": 2
+        },
+        {
+          "label": "Coche",
+          "value": 4
+        }
+      ],
+      "prefix": "",
+      "suffix": " ruedas",
+      "sfx": "impact",
+      "_raw": "Cada perfil obedece su física: estabilidad plana frente a giro inclinado."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Cada curva del neumático es física tallada en caucho. Comenta cuál prefieres.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "llanta",
+        "curiosidades",
+        "motos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Cada curva del neumático es física tallada en caucho. Comenta cuál prefieres."
+    }
+  ]
+}

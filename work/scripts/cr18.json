@@ -1,0 +1,239 @@
+{
+  "id": "cr18",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "topic": "Por qué las auroras boreales brillan en verde, rojo y violeta en el cielo ártico",
+  "angle_hint": "Partículas solares chocan con oxígeno a 100 km (verde), oxígeno a 200 km (rojo) y nitrógeno (<100 km, violeta)",
+  "title": "El secreto químico detrás de los colores de las auroras boreales",
+  "caption": "No es luz reflejada: cada color es un gas distinto brillando a diferente altura 🌌✨",
+  "hashtags": [
+    "#fenomenos",
+    "#aurora",
+    "#espacio",
+    "#ciencia",
+    "#naturaleza"
+  ],
+  "facts": [
+    {
+      "claim": "El color verde más común de las auroras nace cuando partículas solares chocan con oxígeno atómico alrededor de 100 km de altura",
+      "value": "100 km (verde)",
+      "source_url": "https://science.nasa.gov/sun/auroras/"
+    },
+    {
+      "claim": "El rojo intenso aparece cuando el oxígeno emite luz en capas más altas, por encima de 200 km",
+      "value": "200 km (rojo)",
+      "source_url": "https://science.nasa.gov/sun/auroras/"
+    },
+    {
+      "claim": "Por debajo de 100 km las colisiones con nitrógeno producen destellos azules y violetas",
+      "value": "nitrógeno violeta",
+      "source_url": "https://science.nasa.gov/sun/auroras/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CORTINAS DE LUZ",
+      "narration": "Las auroras boreales parecen magia, pero en realidad son un gigantesco letrero de neón.",
+      "image_prompt": "Low poly 3D symbolic visual for cortinas de luz",
+      "visual_tags": [
+        "aurora",
+        "cielo",
+        "noche",
+        "fenomenos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "NEÓN CÓSMICO"
+      },
+      "_raw": "Las auroras boreales parecen magia, pero en realidad son un gigantesco letrero de neón."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VIENTO SOLAR",
+      "narration": "Todo empieza en el Sol, que lanza constantemente corrientes de partículas cargadas hacia nosotros.",
+      "image_prompt": "Low poly 3D symbolic visual for viento solar",
+      "visual_tags": [
+        "sol",
+        "viento_solar",
+        "espacio",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Todo empieza en el Sol, que lanza constantemente corrientes de partículas cargadas hacia nosotros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESCUDO MAGNÉTICO",
+      "narration": "El campo magnético terrestre desvía la mayoría, pero canaliza parte hacia los polos.",
+      "image_prompt": "Low poly 3D symbolic visual for escudo magnético",
+      "visual_tags": [
+        "iman",
+        "magnetismo",
+        "tierra",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El campo magnético terrestre desvía la mayoría, pero canaliza parte hacia los polos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CHOQUE EN LA ATMÓSFERA",
+      "narration": "Al bajar, esos electrones chocan contra los gases de nuestra atmósfera superior.",
+      "image_prompt": "Low poly 3D symbolic visual for choque en la atmósfera",
+      "visual_tags": [
+        "atomo",
+        "atmosfera",
+        "ciencia",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al bajar, esos electrones chocan contra los gases de nuestra atmósfera superior."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EMISIÓN DE FOTONES",
+      "narration": "Cada átomo golpeado absorbe energía y al soltarla emite un color específico.",
+      "image_prompt": "Low poly 3D symbolic visual for emisión de fotones",
+      "visual_tags": [
+        "luz",
+        "prisma",
+        "quimica",
+        "fenomenos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada átomo golpeado absorbe energía y al soltarla emite un color específico."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "VERDE CLÁSICO",
+      "narration": "A unos 100 kilómetros de altura, el oxígeno brilla en el famoso verde esmeralda.",
+      "value": 100,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km oxígeno verde",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "A unos 100 kilómetros de altura, el oxígeno brilla en el famoso verde esmeralda."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ROJO DE ALTURA",
+      "narration": "Más arriba, sobre los 200 kilómetros, ese mismo oxígeno escaso resplandece en rojo.",
+      "value": 200,
+      "prefix": "",
+      "suffix": " km",
+      "decimals": 0,
+      "label": "km oxígeno rojo",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Más arriba, sobre los 200 kilómetros, ese mismo oxígeno escaso resplandece en rojo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "ALTURA Y COLOR",
+      "narration": "La misma molécula de oxígeno cambia de color según la altitud del choque.",
+      "bars": [
+        {
+          "label": "Verde km",
+          "value": 100
+        },
+        {
+          "label": "Rojo km",
+          "value": 200
+        }
+      ],
+      "prefix": "",
+      "suffix": " km",
+      "sfx": "impact",
+      "_raw": "La misma molécula de oxígeno cambia de color según la altitud del choque."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BORDE VIOLETA",
+      "narration": "En tormentas solares intensas, las partículas penetran más abajo de 100 kilómetros.",
+      "image_prompt": "Low poly 3D symbolic visual for borde violeta",
+      "visual_tags": [
+        "violeta",
+        "tormenta_solar",
+        "cielo",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En tormentas solares intensas, las partículas penetran más abajo de 100 kilómetros."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FIRMA DEL NITRÓGENO",
+      "narration": "Ahí chocan con nitrógeno y pintan bordes azules, violetas y rosados vibrantes.",
+      "image_prompt": "Low poly 3D symbolic visual for firma del nitrógeno",
+      "visual_tags": [
+        "nitrogeno",
+        "aurora",
+        "quimica",
+        "fenomenos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ahí chocan con nitrógeno y pintan bordes azules, violetas y rosados vibrantes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESPECTÁCULO PLANETARIO",
+      "narration": "Cada color que ves es literalmente un mapa químico en vivo de nuestra atmósfera.",
+      "image_prompt": "Low poly 3D symbolic visual for espectáculo planetario",
+      "visual_tags": [
+        "planeta",
+        "aurora",
+        "naturaleza",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada color que ves es literalmente un mapa químico en vivo de nuestra atmósfera."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Las auroras son nuestro escudo magnético brillando mientras nos protege. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "aurora",
+        "curiosidades",
+        "fenomenos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Las auroras son nuestro escudo magnético brillando mientras nos protege. Guárdalo."
+    }
+  ]
+}

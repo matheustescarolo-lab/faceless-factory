@@ -31,6 +31,7 @@ FINANCE_CATEGORIES = {
 }
 NON_FINANCE_CATEGORIES = {
     "ciencia", "historia", "psicologia", "tecnologia", "economia", "salud", "negocios", "curiosidades",
+    "autos", "aviacion", "motos", "lugares", "fenomenos",
 }
 HEALTH_FORBIDDEN_RE = re.compile(
     r"\b(dosis|miligramos|mg|receta|automedic\w*|debes\s+tomar|toma\s+\d+|cura\s+(?:el|la|tu)|prescripci[oó]n)\b",

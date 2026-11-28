@@ -1,0 +1,236 @@
+{
+  "id": "cr17",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "topic": "Por qué un rayo es cinco veces más caliente que la superficie del Sol",
+  "angle_hint": "El canal de plasma del rayo alcanza ~30,000 °C frente a ~5,500 °C de la superficie solar",
+  "title": "Por qué un rayo es 5 veces más caliente que la superficie del Sol",
+  "caption": "30,000 °C en una fracción de segundo — y esa expansión brutal es lo que oyes como trueno ⚡☀️",
+  "hashtags": [
+    "#fenomenos",
+    "#rayos",
+    "#fisica",
+    "#clima",
+    "#ciencia"
+  ],
+  "facts": [
+    {
+      "claim": "Un rayo calienta el aire a su paso hasta aproximadamente 30,000 °C",
+      "value": "30,000 °C",
+      "source_url": "https://www.weather.gov/safety/lightning-temperature"
+    },
+    {
+      "claim": "La superficie visible del Sol tiene una temperatura cercana a 5,500 °C",
+      "value": "5,500 °C",
+      "source_url": "https://www.weather.gov/safety/lightning-temperature"
+    },
+    {
+      "claim": "El canal de un rayo alcanza alrededor de 5 veces la temperatura de la superficie solar y su expansión repentina genera el trueno",
+      "value": "5 veces",
+      "source_url": "https://www.weather.gov/safety/lightning-temperature"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁS CALIENTE QUE EL SOL",
+      "narration": "Cada tormenta eléctrica produce en segundos algo más caliente que la superficie solar.",
+      "image_prompt": "Low poly 3D symbolic visual for más caliente que el sol",
+      "visual_tags": [
+        "rayo",
+        "sol",
+        "tormenta",
+        "fenomenos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "5X MÁS CALIENTE"
+      },
+      "_raw": "Cada tormenta eléctrica produce en segundos algo más caliente que la superficie solar."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SUPERFICIE SOLAR",
+      "narration": "La superficie visible del Sol arde a unos 5,500 grados centígrados.",
+      "value": 5500,
+      "prefix": "",
+      "suffix": " °C",
+      "decimals": 0,
+      "label": "°C en el Sol",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "La superficie visible del Sol arde a unos 5,500 grados centígrados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AIRE RESISTENTE",
+      "narration": "El aire normal es un pésimo conductor de electricidad y resiste el paso de corriente.",
+      "image_prompt": "Low poly 3D symbolic visual for aire resistente",
+      "visual_tags": [
+        "nube",
+        "electricidad",
+        "atmosfera",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El aire normal es un pésimo conductor de electricidad y resiste el paso de corriente."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DESCARGA BRUTAL",
+      "narration": "Cuando la carga entre nube y suelo rompe esa barrera, libera una energía colosal.",
+      "image_prompt": "Low poly 3D symbolic visual for descarga brutal",
+      "visual_tags": [
+        "relampago",
+        "tormenta",
+        "energia",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cuando la carga entre nube y suelo rompe esa barrera, libera una energía colosal."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PLASMA INSTANTÁNEO",
+      "narration": "Esa resistencia convierte un canal estrecho de aire en plasma incandescente al instante.",
+      "image_prompt": "Low poly 3D symbolic visual for plasma instantáneo",
+      "visual_tags": [
+        "plasma",
+        "chispa",
+        "fisica",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa resistencia convierte un canal estrecho de aire en plasma incandescente al instante."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CALOR DEL RAYO",
+      "narration": "La temperatura de ese destello alcanza los 30,000 grados centígrados.",
+      "value": 30000,
+      "prefix": "",
+      "suffix": " °C",
+      "decimals": 0,
+      "label": "°C en el rayo",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "La temperatura de ese destello alcanza los 30,000 grados centígrados."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "SOL VS RAYO",
+      "narration": "Compara la superficie solar frente al canal incandescente de un rayo.",
+      "bars": [
+        {
+          "label": "Sol °C",
+          "value": 5500
+        },
+        {
+          "label": "Rayo °C",
+          "value": 30000
+        }
+      ],
+      "prefix": "",
+      "suffix": " °C",
+      "sfx": "impact",
+      "_raw": "Compara la superficie solar frente al canal incandescente de un rayo."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "CINCO VECES MÁS",
+      "narration": "Es alrededor de 5 veces más caliente que la propia superficie del Sol.",
+      "value": 5,
+      "prefix": "",
+      "suffix": "x",
+      "decimals": 0,
+      "label": "veces más caliente",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Es alrededor de 5 veces más caliente que la propia superficie del Sol."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ORIGEN DEL TRUENO",
+      "narration": "Al calentarse tan rápido, el aire se expande de golpe a velocidad explosiva.",
+      "image_prompt": "Low poly 3D symbolic visual for el origen del trueno",
+      "visual_tags": [
+        "onda",
+        "sonido",
+        "explosion",
+        "fenomenos"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Al calentarse tan rápido, el aire se expande de golpe a velocidad explosiva."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ONDA DE CHOQUE",
+      "narration": "Esa onda de choque supersónica viajando por el cielo es exactamente el trueno que oyes.",
+      "image_prompt": "Low poly 3D symbolic visual for onda de choque",
+      "visual_tags": [
+        "trueno",
+        "cielo",
+        "fisica",
+        "fenomenos"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Esa onda de choque supersónica viajando por el cielo es exactamente el trueno que oyes."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ NO QUEMA TODO",
+      "narration": "Dura apenas una fracción diminuta de segundo, pero concentra una potencia descomunal.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué no quema todo",
+      "visual_tags": [
+        "reloj",
+        "destello",
+        "naturaleza",
+        "fenomenos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Dura apenas una fracción diminuta de segundo, pero concentra una potencia descomunal."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La próxima vez que escuches un trueno, estás oyendo aire calentado más que el Sol. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "rayo",
+        "curiosidades",
+        "fenomenos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "La próxima vez que escuches un trueno, estás oyendo aire calentado más que el Sol. Guárdalo."
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "cr04",
+  "category": "autos",
+  "script_type": "factual_verified",
+  "topic": "Por qué el espejo retrovisor tiene esa pequeña palanca que casi nadie entiende",
+  "angle_hint": "Es un prisma de vidrio en cuña: de día refleja ~90% y de noche apenas ~4% por física óptica",
+  "title": "El truco óptico escondido en la palanca de tu retrovisor",
+  "caption": "No oscurece el vidrio: inclina un prisma para bajar la luz de 90% a solo 4% 🪞",
+  "hashtags": [
+    "#autos",
+    "#fisica",
+    "#optica",
+    "#curiosidades",
+    "#ingenieria"
+  ],
+  "facts": [
+    {
+      "claim": "En modo día el recubrimiento metálico trasero del espejo refleja alrededor del 90% de la luz",
+      "value": "90% de luz",
+      "source_url": "https://micro.magnet.fsu.edu/primer/java/reflection/rearviewmirror/"
+    },
+    {
+      "claim": "En modo noche al girar la palanca el prisma desvía el reflejo fuerte y solo llega el 4% reflejado por el vidrio frontal (ecuación de Fresnel)",
+      "value": "4% de luz (95% menos deslumbramiento)",
+      "source_url": "https://micro.magnet.fsu.edu/primer/java/reflection/rearviewmirror/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PALANCA OCULTA",
+      "narration": "Esa pequeña pestaña bajo tu espejo retrovisor esconde un truco de óptica pura.",
+      "image_prompt": "Low poly 3D symbolic visual for la palanca oculta",
+      "visual_tags": [
+        "espejo",
+        "palanca",
+        "autos",
+        "optica"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "TRUCO ÓPTICO"
+      },
+      "_raw": "Esa pequeña pestaña bajo tu espejo retrovisor esconde un truco de óptica pura."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ES UN FILTRO",
+      "narration": "Mucha gente cree que oscurece el vidrio, pero el cristal no cambia de color.",
+      "image_prompt": "Low poly 3D symbolic visual for no es un filtro",
+      "visual_tags": [
+        "cristal",
+        "noche",
+        "faros",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Mucha gente cree que oscurece el vidrio, pero el cristal no cambia de color."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VIDRIO EN CUÑA",
+      "narration": "Si cortaras el espejo de lado, verías que no es plano: es una cuña.",
+      "image_prompt": "Low poly 3D symbolic visual for vidrio en cuña",
+      "visual_tags": [
+        "prisma",
+        "geometria",
+        "optica",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si cortaras el espejo de lado, verías que no es plano: es una cuña."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS SUPERFICIES",
+      "narration": "Tiene un vidrio transparente al frente y una capa metálica brillante justo detrás.",
+      "image_prompt": "Low poly 3D symbolic visual for dos superficies",
+      "visual_tags": [
+        "lente",
+        "reflejo",
+        "fisica",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Tiene un vidrio transparente al frente y una capa metálica brillante justo detrás."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MODO DÍA",
+      "narration": "De día ves el reflejo del metal trasero, que devuelve 90% de luz.",
+      "value": 90,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% reflejado",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "De día ves el reflejo del metal trasero, que devuelve 90% de luz."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LUCES ALTAS",
+      "narration": "De noche, ese reflejo directo con las luces altas detrás te ciega por completo.",
+      "image_prompt": "Low poly 3D symbolic visual for luces altas",
+      "visual_tags": [
+        "faros",
+        "deslumbramiento",
+        "noche",
+        "autos"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "De noche, ese reflejo directo con las luces altas detrás te ciega por completo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL MOVERLA",
+      "narration": "Cuando empujas la palanca, todo el prisma se inclina apenas unos pocos grados.",
+      "image_prompt": "Low poly 3D symbolic visual for al moverla",
+      "visual_tags": [
+        "palanca",
+        "angulo",
+        "optica",
+        "autos"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cuando empujas la palanca, todo el prisma se inclina apenas unos pocos grados."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HAZ DESVIADO",
+      "narration": "El reflejo brillante del metal ahora apunta hacia el techo, lejos de tus ojos.",
+      "image_prompt": "Low poly 3D symbolic visual for haz desviado",
+      "visual_tags": [
+        "rayo",
+        "luz",
+        "fisica",
+        "autos"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El reflejo brillante del metal ahora apunta hacia el techo, lejos de tus ojos."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "bar_chart",
+      "headline": "DÍA VS NOCHE",
+      "narration": "Tus ojos pasan de recibir casi toda la luz a una fracción mínima.",
+      "bars": [
+        {
+          "label": "Día %",
+          "value": 90
+        },
+        {
+          "label": "Noche %",
+          "value": 4
+        }
+      ],
+      "prefix": "",
+      "suffix": "%",
+      "sfx": "impact",
+      "_raw": "Tus ojos pasan de recibir casi toda la luz a una fracción mínima."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MODO NOCHE",
+      "narration": "Solo ves el reflejo natural del vidrio frontal: apenas 4% de luz.",
+      "value": 4,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% de luz",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "Solo ves el reflejo natural del vidrio frontal: apenas 4% de luz."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "ALIVIO VISUAL",
+      "narration": "Ese giro elimina cerca del 95% del deslumbramiento sin gastar una sola batería.",
+      "value": 95,
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0,
+      "label": "% menos brillo",
+      "raw": false,
+      "sfx": "ding",
+      "_raw": "Ese giro elimina cerca del 95% del deslumbramiento sin gastar una sola batería."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Un prisma de centavos resuelve un peligro nocturno cada día. Comenta si la usas.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "espejo",
+        "curiosidades",
+        "optica",
+        "autos"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "Un prisma de centavos resuelve un peligro nocturno cada día. Comenta si la usas."
+    }
+  ]
+}

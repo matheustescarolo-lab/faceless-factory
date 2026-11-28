@@ -1,0 +1,233 @@
+{
+  "id": "cr06",
+  "category": "aviacion",
+  "script_type": "factual_verified",
+  "topic": "Por qué las cajas negras de los aviones en realidad son color naranja brillante",
+  "angle_hint": "Resisten 1,100 °C por 1 hora, impactos de 3,400 G y emiten pulso submarino durante 30 días",
+  "title": "Por qué las cajas negras de avión son naranjas y casi indestructibles",
+  "caption": "Aguantan 3,400 veces la gravedad y 1,100 °C de fuego para contar qué pasó ✈️🟠",
+  "hashtags": [
+    "#aviacion",
+    "#aviones",
+    "#ingenieria",
+    "#seguridad",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Los registradores de vuelo se pintan de naranja internacional brillante para localizarlos fácilmente",
+      "value": "naranja brillante",
+      "source_url": "https://www.ntsb.gov/about/employment/_layouts/ntsb.recorders/Index.aspx"
+    },
+    {
+      "claim": "Su memoria blindada debe resistir fuego a 1,100 °C durante 1 hora e impactos de 3,400 G",
+      "value": "1,100 °C, 1 hora, 3,400 G",
+      "source_url": "https://www.faa.gov/"
+    },
+    {
+      "claim": "La baliza submarina transmite un pulso acústico bajo el agua durante al menos 30 días",
+      "value": "30 días",
+      "source_url": "https://www.ntsb.gov/about/employment/_layouts/ntsb.recorders/Index.aspx"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO SON NEGRAS",
+      "narration": "Las famosas cajas negras de los aviones en realidad son color naranja fosforescente.",
+      "image_prompt": "Low poly 3D symbolic visual for no son negras",
+      "visual_tags": [
+        "caja_negra",
+        "naranja",
+        "aviacion",
+        "aviones"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "NARANJA VIVO"
+      },
+      "_raw": "Las famosas cajas negras de los aviones en realidad son color naranja fosforescente."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FÁCIL DE VER",
+      "narration": "Llevan pintura naranja internacional y cinta reflectante para destacar entre escombros o mar.",
+      "image_prompt": "Low poly 3D symbolic visual for fácil de ver",
+      "visual_tags": [
+        "busqueda",
+        "color",
+        "seguridad",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Llevan pintura naranja internacional y cinta reflectante para destacar entre escombros o mar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS CAJAS",
+      "narration": "Cada avión comercial lleva dos: una graba voces en cabina y otra datos técnicos.",
+      "image_prompt": "Low poly 3D symbolic visual for dos cajas",
+      "visual_tags": [
+        "datos",
+        "microfono",
+        "cabina",
+        "aviacion"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada avión comercial lleva dos: una graba voces en cabina y otra datos técnicos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN LA COLA",
+      "narration": "Se instalan en la parte trasera del avión, la zona que mejor sobrevive impactos.",
+      "image_prompt": "Low poly 3D symbolic visual for en la cola",
+      "visual_tags": [
+        "avion",
+        "cola",
+        "ingenieria",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Se instalan en la parte trasera del avión, la zona que mejor sobrevive impactos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRUEBA DE CAÑÓN",
+      "narration": "Para certificarlas las disparan con cañones neumáticos contra blancos sólidos de acero.",
+      "image_prompt": "Low poly 3D symbolic visual for prueba de cañón",
+      "visual_tags": [
+        "impacto",
+        "acero",
+        "prueba",
+        "aviacion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Para certificarlas las disparan con cañones neumáticos contra blancos sólidos de acero."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "FUERZA EXTREMA",
+      "narration": "La memoria blindada debe soportar un golpe brutal de 3,400 fuerzas G.",
+      "value": 3400,
+      "prefix": "",
+      "suffix": " G",
+      "decimals": 0,
+      "label": "fuerzas G",
+      "raw": false,
+      "sfx": "riser",
+      "_raw": "La memoria blindada debe soportar un golpe brutal de 3,400 fuerzas G."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "A PRUEBA DE FUEGO",
+      "narration": "También resiste llamas directas de 1,100 grados centígrados durante 1 hora completa.",
+      "value": 1100,
+      "prefix": "",
+      "suffix": " °C",
+      "decimals": 0,
+      "label": "grados °C",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "También resiste llamas directas de 1,100 grados centígrados durante 1 hora completa."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BAJO EL OCÉANO",
+      "narration": "Si el avión cae al mar, un sensor de agua activa una baliza ultrasónica.",
+      "image_prompt": "Low poly 3D symbolic visual for bajo el océano",
+      "visual_tags": [
+        "oceano",
+        "sonido",
+        "radar",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Si el avión cae al mar, un sensor de agua activa una baliza ultrasónica."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "SEÑAL SUBMARINA",
+      "narration": "Ese pulso suena cada segundo durante al menos 30 días bajo el agua.",
+      "value": 30,
+      "prefix": "",
+      "suffix": " días",
+      "decimals": 0,
+      "label": "días de señal",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "Ese pulso suena cada segundo durante al menos 30 días bajo el agua."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR QUÉ SALVAN VIDAS",
+      "narration": "Cada dato recuperado permite corregir fallas en miles de aeronaves alrededor del mundo.",
+      "image_prompt": "Low poly 3D symbolic visual for por qué salvan vidas",
+      "visual_tags": [
+        "avion",
+        "seguridad",
+        "planeta",
+        "aviacion"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Cada dato recuperado permite corregir fallas en miles de aeronaves alrededor del mundo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AVIÓN MÁS SEGURO",
+      "narration": "Gracias a esas cajas naranjas, la aviación aprende de cada error y evoluciona.",
+      "image_prompt": "Low poly 3D symbolic visual for avión más seguro",
+      "visual_tags": [
+        "escudo",
+        "aviacion",
+        "tecnologia",
+        "futuro"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Gracias a esas cajas naranjas, la aviación aprende de cada error y evoluciona."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "No se diseñan para ser bonitas, sino para sobrevivir a lo imposible. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "caja_negra",
+        "curiosidades",
+        "aviacion"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "No se diseñan para ser bonitas, sino para sobrevivir a lo imposible. Guárdalo."
+    }
+  ]
+}

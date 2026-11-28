@@ -1,0 +1,242 @@
+{
+  "id": "cr07",
+  "category": "aviacion",
+  "script_type": "factual_verified",
+  "topic": "Qué pasa de verdad cuando un rayo golpea a un avión en pleno vuelo",
+  "angle_hint": "Cada avión recibe 1 a 2 rayos al año y el fuselaje actúa como jaula de Faraday",
+  "title": "Por qué a un avión le cae un rayo al año y no pasa nada",
+  "caption": "La electricidad viaja solo por la piel exterior y sale por las puntas de las alas ⚡✈️",
+  "hashtags": [
+    "#aviacion",
+    "#rayos",
+    "#fisica",
+    "#aviones",
+    "#seguridad"
+  ],
+  "facts": [
+    {
+      "claim": "En promedio cada avión comercial recibe un impacto de rayo 1 a 2 veces al año (aprox. cada 1,000 horas de vuelo)",
+      "value": "1 a 2 veces al año (1,000 horas)",
+      "source_url": "https://www.weather.gov/safety/lightning-planes"
+    },
+    {
+      "claim": "El fuselaje actúa como jaula de Faraday conduciendo la corriente por el exterior sin entrar a la cabina",
+      "value": "jaula de Faraday",
+      "source_url": "https://www.weather.gov/safety/lightning-planes"
+    },
+    {
+      "claim": "El último accidente comercial fatal en EE. UU. atribuido directamente a un rayo ocurrió en 1963",
+      "value": "1963",
+      "source_url": "https://www.faa.gov/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RAYO EN VUELO",
+      "narration": "A los aviones comerciales les caen rayos constantemente y casi nunca pasa nada grave.",
+      "image_prompt": "Low poly 3D symbolic visual for rayo en vuelo",
+      "visual_tags": [
+        "avion",
+        "rayo",
+        "tormenta",
+        "aviacion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "JAULA DE FARADAY"
+      },
+      "_raw": "A los aviones comerciales les caen rayos constantemente y casi nunca pasa nada grave."
+    },
+    {
+      "visual_mode": "full_chart",
+      "type": "stat",
+      "headline": "MÁS COMÚN DE LO QUE CREES",
+      "narration": "En promedio, cada avión comercial recibe un rayo cada 1,000 horas de vuelo.",
+      "value": 1000,
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0,
+      "label": "horas de vuelo",
+      "raw": false,
+      "sfx": "pop",
+      "_raw": "En promedio, cada avión comercial recibe un rayo cada 1,000 horas de vuelo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN PAR AL AÑO",
+      "narration": "Eso equivale a 1 o 2 impactos directos por aeronave cada año.",
+      "image_prompt": "Low poly 3D symbolic visual for un par al año",
+      "visual_tags": [
+        "calendario",
+        "tormenta",
+        "vuelo",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Eso equivale a 1 o 2 impactos directos por aeronave cada año."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ENTRADA Y SALIDA",
+      "narration": "El rayo suele golpear una punta como la nariz o el extremo del ala.",
+      "image_prompt": "Low poly 3D symbolic visual for entrada y salida",
+      "visual_tags": [
+        "ala",
+        "electricidad",
+        "avion",
+        "aviacion"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "El rayo suele golpear una punta como la nariz o el extremo del ala."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PIEL CONDUCTORA",
+      "narration": "Lejos de entrar a la cabina, la corriente recorre únicamente el exterior del fuselaje.",
+      "image_prompt": "Low poly 3D symbolic visual for piel conductora",
+      "visual_tags": [
+        "escudo",
+        "metal",
+        "fisica",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Lejos de entrar a la cabina, la corriente recorre únicamente el exterior del fuselaje."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JAULA DE FARADAY",
+      "narration": "Ese principio físico protege por completo a los pasajeros y a los instrumentos internos.",
+      "image_prompt": "Low poly 3D symbolic visual for jaula de faraday",
+      "visual_tags": [
+        "jaula",
+        "electricidad",
+        "seguridad",
+        "aviacion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ese principio físico protege por completo a los pasajeros y a los instrumentos internos."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AVIONES MODERNOS",
+      "narration": "En aviones de fibra de carbono se integra una malla metálica fina bajo la pintura.",
+      "image_prompt": "Low poly 3D symbolic visual for aviones modernos",
+      "visual_tags": [
+        "malla",
+        "carbono",
+        "ingenieria",
+        "aviacion"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En aviones de fibra de carbono se integra una malla metálica fina bajo la pintura."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DESCARGA SEGURA",
+      "narration": "La carga sale por diminutas varillas estáticas en el borde trasero de las alas.",
+      "image_prompt": "Low poly 3D symbolic visual for descarga segura",
+      "visual_tags": [
+        "chispa",
+        "ala",
+        "ingenieria",
+        "aviacion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "La carga sale por diminutas varillas estáticas en el borde trasero de las alas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LECCIÓN DE 1963",
+      "narration": "Tras un accidente en 1963, los tanques de combustible recibieron blindaje antichispas extremo.",
+      "image_prompt": "Low poly 3D symbolic visual for lección de 1963",
+      "visual_tags": [
+        "1963",
+        "historia",
+        "combustible",
+        "aviacion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1963"
+      },
+      "_raw": "Tras un accidente en 1963, los tanques de combustible recibieron blindaje antichispas extremo."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRUEBAS DE RAYOS",
+      "narration": "Hoy ningún avión despega al mercado sin superar descargas artificiales brutales en laboratorio.",
+      "image_prompt": "Low poly 3D symbolic visual for pruebas de rayos",
+      "visual_tags": [
+        "laboratorio",
+        "rayo",
+        "seguridad",
+        "aviacion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Hoy ningún avión despega al mercado sin superar descargas artificiales brutales en laboratorio."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL ATERRIZAR",
+      "narration": "Después de un impacto, los técnicos revisan la pintura y el avión sigue volando.",
+      "image_prompt": "Low poly 3D symbolic visual for al aterrizar",
+      "visual_tags": [
+        "aeropuerto",
+        "revision",
+        "avion",
+        "aviacion"
+      ],
+      "sfx": "none",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Después de un impacto, los técnicos revisan la pintura y el avión sigue volando."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El destello asusta, pero la física mantiene tu asiento a salvo. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "avion",
+        "curiosidades",
+        "fisica",
+        "aviacion"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "_raw": "El destello asusta, pero la física mantiene tu asiento a salvo. Guárdalo."
+    }
+  ]
+}
