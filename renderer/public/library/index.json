@@ -1,7 +1,7 @@
 {
   "version": 1,
   "style": "3D Pixar cinematic vertical 9:16",
-  "count": 54,
+  "count": 62,
   "images": [
     {
       "id": "lib_001",
@@ -1221,6 +1221,186 @@
       "width": 768,
       "height": 1376,
       "bytes": 44134,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_220",
+      "file": "220_lp_nf02_no_fue_una_noche.webp",
+      "path": "library/220_lp_nf02_no_fue_una_noche.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "alejandria",
+        "historia",
+        "libros",
+        "noche",
+        "biblioteca",
+        "desaparecio",
+        "incendio",
+        "apocaliptico",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 25774,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_221",
+      "file": "221_lp_nf02_el_ano_48.webp",
+      "path": "library/221_lp_nf02_el_ano_48.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "egipto",
+        "historia",
+        "guerra",
+        "antes",
+        "cristo",
+        "julio",
+        "cesar",
+        "incendio",
+        "naves",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 38654,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_222",
+      "file": "222_lp_nf02_siguio_en_pie.webp",
+      "path": "library/222_lp_nf02_siguio_en_pie.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "alejandria",
+        "sabiduria",
+        "historia",
+        "siguio",
+        "pie",
+        "registros",
+        "prueban",
+        "eruditos",
+        "siguieron",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 48468,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_223",
+      "file": "223_lp_nf02_menos_fondos.webp",
+      "path": "library/223_lp_nf02_menos_fondos.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "roma",
+        "imperio",
+        "historia",
+        "menos",
+        "fondos",
+        "poder",
+        "moviendose",
+        "hacia",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 25852,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_224",
+      "file": "224_lp_nf02_guerra_civil.webp",
+      "path": "library/224_lp_nf02_guerra_civil.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "guerra",
+        "historia",
+        "caida",
+        "civil",
+        "cerca",
+        "272",
+        "combates",
+        "bajo",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 43732,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_225",
+      "file": "225_lp_nf02_la_biblioteca_hija.webp",
+      "path": "library/225_lp_nf02_la_biblioteca_hija.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "templo",
+        "historia",
+        "antiguo",
+        "biblioteca",
+        "hija",
+        "aun",
+        "sobrevivia",
+        "coleccion",
+        "hermana",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 33690,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_226",
+      "file": "226_lp_nf02_el_golpe_final.webp",
+      "path": "library/226_lp_nf02_el_golpe_final.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "historia",
+        "caida",
+        "imperio",
+        "golpe",
+        "final",
+        "391",
+        "edicto",
+        "imperial",
+        "ordeno",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 34696,
+      "style": "low_poly"
+    },
+    {
+      "id": "lib_227",
+      "file": "227_lp_nf02_siglos_de_desgaste.webp",
+      "path": "library/227_lp_nf02_siglos_de_desgaste.webp",
+      "cluster": "historia",
+      "mood": "dramatic",
+      "tags": [
+        "tiempo",
+        "reloj",
+        "historia",
+        "siglos",
+        "desgaste",
+        "mato",
+        "chispa",
+        "apagaron",
+        "low_poly"
+      ],
+      "width": 768,
+      "height": 1376,
+      "bytes": 53654,
       "style": "low_poly"
     }
   ],
