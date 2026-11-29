@@ -1,6 +1,6 @@
 name: ig-repost
 
-# Sube a Instagram un video ya producido por daily-video (cuando Instagram fallo y YouTube no).
+# Sube a Instagram o Facebook un video ya producido por daily-video (cuando Instagram fallo y YouTube no).
 on:
   workflow_dispatch:
     inputs:
@@ -10,6 +10,10 @@ on:
       caption:
         description: "Texto del Reel"
         required: true
+      platform:
+        description: "instagram o facebook"
+        required: false
+        default: "instagram"
 
 permissions:
   actions: read
@@ -22,6 +26,8 @@ jobs:
     env:
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
       PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
@@ -34,17 +40,19 @@ jobs:
           run-id: ${{ github.event.inputs.run_id }}
           github-token: ${{ github.token }}
           path: repost
-      - name: Subir a Instagram
+      - name: Subir video
         env:
           CAPTION: ${{ github.event.inputs.caption }}
+          PLATFORM: ${{ github.event.inputs.platform }}
         run: |
           cd pipeline
           python - <<'PY'
           import os, glob
           from pathlib import Path
-          from publishers import instagram_upload
+          from publishers import instagram_upload, facebook_upload
           vids = sorted(glob.glob("../repost/**/*.mp4", recursive=True))
           assert vids, "No hay mp4 en el artifact"
           print("Video:", vids[-1])
-          print(instagram_upload(Path(vids[-1]), os.environ["CAPTION"]))
+          up = facebook_upload if os.environ.get("PLATFORM", "instagram").strip().lower() == "facebook" else instagram_upload
+          print(up(Path(vids[-1]), os.environ["CAPTION"]))
           PY
