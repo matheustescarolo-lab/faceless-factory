@@ -79,7 +79,15 @@ def instagram_upload(video: Path, caption: str) -> dict:
         if up.ok:
             break
         log(STAGE, f"Instagram subida intento {intento + 1} fallo: {up.status_code} {up.text[:400]}")
-    _ig_check(up, "subir video")
+        # Si Meta ya recibio el video en un intento anterior, el contenedor deja de aceptar subidas:
+        # en ese caso no es error, solo hay que esperar a que termine de procesarse.
+        st = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token},
+                          timeout=60).json()
+        if "not in the status to upload" in up.text or st.get("status_code") in ("IN_PROGRESS", "FINISHED"):
+            log(STAGE, f"Instagram: el video ya estaba subido (estado {st.get('status_code')}), sigo")
+            break
+    else:
+        _ig_check(up, "subir video")
     for _ in range(60):  # procesamiento en Instagram (hasta ~10 min)
         st = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60).json()
         if st.get("status_code") == "FINISHED":
