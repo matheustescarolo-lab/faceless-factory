@@ -1,0 +1,73 @@
+name: backfill
+
+# Sube a Facebook / Instagram videos ya producidos por daily-video (artifacts), en orden y espaciados.
+# items: JSON, ej. [{"run":"46047782866","to":["facebook","instagram"],"disc":true}]
+#   disc=true agrega el aviso de inversion (solo temas de finanzas).
+on:
+  workflow_dispatch:
+    inputs:
+      items:
+        description: "Lista JSON de videos"
+        required: true
+      gap_min:
+        description: "Minutos entre videos"
+        required: false
+        default: "20"
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+      GH_TOKEN: ${{ github.token }}
+      ITEMS: ${{ github.event.inputs.items }}
+      GAP_MIN: ${{ github.event.inputs.gap_min }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Publicar
+        run: |
+          cd pipeline
+          python - <<'PY'
+          import glob, json, os, subprocess, sys, time
+          from pathlib import Path
+          from publishers import instagram_upload, facebook_upload, DISCLAIMER
+          items = json.loads(os.environ["ITEMS"])
+          gap = int(os.environ.get("GAP_MIN") or 20) * 60
+          repo = os.environ["GITHUB_REPOSITORY"]
+          fails = []
+          for i, it in enumerate(items):
+              run = str(it["run"])
+              d = Path(f"../bf/{run}")
+              subprocess.run(["gh", "run", "download", run, "-R", repo, "-n", f"video-{run}", "-D", str(d)], check=True)
+              vids = sorted(glob.glob(f"{d}/**/*.mp4", recursive=True))
+              meta = json.loads(Path(vids[-1]).with_suffix(".json").read_text(encoding="utf-8"))
+              cap = (meta.get("caption") or "").strip()
+              if it.get("disc"):
+                  body, sep, tags = cap.rpartition("\n\n")
+                  cap = f"{body}\n\n{DISCLAIMER}\n\n{tags}" if sep else f"{cap}\n\n{DISCLAIMER}"
+              print(f"\n=== {run}: {meta.get('title')}\n{cap}\n", flush=True)
+              for p in it["to"]:
+                  try:
+                      up = facebook_upload if p == "facebook" else instagram_upload
+                      print(p, up(Path(vids[-1]), cap), flush=True)
+                  except Exception as e:
+                      print(f"FALLO {p} {run}: {e}", flush=True)
+                      fails.append(f"{p}:{run}")
+              if i < len(items) - 1:
+                  time.sleep(gap)
+          print("\nRESUMEN fallos:", fails or "ninguno")
+          sys.exit(1 if fails else 0)
+          PY
