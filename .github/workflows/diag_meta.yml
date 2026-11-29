@@ -1,0 +1,31 @@
+name: diag-meta
+# Solo lectura: muestra a que Pagina pertenece IG_ACCESS_TOKEN y sus permisos. No publica nada.
+on: workflow_dispatch
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+    steps:
+      - name: Revisar token de Meta
+        shell: python
+        run: |
+          import os, json, urllib.request, urllib.parse
+          G = "https://graph.facebook.com/v23.0"
+          def get(path, **q):
+              try:
+                  with urllib.request.urlopen(f"{G}/{path}?" + urllib.parse.urlencode(q), timeout=30) as r:
+                      return json.load(r)
+              except urllib.error.HTTPError as e:
+                  return {"error": e.read().decode()[:400]}
+          for name in ("FB_PAGE_TOKEN", "IG_ACCESS_TOKEN"):
+              tok = (os.environ.get(name) or "").strip().strip('"')
+              if not tok:
+                  print(f"{name}: (vacio)"); continue
+              print(f"== {name}")
+              print("me:", get("me", fields="id,name,link", access_token=tok))
+              d = get("debug_token", input_token=tok, access_token=tok).get("data", {})
+              print("tipo:", d.get("type"), "| valido:", d.get("is_valid"), "| expira:", d.get("expires_at"))
+              print("permisos:", sorted(d.get("scopes", [])))
+              print("pages_manage_posts:", "SI" if "pages_manage_posts" in d.get("scopes", []) else "NO")
