@@ -102,11 +102,11 @@ def instagram_upload(video: Path, caption: str) -> dict:
             raise RuntimeError(f"Instagram proceso con error: {st}")
         time.sleep(10)
     print(f"[instagram] estado del contenedor: {st}", flush=True)
-    for intento in range(4):  # 9007 = "aun no esta listo": esperar y reintentar
+    for intento in range(10):  # 9007 = "aun no esta listo": esperar y reintentar (hasta ~15 min)
         pub = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
         if pub.ok or "9007" not in pub.text:
             break
-        time.sleep(60)
+        time.sleep(60 + 30 * min(intento, 4))
     _ig_check(pub, "publicar")
     log(STAGE, f"Instagram OK: media {pub.json()['id']}")
     return {"instagram": pub.json()["id"]}
