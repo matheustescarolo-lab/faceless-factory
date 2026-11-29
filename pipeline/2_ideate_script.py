@@ -78,10 +78,10 @@ CAMERA = ["zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "pan_down"]
 OVERLAYS = ["none", "stat", "year", "text"]
 SFX = ["whoosh", "pop", "ding", "impact", "riser", "none"]
 WIN, LOSE, NEUTRAL, CRASH = "#2EE59D", "#FF5A6E", "#7AA2FF", "#FF5A6E"
-STYLE = ("Clean faceted low poly 3D editorial illustration, single bold hero subject clearly illustrating the exact concept "
-         "in the center, vibrant punchy colors on the hero subject, clean calm softly lit single-tone studio backdrop "
-         "(never pitch-black void, never busy pastel candy colors), warm studio key light with crisp rim light, vertical 9:16. "
-         "Strictly NO text, NO letters, NO numbers, NO logos, NO watermark, NO charts.")
+STYLE = ("Semi-realistic stylized 3D editorial illustration rendered in Blender Cycles, physically believable real-world proportions "
+         "and coherent mechanical/anatomical details with clean subtle low-poly facets, ONE focused hero subject (never surreal mashups), "
+         "vibrant colors on the hero subject over a calm softly lit studio backdrop (never pitch-black void, never candy pastel), vertical 9:16. "
+         "STRICTLY NO script text, NO narration sentences, NO captions, NO subtitles, NO floating letters, NO watermarks, NO charts.")
 BANNED = ["imagina", "descubre", "sabías que", "sabias que", "en el mundo de", "sin duda", "fascinante", "increíble",
           "increible", "sumérgete", "sumergete", "no te lo pierdas", "en resumen", "cabe destacar", "es crucial",
           "en conclusión", "en conclusion", "viaje", "desbloquea"]
@@ -382,7 +382,7 @@ si un nombre propio es inglés (S&P 500, Wall Street, Lehman), úsalo poco. Punt
 
 Cada escena:
 - "visual_mode": "ai_3d_scene" (emocion/narrativa) o "full_chart" (dato). Alterna; nunca 3 iguales seguidas; >=4 full_chart.
-- ai_3d_scene: "image_prompt" en INGLES describiendo un diorama o escena low poly 3D vibrante, cálida y con un toque divertido/expresivo (personaje u objeto central, acción, entorno colorido con luz cálida, sin fondo negro vacío ni texto en la imagen),
+- ai_3d_scene: "image_prompt" en INGLES describiendo UN SOLO objeto o escena 3D semi-realista y físicamente creíble que ilustre exactamente esta escena (sin mezclar objetos incoherentes, sin fondo negro vacío y PROHIBIDO poner texto del guion o frases dentro de la imagen),
   "visual_tags": lista de 4-6 palabras clave en español minúsculas describiendo objetos/emoción/época de la escena (ej. ["oro", "boveda", "refugio", "riqueza"] o ["panico", "crisis", "desplome", "tormenta"]),
   "camera_motion" uno de {CAMERA}, "overlay_type" uno de {OVERLAYS} y "overlay_data" ({{"text": "..."}} o {{"metric": "d1.CLAVE", "label": "..."}}).
 - full_chart: "type" uno de {CHART_TYPES}; line_chart con "focus_year" (año hasta donde se dibuja) ; stat con "metric": "d1.CLAVE" y "label".

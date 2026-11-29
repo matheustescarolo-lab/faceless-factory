@@ -16,10 +16,11 @@ function detectDiagram(scene: Scene): {primary: DiagramKind; withSpeed: boolean;
   const withImpact = scene.sfx === 'impact';
   const withSpeed = /\b(km\/h|velocidad|rapido|aceler|formula|monoplaza|carrera|jet|supersonic|moto|tunel)\b/.test(txt);
 
-  // 1. Flujo aerodinamico / viento / aleron
-  const hasAir = /\b(aleron|alerones|aerodinamic\w*|aire|viento|flujo|alas|turbulencia|presion)\b/.test(txt);
-  const hasDownForce = /\b(abajo|aplasta|asfalto|empuje|carga|techo|boca abajo|suelo|pega|pegado|pegars|peso|gravedad)\b/.test(txt);
-  const hasUpLift = /\b(eleva|elevarlo|despega|arriba|flota|sube al cielo|cohete)\b/.test(txt);
+  // 1. Flujo aerodinamico / viento / aleron (evitar cuando la escena niega la aerodinamica y habla del motor)
+  const negAir = /\bno es la aerodinamica\b/.test(txt);
+  const hasAir = !negAir && /\b(aleron|alerones|aerodinamic\w*|aire|viento|flujo|alas|turbulencia|presion)\b/.test(txt);
+  const hasDownForce = !negAir && /\b(abajo|aplasta|asfalto|empuje|carga|techo|boca abajo|suelo|pega|pegado|pegars|peso|gravedad)\b/.test(txt);
+  const hasUpLift = !negAir && /\b(eleva|elevarlo|despega|arriba|flota|sube al cielo|cohete)\b/.test(txt);
 
   if (hasAir && hasDownForce) {
     return {primary: 'airflow_down', withSpeed, withImpact};
@@ -27,7 +28,7 @@ function detectDiagram(scene: Scene): {primary: DiagramKind; withSpeed: boolean;
   if (hasAir && hasUpLift && !/\b(en lugar de elevar|al reves)\b/.test(txt)) {
     return {primary: 'airflow_up', withSpeed, withImpact};
   }
-  if (hasAir || /\b(boca abajo|techo de un tunel)\b/.test(txt)) {
+  if (hasAir || (!negAir && /\b(boca abajo|techo de un tunel)\b/.test(txt))) {
     return {primary: 'airflow_down', withSpeed, withImpact};
   }
 
@@ -41,14 +42,14 @@ function detectDiagram(scene: Scene): {primary: DiagramKind; withSpeed: boolean;
     return {primary: 'growth_up', withSpeed: false, withImpact};
   }
 
-  // 4. Velocidad pura
-  if (withSpeed) {
-    return {primary: 'speed', withSpeed: false, withImpact};
+  // 4. Foco en pieza mecanica / detalle clave / limite / ciencia (prioridad sobre speed si habla de motor/limite)
+  if (/\b(limite|motor|aceite|combustible|clave|punto|detalle|culpable|curva|ventana|cerebro|regla|secreto|mito|origen|leccion|contraste|diseno)\b/.test(txt)) {
+    return {primary: 'focus_reticle', withSpeed: false, withImpact};
   }
 
-  // 5. Foco / clave / detalle / leccion / ciencia
-  if (/\b(clave|punto|detalle|culpable|curva|ventana|cerebro|limite|regla|secreto|mito|origen|leccion|contraste|diseno)\b/.test(txt)) {
-    return {primary: 'focus_reticle', withSpeed: false, withImpact};
+  // 5. Velocidad pura
+  if (withSpeed) {
+    return {primary: 'speed', withSpeed: false, withImpact};
   }
 
   return {primary: 'none', withSpeed: false, withImpact};

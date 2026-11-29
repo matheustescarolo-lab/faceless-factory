@@ -4,12 +4,14 @@ Guía operativa y creativa oficial del canal **facelessfactory** (Shorts / Reels
 
 ---
 
-## 1. Identidad visual (Low Poly 3D editorial vivo y enfocado)
-- **Estética principal:** **LOW POLY 3D editorial vivo, claro y ligeramente lúdico** (geometría facetada limpia, proporciones expresivas, foco 100 % en el objeto o escena exacta de la que habla la narración).
-- **Color, foco y fondo:**
-  - **Protagonista primero:** colores vivos y contrastados concentrados en el sujeto principal para que salte a la vista de inmediato.
-  - **Fondo calmo y limpio:** degradado de estudio suave en un solo tono (azul pizarra suave, piedra clara cálida o gris-turquesa neutro) — **nunca** vacío negro frío ni fondo arcoíris/pastel tipo "mundo de golosinas" que compita con el objeto central.
-  - **Iluminación:** luz principal cálida de estudio + *rim lighting* nítido y sombra suave de apoyo (ambiente vivo y atractivo, nunca frío ni lúgubre).
+## 1. Identidad visual (3D editorial realista-estilizado, vivo y enfocado)
+- **Estética principal:** **3D editorial semi-realista con toque low-poly limpio** (Blender Cycles: proporciones físicamente realistas y creíbles, materiales táctiles como metal cepillado, pintura mate, caucho y vidrio; **nunca** mezclas surrealistas ni objetos imposibles pegados entre sí).
+- **Foco en un solo sujeto real:** mostrar únicamente el objeto o pieza exacta de la que habla la escena (p. ej., si habla del motor o del combustible, mostrar **solo el motor/sistema mecánico realista**, no un auto entero fusionado con un motor encima).
+- **Color y fondo:**
+  - **Protagonista primero:** colores vivos y contrastados concentrados en el sujeto principal para que se entienda en 1 segundo.
+  - **Fondo calmo y limpio:** estudio iluminado suave o entorno real despejado — **nunca** vacío negro frío ni fondo arcoíris/pastel tipo "mundo de golosinas".
+  - **Iluminación:** luz principal cálida de estudio + *rim lighting* nítido y sombras realistas suaves.
+- **Regla estricta sobre texto en imágenes:** **PROHIBIDO** incluir texto del guion, frases habladas, subtítulos, leyendas o letras inventadas dentro de la imagen generada. El único texto de lectura son los títulos y subtítulos de Remotion (solo se toleran detalles diminutos naturales si son parte física real de un escenario, nunca frases ni palabras del guion).
 - **Acentos semánticos (1–2 por video):**
   - **Esmeralda (`#10B981` / `#2EE59D`):** crecimiento, ganador, progreso, ciencia positiva.
   - **Carmesí / Coral (`#EF4444` / `#FF5A6E`):** alerta, crisis, caída, sesgo o error.

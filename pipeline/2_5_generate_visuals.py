@@ -41,22 +41,23 @@ MAX_MEDIA_HISTORY = 100
 
 W, H = 1242, 2208  # 9:16 con 15 % de margen para Ken Burns
 DEFAULT_STYLE = (
-    "Stylized low poly 3D editorial illustration rendered in Blender, crisp unmistakable recognizable subject "
-    "shown clearly in full context so a viewer understands it instantly in 1 second, clean geometric low-poly facets "
-    "while preserving accurate recognizable real-world proportions and silhouette (NEVER abstract geometric blobs), "
-    "vibrant lively colors concentrated on the main hero subject, set on a clean calm softly lit single-tone warm "
-    "studio backdrop (soft slate blue, warm light grey-blue, or soft warm sand — NEVER pitch-black dark void, "
-    "NEVER busy rainbow pastel candy colors, NO confetti or clutter), warm directional daylight key light with crisp "
-    "rim light and grounded soft shadow, expressive inviting atmosphere, vertical 9:16 portrait composition with "
-    "uncluttered breathing room in the top third and lower quarter for safe text zones. "
-    "STRICTLY NO text, NO letters, NO numbers, NO words, NO logos, NO watermarks, NO UI, NO charts."
+    "Semi-realistic stylized 3D editorial illustration rendered in Blender Cycles, physically believable realistic "
+    "real-world proportions and coherent engineering/anatomical details with clean subtle faceted 3D surfaces and "
+    "tactile materials (matte paint, brushed metal, rubber, glass) — NEVER surreal mashups, NEVER impossible object "
+    "fusions, NEVER cartoon candy colors. Focus on ONE clear, unmistakable hero subject directly representing the "
+    "scene concept, vibrant lively colors on the main hero subject set against a calm softly lit realistic studio "
+    "or uncluttered environment (NEVER pitch-black dark void, NEVER rainbow pastel clutter), warm directional key "
+    "lighting with crisp rim light and realistic soft shadows, vertical 9:16 portrait composition with uncluttered "
+    "breathing room in the top third and bottom quarter for safe text zones. "
+    "STRICTLY FORBIDDEN: NO written text, NO script words, NO narration sentences, NO captions, NO subtitles, "
+    "NO floating letters, NO gibberish typography, NO watermarks, NO UI, NO charts."
 )
 STYLE = (
     STYLE_REF_FILE.read_text(encoding="utf-8").strip()
     if STYLE_REF_FILE.exists() and STYLE_REF_FILE.read_text(encoding="utf-8").strip()
     else DEFAULT_STYLE
 )
-STYLE_VERSION = "v5_lowpoly_clear"
+STYLE_VERSION = "v6_realistic_3d"
 
 # Mapa ligero ingles -> español para aprovechar tambien image_prompt sin llamadas a LLM
 EN_TO_ES: dict[str, tuple[str, ...]] = {
@@ -361,8 +362,12 @@ def gemini_render(client, prompt: str) -> tuple[Image.Image, str]:
 
 
 # ------------------------------------------------------------------ proveedor Cloudflare Workers AI
-CF_DEFAULT_MODEL = "@cf/black-forest-labs/flux-2-klein-9b"
-CF_FALLBACK_MODEL = "@cf/black-forest-labs/flux-1-schnell"
+CF_DEFAULT_MODEL = "@cf/black-forest-labs/flux-1-schnell"
+CF_FALLBACK_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
+
+
+class CloudflareQuotaError(RuntimeError):
+    """Indica que se agoto la cuota gratuita diaria de 10,000 neurons en Cloudflare."""
 
 
 _STOP_ES = {
@@ -389,27 +394,111 @@ def _visual_keywords(text: str, limit: int = 8) -> str:
     return ", ".join(words)
 
 
-def build_visual_prompt(scene: dict, sb: dict) -> str:
-    """Construye el prompt final con estilo low poly claro, vivo y reconocible al instante.
+_ES_VISUAL_MAP: dict[str, str] = {
+    "f1": "Formula 1 race car", "monoplaza": "Formula 1 race car", "autos": "sports car", "auto": "car",
+    "aleron": "rear aerodynamic spoiler wing", "alerones": "aerodynamic wings", "alas": "airplane wing",
+    "avion": "commercial jet airplane", "aviones": "commercial airplane", "tunel": "curved concrete highway tunnel",
+    "motor": "realistic detailed motorsport V6 engine block with metallic turbo pipes",
+    "combustible": "transparent fuel system and oil lubrication lines inside a mechanical engine",
+    "aceite": "golden motor oil flowing inside mechanical engine tubing",
+    "mecanica": "precision mechanical engine gears and pistons", "ingenieria": "precision engineering machinery",
+    "velocidad": "sleek high-speed racing car in dynamic forward perspective",
+    "viento": "clean aerodynamic airflow over a sleek vehicle body", "flujo": "smooth aerodynamic wind flow",
+    "ventana": "commercial airplane oval cabin window showing sky outside", "globo": "pressurized fuselage cross-section",
+    "cerebro": "detailed anatomical 3D human brain with softly glowing neural pathways",
+    "corazon": "anatomical 3D human heart", "pulmones": "anatomical 3D human lungs",
+    "oro": "stacked realistic gleaming gold bullion bars", "banco": "clean modern bank vault door",
+    "alcancia": "ceramic piggy bank with metallic coins", "dinero": "neat stack of crisp banknotes",
+    "monedas": "gleaming metallic gold coins", "bolsa": "modern glass stock exchange building",
+    "crisis": "cracked marble architectural column under stormy overcast sky",
+    "biblioteca": "grand ancient classical library with stone columns and scrolls",
+    "piramide": "great Egyptian stone pyramid under warm sunlight",
+    "microchip": "detailed silicon computer microchip on a clean circuit board",
+    "moto": "sleek modern sport motorcycle", "planeta": "detailed 3D ringed planet in soft space light",
+}
 
-    Si el image_prompt del guion es generico (ej. 'Low poly 3D symbolic visual for ...'),
-    usa tags visuales y palabras clave concretas (nunca oraciones habladas completas,
-    para evitar que FLUX escriba texto dentro de la imagen).
+
+def _focused_scene_subject(scene: dict, sb: dict) -> str:
+    """Elige UN SOLO sujeto concreto, realista y coherente para escenas con image_prompt generico.
+
+    Evita mezclar objetos contradictorios (ej. fusionar un motor gigante encima de un coche)
+    y nunca pasa frases habladas en espanol que FLUX pueda escribir como texto en la imagen.
     """
+    head_n = _norm_token(scene.get("headline") or "")
+    narr_n = _norm_token(scene.get("narration") or "")
+    tags_n = [_norm_token(t) for t in (scene.get("visual_tags") or [])]
+    topic_n = _norm_token(sb.get("topic") or "")
+    scene_txt = f"{head_n} {narr_n} {' '.join(tags_n)}"
+
+    # Reglas de enfoque de un solo sujeto realista cuando la escena habla de una pieza o concepto especifico
+    if any(k in scene_txt for k in ("aceite", "refrigerante", "combustible")):
+        return (
+            "Isolated standalone realistic 3D motorsport V6 engine unit on a clean neutral studio pedestal, "
+            "showing brushed metal pistons, turbo manifold, translucent amber oil lines and fuel rail clearly visible (ONLY the engine, NO car body, NO tunnel)"
+        )
+    if "tunel" in scene_txt and any(k in scene_txt for k in ("ningun equipo", "probado", "por que no", "real")):
+        return (
+            "Clean realistic 3D interior perspective of a long empty curved modern concrete highway tunnel with smooth asphalt "
+            "and warm overhead tunnel lights fading into the distance (empty tunnel, NO car)"
+        )
+    if ("aleron" in scene_txt or "alas" in scene_txt) and "avion" in scene_txt:
+        return (
+            "Clean realistic 3D engineering side-by-side comparison: a sleek white commercial jet airplane wing on top and a sleek red "
+            "Formula 1 rear carbon spoiler wing below, on a calm bright studio backdrop"
+        )
+    if any(k in scene_txt for k in ("boca abajo", "techo")) and any(k in f"{scene_txt} {topic_n}" for k in ("f1", "formula", "monoplaza")):
+        return (
+            "Realistic sleek red Formula 1 race car driving upside down smoothly gripping the curved concrete ceiling of a brightly lit "
+            "modern tunnel, physically coherent car proportions and rubber tires touching the tunnel ceiling"
+        )
+    if any(k in scene_txt for k in ("duplica", "240", "doble")) and any(k in f"{scene_txt} {topic_n}" for k in ("f1", "formula", "monoplaza")):
+        return (
+            "Dynamic realistic top-down overhead angle of a sleek red Formula 1 race car speeding along a clean curved concrete tunnel lane, "
+            "wide front and rear aerodynamic wings and slick rubber tires in crisp realistic proportions"
+        )
+    if any(k in scene_txt for k in ("aleron", "empuje", "aplasta", "asfalto")) and any(k in f"{scene_txt} {topic_n}" for k in ("f1", "formula", "monoplaza", "autos")):
+        return (
+            "Realistic sleek red Formula 1 race car in crisp three-quarter rear angle pressing firmly onto dark grey asphalt track, "
+            "prominent rear spoiler wing and wide slick tires clearly visible on a calm bright studio horizon"
+        )
+    if any(k in scene_txt for k in ("leccion", "gravedad")) and any(k in f"{scene_txt} {topic_n}" for k in ("f1", "formula", "monoplaza", "autos")):
+        return (
+            "Clean realistic 3D studio profile side-view of a sleek red Formula 1 race car resting calmly on a light grey studio floor "
+            "with warm soft sunlight and subtle grounded shadow, crisp unmistakable engineering silhouette"
+        )
+    if any(k in scene_txt for k in ("aceler", "velocidad", "km")) and any(k in f"{scene_txt} {topic_n}" for k in ("f1", "formula", "monoplaza", "autos")):
+        return (
+            "Realistic sleek red Formula 1 race car captured in crisp low three-quarter front view on clean grey asphalt, "
+            "sharp front wing, halo cockpit, wide rubber tires and rear wing in unmistakable real-world proportions"
+        )
+    if "motor" in scene_txt and any(k in scene_txt for k in ("limite", "falla", "mecanica", "problema")):
+        return (
+            "Isolated standalone realistic 3D precision mechanical engine block with brushed metal pistons and gears on a clean studio backdrop "
+            "(ONLY the engine, NO car body)"
+        )
+
+    # Traduccion limpia de tags concretos a ingles (max 2 conceptos coherentes para evitar collages)
+    mapped: list[str] = []
+    for t in tags_n:
+        for tok in t.split():
+            if tok in _ES_VISUAL_MAP and _ES_VISUAL_MAP[tok] not in mapped:
+                mapped.append(_ES_VISUAL_MAP[tok])
+                break
+        if len(mapped) >= 2:
+            break
+    if mapped:
+        return f"Single realistic focused 3D hero subject: {', '.join(mapped)}"
+
+    # Respaldo con palabras clave visuales sueltas (nunca oraciones habladas)
+    kw = _visual_keywords(f"{scene.get('headline', '')} {' '.join(tags_n)}", limit=5) or _visual_keywords(sb.get("topic") or "", limit=5)
+    return f"Single realistic focused 3D hero object representing {kw or 'modern engineering concept'}"
+
+
+def build_visual_prompt(scene: dict, sb: dict) -> str:
+    """Construye el prompt final con realismo coherente, un solo sujeto protagonista y cero texto del guion."""
     raw = str(scene.get("image_prompt") or "").strip()
     generic = (not raw) or raw.lower().startswith("low poly 3d symbolic visual for") or len(raw) < 35
-    if generic:
-        tags = ", ".join(str(t) for t in (scene.get("visual_tags") or [])[:6])
-        topic_kw = _visual_keywords(sb.get("topic") or "", limit=6)
-        narr_kw = _visual_keywords(scene.get("narration") or "", limit=6)
-        parts = [p for p in (
-            f"Purely visual wordless 3D scene depicting {tags}" if tags else "Purely visual wordless 3D scene",
-            f"key visual objects: {narr_kw}" if narr_kw else "",
-            f"subject theme: {topic_kw}" if topic_kw else "",
-        ) if p]
-        subject = ", ".join(parts)
-    else:
-        subject = raw
+    subject = _focused_scene_subject(scene, sb) if generic else raw
     return f"{subject}. {STYLE}"
 
 
@@ -466,7 +555,10 @@ def cloudflare_render(prompt: str, seed: int) -> tuple[Image.Image, str]:
                     }
                     r = requests.post(url, headers=headers, files=files, timeout=120)
                 elif "flux-1-schnell" in model:
-                    payload = {"prompt": prompt[:2000], "steps": steps}
+                    # flux-1-schnell (12B, ~58 neurons/img -> ~170 imgs/dia gratis) genera 1024x1024;
+                    # pedimos sujeto centrado con margen lateral para recorte vertical 9:16 limpio.
+                    p_sq = f"{prompt[:1860]} Centered subject with generous clean studio margin on left and right sides for vertical 9:16 framing."
+                    payload = {"prompt": p_sq, "steps": steps}
                     r = requests.post(url, headers=headers, json=payload, timeout=120)
                 else:
                     payload = {
@@ -486,8 +578,12 @@ def cloudflare_render(prompt: str, seed: int) -> tuple[Image.Image, str]:
                 else:
                     body = r.text[:220].replace("\n", " ")
                     last_err = f"{model}: HTTP {r.status_code} ({body})"
+                    if r.status_code == 429 and ("daily free allocation" in body.lower() or "10,000 neurons" in body.lower()):
+                        raise CloudflareQuotaError(last_err)
                     if r.status_code in (400, 401, 403, 404):
                         break  # error de credenciales/esquema: pasar al siguiente modelo o abortar
+            except CloudflareQuotaError:
+                raise
             except Exception as e:
                 last_err = f"{model}: {str(e)[:180]}"
             if attempt == 0:
@@ -554,6 +650,7 @@ def main() -> int:
         log(STAGE, f"biblioteca: {len(library_all)} total, estilo={chosen_style or 'none'} ({len(library)} disponibles fuera de los ultimos {NO_REPEAT_WINDOW} videos)")
 
     made = {"library": 0, "cache": 0, "cloudflare": 0, "gemini": 0, "local": 0}
+    cf_quota_exhausted = False
     for scene in sb.get("scenes", []):
         if scene.get("visual_mode") != "ai_3d_scene":
             continue
@@ -577,7 +674,7 @@ def main() -> int:
             scene["imagePath"], scene["image_source"] = f"scenes/{ai_path.name}", "ai"
             made["cache"] += 1
             continue
-        if (provider == "cloudflare" or (provider == "auto" and has_cf)) and has_cf:
+        if (provider == "cloudflare" or (provider == "auto" and has_cf)) and has_cf and not cf_quota_exhausted:
             try:
                 img, model = cloudflare_render(prompt, int(h[:8], 16) % 1_000_000)
                 cover(img).save(ai_path, quality=92)
@@ -585,6 +682,11 @@ def main() -> int:
                 made["cloudflare"] += 1
                 log(STAGE, f"{scene['id']}: imagen IA (cloudflare {model})")
                 continue
+            except CloudflareQuotaError as e:
+                cf_quota_exhausted = True
+                log(STAGE, f"cloudflare cuota diaria agotada (se reinicia 00:00 UTC); usando biblioteca/local para el resto ({str(e)[:120]})")
+                if env("REQUIRE_AI_IMAGES", "0") == "1" and provider == "cloudflare":
+                    return 1
             except Exception as e:
                 log(STAGE, f"{scene['id']}: cloudflare fallo ({str(e)[:140]}); respaldo biblioteca/local")
                 if env("REQUIRE_AI_IMAGES", "0") == "1" and provider == "cloudflare":
