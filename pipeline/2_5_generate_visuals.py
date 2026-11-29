@@ -153,7 +153,19 @@ def select_library_image(
     used_in_video: set[str],
     video_id: str,
 ) -> dict | None:
-    """Elige la mejor imagen de la biblioteca por coincidencia de visual_tags + contexto sin repetir."""
+    """Elige la mejor imagen de la biblioteca.
+
+    Prioridad 0: coincidencia exacta de script_id + scene_id (imagenes pre-generadas a medida para este guion).
+    Prioridad 1: mejor coincidencia de visual_tags + contexto sin repetir en los ultimos 30 videos.
+    """
+    scene_id = str(scene.get("id") or "").strip()
+    if video_id and scene_id:
+        for img in library:
+            if img.get("id") in used_in_video:
+                continue
+            if str(img.get("script_id") or "") == video_id and str(img.get("scene_id") or "") == scene_id:
+                return img
+
     candidates = [img for img in library if img.get("id") not in blocked and img.get("id") not in used_in_video]
     if not candidates:
         return None
@@ -222,8 +234,28 @@ def select_library_image(
     return best_img
 
 
-def choose_video_style(library: list[dict], blocked: set[str], needed: int) -> tuple[str | None, list[dict]]:
-    """Elige un UNICO estilo visual por video (nunca mezcla pixar y low_poly). Prefiere low_poly si cubre el video."""
+def choose_video_style(
+    library: list[dict],
+    blocked: set[str],
+    needed: int,
+    video_id: str = "",
+) -> tuple[str | None, list[dict]]:
+    """Elige un UNICO estilo visual por video.
+
+    Si existen imagenes dedicadas pre-generadas para este video_id (script_id), prioriza ese estilo
+    (ej. realistic_3d) para que todas las escenas del video sean 100% coherentes.
+    """
+    if video_id:
+        dedicated = [img for img in library if str(img.get("script_id") or "") == video_id]
+        if dedicated:
+            st = str(dedicated[0].get("style") or "realistic_3d").lower()
+            pool = [
+                img for img in library
+                if str(img.get("style") or "").lower() == st
+                and (str(img.get("script_id") or "") == video_id or img.get("id") not in blocked)
+            ]
+            return st, pool
+
     by_style: dict[str, list[dict]] = {}
     for img in library:
         if img.get("id") in blocked:
@@ -232,10 +264,11 @@ def choose_video_style(library: list[dict], blocked: set[str], needed: int) -> t
         by_style.setdefault(st, []).append(img)
     if not by_style:
         return None, []
-    # Preferencia editorial: low_poly cuando tiene al menos 4 disponibles o cubre las escenas del video
-    if "low_poly" in by_style and (len(by_style["low_poly"]) >= needed or len(by_style["low_poly"]) >= 4):
-        return "low_poly", by_style["low_poly"]
-    best_style = max(by_style, key=lambda k: (len(by_style[k]), 1 if k == "low_poly" else 0))
+    # Preferencia editorial: realistic_3d -> low_poly -> mayor disponible
+    for pref in ("realistic_3d", "low_poly"):
+        if pref in by_style and (len(by_style[pref]) >= needed or len(by_style[pref]) >= 4):
+            return pref, by_style[pref]
+    best_style = max(by_style, key=lambda k: (len(by_style[k]), 2 if k == "realistic_3d" else 1 if k == "low_poly" else 0))
     return best_style, by_style[best_style]
 
 
@@ -642,7 +675,7 @@ def main() -> int:
     blocked = blocked_media_ids(used_data, NO_REPEAT_WINDOW)
     video_id = str(sb.get("topic_id") or hashlib.md5(sb.get("topic", "").encode()).hexdigest()[:10])
     ai_scene_count = sum(1 for s in sb.get("scenes", []) if s.get("visual_mode") == "ai_3d_scene")
-    chosen_style, library = choose_video_style(library_all, blocked, ai_scene_count)
+    chosen_style, library = choose_video_style(library_all, blocked, ai_scene_count, video_id=video_id)
     used_in_video: set[str] = set()
     chosen_ids: list[str] = []
 
