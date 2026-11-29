@@ -4,11 +4,12 @@ Guía operativa y creativa oficial del canal **facelessfactory** (Shorts / Reels
 
 ---
 
-## 1. Identidad visual (Low Poly 3D vivo y divertido)
-- **Estética principal:** **LOW POLY 3D vibrante, cálido y divertido**, tipo diorama o miniatura estilizada (geometría facetada limpia, proporciones expresivas y simpáticas, sensación lúdica y llena de vida; evitar escenas frías, lúgubres o flotando en un vacío negro).
-- **Color e iluminación:**
-  - Colores ricos y saturados (ámbar cálido, coral, turquesa, verde menta, azul cielo, violeta) con **luz cálida de estudio o luz solar estilizada**, *bounce light* suave y sombras coloridas.
-  - Fondos con atmósfera y degradados coloridos suaves (nunca negro puro), manteniendo la zona superior e inferior limpias y despejadas para que el degradado de legibilidad de `Scene3D.tsx` haga resaltar titulares y subtítulos.
+## 1. Identidad visual (Low Poly 3D editorial vivo y enfocado)
+- **Estética principal:** **LOW POLY 3D editorial vivo, claro y ligeramente lúdico** (geometría facetada limpia, proporciones expresivas, foco 100 % en el objeto o escena exacta de la que habla la narración).
+- **Color, foco y fondo:**
+  - **Protagonista primero:** colores vivos y contrastados concentrados en el sujeto principal para que salte a la vista de inmediato.
+  - **Fondo calmo y limpio:** degradado de estudio suave en un solo tono (azul pizarra suave, piedra clara cálida o gris-turquesa neutro) — **nunca** vacío negro frío ni fondo arcoíris/pastel tipo "mundo de golosinas" que compita con el objeto central.
+  - **Iluminación:** luz principal cálida de estudio + *rim lighting* nítido y sombra suave de apoyo (ambiente vivo y atractivo, nunca frío ni lúgubre).
 - **Acentos semánticos (1–2 por video):**
   - **Esmeralda (`#10B981` / `#2EE59D`):** crecimiento, ganador, progreso, ciencia positiva.
   - **Carmesí / Coral (`#EF4444` / `#FF5A6E`):** alerta, crisis, caída, sesgo o error.

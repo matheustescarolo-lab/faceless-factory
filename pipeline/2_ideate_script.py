@@ -78,10 +78,10 @@ CAMERA = ["zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "pan_down"]
 OVERLAYS = ["none", "stat", "year", "text"]
 SFX = ["whoosh", "pop", "ding", "impact", "riser", "none"]
 WIN, LOSE, NEUTRAL, CRASH = "#2EE59D", "#FF5A6E", "#7AA2FF", "#FF5A6E"
-STYLE = ("Vibrant playful low poly 3D miniature diorama illustration, crisp faceted geometric shapes, rich lively saturated colors "
-         "(warm amber, coral, turquoise, mint green, sunny sky blue, violet), bright warm sunlight and cheerful colorful studio rim lighting, "
-         "charming quirky toy-like 3D storytelling scene (never pitch-black, never cold or gloomy), vertical 9:16 portrait composition with "
-         "a clean softly lit colorful backdrop in the top third and lower quarter. Strictly NO text, NO letters, NO numbers, NO logos, NO watermark, NO charts.")
+STYLE = ("Clean faceted low poly 3D editorial illustration, single bold hero subject clearly illustrating the exact concept "
+         "in the center, vibrant punchy colors on the hero subject, clean calm softly lit single-tone studio backdrop "
+         "(never pitch-black void, never busy pastel candy colors), warm studio key light with crisp rim light, vertical 9:16. "
+         "Strictly NO text, NO letters, NO numbers, NO logos, NO watermark, NO charts.")
 BANNED = ["imagina", "descubre", "sabías que", "sabias que", "en el mundo de", "sin duda", "fascinante", "increíble",
           "increible", "sumérgete", "sumergete", "no te lo pierdas", "en resumen", "cabe destacar", "es crucial",
           "en conclusión", "en conclusion", "viaje", "desbloquea"]

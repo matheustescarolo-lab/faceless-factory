@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Easing, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {CountUp} from '../components/CountUp';
 import {Headline} from '../components/Headline';
+import {MotionDiagram} from '../components/MotionDiagram';
 import {CameraMotion, Scene} from '../types';
 import {FONT, usePalette} from '../theme';
 
@@ -114,6 +115,7 @@ export const Scene3D: React.FC<{scene: Scene; durationFrames: number}> = ({scene
           transform: `translate(${tx}%, ${ty}%) scale(${sc})`, transformOrigin: '50% 48%'}} />
       ) : null}
       <Atmosphere seed={scene.id + (scene.imagePath ?? '')} durationFrames={durationFrames} />
+      <MotionDiagram scene={scene} durationFrames={durationFrames} />
       {/* degradados limpios de legibilidad en zona superior (titular) e inferior (subtitulos) */}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(11,15,25,0.82) 0%, rgba(11,15,25,0) 32%, rgba(11,15,25,0) 60%, rgba(11,15,25,0.80) 100%)'}} />
       <Headline text={scene.headline} top={225} size={86} />

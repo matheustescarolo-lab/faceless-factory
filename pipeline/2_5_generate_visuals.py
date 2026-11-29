@@ -41,20 +41,22 @@ MAX_MEDIA_HISTORY = 100
 
 W, H = 1242, 2208  # 9:16 con 15 % de margen para Ken Burns
 DEFAULT_STYLE = (
-    "Vibrant playful low poly 3D miniature diorama illustration, crisp faceted geometric shapes, "
-    "rich lively saturated colors (warm amber, coral, turquoise, mint green, sunny sky blue, violet), "
-    "bright warm sunlight and cheerful colorful studio rim lighting, soft bounce light, charming quirky "
-    "toy-like 3D storytelling scene with lively atmosphere and depth (never pitch-black, never cold or gloomy), "
-    "vertical 9:16 portrait composition with a clean softly lit colorful gradient backdrop in the top third and "
-    "lower quarter for safe text zones, shallow depth of field, high-craft stylized Blender 3D look. "
-    "STRICTLY NO text, NO letters, NO numbers, NO words, NO logos, NO watermarks, NO UI, NO charts, NO third-party characters."
+    "Stylized low poly 3D editorial illustration rendered in Blender, crisp unmistakable recognizable subject "
+    "shown clearly in full context so a viewer understands it instantly in 1 second, clean geometric low-poly facets "
+    "while preserving accurate recognizable real-world proportions and silhouette (NEVER abstract geometric blobs), "
+    "vibrant lively colors concentrated on the main hero subject, set on a clean calm softly lit single-tone warm "
+    "studio backdrop (soft slate blue, warm light grey-blue, or soft warm sand — NEVER pitch-black dark void, "
+    "NEVER busy rainbow pastel candy colors, NO confetti or clutter), warm directional daylight key light with crisp "
+    "rim light and grounded soft shadow, expressive inviting atmosphere, vertical 9:16 portrait composition with "
+    "uncluttered breathing room in the top third and lower quarter for safe text zones. "
+    "STRICTLY NO text, NO letters, NO numbers, NO words, NO logos, NO watermarks, NO UI, NO charts."
 )
 STYLE = (
     STYLE_REF_FILE.read_text(encoding="utf-8").strip()
     if STYLE_REF_FILE.exists() and STYLE_REF_FILE.read_text(encoding="utf-8").strip()
     else DEFAULT_STYLE
 )
-STYLE_VERSION = "v3_lowpoly_vibrant"
+STYLE_VERSION = "v5_lowpoly_clear"
 
 # Mapa ligero ingles -> español para aprovechar tambien image_prompt sin llamadas a LLM
 EN_TO_ES: dict[str, tuple[str, ...]] = {
@@ -359,28 +361,53 @@ def gemini_render(client, prompt: str) -> tuple[Image.Image, str]:
 
 
 # ------------------------------------------------------------------ proveedor Cloudflare Workers AI
-CF_DEFAULT_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
+CF_DEFAULT_MODEL = "@cf/black-forest-labs/flux-2-klein-9b"
 CF_FALLBACK_MODEL = "@cf/black-forest-labs/flux-1-schnell"
 
 
+_STOP_ES = {
+    "el", "la", "los", "las", "un", "una", "unos", "unas", "de", "del", "al", "en", "con", "sin", "por", "para",
+    "que", "como", "cuando", "donde", "quien", "cual", "pero", "sino", "porque", "entonces", "ningun", "ninguno",
+    "ninguna", "nadie", "nada", "todo", "todos", "toda", "todas", "este", "esta", "estos", "estas", "ese", "esa",
+    "eso", "su", "sus", "tu", "tus", "mi", "mis", "lo", "le", "les", "se", "si", "no", "mas", "muy", "tan", "ya",
+    "aun", "solo", "sobre", "entre", "hasta", "desde", "hacia", "tambien", "ademas", "puede", "pueden", "hace",
+    "hacer", "han", "ha", "hay", "son", "es", "era", "fue", "ser", "esta", "estan", "tiene", "tienen", "uno",
+}
+
+
+def _visual_keywords(text: str, limit: int = 8) -> str:
+    """Extrae palabras visuales sueltas (sin oraciones habladas que FLUX pueda imprimir como texto)."""
+    clean = re.sub(r"[¿?¡!\"'«»():;,.]", " ", str(text or ""))
+    words = []
+    for w in clean.split():
+        wn = _norm_token(w)
+        if len(wn) >= 3 and wn not in _STOP_ES and not wn.isdigit():
+            if w.lower() not in [x.lower() for x in words]:
+                words.append(w.lower())
+        if len(words) >= limit:
+            break
+    return ", ".join(words)
+
+
 def build_visual_prompt(scene: dict, sb: dict) -> str:
-    """Construye el prompt final con estilo low poly vivo y divertido.
+    """Construye el prompt final con estilo low poly claro, vivo y reconocible al instante.
 
     Si el image_prompt del guion es generico (ej. 'Low poly 3D symbolic visual for ...'),
-    lo enriquece con el tema, narracion y visual_tags para que el modelo entienda la escena exacta.
+    usa tags visuales y palabras clave concretas (nunca oraciones habladas completas,
+    para evitar que FLUX escriba texto dentro de la imagen).
     """
     raw = str(scene.get("image_prompt") or "").strip()
     generic = (not raw) or raw.lower().startswith("low poly 3d symbolic visual for") or len(raw) < 35
     if generic:
-        topic = str(sb.get("topic") or "").strip()
-        narration = str(scene.get("narration") or "").strip()
         tags = ", ".join(str(t) for t in (scene.get("visual_tags") or [])[:6])
+        topic_kw = _visual_keywords(sb.get("topic") or "", limit=6)
+        narr_kw = _visual_keywords(scene.get("narration") or "", limit=6)
         parts = [p for p in (
-            f"Playful visual scene representing: {narration}" if narration else "",
-            f"Topic context: {topic}" if topic else "",
-            f"Key visual elements: {tags}" if tags else "",
+            f"Purely visual wordless 3D scene depicting {tags}" if tags else "Purely visual wordless 3D scene",
+            f"key visual objects: {narr_kw}" if narr_kw else "",
+            f"subject theme: {topic_kw}" if topic_kw else "",
         ) if p]
-        subject = ". ".join(parts) or str(scene.get("headline") or "symbolic miniature scene")
+        subject = ", ".join(parts)
     else:
         subject = raw
     return f"{subject}. {STYLE}"

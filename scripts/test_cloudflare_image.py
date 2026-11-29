@@ -22,8 +22,9 @@ spec.loader.exec_module(mod)
 
 def main() -> int:
     subject = " ".join(sys.argv[1:]).strip() or (
-        "A playful cheerful low poly 3D red Formula 1 car zooming upside down along a sunny colorful curved tunnel, "
-        "tiny floating wind ribbons in turquoise and warm gold, charming miniature diorama vibe"
+        "Full three-quarter side view of a sleek red low poly 3D Formula 1 race car with big black rubber tires, "
+        "front wing and prominent rear spoiler wing, sitting on a clean grey asphalt strip in a bright studio, "
+        "clearly recognizable Formula 1 car silhouette"
     )
     prompt = f"{subject}. {mod.STYLE}"
     print("[cloudflare] probando generacion de imagen vertical 9:16...")
