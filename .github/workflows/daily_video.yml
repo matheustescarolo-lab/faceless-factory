@@ -36,6 +36,9 @@ jobs:
       EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+12%' }}
       EDGE_TTS_PITCH: ${{ vars.EDGE_TTS_PITCH || '-4Hz' }}
       IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'none' }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_IMAGE_MODEL: ${{ vars.CLOUDFLARE_IMAGE_MODEL }}
       VISION_QA: ${{ vars.VISION_QA || '0' }}
       PUBLISH_PLATFORMS: ${{ vars.PUBLISH_PLATFORMS }}
       WHISPER_MODEL: ${{ vars.WHISPER_MODEL || 'base' }}

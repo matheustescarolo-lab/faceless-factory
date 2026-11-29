@@ -1,22 +1,27 @@
 """Etapa 2.5: imagenes verticales 9:16 para las escenas "ai_3d_scene".
 
 Prioridad por defecto (IMAGE_PROVIDER=none o library):
-  1. Biblioteca local 3D Pixar (renderer/public/library/index.json): elige por mejor coincidencia
+  1. Biblioteca local 3D (renderer/public/library/index.json): elige por mejor coincidencia
      de tags (usando "visual_tags" del guion + contexto de escena, sin llamadas extra a Gemini).
      Nunca repite una imagen usada en los ultimos 30 videos (data/used_media.json) ni dentro del mismo video.
   2. Fallback: fondo 3D local con assets actuales (renderer/public/assets/*.png).
 
-IMAGE_PROVIDER=pollinations|gemini|auto conserva soporte para generacion online (con biblioteca y local como respaldo).
+Proveedores online soportados:
+  - IMAGE_PROVIDER=cloudflare: genera imagenes unicas por escena gratis con Cloudflare Workers AI
+    (10,000 neurons/dia gratis; por defecto @cf/black-forest-labs/flux-2-klein-4b en 9:16 con respaldo flux-1-schnell).
+  - IMAGE_PROVIDER=pollinations|gemini|auto: conservan soporte (con biblioteca y local como respaldo).
 Escribe scene["imagePath"] = "library/<archivo>.webp" o "scenes/<archivo>.jpg".
 """
 from __future__ import annotations
 
+import base64
 import datetime as dt
 import hashlib
 import io
 import random
 import re
 import sys
+import time
 import unicodedata
 from pathlib import Path
 
@@ -29,16 +34,27 @@ STAGE = "2_5_visuals"
 SCENE_DIR = WORK / "scenes"
 LIBRARY_DIR = RENDERER / "public" / "library"
 LIBRARY_INDEX = LIBRARY_DIR / "index.json"
+STYLE_REF_FILE = LIBRARY_DIR / "_refs" / "style.txt"
 USED_MEDIA = ROOT / "data" / "used_media.json"
 NO_REPEAT_WINDOW = 30
 MAX_MEDIA_HISTORY = 100
 
 W, H = 1242, 2208  # 9:16 con 15 % de margen para Ken Burns
-STYLE = ("Stylized 3D animation frame rendered in Blender Cycles / Octane, expressive minimalist 3D character, smooth matte "
-         "clay and glossy materials, dramatic dark studio lighting with amber and emerald rim light, shallow depth of field, "
-         "cinematic vertical 9:16 composition with empty space in the top third, ultra clean. Strictly NO text, NO letters, "
-         "NO numbers, NO logos, NO watermark, NO charts, NO UI.")
-STYLE_VERSION = "v2"
+DEFAULT_STYLE = (
+    "Vibrant playful low poly 3D miniature diorama illustration, crisp faceted geometric shapes, "
+    "rich lively saturated colors (warm amber, coral, turquoise, mint green, sunny sky blue, violet), "
+    "bright warm sunlight and cheerful colorful studio rim lighting, soft bounce light, charming quirky "
+    "toy-like 3D storytelling scene with lively atmosphere and depth (never pitch-black, never cold or gloomy), "
+    "vertical 9:16 portrait composition with a clean softly lit colorful gradient backdrop in the top third and "
+    "lower quarter for safe text zones, shallow depth of field, high-craft stylized Blender 3D look. "
+    "STRICTLY NO text, NO letters, NO numbers, NO words, NO logos, NO watermarks, NO UI, NO charts, NO third-party characters."
+)
+STYLE = (
+    STYLE_REF_FILE.read_text(encoding="utf-8").strip()
+    if STYLE_REF_FILE.exists() and STYLE_REF_FILE.read_text(encoding="utf-8").strip()
+    else DEFAULT_STYLE
+)
+STYLE_VERSION = "v3_lowpoly_vibrant"
 
 # Mapa ligero ingles -> español para aprovechar tambien image_prompt sin llamadas a LLM
 EN_TO_ES: dict[str, tuple[str, ...]] = {
@@ -342,6 +358,117 @@ def gemini_render(client, prompt: str) -> tuple[Image.Image, str]:
     raise RuntimeError(f"sin modelo de imagen util: {str(last)[:200]}")
 
 
+# ------------------------------------------------------------------ proveedor Cloudflare Workers AI
+CF_DEFAULT_MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
+CF_FALLBACK_MODEL = "@cf/black-forest-labs/flux-1-schnell"
+
+
+def build_visual_prompt(scene: dict, sb: dict) -> str:
+    """Construye el prompt final con estilo low poly vivo y divertido.
+
+    Si el image_prompt del guion es generico (ej. 'Low poly 3D symbolic visual for ...'),
+    lo enriquece con el tema, narracion y visual_tags para que el modelo entienda la escena exacta.
+    """
+    raw = str(scene.get("image_prompt") or "").strip()
+    generic = (not raw) or raw.lower().startswith("low poly 3d symbolic visual for") or len(raw) < 35
+    if generic:
+        topic = str(sb.get("topic") or "").strip()
+        narration = str(scene.get("narration") or "").strip()
+        tags = ", ".join(str(t) for t in (scene.get("visual_tags") or [])[:6])
+        parts = [p for p in (
+            f"Playful visual scene representing: {narration}" if narration else "",
+            f"Topic context: {topic}" if topic else "",
+            f"Key visual elements: {tags}" if tags else "",
+        ) if p]
+        subject = ". ".join(parts) or str(scene.get("headline") or "symbolic miniature scene")
+    else:
+        subject = raw
+    return f"{subject}. {STYLE}"
+
+
+def _cf_decode_image(resp) -> Image.Image:
+    ctype = (resp.headers.get("content-type") or "").lower()
+    if ctype.startswith("image/"):
+        img = Image.open(io.BytesIO(resp.content))
+        img.load()
+        return img
+    data = resp.json()
+    b64 = None
+    if isinstance(data, dict):
+        res = data.get("result")
+        if isinstance(res, dict):
+            b64 = res.get("image")
+        elif isinstance(res, str):
+            b64 = res
+        b64 = b64 or data.get("image")
+    if not b64:
+        errs = data.get("errors") if isinstance(data, dict) else None
+        raise RuntimeError(f"respuesta sin imagen: {str(errs or data)[:180]}")
+    if "," in b64[:60]:
+        b64 = b64.split(",", 1)[1]
+    img = Image.open(io.BytesIO(base64.b64decode(b64)))
+    img.load()
+    return img
+
+
+def cloudflare_render(prompt: str, seed: int) -> tuple[Image.Image, str]:
+    import requests
+
+    account_id = env("CLOUDFLARE_ACCOUNT_ID").strip()
+    api_token = env("CLOUDFLARE_API_TOKEN").strip()
+    if not account_id or not api_token:
+        raise RuntimeError("faltan CLOUDFLARE_ACCOUNT_ID o CLOUDFLARE_API_TOKEN en .env / Secrets")
+
+    primary = env("CLOUDFLARE_IMAGE_MODEL", CF_DEFAULT_MODEL).strip() or CF_DEFAULT_MODEL
+    steps = max(1, min(8, int(env("CLOUDFLARE_IMAGE_STEPS", "4"))))
+    models = list(dict.fromkeys([primary, CF_FALLBACK_MODEL]))
+    headers = {"Authorization": f"Bearer {api_token}"}
+
+    last_err: Exception | str = "sin respuesta"
+    for model in models:
+        url = f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{model}"
+        for attempt in range(2):
+            try:
+                if "flux-2" in model:
+                    # FLUX.2 en Cloudflare usa multipart/form-data y soporta 9:16 nativo (768x1344)
+                    files = {
+                        "prompt": (None, prompt[:2000]),
+                        "width": (None, "768"),
+                        "height": (None, "1344"),
+                        "steps": (None, str(steps)),
+                    }
+                    r = requests.post(url, headers=headers, files=files, timeout=120)
+                elif "flux-1-schnell" in model:
+                    payload = {"prompt": prompt[:2000], "steps": steps}
+                    r = requests.post(url, headers=headers, json=payload, timeout=120)
+                else:
+                    payload = {
+                        "prompt": prompt[:2000],
+                        "width": 768,
+                        "height": 1344,
+                        "num_steps": int(env("CLOUDFLARE_IMAGE_STEPS", "20")),
+                        "seed": seed % 2_000_000_000,
+                    }
+                    r = requests.post(url, headers=headers, json=payload, timeout=120)
+
+                if r.status_code == 200:
+                    img = _cf_decode_image(r)
+                    if min(img.size) >= 256:
+                        return img, model
+                    last_err = f"{model}: imagen muy pequena {img.size}"
+                else:
+                    body = r.text[:220].replace("\n", " ")
+                    last_err = f"{model}: HTTP {r.status_code} ({body})"
+                    if r.status_code in (400, 401, 403, 404):
+                        break  # error de credenciales/esquema: pasar al siguiente modelo o abortar
+            except Exception as e:
+                last_err = f"{model}: {str(e)[:180]}"
+            if attempt == 0:
+                time.sleep(3)
+        log(STAGE, f"cloudflare intento fallido -> {last_err}")
+    raise RuntimeError(f"cloudflare: {last_err}")
+
+
 # ------------------------------------------------------------------ proveedor Pollinations
 def pollinations_render(prompt: str, seed: int) -> Image.Image:
     import urllib.parse
@@ -363,7 +490,6 @@ def pollinations_render(prompt: str, seed: int) -> Image.Image:
             last = f"HTTP {r.status_code}"
         except Exception as e:
             last = e
-        import time
         time.sleep(8 * (attempt + 1))
     raise RuntimeError(f"pollinations: {str(last)[:150]}")
 
@@ -376,6 +502,9 @@ def main() -> int:
         return 1
     provider = env("IMAGE_PROVIDER", "none").lower()
     use_library = provider not in ("local_only",)
+    has_cf = bool(env("CLOUDFLARE_ACCOUNT_ID").strip() and env("CLOUDFLARE_API_TOKEN").strip())
+    if provider == "cloudflare" and not has_cf:
+        log(STAGE, "IMAGE_PROVIDER=cloudflare pero faltan CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN; uso biblioteca/local")
     key = env("GEMINI_API_KEY") or env("GOOGLE_API_KEY")
     client = None
     if provider in ("gemini", "auto") and key:
@@ -397,11 +526,11 @@ def main() -> int:
     if library_all:
         log(STAGE, f"biblioteca: {len(library_all)} total, estilo={chosen_style or 'none'} ({len(library)} disponibles fuera de los ultimos {NO_REPEAT_WINDOW} videos)")
 
-    made = {"library": 0, "cache": 0, "gemini": 0, "local": 0}
+    made = {"library": 0, "cache": 0, "cloudflare": 0, "gemini": 0, "local": 0}
     for scene in sb.get("scenes", []):
         if scene.get("visual_mode") != "ai_3d_scene":
             continue
-        prompt = f"{scene.get('image_prompt') or scene.get('headline', '')}. {STYLE}"
+        prompt = build_visual_prompt(scene, sb)
         h = hashlib.md5(f"{STYLE_VERSION}|{prompt}".encode()).hexdigest()[:14]
         ai_path, local_path = SCENE_DIR / f"ai_{h}.jpg", SCENE_DIR / f"local_{h}.jpg"
 
@@ -417,10 +546,22 @@ def main() -> int:
                 continue
 
         # 2) Cache o generacion online si IMAGE_PROVIDER lo pide
-        if ai_path.exists() and provider in ("pollinations", "gemini", "auto"):
+        if ai_path.exists() and provider in ("cloudflare", "pollinations", "gemini", "auto"):
             scene["imagePath"], scene["image_source"] = f"scenes/{ai_path.name}", "ai"
             made["cache"] += 1
             continue
+        if (provider == "cloudflare" or (provider == "auto" and has_cf)) and has_cf:
+            try:
+                img, model = cloudflare_render(prompt, int(h[:8], 16) % 1_000_000)
+                cover(img).save(ai_path, quality=92)
+                scene["imagePath"], scene["image_source"] = f"scenes/{ai_path.name}", f"ai:cf:{model}"
+                made["cloudflare"] += 1
+                log(STAGE, f"{scene['id']}: imagen IA (cloudflare {model})")
+                continue
+            except Exception as e:
+                log(STAGE, f"{scene['id']}: cloudflare fallo ({str(e)[:140]}); respaldo biblioteca/local")
+                if env("REQUIRE_AI_IMAGES", "0") == "1" and provider == "cloudflare":
+                    return 1
         if provider == "pollinations":
             try:
                 cover(pollinations_render(prompt, int(h[:8], 16) % 1_000_000)).save(ai_path, quality=92)

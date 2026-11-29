@@ -4,21 +4,23 @@ Guía operativa y creativa oficial del canal **facelessfactory** (Shorts / Reels
 
 ---
 
-## 1. Identidad visual (Low Poly 3D)
-- **Estética principal:** **LOW POLY 3D**, geometría facetada limpia, objetos o escenas simbólicas aisladas y centradas, estética editorial moderna.
-- **Fondos oscuros de alto contraste:** `#0B0F19`, `#111827`, `#0D1117` (y variantes oscuras de `config/palettes.json`).
+## 1. Identidad visual (Low Poly 3D vivo y divertido)
+- **Estética principal:** **LOW POLY 3D vibrante, cálido y divertido**, tipo diorama o miniatura estilizada (geometría facetada limpia, proporciones expresivas y simpáticas, sensación lúdica y llena de vida; evitar escenas frías, lúgubres o flotando en un vacío negro).
+- **Color e iluminación:**
+  - Colores ricos y saturados (ámbar cálido, coral, turquesa, verde menta, azul cielo, violeta) con **luz cálida de estudio o luz solar estilizada**, *bounce light* suave y sombras coloridas.
+  - Fondos con atmósfera y degradados coloridos suaves (nunca negro puro), manteniendo la zona superior e inferior limpias y despejadas para que el degradado de legibilidad de `Scene3D.tsx` haga resaltar titulares y subtítulos.
 - **Acentos semánticos (1–2 por video):**
   - **Esmeralda (`#10B981` / `#2EE59D`):** crecimiento, ganador, progreso, ciencia positiva.
-  - **Carmesí (`#EF4444` / `#FF5A6E`):** alerta, crisis, caída, sesgo o error.
-  - **Oro (`#F59E0B` / `#FDE047`):** valor, historia, patrimonio, hallazgo clave.
-  - **Cyan / Violeta (`#06B6D4` / `#8B5CF6`):** ciencia, tecnología, psicología, datos.
-- **Iluminación:** *rim lighting* marcado sobre el objeto central, profundidad de campo suave, cero ruido visual.
-- **Formato y zonas seguras (9:16 — 1080×1920):**
-  - Tercio superior libre para titular (`top >= 210 px`).
-  - Zona inferior libre para UI de YouTube/Instagram (`bottom <= 1500 px`).
+  - **Carmesí / Coral (`#EF4444` / `#FF5A6E`):** alerta, crisis, caída, sesgo o error.
+  - **Oro / Ámbar (`#F59E0B` / `#FDE047`):** valor, historia, patrimonio, hallazgo clave.
+  - **Turquesa / Violeta (`#06B6D4` / `#8B5CF6`):** ciencia, tecnología, psicología, datos, curiosidades.
+- **Composición y zonas seguras (9:16 — 1080×1920):**
+  - Escena o diorama low-poly expresivo centrado en la franja media, con profundidad de campo suave y detalles narrativos divertidos.
+  - Tercio superior despejado para titular (`top >= 210 px`).
+  - Zona inferior despejada para subtítulos y UI de YouTube/Instagram (`bottom <= 1500 px`).
   - Columna derecha despejada (`right >= 150 px`).
   - **Prohibido:** texto, letras, números, logos o marcas de agua dentro de las imágenes generadas.
-- **Coherencia de biblioteca:** las 14 imágenes iniciales están etiquetadas `style: "pixar"` y todas las nuevas `style: "low_poly"` (prompt base en `renderer/public/library/_refs/style.txt`). **Nunca mezclar estilos dentro de un mismo video** y nunca repetir una imagen usada en los últimos 30 videos (`data/used_media.json`).
+- **Coherencia de biblioteca y generación:** las 14 imágenes iniciales están etiquetadas `style: "pixar"` y las nuevas `style: "low_poly"` (prompt base oficial en `renderer/public/library/_refs/style.txt`, aplicado también automáticamente en `pipeline/2_5_generate_visuals.py` para Cloudflare Workers AI / Gemini / Pollinations). **Nunca mezclar estilos dentro de un mismo video** y nunca repetir una imagen de biblioteca usada en los últimos 30 videos (`data/used_media.json`).
 
 ---
 
