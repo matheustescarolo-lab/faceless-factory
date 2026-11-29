@@ -110,7 +110,10 @@ def instagram_upload(video: Path, caption: str) -> dict:
 def publish_direct(video: Path, sb: dict) -> dict:
     """Publica en las plataformas configuradas; falla solo si TODAS fallan."""
     tags = sb.get("hashtags", [])
-    caption = f"{sb.get('caption', '')}\n\n{DISCLAIMER}\n\n{' '.join(tags)}".strip()
+    # disclaimer condicional (finanzas / salud / ninguno) que pone 2_ideate_script.disclaimer_for
+    disclaimer = sb.get("disclaimer", DISCLAIMER) or ""
+    parts = [sb.get("caption", ""), disclaimer, " ".join(tags)]
+    caption = "\n\n".join(x.strip() for x in parts if x and x.strip())
     results, errors = {}, {}
     if youtube_ready():
         try:
