@@ -97,6 +97,24 @@
           "instagram": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v23.0/18085902767418963"
         }
       }
+    },
+    {
+      "date": "2026-11-29T00:13:25+00:00",
+      "topic": "El mito del 10% del cerebro: cuánto consume realmente en reposo",
+      "title": "El mito del 10% del cerebro desmontado por la ciencia",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 53.7,
+      "vision_score": null,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "FO0JURv8F6A",
+          "instagram": "18165926185500621"
+        },
+        "errors": {}
+      }
     }
   ]
 }

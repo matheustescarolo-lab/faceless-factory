@@ -101,9 +101,17 @@
       "script_type": "factual_verified",
       "topic": "El mito del 10% del cerebro: cuánto consume realmente en reposo",
       "angle_hint": "Pesa apenas 2% del cuerpo pero consume 20% de toda tu energía en reposo",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
+      "status": "done",
+      "attempts": 1,
+      "created_at": "2026-11-27T20:16:53+00:00",
+      "started_at": "2026-11-29T00:08:07+00:00",
+      "finished_at": "2026-11-29T00:13:25+00:00",
+      "error": null,
+      "output": "output/20261129_0008_el-mito-del-10-del-cerebro-cuanto-consum.mp4",
+      "log": "output/logs/20261129_0008_el-mito-del-10-del-cerebro-cuanto-consum.log",
+      "title": "El mito del 10% del cerebro desmontado por la ciencia",
+      "duration": 53.7,
+      "published": true
     },
     {
       "id": "cr05",
