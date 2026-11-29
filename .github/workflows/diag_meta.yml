@@ -29,3 +29,11 @@ jobs:
               print("tipo:", d.get("type"), "| valido:", d.get("is_valid"), "| expira:", d.get("expires_at"))
               print("permisos:", sorted(d.get("scopes", [])))
               print("pages_manage_posts:", "SI" if "pages_manage_posts" in d.get("scopes", []) else "NO")
+
+          tok = (os.environ.get("FB_PAGE_TOKEN") or "").strip().strip('"')
+          if tok:
+              pid = get("me", fields="id", access_token=tok).get("id")
+              print("\n== Reels de la Pagina")
+              print(json.dumps(get(f"{pid}/video_reels", fields="id,description,created_time,status,permalink_url", limit=10, access_token=tok), ensure_ascii=False, indent=1)[:4000])
+              print("\n== Videos de la Pagina")
+              print(json.dumps(get(f"{pid}/videos", fields="id,created_time,status,permalink_url,published", limit=10, access_token=tok), ensure_ascii=False, indent=1)[:4000])
