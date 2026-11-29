@@ -115,6 +115,25 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-11-29T16:14:12+00:00",
+      "topic": "Por qué las ventanas de los aviones son ovaladas y nunca cuadradas",
+      "title": "La tragedia de 1954 que volvió ovaladas todas las ventanas de avión",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 58.6,
+      "vision_score": null,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "pr6GZdR_umA"
+        },
+        "errors": {
+          "instagram": "Instagram (subir video) 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"The ig container is not in the status to upload a video\\\"}}\"}}"
+        }
+      }
     }
   ]
 }

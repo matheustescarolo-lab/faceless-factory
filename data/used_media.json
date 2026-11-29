@@ -48,6 +48,24 @@
         "lib_204",
         "lib_206"
       ]
+    },
+    {
+      "video_id": "cr05",
+      "topic": "Por qué las ventanas de los aviones son ovaladas y nunca cuadradas",
+      "palette_id": "neon_midnight_cyan",
+      "date": "2026-11-29T16:08:08+00:00",
+      "images": [
+        "lib_207",
+        "lib_208",
+        "lib_209",
+        "lib_210",
+        "lib_211",
+        "lib_212",
+        "lib_213",
+        "lib_214",
+        "lib_215",
+        "lib_216"
+      ]
     }
   ]
 }

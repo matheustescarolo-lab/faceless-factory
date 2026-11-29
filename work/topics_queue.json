@@ -119,9 +119,17 @@
       "category": "aviacion",
       "angle_hint": "En 1954 dos jets Comet se partieron en el aire por fatiga del metal en esquinas de 90 grados",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "done",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "started_at": "2026-11-29T16:08:08+00:00",
+      "finished_at": "2026-11-29T16:14:12+00:00",
+      "error": null,
+      "output": "output/20261129_1608_por-que-las-ventanas-de-los-aviones-son.mp4",
+      "log": "output/logs/20261129_1608_por-que-las-ventanas-de-los-aviones-son.log",
+      "title": "La tragedia de 1954 que volvió ovaladas todas las ventanas de avión",
+      "duration": 58.6,
+      "published": true
     },
     {
       "id": "nf02",
