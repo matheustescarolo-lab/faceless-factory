@@ -1,0 +1,50 @@
+name: ig-repost
+
+# Sube a Instagram un video ya producido por daily-video (cuando Instagram fallo y YouTube no).
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "ID de la corrida de daily-video que tiene el video (artifact)"
+        required: true
+      caption:
+        description: "Texto del Reel"
+        required: true
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  repost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: repost
+      - name: Subir a Instagram
+        env:
+          CAPTION: ${{ github.event.inputs.caption }}
+        run: |
+          cd pipeline
+          python - <<'PY'
+          import os, glob
+          from pathlib import Path
+          from publishers import instagram_upload
+          vids = sorted(glob.glob("../repost/**/*.mp4", recursive=True))
+          assert vids, "No hay mp4 en el artifact"
+          print("Video:", vids[-1])
+          print(instagram_upload(Path(vids[-1]), os.environ["CAPTION"]))
+          PY
