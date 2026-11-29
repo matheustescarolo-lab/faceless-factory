@@ -27,8 +27,8 @@ STAGE = "3_tts"
 os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
 SR = 44100
 LEAD_IN = 0.25      # silencio inicial
-GAP = 0.30          # pausa entre escenas
-TWIST_PAUSE = 0.40  # pausa dramatica (0.3-0.5 s) antes del dato sorpresa
+GAP = 0.28          # pausa entre frases (referencia: ~265 ms, pocas pero claras)
+TWIST_PAUSE = 0.45  # pausa dramatica antes del dato sorpresa
 TAIL = 1.2          # cola final
 TTS_DIR = WORK / "tts"
 
@@ -49,7 +49,7 @@ def tts_elevenlabs(text: str, out: Path) -> None:
 
 
 # Voz aprobada del canal (26-nov-2026): "Alvaro grave" (es-ES), rate +12 %, pitch -4 Hz
-DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-ES-AlvaroNeural", "+12%", "-4Hz"
+DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
 
 
 async def _edge(text: str, out: Path, voice: str, rate: str, pitch: str) -> None:
@@ -79,14 +79,12 @@ def tts_text(text: str) -> str:
 
 
 def scene_rate(base: str, idx: int, total: int, narration: str) -> str:
-    """Prosodia por escena: gancho más rápido, cifras y cierre más pausados."""
+    """Prosodia pareja (estilo referencia): mismo ritmo en todo el video; cifras y cierre apenas más lentos."""
     b = int(re.sub(r"[^-\d]", "", base) or 0)
-    if idx == 0:
-        b += 4
-    elif re.search(r"\d|mil|millón|millones|%", narration):
-        b -= 5
+    if re.search(r"\d|mil|millón|millones|%", narration):
+        b -= 2
     if idx == total - 1:
-        b -= 4
+        b -= 2
     return f"{b:+d}%"
 
 
@@ -304,7 +302,7 @@ def main() -> int:
     fixed = LEAD_IN + GAP * (len(clips) - 1) + twist_extra + TAIL
     tempo = 1.0
     if speech + fixed > max_s - 1.2:
-        tempo = min(1.3, speech / max(1.0, max_s - 1.4 - fixed))
+        tempo = min(1.10, speech / max(1.0, max_s - 1.4 - fixed))  # acelerar poco: si no, la voz suena cortada
         log(STAGE, f"Narracion de {speech:.1f}s demasiado larga: acelerando x{tempo:.3f}")
         clips = [to_pcm(p, tempo) for p in mp3s]
         speech = sum(len(c) for c in clips) / SR
@@ -317,7 +315,7 @@ def main() -> int:
         tail -= trim_tail
         over -= trim_tail
         if over > 0:
-            gap = max(0.18, gap - over / max(1, len(clips) - 1))
+            gap = max(0.22, gap - over / max(1, len(clips) - 1))
     if total < min_s + 0.5:  # demasiado corto: alargar pausas (holds visuales) y cola
         missing = min_s + 0.5 - total
         extra_gap = min(1.0, missing / max(1, len(clips) - 1))
