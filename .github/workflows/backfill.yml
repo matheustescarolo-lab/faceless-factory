@@ -2,7 +2,7 @@ name: backfill
 
 # Sube a Facebook / Instagram videos ya producidos por daily-video (artifacts), en orden y espaciados.
 # items: JSON, ej. [{"run":"46047782866","to":["facebook","instagram"],"disc":true}]
-#   disc=true agrega el aviso de inversion (solo temas de finanzas).
+#   disc=true agrega el aviso de inversion (solo temas de finanzas); fb=<id del Reel de FB> lo usa como video_url para IG.
 on:
   workflow_dispatch:
     inputs:
@@ -43,7 +43,7 @@ jobs:
           python - <<'PY'
           import glob, json, os, subprocess, sys, time
           from pathlib import Path
-          from publishers import instagram_upload, facebook_upload, DISCLAIMER
+          from publishers import instagram_upload, facebook_upload, facebook_source, DISCLAIMER
           items = json.loads(os.environ["ITEMS"])
           gap = int(os.environ.get("GAP_MIN") or 20) * 60
           repo = os.environ["GITHUB_REPOSITORY"]
@@ -61,8 +61,11 @@ jobs:
               print(f"\n=== {run}: {meta.get('title')}\n{cap}\n", flush=True)
               for p in it["to"]:
                   try:
-                      up = facebook_upload if p == "facebook" else instagram_upload
-                      print(p, up(Path(vids[-1]), cap), flush=True)
+                      if p == "facebook":
+                          print(p, facebook_upload(Path(vids[-1]), cap), flush=True)
+                      else:
+                          url = facebook_source(str(it["fb"])) if it.get("fb") else None
+                          print(p, instagram_upload(Path(vids[-1]), cap, video_url=url), flush=True)
                   except Exception as e:
                       print(f"FALLO {p} {run}: {e}", flush=True)
                       fails.append(f"{p}:{run}")
