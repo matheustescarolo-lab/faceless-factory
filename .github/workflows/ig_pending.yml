@@ -1,0 +1,32 @@
+name: ig-pending
+# Publica en Instagram los Reels pendientes que Meta ya termino de procesar (tarda ~1 min).
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python -c "import sys; sys.path.insert(0, 'pipeline'); from publishers import ig_publish_pending; ig_publish_pending()"
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "faceless-bot"
+          git config user.email "faceless-bot@users.noreply.github.com"
+          git add data/ig_pending.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: ig_pending [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
