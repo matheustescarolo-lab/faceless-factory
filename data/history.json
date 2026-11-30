@@ -154,6 +154,26 @@
           "instagram": "Instagram (publicar) 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El contenido multimedia no está listo para publicarse. Espera un momento.\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_i"
         }
       }
+    },
+    {
+      "date": "2026-11-30T16:32:37+00:00",
+      "topic": "Invertir en el peor año de la historia reciente: 2008",
+      "title": "Invertir en el peor año de la historia reciente: 2008",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 59.4,
+      "vision_score": null,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "JGsASQjDzcA",
+          "facebook": "2608078673028416"
+        },
+        "errors": {
+          "instagram": "Instagram no publico tras 3 intentos: contenedor IN_PROGRESS: In Progress: Media is still being processed."
+        }
+      }
     }
   ]
 }

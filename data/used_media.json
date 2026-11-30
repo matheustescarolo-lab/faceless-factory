@@ -85,6 +85,22 @@
         "lib_227",
         "lib_137"
       ]
+    },
+    {
+      "video_id": "seed06",
+      "topic": "Invertir en el peor año de la historia reciente: 2008",
+      "palette_id": "plum_coral",
+      "date": "2026-11-30T16:08:01+00:00",
+      "images": [
+        "cf_cr17_s1",
+        "cf_seed06_s2",
+        "cf_cr13_s9",
+        "cf_seed06_s6",
+        "cf_seed06_s8",
+        "cf_seed06_s10",
+        "cf_seed06_s12",
+        "cf_seed06_s13"
+      ]
     }
   ]
 }
