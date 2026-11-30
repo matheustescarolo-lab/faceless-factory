@@ -6,6 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
       FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
     steps:
       - name: Revisar token de Meta
@@ -37,3 +38,11 @@ jobs:
               print(json.dumps(get(f"{pid}/video_reels", fields="id,description,created_time,status,permalink_url", limit=10, access_token=tok), ensure_ascii=False, indent=1)[:4000])
               print("\n== Videos de la Pagina")
               print(json.dumps(get(f"{pid}/videos", fields="id,created_time,status,permalink_url,published", limit=10, access_token=tok), ensure_ascii=False, indent=1)[:4000])
+
+          ig = (os.environ.get("IG_ACCESS_TOKEN") or "").strip().strip('"')
+          uid = (os.environ.get("IG_USER_ID") or "").strip().strip('"')
+          if ig and uid:
+              print("\n== IG cuenta:", get(uid, fields="username,media_count,followers_count", access_token=ig))
+              print("== IG limite de publicacion:", get(f"{uid}/content_publishing_limit", fields="config,quota_usage", access_token=ig))
+              print("== IG ultimos medios:")
+              print(json.dumps(get(f"{uid}/media", fields="id,caption,media_type,timestamp,permalink", limit=12, access_token=ig), ensure_ascii=False, indent=1)[:5000])
