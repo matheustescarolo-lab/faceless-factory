@@ -134,6 +134,26 @@
           "instagram": "Instagram (subir video) 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"{\\\"success\\\":false,\\\"error\\\":{\\\"message\\\":\\\"The ig container is not in the status to upload a video\\\"}}\"}}"
         }
       }
+    },
+    {
+      "date": "2026-11-30T00:59:10+00:00",
+      "topic": "La Biblioteca de Alejandría no desapareció en un solo incendio",
+      "title": "La verdad sobre la Biblioteca de Alejandría",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 61.0,
+      "vision_score": null,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "Ob8zUnhVkIk",
+          "facebook": "4560418874219665"
+        },
+        "errors": {
+          "instagram": "Instagram (publicar) 400: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El contenido multimedia no está listo para publicarse. Espera un momento.\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_i"
+        }
+      }
     }
   ]
 }
