@@ -67,49 +67,66 @@ def _ig_check(r, paso: str) -> None:
         raise RuntimeError(f"Instagram ({paso}) {r.status_code}: {r.text[:500]}")
 
 
-def instagram_upload(video: Path, caption: str) -> dict:
-    uid, token = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
-    c = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "REELS", "upload_type": "resumable",
-                                                    "caption": caption[:2200], "share_to_feed": "true",
-                                                    "access_token": token}, timeout=60)
+def _ig_status(cid: str, token: str) -> dict:
+    return requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60).json()
+
+
+def _ig_container(uid: str, token: str, caption: str, video: Path, video_url: str | None) -> str:
+    """Crea un contenedor de Reel. Con video_url Instagram descarga el video; si no, subida resumable (un solo envio)."""
+    base = {"media_type": "REELS", "caption": caption[:2200], "share_to_feed": "true", "access_token": token}
+    if video_url:
+        c = requests.post(f"{GRAPH}/{uid}/media", data={**base, "video_url": video_url}, timeout=60)
+        _ig_check(c, "crear contenedor (url)")
+        return c.json()["id"]
+    c = requests.post(f"{GRAPH}/{uid}/media", data={**base, "upload_type": "resumable"}, timeout=60)
     _ig_check(c, "crear contenedor")
     cid = c.json()["id"]
     data = video.read_bytes()
-    for intento in range(3):  # el contenedor a veces no acepta la subida en los primeros segundos
-        time.sleep(5 + 10 * intento)
-        up = requests.post(f"https://rupload.facebook.com/ig-api-upload/v23.0/{cid}",
-                           headers={"Authorization": f"OAuth {token}", "offset": "0",
-                                    "file_size": str(len(data)),
-                                    "Content-Type": "application/octet-stream"}, data=data, timeout=900)
-        if up.ok:
-            break
-        log(STAGE, f"Instagram subida intento {intento + 1} fallo: {up.status_code} {up.text[:400]}")
-        # Si Meta ya recibio el video en un intento anterior, el contenedor deja de aceptar subidas:
-        # en ese caso no es error, solo hay que esperar a que termine de procesarse.
-        st = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token},
-                          timeout=60).json()
-        if "not in the status to upload" in up.text or st.get("status_code") in ("IN_PROGRESS", "FINISHED"):
-            log(STAGE, f"Instagram: el video ya estaba subido (estado {st.get('status_code')}), sigo")
-            break
-    else:
-        _ig_check(up, "subir video")
-    st = {}
-    for _ in range(120):  # procesamiento en Instagram (hasta ~20 min)
-        st = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60).json()
-        if st.get("status_code") == "FINISHED":
-            break
-        if st.get("status_code") == "ERROR":
-            raise RuntimeError(f"Instagram proceso con error: {st}")
-        time.sleep(10)
-    print(f"[instagram] estado del contenedor: {st}", flush=True)
-    for intento in range(10):  # 9007 = "aun no esta listo": esperar y reintentar (hasta ~15 min)
-        pub = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
-        if pub.ok or "9007" not in pub.text:
-            break
-        time.sleep(60 + 30 * min(intento, 4))
-    _ig_check(pub, "publicar")
-    log(STAGE, f"Instagram OK: media {pub.json()['id']}")
-    return {"instagram": pub.json()["id"]}
+    time.sleep(8)
+    up = requests.post(f"https://rupload.facebook.com/ig-api-upload/v23.0/{cid}",
+                       headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data)),
+                                "Content-Type": "application/octet-stream"}, data=data, timeout=900)
+    if not up.ok:
+        st = _ig_status(cid, token)
+        # a veces Meta responde error aunque si recibio el video: solo seguir si ya esta procesando/listo
+        if st.get("status_code") not in ("IN_PROGRESS", "FINISHED"):
+            _ig_check(up, "subir video")
+        log(STAGE, f"Instagram: respuesta de subida {up.status_code}, pero el contenedor esta {st.get('status_code')}; sigo")
+    return cid
+
+
+def instagram_upload(video: Path, caption: str, video_url: str | None = None) -> dict:
+    """Publica un Reel. Si un contenedor se atora (IN_PROGRESS sin fin), lo descarta y crea otro (max 3)."""
+    uid, token = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
+    fuentes = ([video_url] if video_url else []) + [None, None]
+    ultimo = ""
+    for n, url in enumerate(fuentes[:3], 1):
+        try:
+            cid = _ig_container(uid, token, caption, video, url)
+        except Exception as e:
+            ultimo = str(e)[:300]
+            log(STAGE, f"Instagram intento {n} ({'url' if url else 'archivo'}) no creo contenedor: {ultimo}")
+            continue
+        st = {}
+        for _ in range(48):  # hasta ~8 min de procesamiento por contenedor
+            st = _ig_status(cid, token)
+            if st.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
+                break
+            time.sleep(10)
+        print(f"[instagram] intento {n} ({'url' if url else 'archivo'}) estado: {st}", flush=True)
+        if st.get("status_code") != "FINISHED":
+            ultimo = f"contenedor {st.get('status_code')}: {st.get('status')}"
+            continue  # contenedor atorado o con error: crear uno nuevo
+        for intento in range(5):  # 9007 = "aun no esta listo"
+            pub = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": token}, timeout=60)
+            if pub.ok or "9007" not in pub.text:
+                break
+            time.sleep(30 + 30 * intento)
+        if pub.ok:
+            log(STAGE, f"Instagram OK: media {pub.json()['id']}")
+            return {"instagram": pub.json()["id"]}
+        ultimo = f"publicar {pub.status_code}: {pub.text[:300]}"
+    raise RuntimeError(f"Instagram no publico tras {min(len(fuentes), 3)} intentos: {ultimo}")
 
 
 def _fb_check(r, paso: str) -> None:
@@ -157,6 +174,15 @@ def facebook_upload(video: Path, description: str) -> dict:
     return {"facebook": vid}
 
 
+def facebook_source(vid: str) -> str | None:
+    """URL publica (CDN) del mp4 de un video de la Pagina; sirve como video_url para Instagram."""
+    try:
+        r = requests.get(f"{GRAPH}/{vid}", params={"fields": "source", "access_token": env("FB_PAGE_TOKEN")}, timeout=60)
+        return r.json().get("source") if r.ok else None
+    except Exception:
+        return None
+
+
 def publish_direct(video: Path, sb: dict) -> dict:
     """Publica en las plataformas configuradas; falla solo si TODAS fallan."""
     tags = sb.get("hashtags", [])
@@ -170,16 +196,18 @@ def publish_direct(video: Path, sb: dict) -> dict:
             results.update(youtube_upload(video, sb.get("title", ""), caption, tags))
         except Exception as e:
             errors["youtube"] = str(e)[:300]
-    if instagram_ready():
-        try:
-            results.update(instagram_upload(video, caption))
-        except Exception as e:
-            errors["instagram"] = str(e)[:300]
-    if facebook_ready():
+    fb_url = None
+    if facebook_ready():  # Facebook primero: su copia del video le sirve a Instagram como video_url
         try:
             results.update(facebook_upload(video, caption))
+            fb_url = facebook_source(results["facebook"])
         except Exception as e:
             errors["facebook"] = str(e)[:300]
+    if instagram_ready():
+        try:
+            results.update(instagram_upload(video, caption, video_url=fb_url))
+        except Exception as e:
+            errors["instagram"] = str(e)[:300]
     if not results:
         raise RuntimeError(f"ninguna plataforma publico: {errors or 'sin credenciales'}")
     return {"published": results, "errors": errors}
