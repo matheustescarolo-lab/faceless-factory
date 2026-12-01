@@ -1,0 +1,351 @@
+{
+  "topic": "La paradoja del agua y los diamantes que desconcertó a los economistas",
+  "topic_id": "nf05",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Por qué un diamante cuesta más que el agua vital",
+  "caption": "El agua te mantiene vivo y vale centavos; un diamante no sirve para sobrevivir 💎 ¿Utilidad total o marginal?",
+  "hashtags": [
+    "#economia",
+    "#finanzas",
+    "#paradoja",
+    "#precios",
+    "#datos"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "arctic_cobalt",
+    "name": "Arctic Cobalt",
+    "bgTop": "#0b193d",
+    "bgBottom": "#1e3a8a",
+    "surface": "#122554",
+    "gridColor": "rgba(147,197,253,0.32)",
+    "glowColor": "rgba(56,189,248,0.22)",
+    "cubeColors": [
+      "#FDE047",
+      "#34D399",
+      "#FB7185",
+      "#60A5FA"
+    ],
+    "accent": "#FDE047",
+    "win": "#34D399",
+    "lose": "#FB7185",
+    "neutral": "#60A5FA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#071029",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FDE047",
+    "subtitleBg": "rgba(7,16,41,0.52)",
+    "subtitleStyle": "sharp",
+    "transition": "slide"
+  },
+  "facts": [
+    {
+      "claim": "Adam Smith formuló la paradoja del agua y los diamantes en La riqueza de las naciones en 1776",
+      "value": "1776",
+      "source_url": "https://www.britannica.com/money/paradox-of-value"
+    },
+    {
+      "claim": "El problema permaneció casi 100 años sin resolución clara hasta la revolución marginalista de la década de 1870",
+      "value": "1870 (casi 100 años)",
+      "source_url": "https://www.britannica.com/money/paradox-of-value"
+    },
+    {
+      "claim": "El precio de mercado depende de la utilidad marginal (valor de 1 unidad adicional), no de la utilidad total",
+      "value": "1 unidad adicional",
+      "source_url": "https://www.britannica.com/money/paradox-of-value"
+    }
+  ],
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PARADOJA",
+      "narration": "Sin agua mueres en días, pero un diamante cuesta miles de veces más.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la paradoja",
+      "visual_tags": [
+        "agua",
+        "diamante",
+        "economia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PARADOJA DEL VALOR"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 3.592,
+      "start": 0.0,
+      "duration": 3.972
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ADAM SMITH 1776",
+      "narration": "En 1776, Adam Smith planteó este acertijo en su obra más famosa.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for adam smith 1776",
+      "visual_tags": [
+        "historia",
+        "economia",
+        "libros"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1776"
+      },
+      "data": {},
+      "audio_start": 4.122,
+      "audio_dur": 4.87,
+      "start": 3.972,
+      "duration": 5.149
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "DOS VALORES",
+      "narration": "El agua tiene enorme valor de uso, pero casi nulo valor de intercambio.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for dos valores",
+      "visual_tags": [
+        "agua",
+        "balanza",
+        "economia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 9.271,
+      "audio_dur": 3.71,
+      "start": 9.121,
+      "duration": 3.99
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL OPUESTO",
+      "narration": "El diamante no te quita la sed, pero en el mercado vale una fortuna.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el opuesto",
+      "visual_tags": [
+        "diamante",
+        "valor",
+        "precio"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 13.261,
+      "audio_dur": 3.461,
+      "start": 13.111,
+      "duration": 3.741
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN SIGLO DE DUDA",
+      "narration": "Durante casi 100 años los economistas debatieron cómo explicar esa contradicción.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for un siglo de duda",
+      "visual_tags": [
+        "reloj",
+        "tiempo",
+        "historia"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 100.0,
+        "prefix": "",
+        "suffix": " años",
+        "decimals": 0,
+        "label": "de debate",
+        "raw": false
+      },
+      "data": {},
+      "audio_start": 17.002,
+      "audio_dur": 4.06,
+      "start": 16.852,
+      "duration": 4.34
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GIRO DE 1870",
+      "narration": "En la década de 1870, tres economistas hallaron la pieza que faltaba.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el giro de 1870",
+      "visual_tags": [
+        "engranajes",
+        "economia",
+        "historia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1870"
+      },
+      "data": {},
+      "audio_start": 21.342,
+      "audio_dur": 4.488,
+      "start": 21.192,
+      "duration": 4.768
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UTILIDAD TOTAL",
+      "narration": "El error era comparar toda el agua del mundo contra todos los diamantes.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for utilidad total",
+      "visual_tags": [
+        "balanza",
+        "comparativa",
+        "economia"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 26.11,
+      "audio_dur": 3.531,
+      "start": 25.96,
+      "duration": 3.811
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UTILIDAD MARGINAL",
+      "narration": "Los precios nunca se fijan por el total, sino por 1 unidad adicional.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for utilidad marginal",
+      "visual_tags": [
+        "precio",
+        "economia",
+        "decision"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "UTILIDAD MARGINAL"
+      },
+      "data": {},
+      "audio_start": 29.921,
+      "audio_dur": 3.742,
+      "start": 29.771,
+      "duration": 4.022
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ABUNDANCIA",
+      "narration": "Como el agua abunda en tu grifo, un vaso extra apenas suma bienestar.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for abundancia",
+      "visual_tags": [
+        "agua",
+        "abundancia",
+        "economia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 33.943,
+      "audio_dur": 3.484,
+      "start": 33.793,
+      "duration": 3.935
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESCASEZ",
+      "narration": "Como los diamantes escasean, conseguir uno adicional resulta muchísimo más codiciado.",
+      "sfx": "riser",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for escasez",
+      "visual_tags": [
+        "diamante",
+        "escasez",
+        "valor"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 37.878,
+      "audio_dur": 4.449,
+      "start": 37.728,
+      "duration": 4.729
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EL DESIERTO",
+      "narration": "Cambia el contexto: perdido en el desierto, pagarías diamantes por un vaso.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for en el desierto",
+      "visual_tags": [
+        "paradoja",
+        "economia",
+        "sorpresa"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 42.607,
+      "audio_dur": 4.076,
+      "start": 42.457,
+      "duration": 4.526
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El mercado premia la escasez marginal, no la utilidad vital. Guárdalo y comenta.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "economia",
+        "valor"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "data": {},
+      "audio_start": 47.133,
+      "audio_dur": 5.37,
+      "start": 46.983,
+      "duration": 6.719
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 53.7
+}
