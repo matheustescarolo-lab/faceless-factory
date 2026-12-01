@@ -1,0 +1,35 @@
+name: pilot3d
+# Renderiza en Blender (Cycles CPU) las 3 tomas del piloto 3D y guarda los mp4 en una rama nueva. No publica nada.
+on:
+  workflow_dispatch:
+    inputs:
+      samples: {default: "20"}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      matrix:
+        shot: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install bpy==5.3.0
+      - run: python pilot3d/scene.py ${{ matrix.shot }} 1 96 frames ${{ github.event.inputs.samples }} | grep -E "^frame|Error" | tail -100
+      - run: ffmpeg -v error -y -framerate 24 -i frames/s${{ matrix.shot }}_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 16 -preset veryfast shot${{ matrix.shot }}.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "shot${{ matrix.shot }}", path: "shot${{ matrix.shot }}.mp4"}
+  collect:
+    needs: render
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: out, merge-multiple: true}
+      - run: |
+          cd out && git init -q && git checkout -q -b pilot
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add *.mp4 && git commit -qm "pilot3d ${{ github.run_id }}"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/pilot3d-${{ github.run_id }}
