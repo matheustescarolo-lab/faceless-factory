@@ -1,0 +1,43 @@
+name: pilot3d-shot1
+# Toma 1 del piloto dividida en 4 partes en paralelo + junta las tomas 2 y 3 de una corrida anterior. No publica nada.
+on:
+  workflow_dispatch:
+    inputs:
+      prev_run: {description: "corrida de pilot3d con shot2/shot3", required: true}
+      samples: {default: "16"}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [[1, 24], [25, 48], [49, 72], [73, 96]]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install bpy==5.3.0
+      - run: python pilot3d/scene.py 1 1 96 frames ${{ github.event.inputs.samples }} --range ${{ matrix.part[0] }} ${{ matrix.part[1] }} | grep -E "^frame|Error" | tail -40
+      - uses: actions/upload-artifact@v4
+        with: {name: "s1_${{ matrix.part[0] }}", path: frames/}
+  collect:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with: {pattern: "s1_*", path: frames, merge-multiple: true}
+      - uses: actions/download-artifact@v4
+        with: {path: out, merge-multiple: true, run-id: "${{ github.event.inputs.prev_run }}", github-token: "${{ github.token }}"}
+      - run: |
+          ls frames | wc -l
+          ffmpeg -v error -y -framerate 24 -i frames/s1_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 16 -preset veryfast out/shot1.mp4
+          cd out && ls -la && git init -q && git checkout -q -b pilot
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add *.mp4 && git commit -qm "pilot3d ${{ github.run_id }}"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/pilot3d-${{ github.run_id }}

@@ -7,7 +7,7 @@ import bpy
 from mathutils import Vector
 
 SHOT, F0, F1, OUT = int(sys.argv[1]), int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
-SAMPLES = int(sys.argv[5]) if len(sys.argv) > 5 else 24
+SAMPLES = int(sys.argv[5]) if len(sys.argv) > 5 and sys.argv[5].isdigit() else 24
 FPS, W, H = 24, 540, 960
 
 
@@ -285,7 +285,8 @@ Path(OUT).mkdir(parents=True, exist_ok=True)
 import time
 import os
 ONLY = os.environ.get('ONLY')
-for f in ([int(ONLY)] if ONLY else range(F0, F1 + 1)):
+RNG = [int(x) for x in sys.argv[sys.argv.index('--range') + 1:sys.argv.index('--range') + 3]] if '--range' in sys.argv else [F0, F1]
+for f in ([int(ONLY)] if ONLY else range(RNG[0], RNG[1] + 1)):
     t = time.time()
     sc.frame_set(f)
     sc.render.filepath = f"{OUT}/s{SHOT}_{f:04d}.png"
