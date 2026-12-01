@@ -48,7 +48,8 @@ def tts_elevenlabs(text: str, out: Path) -> None:
     out.write_bytes(r.content)
 
 
-# Voz aprobada del canal (26-nov-2026): "Alvaro grave" (es-ES), rate +12 %, pitch -4 Hz
+# VOZ OFICIAL DEL CANAL (confirmada por Matheus el 1-dic-2026 con el video de Punto Nemo):
+# edge-tts es-ES-AlvaroNeural, rate +4 %, pitch -4 Hz, ritmo por escena (scene_rate) + VOICE_FX. No cambiar sin su OK.
 DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
 
 
@@ -112,7 +113,7 @@ def tts_espeak(text: str, out: Path) -> None:
 
 
 def synthesize(text: str, out: Path, rate: str | None = None) -> str:
-    engine = env("TTS_ENGINE", "auto").lower()
+    engine = env("TTS_ENGINE", "edge").lower()  # fija la voz oficial aunque se agreguen secrets de ElevenLabs
     if engine == "espeak":
         tts_espeak(text, out)
         return "espeak"
@@ -277,7 +278,7 @@ def main() -> int:
 
     engine = None
     mp3s = []
-    voice_id = "|".join([env("TTS_ENGINE", "auto"), env("EDGE_TTS_VOICE", DEFAULT_VOICE), env("EDGE_TTS_RATE", DEFAULT_RATE),
+    voice_id = "|".join([env("TTS_ENGINE", "edge"), env("EDGE_TTS_VOICE", DEFAULT_VOICE), env("EDGE_TTS_RATE", DEFAULT_RATE),
                          env("EDGE_TTS_PITCH", DEFAULT_PITCH), env("ELEVENLABS_VOICE_ID")])
     base_rate = env("EDGE_TTS_RATE", DEFAULT_RATE)
     for i, s in enumerate(scenes):
