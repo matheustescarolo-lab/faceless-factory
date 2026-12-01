@@ -11,12 +11,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     strategy:
+      fail-fast: false
       matrix:
         shot: [1, 2, 3]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install bpy==5.3.0
       - run: python pilot3d/scene.py ${{ matrix.shot }} 1 96 frames ${{ github.event.inputs.samples }} | grep -E "^frame|Error" | tail -100
       - run: ffmpeg -v error -y -framerate 24 -i frames/s${{ matrix.shot }}_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 16 -preset veryfast shot${{ matrix.shot }}.mp4
