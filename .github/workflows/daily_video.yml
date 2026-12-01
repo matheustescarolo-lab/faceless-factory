@@ -14,6 +14,14 @@ on:
         description: "1 = no publicar (vacio = usa la variable DRY_RUN del repo)"
         required: false
         default: ""
+      force_id:
+        description: "id de la cola a producir (respaldo cuando falla el 3D)"
+        required: false
+        default: ""
+      no3d:
+        description: "1 = no usar el motor 3D en esta corrida"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -101,8 +109,21 @@ jobs:
         continue-on-error: true
         run: python -c "import sys; sys.path.insert(0, 'pipeline'); from publishers import ig_publish_pending; ig_publish_pending()"
 
+      - name: Ruta 3D (guion local -> voz + job -> repo publico faceless-render)
+        id: route
+        continue-on-error: true
+        env:
+          RENDER_TOKEN: ${{ secrets.RENDER_TOKEN }}
+          RENDER_REPO: ${{ vars.RENDER_REPO || 'matheustescarolo-lab/faceless-render' }}
+          RENDER_3D: ${{ vars.RENDER_3D || '1' }}
+          FORCE_ID: ${{ github.event.inputs.force_id }}
+          NO3D: ${{ github.event.inputs.no3d }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python pipeline/route_3d.py
+
       - name: Produce batch (cola work/topics_queue.json)
-        run: python pipeline/run_batch.py --limit ${{ github.event.inputs.limit || '1' }} --auto-refill 10 --refill-below 6
+        if: steps.route.outputs.routed != '1'
+        run: python pipeline/run_batch.py --limit ${{ github.event.inputs.limit || '1' }} --auto-refill 10 --refill-below 6 ${{ github.event.inputs.force_id && format('--force-id {0}', github.event.inputs.force_id) || '' }}
 
       - name: Aviso por Telegram si algo falla
         if: failure()

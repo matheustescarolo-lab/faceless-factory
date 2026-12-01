@@ -1,0 +1,317 @@
+{
+ "templates": {
+  "ocean_boat": {
+   "desc": "Personaje en un barquito en medio del oceano, de noche.",
+   "params": {
+    "action": "idle|look_up|wave|point_up|surprised",
+    "shirt": "color"
+   }
+  },
+  "character_scene": {
+   "desc": "1-3 personajes en un escenario haciendo una accion.",
+   "params": {
+    "setting": "room|office|lab|classroom|kitchen|bank|street|park",
+    "people": "1-3",
+    "action": "idle|talk|wave|look_up|point_up|surprised|think|walk",
+    "props": "lista de objetos opcional"
+   }
+  },
+  "globe_marker": {
+   "desc": "Globo terraqueo girando con un marcador brillante en una region.",
+   "params": {
+    "region": "pacific_south|pacific_north|atlantic|europe|asia|africa|north_america|south_america|antarctica|australia|india|mexico|arctic|middle_east",
+    "color": "gold|cyan|red"
+   }
+  },
+  "map_disc": {
+   "desc": "Disco-mapa (oceano o tierra) con marcador central, anillos y puntos unidos por lineas.",
+   "params": {
+    "terrain": "ocean|land|sand|snow",
+    "points": "0-5",
+    "lines": "true|false",
+    "point_prop": "island|house|building|tree|rock"
+   }
+  },
+  "object_showcase": {
+   "desc": "Uno o varios objetos sobre un pedestal o suelo, girando con luz de estudio.",
+   "params": {
+    "prop": "nombre de objeto",
+    "count": "1-5",
+    "ground": "pedestal|land|ocean|space|sand|snow|floor",
+    "color": "color",
+    "glow": "true|false"
+   }
+  },
+  "compare_bars": {
+   "desc": "Barras 3D comparando 2-5 valores a escala, con etiqueta y valor en texto 3D.",
+   "params": {
+    "values": "lista de numeros",
+    "colors": "lista gold|cyan|red|green",
+    "labels": "textos bajo cada barra (opcional)",
+    "texts": "texto del valor sobre cada barra (opcional, ej. '2,688 km')",
+    "props": "objeto encima de cada barra (opcional)"
+   }
+  },
+  "growth_chart": {
+   "desc": "Grafica 3D: barras, pilas de monedas o 1-2 lineas que se dibujan (finanzas). Los valores deben salir de los datos.",
+   "params": {
+    "values": "lista de numeros (una serie)",
+    "series": "o lista de {values, color, name}",
+    "kind": "bars|coins|line",
+    "color": "gold|green|red|cyan",
+    "reveal": "0-1 fraccion final dibujada (opcional)",
+    "labels": "[texto_inicio, texto_fin] bajo el eje"
+   }
+  },
+  "falling_objects": {
+   "desc": "Objetos cayendo (con o sin fuego) hacia oceano, tierra o una pila.",
+   "params": {
+    "prop": "nombre de objeto",
+    "count": "1-8",
+    "fire": "true|false",
+    "into": "ocean|land|none"
+   }
+  },
+  "cross_section": {
+   "desc": "Corte transversal (agua/tierra/hielo) con objetos enterrados o hundidos.",
+   "params": {
+    "layers": "water|earth|ice|rock (lista, de arriba a abajo)",
+    "buried_prop": "nombre",
+    "count": "1-6"
+   }
+  },
+  "space_scene": {
+   "desc": "Espacio: objeto en orbita sobre la Tierra (opcional astronauta saludando).",
+   "params": {
+    "prop": "iss|satellite|rocket|planet|moon",
+    "earth_below": "true|false",
+    "astronaut": "true|false"
+   }
+  },
+  "city_scene": {
+   "desc": "Ciudad low poly con coches moviendose (dia o noche).",
+   "params": {
+    "time": "day|night",
+    "cars": "true|false",
+    "highlight": "building|bank|none"
+   }
+  },
+  "vehicle_move": {
+   "desc": "Vehiculo en movimiento (carretera, cielo, agua o espacio).",
+   "params": {
+    "prop": "car|f1car|jet|rocket|boat|train",
+    "ground": "road|sky|ocean|space",
+    "color": "color"
+   }
+  },
+  "nature_scene": {
+   "desc": "Naturaleza: bosque, desierto, montana, volcan o isla, con animales opcionales.",
+   "params": {
+    "kind": "forest|desert|mountain|volcano|island|snow",
+    "animal": "dog|cat|cow|bird|fish|none",
+    "count": "0-5"
+   }
+  },
+  "crowd": {
+   "desc": "Grupo de personas (3-12); una puede destacar con luz.",
+   "params": {
+    "count": "3-12",
+    "highlight": "true|false",
+    "action": "idle|wave|look_up|talk|surprised"
+   }
+  },
+  "abstract_concept": {
+   "desc": "Simbolo grande al centro con pulsos de luz (idea, alerta, tiempo, salud...).",
+   "params": {
+    "prop": "brain|heart|clock|lightning|question|warning|moneybag|safe|coin|sun",
+    "color": "color"
+   }
+  },
+  "versus": {
+   "desc": "Dos objetos frente a frente en pedestales (comparacion A vs B).",
+   "params": {
+    "left": "objeto",
+    "right": "objeto",
+    "left_color": "color",
+    "right_color": "color"
+   }
+  },
+  "timeline": {
+   "desc": "Linea de tiempo 3D con marcadores (anios/fechas que salgan de facts).",
+   "params": {
+    "labels": "lista corta de textos (ej. anios)",
+    "prop": "objeto en cada marcador (opcional)"
+   }
+  }
+ },
+ "props": [
+  "agua",
+  "ajedrez",
+  "alcancia",
+  "alerta",
+  "arbol",
+  "arrow_down",
+  "arrow_up",
+  "atom",
+  "atomo",
+  "auto",
+  "avion",
+  "balance",
+  "balanza",
+  "banco",
+  "bank",
+  "barco",
+  "bird",
+  "boat",
+  "bolsa_dinero",
+  "book",
+  "boveda",
+  "brain",
+  "brujula",
+  "building",
+  "caja_fuerte",
+  "candado",
+  "car",
+  "casa",
+  "cat",
+  "celular",
+  "cerebro",
+  "chess",
+  "chip",
+  "clock",
+  "cloud",
+  "coche",
+  "cohete",
+  "coin",
+  "coins",
+  "compass",
+  "corazon",
+  "cow",
+  "dados",
+  "diamante",
+  "diamond",
+  "dice",
+  "dog",
+  "edificio",
+  "engranaje",
+  "escudo",
+  "estacion_espacial",
+  "eye",
+  "f1",
+  "f1car",
+  "fish",
+  "flask",
+  "flecha_abajo",
+  "flecha_arriba",
+  "foco",
+  "gato",
+  "gear",
+  "glass",
+  "globe",
+  "globo",
+  "gold_bar",
+  "gota",
+  "heart",
+  "hourglass",
+  "house",
+  "idea",
+  "isla",
+  "island",
+  "iss",
+  "jet",
+  "libro",
+  "lightbulb",
+  "lightning",
+  "lingotes",
+  "lock",
+  "luna",
+  "matraz",
+  "microscope",
+  "microscopio",
+  "moneda",
+  "monedas",
+  "moneybag",
+  "montana",
+  "moon",
+  "moto",
+  "motorcycle",
+  "mountain",
+  "nube",
+  "ojo",
+  "oro",
+  "pajaro",
+  "palm",
+  "palmera",
+  "pedestal",
+  "perro",
+  "pez",
+  "phone",
+  "piggybank",
+  "planet",
+  "planeta",
+  "pregunta",
+  "question",
+  "rayo",
+  "reloj",
+  "reloj_de_arena",
+  "roca",
+  "rock",
+  "rocket",
+  "safe",
+  "satelite",
+  "satellite",
+  "shield",
+  "sol",
+  "sun",
+  "train",
+  "tree",
+  "tren",
+  "vaca",
+  "vaso",
+  "vaso_de_agua",
+  "volcan",
+  "volcano",
+  "warning",
+  "water_drop"
+ ],
+ "regions": [
+  "africa",
+  "antarctica",
+  "arctic",
+  "asia",
+  "atlantic",
+  "australia",
+  "europe",
+  "india",
+  "mexico",
+  "middle_east",
+  "north_america",
+  "pacific_north",
+  "pacific_south",
+  "south_america"
+ ],
+ "overlays": {
+  "pill": {
+   "text": "texto corto",
+   "color": "gold|cyan|red|green|white",
+   "at": "segundo de aparicion"
+  },
+  "card": {
+   "label": "titulo",
+   "big": "cifra grande (debe estar en facts)",
+   "small": "subtitulo",
+   "color": "..."
+  },
+  "stamp": {
+   "text": "sello rojo",
+   "color": "red"
+  },
+  "label": {
+   "text": "etiqueta",
+   "x": "0-1080",
+   "y": "0-1920",
+   "color": "..."
+  },
+  "none": {}
+ }
+}

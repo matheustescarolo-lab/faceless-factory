@@ -1,0 +1,15 @@
+{"id": "cr13", "scenes": [
+ {"template": "ocean_boat", "params": {"action": "look_up"}, "overlay": {"type": "pill", "text": "PUNTO NEMO", "color": "gold", "at": 0.6}},
+ {"template": "globe_marker", "params": {"region": "pacific_south", "color": "gold"}, "overlay": {"type": "pill", "text": "PACÍFICO SUR", "color": "cyan"}},
+ {"template": "map_disc", "params": {"terrain": "ocean", "points": 3, "lines": "true", "point_prop": "island"}, "overlay": {"type": "pill", "text": "POLO DE INACCESIBILIDAD"}},
+ {"template": "map_disc", "params": {"terrain": "ocean", "points": 4, "lines": "true", "point_prop": "rock"},
+  "overlay": {"type": "card", "label": "TIERRA FIRME MÁS CERCANA", "big": "2,688 km", "small": "en cualquier dirección", "color": "cyan", "at": 0.6}},
+ {"template": "nature_scene", "params": {"kind": "island"}, "overlay": {"type": "pill", "text": "SIN HABITANTES PERMANENTES", "color": "cyan"}},
+ {"template": "ocean_boat", "params": {"action": "point_up"}, "overlay": {"type": "pill", "text": "MIRA HACIA ARRIBA", "at": 0.5}},
+ {"template": "space_scene", "params": {"prop": "iss", "astronaut": "true"}, "overlay": {"type": "card", "label": "ESTACIÓN ESPACIAL", "big": "400 km", "small": "sobre el Punto Nemo", "at": 0.8}},
+ {"template": "compare_bars", "params": {"values": [400, 2688], "colors": ["cyan", "gold"], "labels": ["Espacio", "Tierra"], "texts": ["400 km", "2,688 km"]}, "overlay": []},
+ {"template": "falling_objects", "params": {"prop": "satellite", "count": 5, "fire": "true", "into": "ocean"}, "overlay": {"type": "stamp", "text": "CEMENTERIO ESPACIAL", "at": 1.0}},
+ {"template": "cross_section", "params": {"layers": ["water", "water", "rock"], "buried_prop": "satellite", "count": 5}, "overlay": {"type": "pill", "text": "NAVES EN EL FONDO", "color": "cyan"}},
+ {"template": "space_scene", "params": {"prop": "iss"}, "overlay": {"type": "pill", "text": "PRÓXIMO VISITANTE: LA ESTACIÓN"}},
+ {"template": "globe_marker", "params": {"region": "pacific_south", "color": "gold"}, "overlay": {"type": "pill", "text": "GUARDA ESTE DATO", "at": 0.3}}
+]}

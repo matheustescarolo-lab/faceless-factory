@@ -287,6 +287,7 @@ def main() -> int:
     ap.add_argument("--refill-below", type=int, default=DEFAULT_REFILL_BELOW)
     ap.add_argument("--status", action="store_true")
     ap.add_argument("--retry-errors", action="store_true")
+    ap.add_argument("--force-id", default="", help="produce este tema aunque no sea el siguiente (p. ej. respaldo si fallo el 3D)")
     a = ap.parse_args()
 
     q = load_queue()
@@ -330,7 +331,10 @@ def main() -> int:
                     save_json(QUEUE, q)
                 except Exception as e:
                     log(STAGE, f"refill fallo: {str(e)[:200]}")
-            item = pick_next_pending(q)
+            forced = next((t for t in q["topics"] if t["id"] == a.force_id and t["status"] != "done"), None) if a.force_id else None
+            if a.force_id and not done and forced is None:
+                log(STAGE, f"--force-id {a.force_id}: no existe o ya esta publicado")
+            item = forced if (a.force_id and not done) else pick_next_pending(q)
             if item is None:
                 log(STAGE, "no hay temas pendientes")
                 break

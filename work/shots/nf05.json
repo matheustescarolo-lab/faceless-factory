@@ -1,0 +1,15 @@
+{"id": "nf05", "scenes": [
+ {"template": "versus", "params": {"left": "glass", "right": "diamond"}, "overlay": {"type": "pill", "text": "LA PARADOJA", "color": "gold"}},
+ {"template": "character_scene", "params": {"setting": "classroom", "people": 1, "action": "talk", "props": ["book"]},
+  "overlay": {"type": "card", "label": "ADAM SMITH", "big": "1776", "small": "La riqueza de las naciones", "color": "gold", "at": 0.4}},
+ {"template": "object_showcase", "params": {"prop": "glass", "glow": "true"}, "overlay": {"type": "pill", "text": "VALOR DE USO: ENORME", "color": "cyan"}},
+ {"template": "object_showcase", "params": {"prop": "diamond", "glow": "true"}, "overlay": {"type": "pill", "text": "VALOR DE MERCADO: UNA FORTUNA", "color": "gold"}},
+ {"template": "crowd", "params": {"count": 6, "action": "talk"}, "overlay": {"type": "card", "label": "UN SIGLO DE DUDA", "big": "~100 años", "small": "sin respuesta clara", "color": "cyan"}},
+ {"template": "timeline", "params": {"labels": ["1776", "1870"], "prop": "book"}, "overlay": {"type": "pill", "text": "1870: EL GIRO MARGINALISTA", "color": "gold"}},
+ {"template": "object_showcase", "params": {"prop": "balance"}, "overlay": {"type": "pill", "text": "TODA EL AGUA VS TODOS LOS DIAMANTES", "color": "cyan"}},
+ {"template": "object_showcase", "params": {"prop": "glass", "count": 1, "glow": "true"}, "overlay": {"type": "card", "label": "LA CLAVE", "big": "1 unidad más", "small": "es la que fija el precio", "color": "gold"}},
+ {"template": "object_showcase", "params": {"prop": "glass", "count": 5, "ground": "floor"}, "overlay": {"type": "pill", "text": "MUCHA AGUA = POCO VALOR EXTRA", "color": "cyan"}},
+ {"template": "object_showcase", "params": {"prop": "diamond", "count": 1, "glow": "true"}, "overlay": {"type": "pill", "text": "POCOS DIAMANTES = MUCHO VALOR", "color": "gold"}},
+ {"template": "nature_scene", "params": {"kind": "desert"}, "overlay": {"type": "stamp", "text": "EN EL DESIERTO"}},
+ {"template": "abstract_concept", "params": {"prop": "compass"}, "overlay": {"type": "pill", "text": "MANDA LA ESCASEZ MARGINAL", "color": "gold"}}
+]}

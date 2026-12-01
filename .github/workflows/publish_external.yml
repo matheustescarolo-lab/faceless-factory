@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       video_branch: {description: "rama con final.mp4", required: true}
+      video_repo: {description: "owner/repo de la rama del video (vacio = este repo)", required: false, default: ""}
       voice_branch: {description: "rama con storyboard.json", required: true}
       queue_id: {required: true}
 permissions:
@@ -29,7 +30,9 @@ jobs:
       - run: pip install requests python-dotenv
       - name: Traer video y guion
         run: |
-          git fetch -q --depth 1 origin "${{ github.event.inputs.video_branch }}" && git show FETCH_HEAD:final.mp4 > /tmp/final.mp4
+          VR="${{ github.event.inputs.video_repo }}"
+          if [ -n "$VR" ]; then SRC="https://github.com/$VR.git"; else SRC=origin; fi
+          git fetch -q --depth 1 "$SRC" "refs/heads/${{ github.event.inputs.video_branch }}" && git show FETCH_HEAD:final.mp4 > /tmp/final.mp4
           git fetch -q --depth 1 origin "${{ github.event.inputs.voice_branch }}" && git show FETCH_HEAD:storyboard.json > /tmp/storyboard.json
           ls -la /tmp/final.mp4
       - run: python scripts/publish_external.py /tmp/final.mp4 /tmp/storyboard.json ${{ github.event.inputs.queue_id }}
@@ -41,4 +44,18 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore: publicado ${{ github.event.inputs.queue_id }} (3D) [skip ci]"
             git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+      - name: Limpiar ramas temporales
+        if: success()
+        continue-on-error: true
+        env:
+          RENDER_TOKEN: ${{ secrets.RENDER_TOKEN }}
+        run: |
+          git push -q origin --delete "${{ github.event.inputs.voice_branch }}" || true
+          VR="${{ github.event.inputs.video_repo }}"
+          if [ -n "$VR" ] && [ -n "$RENDER_TOKEN" ]; then
+            J=$(echo "${{ github.event.inputs.video_branch }}" | sed 's/^final-/job-/')
+            for B in "${{ github.event.inputs.video_branch }}" "$J"; do
+              curl -s -X DELETE -H "Authorization: Bearer $RENDER_TOKEN" "https://api.github.com/repos/$VR/git/refs/heads/$B" > /dev/null || true
+            done
           fi
