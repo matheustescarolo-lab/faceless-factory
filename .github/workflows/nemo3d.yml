@@ -1,0 +1,52 @@
+name: nemo3d
+# Renderiza las 12 escenas 3D del video Punto Nemo en paralelo y guarda los mp4 en una rama nueva. No publica.
+on:
+  workflow_dispatch:
+    inputs:
+      samples: {default: "12"}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {s: 0, t: 105}
+          - {s: 1, t: 80}
+          - {s: 2, t: 82}
+          - {s: 3, t: 121}
+          - {s: 4, t: 92}
+          - {s: 5, t: 93}
+          - {s: 6, t: 126}
+          - {s: 7, t: 92}
+          - {s: 8, t: 114}
+          - {s: 9, t: 96}
+          - {s: 10, t: 100}
+          - {s: 11, t: 144}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install bpy==5.3.0
+      - run: python pilot3d/nemo.py ${{ matrix.s }} ${{ matrix.t }} frames ${{ github.event.inputs.samples }} | grep -E "^frame|Error" | tail -5
+      - run: |
+          S=$(printf %02d ${{ matrix.s }})
+          ffmpeg -v error -y -framerate 24 -start_number 0 -i frames/n${S}_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 16 -preset veryfast n${S}.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: "n${{ matrix.s }}", path: "n*.mp4"}
+  collect:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: out, merge-multiple: true}
+      - run: |
+          cd out && ls -la && git init -q && git checkout -q -b n
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add *.mp4 && git commit -qm "nemo3d ${{ github.run_id }}"
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/nemo3d-${{ github.run_id }}
