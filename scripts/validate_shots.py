@@ -7,7 +7,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CAT = json.loads((ROOT / "pipeline" / "data" / "render_catalog.json").read_text(encoding="utf-8"))
-TPL, PROPS, REG = CAT["templates"], set(CAT["props"]), set(CAT.get("regions", []))
+TPL, REG = CAT["templates"], set(CAT.get("regions", []))
+PROPS = set(CAT["props"]) | set(CAT.get("groups", {})) | set(CAT.get("lib_keys", []))
 OVER = set(CAT["overlays"])
 COLORS = {"gold", "cyan", "red", "green", "white", "purple"}
 
@@ -41,10 +42,10 @@ def check(path: Path) -> list[str]:
         if t and t not in TPL:
             errs.append(f"escena {i}: plantilla '{t}' no existe")
         p = sh.get("params", {}) or {}
-        for k in ("prop", "left", "right", "buried_prop", "point_prop", "animal"):
+        for k in ("prop", "left", "right", "buried_prop", "point_prop", "animal", "group"):
             if k in p and p[k] not in PROPS and p[k] != "none":
                 errs.append(f"escena {i}: objeto '{p[k]}' no existe (ver catalogo o agregar con add-asset)")
-        for k in ("props",):
+        for k in ("props", "items", "vehicles"):
             for x in p.get(k, []) or []:
                 if x not in PROPS:
                     errs.append(f"escena {i}: objeto '{x}' no existe")

@@ -21,7 +21,7 @@ from common import ROOT, WORK, load_json, log, save_json  # noqa: E402
 STAGE = "build_job"
 CATALOG = load_json(ROOT / "pipeline" / "data" / "render_catalog.json", {}) or {}
 TEMPLATES = set(CATALOG.get("templates", {}))
-PROPS = set(CATALOG.get("props", []))
+PROPS = set(CATALOG.get("props", [])) | set(CATALOG.get("groups", {})) | set(CATALOG.get("lib_keys", []))
 
 
 def strip(t: str) -> str:
@@ -40,7 +40,23 @@ def money(data: dict, v: float) -> str:
 
 # ---------------- elegir plantilla por palabras clave ----------------
 # (palabras, plantilla, params). Se revisan en orden; gana la primera que coincida con tags/headline.
+ANIMALS = {"perro": "dog", "perros": "dog", "gato": "cat", "gatos": "cat", "caballo": "horse", "caballos": "horse", "vaca": "cow", "vacas": "cow",
+           "cerdo": "pig", "oveja": "sheep", "gallina": "chicken", "ciervo": "deer", "zorro": "fox", "lobo": "wolf", "lobos": "wolf", "oso": "bear",
+           "elefante": "elephant", "elefantes": "elephant", "jirafa": "giraffe", "leon": "lion", "pinguino": "penguin", "pinguinos": "penguin",
+           "dinosaurio": "dinosaur", "dinosaurios": "dinosaur", "mono": "monkey", "conejo": "rabbit", "rana": "frog", "serpiente": "snake",
+           "abeja": "bee", "abejas": "bee", "hormiga": "spider", "pato": "duck"}
+SEA = {"tiburon": "shark", "tiburones": "shark", "ballena": "whale", "ballenas": "whale", "delfin": "dolphin", "pulpo": "octopus",
+       "pez": "fish", "peces": "fish", "arrecife": "fish", "coral": "fish"}
 RULES: list[tuple[tuple[str, ...], str, dict]] = [
+    (tuple(SEA), "underwater", {"animal": "auto_sea", "count": 5}),
+    (tuple(ANIMALS), "animal_scene", {"animal": "auto_animal", "count": 3, "action": "walk"}),
+    (("granja", "campo", "agricultura", "cosecha"), "animal_scene", {"animal": "cow", "count": 3, "terrain": "farm", "action": "eat"}),
+    (("trafico", "calle", "transito", "uber", "transporte"), "traffic", {"vehicles": ["car", "taxi", "bus", "car", "truck"]}),
+    (("nave_espacial", "naves", "alienigena", "ovni", "marte"), "space_fleet", {"prop": "spaceship", "count": 3}),
+    (("comida", "restaurante", "cocina", "dieta", "nutricion", "hamburguesa", "pizza", "fruta"), "table_spread",
+     {"items": ["apple", "bread", "cheese", "coffee"], "setting": "kitchen"}),
+    (("hogar", "casa_por_dentro", "familia", "sala", "renta", "departamento"), "interior", {"kind": "living", "people": 2, "action": "talk"}),
+    (("oficina", "empleo", "jefe", "empresa", "salario", "productividad"), "interior", {"kind": "office", "people": 1, "action": "talk"}),
     (("estacion_espacial", "iss", "astronauta"), "space_scene", {"prop": "iss", "astronaut": "true"}),
     (("satelite", "orbita", "gps"), "space_scene", {"prop": "satellite"}),
     (("cohete", "apolo", "lanzamiento"), "vehicle_move", {"prop": "rocket", "ground": "space"}),
@@ -134,6 +150,10 @@ def auto_pick(sc: dict, idx: int, prev: str | None, category: str) -> tuple[str,
         cands.append(("object_showcase", {"prop": "coins", "count": 3}))
     cands += FALLBACKS[idx % len(FALLBACKS):] + FALLBACKS[: idx % len(FALLBACKS)]
     tpl, params = next(((t, p) for t, p in cands if t != prev), cands[0])
+    if params.get("animal") == "auto_sea":
+        params["animal"] = next((v for w, v in SEA.items() if w in tagset), "fish")
+    if params.get("animal") == "auto_animal":
+        params["animal"] = next((v for w, v in ANIMALS.items() if w in tagset), "dog")
     if params.get("region") == "auto":
         params["region"] = next((r for w, r in REGION_WORDS.items() if w in tagset), SCRIPT_REGION[0])
     if tpl == "character_scene":

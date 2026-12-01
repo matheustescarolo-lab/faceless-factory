@@ -16,6 +16,14 @@ automática.
 ```
 
 - Plantillas, parámetros, objetos y regiones válidos: `pipeline/data/render_catalog.json`.
+- **Biblioteca 3D (7,467 modelos CC0 de Kenney, Quaternius y KayKit):** en cualquier parámetro de objeto se puede usar
+  - un **grupo** (`car`, `dog`, `tree`, `pizza`, `spaceship`… lista en `groups` del catálogo; también en español: `perro`, `pizza`, `nave`): el motor elige una variante distinta en cada video;
+  - o un **modelo exacto** (`kenney-car/taxi`, `quaternius-animals/horse`; lista en `lib_keys`).
+  - Para ver cómo se ve cada modelo: hojas de contacto en faceless-render, `assets/lib/sheets/<paquete>.jpg`.
+- Plantillas que aprovechan la biblioteca: `animal_scene` (animales animados), `traffic`, `table_spread` (comida/objetos en una mesa),
+  `interior` (sala, oficina o recámara amueblada), `underwater` (peces, tiburones, ballenas), `space_fleet` (naves).
+- Personas: `"people_style": "lib"` usa personajes animados de la biblioteca; `"toon"` usa los muñecos propios con cara animada.
+  Si no se pone, se elige uno por video.
 - Overlays: `pill {text,color}`, `card {label,big,small,color}`, `stamp {text}`, `label {text,x,y,color}`, o `[]`
   para ninguno. Se puede pasar una lista de varios. `at` = segundo en que aparece. Colores: gold, cyan, red, green, white.
 - **Cifras:** todo número en un overlay o en `values` debe estar en `facts` o en la narración del guion. Si no, se descarta.
