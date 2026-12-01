@@ -190,9 +190,14 @@
       "category": "lugares",
       "angle_hint": "A 2,688 km de la isla más cercana vs 400 km de los astronautas de la Estación Espacial",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "done",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 0,
+      "finished_at": "2026-12-01T06:54:31+00:00",
+      "error": null,
+      "title": "Punto Nemo: donde los humanos más cercanos están en el espacio",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf05",
