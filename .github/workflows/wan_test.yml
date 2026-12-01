@@ -1,0 +1,41 @@
+name: wan-test
+# Prueba de Wan 2.2 en Modal: anima 4 imagenes de la biblioteca y guarda los clips en una rama nueva wan-test-<run_id>.
+# No publica nada.
+on:
+  workflow_dispatch:
+    inputs:
+      width: {default: "480"}
+      height: {default: "832"}
+      steps: {default: "4"}
+      gpu: {default: "A100-80GB"}
+permissions:
+  contents: write
+jobs:
+  wan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      WAN_GPU: ${{ github.event.inputs.gpu }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install modal
+      - name: Generar clips en Modal
+        run: |
+          modal run modal_wan/wan_app.py::main --jobs modal_wan/test_jobs.json --out wan_out \
+            --width ${{ github.event.inputs.width }} --height ${{ github.event.inputs.height }} --steps ${{ github.event.inputs.steps }}
+          ls -la wan_out
+      - name: Guardar clips en una rama nueva
+        run: |
+          git config user.name "faceless-bot"
+          git config user.email "faceless-bot@users.noreply.github.com"
+          mkdir -p /tmp/o && cp wan_out/*.mp4 /tmp/o/
+          git checkout --orphan wan-out
+          git rm -rq --cached . && rm -rf ./* .github
+          cp /tmp/o/*.mp4 .
+          git add *.mp4 && git commit -qm "wan test $(date -u +%FT%H%M) ${{ github.event.inputs.width }}x${{ github.event.inputs.height }}"
+          git push origin HEAD:wan-test-${{ github.run_id }}

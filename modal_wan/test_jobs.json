@@ -1,0 +1,10 @@
+[
+ {"name": "t1_ventana", "image": "renderer/public/library/207_lp_cr05_ventanas_ovaladas.webp",
+  "prompt": "low poly 3D airplane window, fluffy clouds drifting slowly past outside the window, soft sunlight flickering, gentle slow camera push-in, stylized toy-like render, smooth motion"},
+ {"name": "t2_jet", "image": "renderer/public/library/208_lp_cr05_primer_jet.webp",
+  "prompt": "low poly 3D jet airliner flying forward through starry night sky, engine glow pulsing, light contrail, slight camera tracking shot, stylized toy-like render, smooth motion"},
+ {"name": "t3_tragedia", "image": "renderer/public/library/210_lp_cr05_tragedia_en_1954.webp",
+  "prompt": "low poly 3D storm cloud slowly cracking apart, glowing red crack spreading, small debris floating, dramatic slow camera orbit, stylized toy-like render"},
+ {"name": "t4_curva", "image": "renderer/public/library/214_lp_cr05_la_curva_salva.webp",
+  "prompt": "glowing low poly rings slowly rotating and pulsing with light, energy flowing smoothly around the curve, slow camera push-in, stylized toy-like render"}
+]
