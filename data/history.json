@@ -209,6 +209,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-01T16:22:58+00:00",
+      "topic": "La paradoja del agua y los diamantes que desconcertó a los economistas",
+      "title": "Por qué un diamante cuesta más que el agua vital",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "kfnDNfo0PS0",
+          "facebook": "1697737821944310",
+          "instagram": "17911901181668796"
+        },
+        "errors": {}
+      }
     }
   ]
 }

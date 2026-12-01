@@ -205,11 +205,16 @@
       "script_type": "factual_verified",
       "topic": "La paradoja del agua y los diamantes que desconcertó a los economistas",
       "angle_hint": "Adam Smith la planteó en 1776 y la utilidad marginal de 1870 explicó por qué el precio depende de la escasez",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "created_at": "2026-11-27T20:16:53+00:00",
       "rendering_at": "2026-12-01T16:08:35+00:00",
-      "render_job": "job-nf05-46687277988"
+      "render_job": "job-nf05-46687277988",
+      "finished_at": "2026-12-01T16:22:58+00:00",
+      "error": null,
+      "title": "Por qué un diamante cuesta más que el agua vital",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "cr17",
