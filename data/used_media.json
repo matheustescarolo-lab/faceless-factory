@@ -101,6 +101,26 @@
         "cf_seed06_s12",
         "cf_seed06_s13"
       ]
+    },
+    {
+      "video_id": "nf03",
+      "topic": "El sesgo de supervivencia: la lección de los aviones de la Segunda Guerra",
+      "palette_id": "royal_violet",
+      "date": "2026-12-01T00:08:27+00:00",
+      "images": [
+        "cf_nf03_s1",
+        "cf_nf03_s2",
+        "cf_nf03_s3",
+        "cf_nf03_s4",
+        "cf_nf03_s5",
+        "cf_nf03_s6",
+        "cf_nf03_s7",
+        "cf_nf03_s8",
+        "cf_nf03_s9",
+        "cf_nf03_s10",
+        "cf_nf03_s11",
+        "cf_nf03_s12"
+      ]
     }
   ]
 }

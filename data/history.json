@@ -174,6 +174,25 @@
           "instagram": "Instagram no publico tras 3 intentos: contenedor IN_PROGRESS: In Progress: Media is still being processed."
         }
       }
+    },
+    {
+      "date": "2026-12-01T00:16:07+00:00",
+      "topic": "El sesgo de supervivencia: la lección de los aviones de la Segunda Guerra",
+      "title": "El sesgo de supervivencia que salvó a miles de pilotos",
+      "source": "queue",
+      "source_url": null,
+      "outlier_score": null,
+      "duration": 57.8,
+      "vision_score": null,
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "T8ruMXg0hxs",
+          "facebook": "1773483534338201",
+          "instagram_pending": "18086494973418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
