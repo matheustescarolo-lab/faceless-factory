@@ -1,0 +1,348 @@
+{
+  "topic": "El Punto Nemo: el lugar del océano donde los humanos más cercanos están en el espacio",
+  "topic_id": "cr13",
+  "category": "lugares",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Punto Nemo: donde los humanos más cercanos están en el espacio",
+  "caption": "2,688 km hasta tierra firme, pero solo 400 km hasta los astronautas arriba 🌊🛰️",
+  "hashtags": [
+    "#lugares",
+    "#geografia",
+    "#oceano",
+    "#espacio",
+    "#curiosidades"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "velvet_teal",
+    "name": "Velvet Teal",
+    "bgTop": "#071b24",
+    "bgBottom": "#134e5e",
+    "surface": "#0d2d3b",
+    "gridColor": "rgba(94,234,212,0.30)",
+    "glowColor": "rgba(250,204,21,0.18)",
+    "cubeColors": [
+      "#FACC15",
+      "#5EEAD4",
+      "#FB7185",
+      "#A78BFA"
+    ],
+    "accent": "#FACC15",
+    "win": "#5EEAD4",
+    "lose": "#FB7185",
+    "neutral": "#A78BFA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#051218",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FACC15",
+    "subtitleBg": "rgba(5,18,24,0.54)",
+    "subtitleStyle": "pill",
+    "transition": "flip"
+  },
+  "facts": [
+    {
+      "claim": "El Punto Nemo en el Pacífico Sur está a 2,688 km de la tierra firme más cercana en cualquier dirección",
+      "value": "2,688 km",
+      "source_url": "https://www.britannica.com/place/Point-Nemo"
+    },
+    {
+      "claim": "Cuando la Estación Espacial Internacional pasa encima, los astronautas están a unos 400 km de distancia",
+      "value": "400 km",
+      "source_url": "https://oceanservice.noaa.gov/facts/nemo.html"
+    },
+    {
+      "claim": "Por su aislamiento extremo se usa como cementerio de satélites y naves espaciales fuera de servicio",
+      "value": "cementerio espacial",
+      "source_url": "https://oceanservice.noaa.gov/facts/nemo.html"
+    }
+  ],
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL LUGAR MÁS SOLO",
+      "narration": "Existe un punto del océano donde tus vecinos más cercanos están en el espacio.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el lugar más solo",
+      "visual_tags": [
+        "oceano",
+        "soledad",
+        "mundo",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PUNTO NEMO"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 3.991,
+      "start": 0.0,
+      "duration": 4.371
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PACÍFICO SUR",
+      "narration": "Se llama Punto Nemo y queda perdido en mitad del Pacífico Sur.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for pacífico sur",
+      "visual_tags": [
+        "mapa",
+        "pacifico",
+        "mar",
+        "lugares"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 4.521,
+      "audio_dur": 3.014,
+      "start": 4.371,
+      "duration": 3.294
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "POLO DE INACCESIBILIDAD",
+      "narration": "Es el sitio del planeta más alejado de cualquier costa o isla.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for polo de inaccesibilidad",
+      "visual_tags": [
+        "isla",
+        "brujula",
+        "geografia",
+        "lugares"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 7.815,
+      "audio_dur": 3.131,
+      "start": 7.665,
+      "duration": 3.41
+    },
+    {
+      "id": "s4",
+      "visual_mode": "full_chart",
+      "headline": "LEJOS DE TODO",
+      "narration": "La tierra firme más cercana está a 2,688 kilómetros en cualquier dirección.",
+      "sfx": "pop",
+      "type": "stat",
+      "data": {
+        "value": 2688.0,
+        "prefix": "",
+        "suffix": " km",
+        "decimals": 0,
+        "label": "km a tierra",
+        "raw": false
+      },
+      "audio_start": 11.225,
+      "audio_dur": 4.749,
+      "start": 11.075,
+      "duration": 5.029
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ISLAS DESIERTAS",
+      "narration": "Y ni siquiera esas tres islas diminutas tienen habitantes permanentes.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for islas desiertas",
+      "visual_tags": [
+        "roca",
+        "oceano",
+        "aislamiento",
+        "lugares"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 16.254,
+      "audio_dur": 3.518,
+      "start": 16.104,
+      "duration": 3.798
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MIRA HACIA ARRIBA",
+      "narration": "Pero varias veces al día pasa algo insólito justo sobre esas aguas.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for mira hacia arriba",
+      "visual_tags": [
+        "cielo",
+        "estrellas",
+        "espacio",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 20.052,
+      "audio_dur": 3.588,
+      "start": 19.902,
+      "duration": 3.868
+    },
+    {
+      "id": "s7",
+      "visual_mode": "full_chart",
+      "headline": "ASTRONAUTAS ARRIBA",
+      "narration": "Cuando cruza la Estación Espacial Internacional, sus tripulantes están a 400 kilómetros.",
+      "sfx": "riser",
+      "type": "stat",
+      "data": {
+        "value": 400.0,
+        "prefix": "",
+        "suffix": " km",
+        "decimals": 0,
+        "label": "km en órbita",
+        "raw": false
+      },
+      "audio_start": 23.92,
+      "audio_dur": 4.952,
+      "start": 23.77,
+      "duration": 5.233
+    },
+    {
+      "id": "s8",
+      "visual_mode": "full_chart",
+      "headline": "TIERRA VS ESPACIO",
+      "narration": "Un barco ahí está casi siete veces más cerca del espacio que de tierra.",
+      "sfx": "impact",
+      "type": "bar_chart",
+      "data": {
+        "prefix": "",
+        "suffix": " km",
+        "bars": [
+          {
+            "label": "Espacio",
+            "value": 400.0,
+            "color": "#A78BFA"
+          },
+          {
+            "label": "Tierra",
+            "value": 2688.0,
+            "color": "#5EEAD4"
+          }
+        ]
+      },
+      "audio_start": 29.153,
+      "audio_dur": 3.546,
+      "start": 29.003,
+      "duration": 3.826
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CEMENTERIO ESPACIAL",
+      "narration": "Por estar tan lejos de rutas, las agencias espaciales lo eligieron como vertedero.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for cementerio espacial",
+      "visual_tags": [
+        "satelite",
+        "caida",
+        "espacio",
+        "lugares"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 32.979,
+      "audio_dur": 4.267,
+      "start": 32.829,
+      "duration": 4.717
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "NAVES EN EL FONDO",
+      "narration": "Decenas de satélites y viejas estaciones descansan hoy en su fondo marino.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for naves en el fondo",
+      "visual_tags": [
+        "submarino",
+        "abismo",
+        "mar",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 37.696,
+      "audio_dur": 3.721,
+      "start": 37.546,
+      "duration": 4.0
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRÓXIMO VISITANTE",
+      "narration": "Incluso la propia Estación Espacial descenderá ahí al terminar su misión.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for próximo visitante",
+      "visual_tags": [
+        "estacion_espacial",
+        "futuro",
+        "orbita",
+        "lugares"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 41.696,
+      "audio_dur": 3.688,
+      "start": 41.546,
+      "duration": 4.138
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "A veces lo más cercano no está en el horizonte, sino arriba. Guárdalo.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "globo",
+        "curiosidades",
+        "lugares"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "data": {},
+      "audio_start": 45.834,
+      "audio_dur": 4.636,
+      "start": 45.684,
+      "duration": 5.986
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 51.67
+}

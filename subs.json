@@ -1,0 +1,739 @@
+{
+  "words": [
+    {
+      "text": "Existe",
+      "start": 0.42,
+      "end": 0.62
+    },
+    {
+      "text": "un",
+      "start": 0.62,
+      "end": 0.78
+    },
+    {
+      "text": "punto",
+      "start": 0.78,
+      "end": 1.0
+    },
+    {
+      "text": "del",
+      "start": 1.0,
+      "end": 1.24
+    },
+    {
+      "text": "océano",
+      "start": 1.24,
+      "end": 1.58
+    },
+    {
+      "text": "donde",
+      "start": 1.58,
+      "end": 1.88
+    },
+    {
+      "text": "tus",
+      "start": 1.88,
+      "end": 2.1
+    },
+    {
+      "text": "vecinos",
+      "start": 2.1,
+      "end": 2.44
+    },
+    {
+      "text": "más",
+      "start": 2.44,
+      "end": 2.68
+    },
+    {
+      "text": "cercanos",
+      "start": 2.68,
+      "end": 3.12
+    },
+    {
+      "text": "están",
+      "start": 3.12,
+      "end": 3.42
+    },
+    {
+      "text": "en",
+      "start": 3.42,
+      "end": 3.56
+    },
+    {
+      "text": "el",
+      "start": 3.56,
+      "end": 3.68
+    },
+    {
+      "text": "espacio.",
+      "start": 3.68,
+      "end": 4.08
+    },
+    {
+      "text": "Se",
+      "start": 4.521,
+      "end": 4.68
+    },
+    {
+      "text": "llama",
+      "start": 4.68,
+      "end": 4.86
+    },
+    {
+      "text": "Punto",
+      "start": 4.86,
+      "end": 5.22
+    },
+    {
+      "text": "Nemo",
+      "start": 5.22,
+      "end": 5.48
+    },
+    {
+      "text": "y",
+      "start": 5.48,
+      "end": 5.58
+    },
+    {
+      "text": "queda",
+      "start": 5.58,
+      "end": 5.76
+    },
+    {
+      "text": "perdido",
+      "start": 5.76,
+      "end": 6.1
+    },
+    {
+      "text": "en",
+      "start": 6.1,
+      "end": 6.26
+    },
+    {
+      "text": "mitad",
+      "start": 6.26,
+      "end": 6.46
+    },
+    {
+      "text": "del",
+      "start": 6.46,
+      "end": 6.68
+    },
+    {
+      "text": "Pacífico",
+      "start": 6.68,
+      "end": 7.2
+    },
+    {
+      "text": "Sur.",
+      "start": 7.2,
+      "end": 7.38
+    },
+    {
+      "text": "Es",
+      "start": 7.815,
+      "end": 7.98
+    },
+    {
+      "text": "el",
+      "start": 7.98,
+      "end": 8.1
+    },
+    {
+      "text": "sitio",
+      "start": 8.1,
+      "end": 8.34
+    },
+    {
+      "text": "del",
+      "start": 8.34,
+      "end": 8.52
+    },
+    {
+      "text": "planeta",
+      "start": 8.52,
+      "end": 8.78
+    },
+    {
+      "text": "más",
+      "start": 8.78,
+      "end": 9.1
+    },
+    {
+      "text": "alejado",
+      "start": 9.1,
+      "end": 9.54
+    },
+    {
+      "text": "de",
+      "start": 9.54,
+      "end": 9.68
+    },
+    {
+      "text": "cualquier",
+      "start": 9.68,
+      "end": 9.98
+    },
+    {
+      "text": "costa",
+      "start": 9.98,
+      "end": 10.38
+    },
+    {
+      "text": "o",
+      "start": 10.38,
+      "end": 10.5
+    },
+    {
+      "text": "isla.",
+      "start": 10.5,
+      "end": 10.76
+    },
+    {
+      "text": "La",
+      "start": 11.24,
+      "end": 11.38
+    },
+    {
+      "text": "tierra",
+      "start": 11.38,
+      "end": 11.62
+    },
+    {
+      "text": "firme",
+      "start": 11.62,
+      "end": 11.98
+    },
+    {
+      "text": "más",
+      "start": 11.98,
+      "end": 12.14
+    },
+    {
+      "text": "cercana",
+      "start": 12.14,
+      "end": 12.58
+    },
+    {
+      "text": "está",
+      "start": 12.58,
+      "end": 12.92
+    },
+    {
+      "text": "a",
+      "start": 12.92,
+      "end": 13.06
+    },
+    {
+      "text": "2,688",
+      "start": 13.06,
+      "end": 14.1
+    },
+    {
+      "text": "kilómetros",
+      "start": 14.1,
+      "end": 14.72
+    },
+    {
+      "text": "en",
+      "start": 14.72,
+      "end": 14.94
+    },
+    {
+      "text": "cualquier",
+      "start": 14.94,
+      "end": 15.24
+    },
+    {
+      "text": "dirección.",
+      "start": 15.24,
+      "end": 15.74
+    },
+    {
+      "text": "Y",
+      "start": 16.28,
+      "end": 16.36
+    },
+    {
+      "text": "ni",
+      "start": 16.36,
+      "end": 16.46
+    },
+    {
+      "text": "siquiera",
+      "start": 16.46,
+      "end": 16.82
+    },
+    {
+      "text": "esas",
+      "start": 16.82,
+      "end": 17.04
+    },
+    {
+      "text": "tres",
+      "start": 17.04,
+      "end": 17.26
+    },
+    {
+      "text": "islas",
+      "start": 17.26,
+      "end": 17.58
+    },
+    {
+      "text": "diminutas",
+      "start": 17.58,
+      "end": 18.14
+    },
+    {
+      "text": "tienen",
+      "start": 18.14,
+      "end": 18.4
+    },
+    {
+      "text": "habitantes",
+      "start": 18.4,
+      "end": 18.86
+    },
+    {
+      "text": "permanentes.",
+      "start": 18.86,
+      "end": 19.5
+    },
+    {
+      "text": "Pero",
+      "start": 20.052,
+      "end": 20.2
+    },
+    {
+      "text": "varias",
+      "start": 20.2,
+      "end": 20.44
+    },
+    {
+      "text": "veces",
+      "start": 20.44,
+      "end": 20.74
+    },
+    {
+      "text": "al",
+      "start": 20.74,
+      "end": 20.96
+    },
+    {
+      "text": "día",
+      "start": 20.96,
+      "end": 21.1
+    },
+    {
+      "text": "pasa",
+      "start": 21.1,
+      "end": 21.4
+    },
+    {
+      "text": "algo",
+      "start": 21.4,
+      "end": 21.72
+    },
+    {
+      "text": "insólito",
+      "start": 21.72,
+      "end": 22.14
+    },
+    {
+      "text": "justo",
+      "start": 22.14,
+      "end": 22.5
+    },
+    {
+      "text": "sobre",
+      "start": 22.5,
+      "end": 22.84
+    },
+    {
+      "text": "esas",
+      "start": 22.84,
+      "end": 23.06
+    },
+    {
+      "text": "aguas.",
+      "start": 23.06,
+      "end": 23.52
+    },
+    {
+      "text": "Cuando",
+      "start": 23.94,
+      "end": 24.16
+    },
+    {
+      "text": "cruza",
+      "start": 24.16,
+      "end": 24.46
+    },
+    {
+      "text": "la",
+      "start": 24.46,
+      "end": 24.58
+    },
+    {
+      "text": "Estación",
+      "start": 24.58,
+      "end": 24.92
+    },
+    {
+      "text": "Espacial",
+      "start": 24.92,
+      "end": 25.38
+    },
+    {
+      "text": "Internacional,",
+      "start": 25.38,
+      "end": 26.1
+    },
+    {
+      "text": "sus",
+      "start": 26.44,
+      "end": 26.6
+    },
+    {
+      "text": "tripulantes",
+      "start": 26.6,
+      "end": 27.1
+    },
+    {
+      "text": "están",
+      "start": 27.1,
+      "end": 27.44
+    },
+    {
+      "text": "a",
+      "start": 27.44,
+      "end": 27.56
+    },
+    {
+      "text": "400",
+      "start": 27.56,
+      "end": 28.08
+    },
+    {
+      "text": "kilómetros.",
+      "start": 28.08,
+      "end": 28.62
+    },
+    {
+      "text": "Un",
+      "start": 29.153,
+      "end": 29.3
+    },
+    {
+      "text": "barco",
+      "start": 29.3,
+      "end": 29.58
+    },
+    {
+      "text": "ahí",
+      "start": 29.58,
+      "end": 29.76
+    },
+    {
+      "text": "está",
+      "start": 29.76,
+      "end": 29.98
+    },
+    {
+      "text": "casi",
+      "start": 29.98,
+      "end": 30.22
+    },
+    {
+      "text": "siete",
+      "start": 30.22,
+      "end": 30.56
+    },
+    {
+      "text": "veces",
+      "start": 30.56,
+      "end": 30.82
+    },
+    {
+      "text": "más",
+      "start": 30.82,
+      "end": 31.08
+    },
+    {
+      "text": "cerca",
+      "start": 31.08,
+      "end": 31.4
+    },
+    {
+      "text": "del",
+      "start": 31.4,
+      "end": 31.58
+    },
+    {
+      "text": "espacio",
+      "start": 31.58,
+      "end": 31.92
+    },
+    {
+      "text": "que",
+      "start": 31.92,
+      "end": 32.12
+    },
+    {
+      "text": "de",
+      "start": 32.12,
+      "end": 32.24
+    },
+    {
+      "text": "tierra.",
+      "start": 32.24,
+      "end": 32.52
+    },
+    {
+      "text": "Por",
+      "start": 32.979,
+      "end": 33.1
+    },
+    {
+      "text": "estar",
+      "start": 33.1,
+      "end": 33.34
+    },
+    {
+      "text": "tan",
+      "start": 33.34,
+      "end": 33.54
+    },
+    {
+      "text": "lejos",
+      "start": 33.54,
+      "end": 33.82
+    },
+    {
+      "text": "de",
+      "start": 33.82,
+      "end": 33.98
+    },
+    {
+      "text": "rutas,",
+      "start": 33.98,
+      "end": 34.4
+    },
+    {
+      "text": "las",
+      "start": 34.7,
+      "end": 34.8
+    },
+    {
+      "text": "agencias",
+      "start": 34.8,
+      "end": 35.18
+    },
+    {
+      "text": "espaciales",
+      "start": 35.18,
+      "end": 35.88
+    },
+    {
+      "text": "lo",
+      "start": 35.88,
+      "end": 35.98
+    },
+    {
+      "text": "eligieron",
+      "start": 35.98,
+      "end": 36.38
+    },
+    {
+      "text": "como",
+      "start": 36.38,
+      "end": 36.58
+    },
+    {
+      "text": "vertedero.",
+      "start": 36.58,
+      "end": 37.1
+    },
+    {
+      "text": "Decenas",
+      "start": 37.78,
+      "end": 38.06
+    },
+    {
+      "text": "de",
+      "start": 38.06,
+      "end": 38.24
+    },
+    {
+      "text": "satélites",
+      "start": 38.24,
+      "end": 38.66
+    },
+    {
+      "text": "y",
+      "start": 38.66,
+      "end": 38.86
+    },
+    {
+      "text": "viejas",
+      "start": 38.86,
+      "end": 39.12
+    },
+    {
+      "text": "estaciones",
+      "start": 39.12,
+      "end": 39.56
+    },
+    {
+      "text": "descansan",
+      "start": 39.56,
+      "end": 40.24
+    },
+    {
+      "text": "hoy",
+      "start": 40.24,
+      "end": 40.4
+    },
+    {
+      "text": "en",
+      "start": 40.4,
+      "end": 40.52
+    },
+    {
+      "text": "su",
+      "start": 40.52,
+      "end": 40.66
+    },
+    {
+      "text": "fondo",
+      "start": 40.66,
+      "end": 40.84
+    },
+    {
+      "text": "marino.",
+      "start": 40.84,
+      "end": 41.26
+    },
+    {
+      "text": "Incluso",
+      "start": 41.72,
+      "end": 42.12
+    },
+    {
+      "text": "la",
+      "start": 42.12,
+      "end": 42.22
+    },
+    {
+      "text": "propia",
+      "start": 42.22,
+      "end": 42.5
+    },
+    {
+      "text": "Estación",
+      "start": 42.5,
+      "end": 42.9
+    },
+    {
+      "text": "Espacial",
+      "start": 42.9,
+      "end": 43.36
+    },
+    {
+      "text": "descenderá",
+      "start": 43.36,
+      "end": 43.98
+    },
+    {
+      "text": "ahí",
+      "start": 43.98,
+      "end": 44.18
+    },
+    {
+      "text": "al",
+      "start": 44.18,
+      "end": 44.3
+    },
+    {
+      "text": "terminar",
+      "start": 44.3,
+      "end": 44.64
+    },
+    {
+      "text": "su",
+      "start": 44.64,
+      "end": 44.86
+    },
+    {
+      "text": "misión.",
+      "start": 44.86,
+      "end": 45.18
+    },
+    {
+      "text": "A",
+      "start": 45.86,
+      "end": 45.94
+    },
+    {
+      "text": "veces",
+      "start": 45.94,
+      "end": 46.12
+    },
+    {
+      "text": "lo",
+      "start": 46.12,
+      "end": 46.32
+    },
+    {
+      "text": "más",
+      "start": 46.32,
+      "end": 46.46
+    },
+    {
+      "text": "cercano",
+      "start": 46.46,
+      "end": 46.9
+    },
+    {
+      "text": "no",
+      "start": 46.9,
+      "end": 47.06
+    },
+    {
+      "text": "está",
+      "start": 47.06,
+      "end": 47.3
+    },
+    {
+      "text": "en",
+      "start": 47.3,
+      "end": 47.4
+    },
+    {
+      "text": "el",
+      "start": 47.4,
+      "end": 47.5
+    },
+    {
+      "text": "horizonte,",
+      "start": 47.5,
+      "end": 47.96
+    },
+    {
+      "text": "sino",
+      "start": 48.24,
+      "end": 48.42
+    },
+    {
+      "text": "arriba.",
+      "start": 48.42,
+      "end": 48.74
+    },
+    {
+      "text": "Guárdalo.",
+      "start": 49.82,
+      "end": 50.36
+    }
+  ]
+}
