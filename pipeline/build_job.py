@@ -233,7 +233,7 @@ def main() -> int:
     scenes = props.get("scenes", [])
     sbs = sb.get("scenes", [])
     if len(sbs) == len(scenes):  # props.json no trae visual_tags; se toman del storyboard
-        scenes = [{**{k: v for k, v in a.items() if k in ("visual_tags", "image_prompt")}, **b} for a, b in zip(sbs, scenes)]
+        scenes = [{**{k: v for k, v in a.items() if k in ("visual_tags", "image_prompt", "sfx")}, **b} for a, b in zip(sbs, scenes)]
     if not scenes:
         log(STAGE, "ERROR: props.json sin escenas")
         return 1
@@ -272,7 +272,7 @@ def main() -> int:
             overlay = [{"type": "pill", "text": text, "color": "cyan" if i % 2 else "gold", "at": 0.3}] if text else []
         frames = max(12, int(round(float(sc["duration"]) * fps)) + 1)
         out.append({"template": tpl, "params": params, "overlay": overlay, "start": float(sc["start"]),
-                    "duration": float(sc["duration"]), "frames": frames})
+                    "duration": float(sc["duration"]), "frames": frames, "sfx": sc.get("sfx")})
         prev = tpl
     job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "scenes": out, "words": subs.get("words", props.get("words", [])),
            "end": "like", "samples": 10}

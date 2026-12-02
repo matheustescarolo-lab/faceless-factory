@@ -196,6 +196,9 @@ def pick_next_pending(q: dict) -> dict | None:
     pending = [t for t in q["topics"] if t["status"] == "pending"]
     if not pending:
         return None
+    prio = [t for t in pending if t.get("priority")]
+    if prio:  # temas marcados a mano para salir primero
+        return prio[0]
     done_with_cat = [t for t in q["topics"] if t["status"] == "done" and t.get("category")]
     last_cat = done_with_cat[-1]["category"] if done_with_cat else None
     last2_same = len(done_with_cat) >= 2 and done_with_cat[-1]["category"] == done_with_cat[-2]["category"]

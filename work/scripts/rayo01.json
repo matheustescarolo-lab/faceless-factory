@@ -1,0 +1,146 @@
+{
+ "id": "rayo01",
+ "format": "v2",
+ "category": "fenomenos",
+ "script_type": "factual_verified",
+ "topic": "Qué te pasa si te cae un rayo",
+ "angle_hint": "El aire del rayo llega a unos 30,000 °C, cinco veces la superficie del Sol",
+ "title": "¿Qué te pasa si te cae un rayo? ⚡",
+ "caption": "Por un instante te toca algo más caliente que el Sol ⚡ ¿Alguna vez has visto caer uno cerca?",
+ "hashtags": [
+  "#rayo",
+  "#ciencia",
+  "#tormenta",
+  "#curiosidades",
+  "#datos"
+ ],
+ "facts": [
+  {
+   "claim": "El aire del canal de un rayo puede llegar a unos 30,000 °C (54,000 °F), cinco veces la temperatura de la superficie del Sol",
+   "value": "30,000",
+   "source_url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/lightning_stuff/lightning2/thunder.html"
+  },
+  {
+   "claim": "La superficie visible del Sol está cerca de 5,500 °C",
+   "value": "5,500",
+   "source_url": "https://newsround.github.io/posts/a-single-bolt-of-lightning-can-heat-the-air-a/"
+  },
+  {
+   "claim": "El rayo calienta el aire en una fracción de segundo; el aire se expande de golpe y eso produce el trueno",
+   "value": "fracción de segundo",
+   "source_url": "https://www.weather.gov/safety/lightning-science-thunder"
+  },
+  {
+   "claim": "Normalmente el trueno se escucha a unos 16 km (10 millas) del rayo, y el rayo puede caer a esa distancia de la tormenta: si oyes un trueno, estás a su alcance",
+   "value": "16",
+   "source_url": "https://www.weather.gov/safety/lightning-science-overview"
+  }
+ ],
+ "scenes": [
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "SI TE CAE UN RAYO",
+   "narration": "Si te cae un rayo, por un instante te toca algo más caliente que el Sol.",
+   "image_prompt": "Low poly 3D si te cae un rayo",
+   "visual_tags": [
+    "rayo",
+    "tormenta"
+   ],
+   "sfx": "impact",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Si te cae un rayo, por un instante te toca algo más caliente que el Sol."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "30,000 °C",
+   "narration": "El aire que te rodea llega a unos 30,000 grados.",
+   "image_prompt": "Low poly 3D 30,000 °c",
+   "visual_tags": [
+    "rayo",
+    "calor"
+   ],
+   "sfx": "zap",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "El aire que te rodea llega a unos 30,000 grados."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "SOL VS RAYO",
+   "narration": "La superficie del Sol está a unos 5,500. El rayo es cinco veces más caliente.",
+   "image_prompt": "Low poly 3D sol vs rayo",
+   "visual_tags": [
+    "sol",
+    "rayo"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "La superficie del Sol está a unos 5,500. El rayo es cinco veces más caliente."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "EL AIRE EXPLOTA",
+   "narration": "Ese calor aparece en una fracción de segundo, y el aire explota hacia afuera.",
+   "image_prompt": "Low poly 3D el aire explota",
+   "visual_tags": [
+    "rayo",
+    "explosion"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Ese calor aparece en una fracción de segundo, y el aire explota hacia afuera."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "EL TRUENO",
+   "narration": "Esa explosión es el trueno, y se escucha hasta a unos 16 kilómetros.",
+   "image_prompt": "Low poly 3D el trueno",
+   "visual_tags": [
+    "tormenta",
+    "trueno"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Esa explosión es el trueno, y se escucha hasta a unos 16 kilómetros."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "SI LO OYES",
+   "narration": "Por eso, si oyes un trueno, ya estás lo bastante cerca para que te caiga uno.",
+   "image_prompt": "Low poly 3D si lo oyes",
+   "visual_tags": [
+    "tormenta",
+    "alerta"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Por eso, si oyes un trueno, ya estás lo bastante cerca para que te caiga uno."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "YA SABES",
+   "narration": "Así que ya sabes lo que pasa",
+   "image_prompt": "Low poly 3D ya sabes",
+   "visual_tags": [
+    "rayo",
+    "tormenta"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Así que ya sabes lo que pasa"
+  }
+ ]
+}

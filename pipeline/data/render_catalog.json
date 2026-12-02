@@ -187,6 +187,14 @@
     "prop": "spaceship|satellite|asteroid|rocket|rover",
     "count": "1-5"
    }
+  },
+  "lightning": {
+   "desc": "Tormenta y rayo que le cae a un personaje: strike (impacto), xray (esqueleto), shock (onda de aire), aftermath (tiznado y humo), storm (vista general).",
+   "params": {
+    "phase": "strike|xray|shock|aftermath|storm",
+    "shirt": "color",
+    "camera": "single (opcional: una sola toma)"
+   }
   }
  },
  "props": [

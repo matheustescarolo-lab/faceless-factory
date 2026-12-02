@@ -555,6 +555,7 @@ def normalize(
     raw_cap = str(raw.get("caption", ""))
     sb = {"topic": topic["topic"], "topic_id": topic_id, "category": cat, "script_type": script_type,
           "disclaimer": disclaimer_for(cat, script_type),
+          "format": str(raw.get("format", "")),
           "language": topic.get("language", "es"),
           "case_study": raw.get("case_study", ""), "angle": raw.get("angle", ""),
           "title": (fill(raw_title, ds_by_id, missing) if ds_by_id else raw_title)[:100],
@@ -572,10 +573,12 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
     stype = sb.get("script_type", "finance_dataset")
     cat = (sb.get("category") or "").lower()
     words = sum(len(s["narration"].split()) for s in sc)
-    if not 128 <= words <= 162:
-        problems.append(f"{words} palabras (objetivo 128-162)")
-    if not 12 <= len(sc) <= 15:
-        problems.append(f"{len(sc)} escenas (objetivo 12-15)")
+    v2 = str(sb.get("format", "")) == "v2"   # formato corto (30-45 s, gancho en 2a persona, final en bucle)
+    wmin, wmax, smin, smax = (80, 130, 6, 11) if v2 else (128, 162, 12, 15)
+    if not wmin <= words <= wmax:
+        problems.append(f"{words} palabras (objetivo {wmin}-{wmax})")
+    if not smin <= len(sc) <= smax:
+        problems.append(f"{len(sc)} escenas (objetivo {smin}-{smax})")
     text = " ".join(s["narration"].lower() for s in sc)
     hits = [b for b in BANNED if re.search(rf"\b{re.escape(b)}\b", text)]
     if hits:

@@ -1,0 +1,102 @@
+{
+ "id": "rayo01",
+ "scenes": [
+  {
+   "template": "lightning",
+   "params": {
+    "phase": "strike",
+    "shirt": "orange"
+   },
+   "overlay": []
+  },
+  {
+   "template": "lightning",
+   "params": {
+    "phase": "xray",
+    "shirt": "orange"
+   },
+   "overlay": {
+    "type": "card",
+    "label": "EL AIRE A TU ALREDEDOR",
+    "big": "30,000 °C",
+    "small": "en una fracción de segundo",
+    "color": "cyan",
+    "at": 0.5
+   }
+  },
+  {
+   "template": "compare_bars",
+   "params": {
+    "values": [
+     5500,
+     30000
+    ],
+    "colors": [
+     "gold",
+     "cyan"
+    ],
+    "labels": [
+     "Sol",
+     "Rayo"
+    ],
+    "texts": [
+     "5,500 °C",
+     "30,000 °C"
+    ]
+   },
+   "overlay": {
+    "type": "pill",
+    "text": "CINCO VECES MÁS CALIENTE",
+    "color": "gold",
+    "at": 1.2
+   }
+  },
+  {
+   "template": "lightning",
+   "params": {
+    "phase": "shock",
+    "shirt": "orange"
+   },
+   "overlay": {
+    "type": "pill",
+    "text": "EL AIRE EXPLOTA",
+    "color": "cyan"
+   }
+  },
+  {
+   "template": "lightning",
+   "params": {
+    "phase": "storm",
+    "shirt": "orange"
+   },
+   "overlay": {
+    "type": "card",
+    "label": "EL TRUENO SE OYE HASTA",
+    "big": "16 km",
+    "small": "de distancia",
+    "color": "gold",
+    "at": 0.6
+   }
+  },
+  {
+   "template": "lightning",
+   "params": {
+    "phase": "aftermath",
+    "shirt": "orange"
+   },
+   "overlay": {
+    "type": "stamp",
+    "text": "SI LO OYES, CORRE",
+    "at": 0.8
+   }
+  },
+  {
+   "template": "lightning",
+   "params": {
+    "phase": "strike",
+    "shirt": "orange"
+   },
+   "overlay": []
+  }
+ ]
+}
