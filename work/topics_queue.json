@@ -2236,14 +2236,19 @@
       "id": "rayo01",
       "topic": "Qué te pasa si te cae un rayo",
       "angle_hint": "El aire del rayo llega a unos 30,000 °C, cinco veces la superficie del Sol",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "created_at": "2026-12-02T04:30:00+00:00",
       "category": "fenomenos",
       "script_type": "factual_verified",
       "priority": true,
       "rendering_at": "2026-12-02T16:08:21+00:00",
-      "render_job": "job-rayo01-46922557292"
+      "render_job": "job-rayo01-46922557292",
+      "finished_at": "2026-12-02T16:21:42+00:00",
+      "error": null,
+      "title": "¿Qué te pasa si te cae un rayo? ⚡",
+      "published": true,
+      "style": "3d"
     }
   ]
 }
