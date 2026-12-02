@@ -1,0 +1,223 @@
+{
+  "topic": "Qué te pasa si te cae un rayo",
+  "topic_id": "rayo01",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "v2",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "¿Qué te pasa si te cae un rayo? ⚡",
+  "caption": "Por un instante te toca algo más caliente que el Sol ⚡ ¿Alguna vez has visto caer uno cerca?",
+  "hashtags": [
+    "#rayo",
+    "#ciencia",
+    "#tormenta",
+    "#curiosidades",
+    "#datos"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "indigo_sunset",
+    "name": "Indigo Sunset",
+    "bgTop": "#141038",
+    "bgBottom": "#4f1d4b",
+    "surface": "#221747",
+    "gridColor": "rgba(255,174,102,0.28)",
+    "glowColor": "rgba(255,123,84,0.20)",
+    "cubeColors": [
+      "#FFAE66",
+      "#2EE59D",
+      "#FF5C8A",
+      "#72EFDD"
+    ],
+    "accent": "#FFAE66",
+    "win": "#2EE59D",
+    "lose": "#FF5C8A",
+    "neutral": "#72EFDD",
+    "crash": "#FF4D6D",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#0e0a26",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FFAE66",
+    "subtitleBg": "rgba(14,10,38,0.54)",
+    "subtitleStyle": "glow",
+    "transition": "fade_scale"
+  },
+  "facts": [
+    {
+      "claim": "El aire del canal de un rayo puede llegar a unos 30,000 °C (54,000 °F), cinco veces la temperatura de la superficie del Sol",
+      "value": "30,000",
+      "source_url": "https://www.weather.gov/source/zhu/ZHU_Training_Page/lightning_stuff/lightning2/thunder.html"
+    },
+    {
+      "claim": "La superficie visible del Sol está cerca de 5,500 °C",
+      "value": "5,500",
+      "source_url": "https://newsround.github.io/posts/a-single-bolt-of-lightning-can-heat-the-air-a/"
+    },
+    {
+      "claim": "El rayo calienta el aire en una fracción de segundo; el aire se expande de golpe y eso produce el trueno",
+      "value": "fracción de segundo",
+      "source_url": "https://www.weather.gov/safety/lightning-science-thunder"
+    },
+    {
+      "claim": "Normalmente el trueno se escucha a unos 16 km (10 millas) del rayo, y el rayo puede caer a esa distancia de la tormenta: si oyes un trueno, estás a su alcance",
+      "value": "16",
+      "source_url": "https://www.weather.gov/safety/lightning-science-overview"
+    }
+  ],
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI TE CAE UN RAYO",
+      "narration": "Si te cae un rayo, por un instante te toca algo más caliente que el Sol.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D si te cae un rayo",
+      "visual_tags": [
+        "rayo",
+        "tormenta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 3.737,
+      "start": 0.0,
+      "duration": 4.117
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "30,000 °C",
+      "narration": "El aire que te rodea llega a unos 30,000 grados.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D 30,000 °c",
+      "visual_tags": [
+        "rayo",
+        "calor"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 4.267,
+      "audio_dur": 3.767,
+      "start": 4.117,
+      "duration": 4.048
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOL VS RAYO",
+      "narration": "La superficie del Sol está a unos 5,500. El rayo es cinco veces más caliente.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D sol vs rayo",
+      "visual_tags": [
+        "sol",
+        "rayo"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 8.315,
+      "audio_dur": 6.337,
+      "start": 8.165,
+      "duration": 6.617
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL AIRE EXPLOTA",
+      "narration": "Ese calor aparece en una fracción de segundo, y el aire explota hacia afuera.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D el aire explota",
+      "visual_tags": [
+        "rayo",
+        "explosion"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 14.932,
+      "audio_dur": 3.938,
+      "start": 14.782,
+      "duration": 4.218
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL TRUENO",
+      "narration": "Esa explosión es el trueno, y se escucha hasta a unos 16 kilómetros.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D el trueno",
+      "visual_tags": [
+        "tormenta",
+        "trueno"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 19.15,
+      "audio_dur": 4.032,
+      "start": 19.0,
+      "duration": 4.313
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI LO OYES",
+      "narration": "Por eso, si oyes un trueno, ya estás lo bastante cerca para que te caiga uno.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D si lo oyes",
+      "visual_tags": [
+        "tormenta",
+        "alerta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 23.463,
+      "audio_dur": 4.306,
+      "start": 23.313,
+      "duration": 4.586
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "YA SABES",
+      "narration": "Así que ya sabes lo que pasa",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D ya sabes",
+      "visual_tags": [
+        "rayo",
+        "tormenta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 28.049,
+      "audio_dur": 1.604,
+      "start": 27.899,
+      "duration": 2.104
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 30.0
+}
