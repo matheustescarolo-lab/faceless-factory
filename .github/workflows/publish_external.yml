@@ -54,7 +54,7 @@ jobs:
           git push -q origin --delete "${{ github.event.inputs.voice_branch }}" || true
           VR="${{ github.event.inputs.video_repo }}"
           if [ -n "$VR" ] && [ -n "$RENDER_TOKEN" ]; then
-            J=$(echo "${{ github.event.inputs.video_branch }}" | sed 's/^final-/job-/')
+            J=$(echo "${{ github.event.inputs.video_branch }}" | sed -e 's/^final-/job-/' -e 's/-r[0-9]*-[0-9]*$//')
             for B in "${{ github.event.inputs.video_branch }}" "$J"; do
               curl -s -X DELETE -H "Authorization: Bearer $RENDER_TOKEN" "https://api.github.com/repos/$VR/git/refs/heads/$B" > /dev/null || true
             done
