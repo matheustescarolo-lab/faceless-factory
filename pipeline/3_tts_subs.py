@@ -309,6 +309,9 @@ def main() -> int:
         speech = sum(len(c) for c in clips) / SR
 
     gap, tail = GAP, TAIL
+    if str(sb.get("format", "")) == "v2":  # formato corto: sin relleno y cola minima para que el video haga bucle
+        min_s, max_s = 20.0, 50.0
+        gap, tail = min(GAP, 0.3), 0.35
     total = speech + LEAD_IN + gap * (len(clips) - 1) + max(0.0, TWIST_PAUSE - gap) * len(twist_indices) + tail
     if total > max_s - 0.8:
         over = total - (max_s - 0.8)
