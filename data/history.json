@@ -225,6 +225,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-02T00:22:54+00:00",
+      "topic": "Por qué un rayo es cinco veces más caliente que la superficie del Sol",
+      "title": "Por qué un rayo es 5 veces más caliente que la superficie del Sol",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "RFT00H1Mzrs",
+          "facebook": "1183276857570272",
+          "instagram": "17912495514331602"
+        },
+        "errors": {}
+      }
     }
   ]
 }

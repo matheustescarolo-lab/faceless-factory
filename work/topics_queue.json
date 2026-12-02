@@ -222,11 +222,16 @@
       "category": "fenomenos",
       "angle_hint": "El canal de plasma del rayo alcanza ~30,000 °C frente a ~5,500 °C de la superficie solar",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-02T00:08:44+00:00",
-      "render_job": "job-cr17-46776022640"
+      "render_job": "job-cr17-46776022640",
+      "finished_at": "2026-12-02T00:22:54+00:00",
+      "error": null,
+      "title": "Por qué un rayo es 5 veces más caliente que la superficie del Sol",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf04",
