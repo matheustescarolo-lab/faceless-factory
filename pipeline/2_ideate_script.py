@@ -573,8 +573,11 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
     stype = sb.get("script_type", "finance_dataset")
     cat = (sb.get("category") or "").lower()
     words = sum(len(s["narration"].split()) for s in sc)
-    v2 = str(sb.get("format", "")) == "v2"   # formato corto (30-45 s, gancho en 2a persona, final en bucle)
-    wmin, wmax, smin, smax = (80, 130, 6, 11) if v2 else (128, 162, 12, 15)
+    v2 = str(sb.get("format", "")) == "v2"   # formato v2: 60-85 s, gancho en 2a persona, final en bucle
+    if v2 and str(sb.get("topic_id", "")).startswith("rayo01"):
+        wmin, wmax, smin, smax = 80, 130, 6, 11   # primer piloto corto (30 s)
+    else:
+        wmin, wmax, smin, smax = (170, 240, 12, 20) if v2 else (128, 162, 12, 15)
     if not wmin <= words <= wmax:
         problems.append(f"{words} palabras (objetivo {wmin}-{wmax})")
     if not smin <= len(sc) <= smax:

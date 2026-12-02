@@ -309,8 +309,8 @@ def main() -> int:
         speech = sum(len(c) for c in clips) / SR
 
     gap, tail = GAP, TAIL
-    if str(sb.get("format", "")) == "v2":  # formato corto: sin relleno y cola minima para que el video haga bucle
-        min_s, max_s = 20.0, 50.0
+    if str(sb.get("format", "")) == "v2":  # v2: 60-85 s (Facebook Reels por API acepta hasta 90 s); cola minima para el bucle
+        min_s, max_s = (20.0, 50.0) if str(sb.get("topic_id", sb.get("id", ""))).startswith("rayo01") else (58.0, 88.0)
         gap, tail = min(GAP, 0.3), 0.35
     total = speech + LEAD_IN + gap * (len(clips) - 1) + max(0.0, TWIST_PAUSE - gap) * len(twist_indices) + tail
     if total > max_s - 0.8:

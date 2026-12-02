@@ -1,9 +1,15 @@
 # Guiones formato v2 (desde 2-dic-2026)
 
-Basado en la investigación de Shorts 3D (Zack D. Films y similares). Ejemplo completo: `work/scripts/rayo01.json` + `work/shots/rayo01.json`.
+Basado en la investigación de Shorts 3D (Zack D. Films y similares). Ejemplo de estilo: `work/scripts/rayo01.json` + `work/shots/rayo01.json` (ese piloto dura 30 s; los nuevos deben durar 60–85 s).
 
 ## Reglas
-- `"format": "v2"`, `"script_type": "factual_verified"`, de 6 a 11 escenas y de 80 a 130 palabras (30–45 s).
+- `"format": "v2"`, `"script_type": "factual_verified"`, de 12 a 20 escenas y de 170 a 240 palabras: **60–85 s** (decisión de Matheus, 1-dic). Nunca pasar de 88 s, porque Facebook Reels por API acepta máximo 90 s.
+- **Estructura para sostener más de un minuto:**
+  1. Gancho con la pregunta.
+  2. Respuesta corta.
+  3. Dos o tres "giros": un dato nuevo que abre otra pregunta ("pero eso no es lo peor…").
+  4. El dato más fuerte, al final.
+  5. Cierre en bucle.
 - **Tema = una pregunta concreta con algo en juego, en segunda persona.** Por ejemplo:
   - "Qué te pasa si te cae un rayo"
   - "Qué le pasa a tu cuerpo si no duermes 3 días"
