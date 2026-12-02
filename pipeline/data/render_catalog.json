@@ -189,9 +189,9 @@
    }
   },
   "lightning": {
-   "desc": "Tormenta y rayo que le cae a un personaje: strike (impacto), xray (esqueleto), shock (onda de aire), aftermath (tiznado y humo), storm (vista general).",
+   "desc": "Tormenta y rayo que le cae a un personaje: pre (antes, para cerrar en bucle), strike (impacto), xray (esqueleto), shock (onda de aire), aftermath (tiznado y humo), storm (vista general).",
    "params": {
-    "phase": "strike|xray|shock|aftermath|storm",
+    "phase": "pre|strike|xray|shock|aftermath|storm",
     "shirt": "color",
     "camera": "single (opcional: una sola toma)"
    }
