@@ -273,6 +273,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-03T16:23:19+00:00",
+      "topic": "Ocho años de oro sin ganar nada: 2012 a 2019",
+      "title": "Ocho años de oro sin ganar nada: 2012 a 2019",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "aTzcT_xiNMw",
+          "facebook": "4655518794673014",
+          "instagram_pending": "18087199574418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
