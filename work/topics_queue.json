@@ -289,11 +289,16 @@
       "category": "motos",
       "angle_hint": "En 2011 un estudio de Cornell publicado en Science probó que no basta el efecto giroscópico",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-04T16:08:46+00:00",
-      "render_job": "job-cr09-47372338735"
+      "render_job": "job-cr09-47372338735",
+      "finished_at": "2026-12-04T16:19:11+00:00",
+      "error": null,
+      "title": "Por qué una moto sin piloto no se cae (y el mito roto en 2011)",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf08",
