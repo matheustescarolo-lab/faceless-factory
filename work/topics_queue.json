@@ -272,11 +272,16 @@
       "script_type": "factual_verified",
       "topic": "Qué ocurre en tu cerebro durante el sueño profundo",
       "angle_hint": "Estudio de 2013 en Science (NIH): el espacio entre neuronas se expande 60% para limpiar desechos",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "created_at": "2026-11-27T20:16:53+00:00",
       "rendering_at": "2026-12-04T00:09:02+00:00",
-      "render_job": "job-nf06-47233466318"
+      "render_job": "job-nf06-47233466318",
+      "finished_at": "2026-12-04T00:18:54+00:00",
+      "error": null,
+      "title": "El sistema de limpieza nocturna de tu cerebro",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "cr09",
