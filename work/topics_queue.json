@@ -306,11 +306,16 @@
       "script_type": "factual_verified",
       "topic": "Por qué la miel natural de tumbas egipcias no se echa a perder",
       "angle_hint": "Menos de 18% de humedad, pH ácido de 3 a 4.5 y peróxido enzimático conservan miel 3,000 años",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "created_at": "2026-11-27T20:16:53+00:00",
       "rendering_at": "2026-12-05T00:08:42+00:00",
-      "render_job": "job-nf08-47451991481"
+      "render_job": "job-nf08-47451991481",
+      "finished_at": "2026-12-05T00:30:07+00:00",
+      "error": null,
+      "title": "Por qué la miel puede durar 3,000 años intacta",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "cr02",
