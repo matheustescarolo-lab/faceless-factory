@@ -81,7 +81,10 @@ def main() -> int:
             if isinstance(shots, list):
                 shots = {"id": qid, "scenes": shots}
             shots["id"] = qid
-            sc = (shots.get("scenes") or [])[:n]
+            sc = [x if isinstance(x, dict) and x.get("template") else None for x in (shots.get("scenes") or [])[:n]]
+            for x in sc:
+                if x is not None and not x.get("overlay"):
+                    x["overlay"] = []
             shots["scenes"] = sc + [None] * (n - len(sc))
             save_json(out, shots)
             errs = validate_shots.check(out)

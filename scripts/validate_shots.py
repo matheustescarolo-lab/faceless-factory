@@ -36,7 +36,7 @@ def check(path: Path) -> list[str]:
         errs.append(f"{len(scenes)} escenas en shots vs {len(script['scenes'])} en el guion (deben ser iguales, 1 a 1)")
     allowed = nums(json.dumps(script.get("facts", []), ensure_ascii=False) + json.dumps(script["scenes"], ensure_ascii=False))
     for i, sh in enumerate(scenes):
-        if sh is None:
+        if not isinstance(sh, dict):
             continue
         t = sh.get("template")
         if t and t not in TPL:
@@ -55,7 +55,7 @@ def check(path: Path) -> list[str]:
             if (re.sub(r"[,.]", "", str(v)).rstrip("0").lstrip("0") or "0") not in {a.rstrip("0") or "0" for a in allowed}:
                 errs.append(f"escena {i}: valor {v} de la grafica no esta en el guion/facts")
         ovs = sh.get("overlay", [])
-        ovs = ovs if isinstance(ovs, list) else [ovs]
+        ovs = [o for o in (ovs if isinstance(ovs, list) else [ovs]) if isinstance(o, dict)]
         for o in ovs:
             if o.get("type", "none") not in OVER:
                 errs.append(f"escena {i}: overlay '{o.get('type')}' no existe")
