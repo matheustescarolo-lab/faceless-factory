@@ -71,9 +71,10 @@ RULES: list[tuple[tuple[str, ...], str, dict]] = [
      "globe_marker", {"region": "auto"}),
     (("volcan", "geologia", "terremoto"), "nature_scene", {"kind": "volcano"}),
     (("montana", "cima", "everest"), "nature_scene", {"kind": "mountain"}),
-    (("naturaleza", "bosque", "arbol", "semilla", "abeja", "miel", "evolucion", "vida"), "nature_scene", {"kind": "forest", "animal": "bird", "count": 3}),
+    (("miel", "frasco"), "object_showcase", {"prop": "kenney-food/honey"}),
+    (("naturaleza", "bosque", "arbol", "semilla", "evolucion"), "nature_scene", {"kind": "forest", "animal": "bird", "count": 3}),
     (("perro", "gato", "animal", "mascota"), "nature_scene", {"kind": "forest", "animal": "dog", "count": 2}),
-    (("pulpo", "pez", "peces"), "nature_scene", {"kind": "island", "animal": "fish", "count": 3}),
+    (("pulpo", "pez", "peces"), "underwater", {"animal": "fish", "count": 5}),
     (("avion", "aviacion", "vuelo", "aeropuerto", "ala", "caja_negra", "aerodinamica"), "vehicle_move", {"prop": "jet", "ground": "sky"}),
     (("f1", "carreras"), "vehicle_move", {"prop": "f1car", "ground": "road"}),
     (("motos", "moto", "manillar"), "object_showcase", {"prop": "motorcycle", "ground": "pedestal"}),
@@ -135,7 +136,19 @@ def words_of(sc: dict) -> list[str]:
     return toks
 
 
-def auto_pick(sc: dict, idx: int, prev: str | None, category: str) -> tuple[str, dict]:
+ALIASES = CATALOG.get("aliases", {})
+
+
+def tag_props(sc: dict) -> list[tuple[str, dict]]:
+    out = []
+    for t in [strip(t).replace(" ", "_") for t in sc.get("visual_tags", []) or []] + words_of(sc):
+        p = ALIASES.get(t) or (t if t in PROPS else None)
+        if p and ("object_showcase", {"prop": p}) not in out:
+            out.append(("object_showcase", {"prop": p}))
+    return out
+
+
+def auto_pick(sc: dict, idx: int, prev: str | None, category: str, used: set | None = None) -> tuple[str, dict]:
     toks = words_of(sc)
     tagset = set(toks)
     cands = []
@@ -148,14 +161,23 @@ def auto_pick(sc: dict, idx: int, prev: str | None, category: str) -> tuple[str,
             break
     if category in FINANCE and not cands:
         cands.append(("object_showcase", {"prop": "coins", "count": 3}))
+    cands += tag_props(sc)
     cands += FALLBACKS[idx % len(FALLBACKS):] + FALLBACKS[: idx % len(FALLBACKS)]
-    tpl, params = next(((t, p) for t, p in cands if t != prev), cands[0])
-    if params.get("animal") == "auto_sea":
-        params["animal"] = next((v for w, v in SEA.items() if w in tagset), "fish")
-    if params.get("animal") == "auto_animal":
-        params["animal"] = next((v for w, v in ANIMALS.items() if w in tagset), "dog")
-    if params.get("region") == "auto":
-        params["region"] = next((r for w, r in REGION_WORDS.items() if w in tagset), SCRIPT_REGION[0])
+    used = used or set()
+
+    def fill(t, p):
+        p = dict(p)
+        if p.get("animal") == "auto_sea":
+            p["animal"] = next((v for w, v in SEA.items() if w in tagset), "fish")
+        if p.get("animal") == "auto_animal":
+            p["animal"] = next((v for w, v in ANIMALS.items() if w in tagset), "dog")
+        if p.get("region") == "auto":
+            p["region"] = next((r for w, r in REGION_WORDS.items() if w in tagset), SCRIPT_REGION[0])
+        return t, p
+    cands = [fill(t, p) for t, p in cands]
+    sig = lambda t, p: t + json.dumps(p, sort_keys=True)
+    tpl, params = next(((t, p) for t, p in cands if t != prev and sig(t, p) not in used),
+                       next(((t, p) for t, p in cands if t != prev), cands[0]))
     if tpl == "character_scene":
         params.setdefault("action", "talk")
     return tpl, params
@@ -244,7 +266,7 @@ def main() -> int:
     shot_list = shots.get("scenes", [])
     allowed = allowed_numbers(sb, scenes)
     fps = 24
-    out, prev, used_shots = [], None, 0
+    out, prev, used_shots, used = [], None, 0, set()
     for i, sc in enumerate(scenes):
         shot = shot_list[i] if i < len(shot_list) and isinstance(shot_list[i], dict) else {}
         tpl, params, overlay = None, {}, None
@@ -264,7 +286,7 @@ def main() -> int:
                 if overlay is None:
                     overlay = ch[2]
         if not tpl:
-            tpl, params = auto_pick(sc, i, prev, sb.get("category", ""))
+            tpl, params = auto_pick(sc, i, prev, sb.get("category", ""), used)
         if overlay is None:
             od = sc.get("overlay_data") or {}
             text = od.get("text") if sc.get("overlay_type") == "text" else None
@@ -274,6 +296,7 @@ def main() -> int:
         out.append({"template": tpl, "params": params, "overlay": overlay, "start": float(sc["start"]),
                     "duration": float(sc["duration"]), "frames": frames, "sfx": sc.get("sfx")})
         prev = tpl
+        used.add(tpl + json.dumps(params, sort_keys=True))
     job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "scenes": out, "words": subs.get("words", props.get("words", [])),
            "end": "like", "samples": 10}
     jd = WORK / "job"
