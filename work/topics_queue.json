@@ -323,11 +323,16 @@
       "category": "autos",
       "angle_hint": "Discos carbono-carbono a 1,000 °C que detienen un auto de 300 km/h en menos de 100 metros",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-05T16:08:50+00:00",
-      "render_job": "job-cr02-47540108773"
+      "render_job": "job-cr02-47540108773",
+      "finished_at": "2026-12-05T16:20:42+00:00",
+      "error": null,
+      "title": "Por qué los frenos de F1 arden a 1,000 °C sin derretirse",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf07",
