@@ -323,9 +323,11 @@
       "category": "autos",
       "angle_hint": "Discos carbono-carbono a 1,000 °C que detienen un auto de 300 km/h en menos de 100 metros",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-05T16:08:50+00:00",
+      "render_job": "job-cr02-47540108773"
     },
     {
       "id": "nf07",
