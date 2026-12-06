@@ -355,12 +355,17 @@
       "id": "seed07",
       "topic": "Por qué esperar a que la bolsa baje te hace perder dinero",
       "angle_hint": "El inversionista que esperó la corrección perfecta",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "timing_mercado",
       "rendering_at": "2026-12-06T16:14:04+00:00",
-      "render_job": "job-seed07-47671045570"
+      "render_job": "job-seed07-47671045570",
+      "finished_at": "2026-12-06T16:28:08+00:00",
+      "error": null,
+      "title": "Por qué esperar a que la bolsa baje te hace perder dinero",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf09",
