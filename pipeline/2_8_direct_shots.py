@@ -28,7 +28,23 @@ Reglas:
 5. Primera escena = gancho visual fuerte (accion, personaje sorprendido, algo cayendo, comparacion impactante).
 6. Overlay: maximo 5 palabras, o [] si no aporta. "card" solo para la cifra clave y debe salir TEXTUAL de facts o narracion.
    Prohibido inventar numeros. Escenas con visual_mode full_chart -> null (la fabrica arma la grafica).
-7. Colores validos: gold, cyan, red, green, white, purple."""
+7. Colores validos: gold, cyan, red, green, white, purple.
+8. PROTAGONISTA: los videos que funcionan cuentan la historia con UN personaje (muñeco con cara). Usa character_scene,
+   interior u ocean_boat en al menos 1 de cada 3 escenas, siempre con el mismo color de camisa: "shirts": ["orange"]
+   en character_scene y "shirt": "orange" en ocean_boat/lightning. Acciones con emocion: surprised, think, look_up,
+   point_up, talk, wave, walk. Escoge el escenario que corresponde (office, bank, kitchen, lab, street, park, room).
+9. IDEAS ABSTRACTAS (finanzas, psicologia, economia) -> metaforas concretas, NUNCA escenas al azar:
+   - dinero que crece / interes compuesto: growth_chart kind coins, o falling_objects coin into land (monedas apilandose)
+   - perder dinero / inflacion / crisis: growth_chart con valores del guion, arrow_down, piggybank, protagonista surprised
+   - ahorrar / proteger: piggybank, safe, lock, shield en object_showcase; elegir/decidir: versus o balance
+   - tiempo / esperar / largo plazo: hourglass o clock; riesgo / alerta: warning; idea / secreto: lightbulb o brain
+   - empresas / bolsa / bancos: city_scene highlight bank, character_scene setting bank u office con computer
+   - comercio / paises: globe_marker con la region correcta, vehicle_move boat/train/truck, traffic
+   - comparar dos cosas: versus; comparar cifras del guion: compare_bars (valores TEXTUALES del guion)
+10. Usa solo si la narracion lo dice literalmente: lightning (rayos/tormentas), cross_section (algo enterrado/hundido),
+   nature_scene (naturaleza real), crowd (multitudes/millones de personas), space_scene/space_fleet (espacio),
+   underwater (mar/peces), animal_scene (animales). Nunca uses timeline con una sola fecha.
+11. Objetos: maximo 2 en "props" de character_scene; en table_spread 2-4 items que la narracion mencione."""
 
 
 def catalog_text() -> str:
