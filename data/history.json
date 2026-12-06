@@ -353,6 +353,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-06T00:25:31+00:00",
+      "topic": "Cómo el contenedor metálico de 1956 cambió el comercio mundial",
+      "title": "La caja de metal que bajó un 95% el costo del comercio",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "LAsA5qeXUjQ",
+          "facebook": "1122369334185020",
+          "instagram": "17959181568296663"
+        },
+        "errors": {}
+      }
     }
   ]
 }
