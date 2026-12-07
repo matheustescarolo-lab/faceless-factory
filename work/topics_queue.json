@@ -390,9 +390,11 @@
       "category": "aviacion",
       "angle_hint": "Resisten 1,100 °C por 1 hora, impactos de 3,400 G y emiten pulso submarino durante 30 días",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-07T16:08:51+00:00",
+      "render_job": "job-cr06-47862396661"
     },
     {
       "id": "nf10",
