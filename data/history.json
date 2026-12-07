@@ -385,6 +385,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-07T00:25:26+00:00",
+      "topic": "Cuántos árboles hay en la Tierra frente a las estrellas de la Vía Láctea",
+      "title": "Hay más árboles en la Tierra que estrellas en la galaxia",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "3vkvslOdj-E",
+          "facebook": "2376038013216381",
+          "instagram_pending": "18088026581418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
