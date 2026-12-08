@@ -103,7 +103,7 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
             for ic in [p.get("icon")] + list(p.get("icons") or []) + [(p.get(s) or {}).get("icon") for s in ("left", "right") if isinstance(p.get(s), dict)]:
                 if ic and ic not in icons:
                     errs.append(f"escena {i}: icono {ic} no existe")
-            if "{" in json.dumps(v, ensure_ascii=False):
+            if re.search(r"\{d\d+\.", json.dumps(v, ensure_ascii=False)):
                 errs.append(f"escena {i}: no uses marcadores con llaves {{...}}; escribe la cifra textual de la narracion")
                 continue
             b = bad_numbers(p, allowed) + bad_numbers(v.get("pill", ""), allowed)
