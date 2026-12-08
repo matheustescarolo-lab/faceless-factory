@@ -100,7 +100,8 @@ def main() -> int:
     for stale in ("storyboard.json", "props.json", "subs.json"):
         (WORK / stale).unlink(missing_ok=True)
     try:
-        for stage in ("2_ideate_script.py", "2_8_direct_shots.py", "3_tts_subs.py", "build_job.py"):
+        for stage in ("2_ideate_script.py", "2_9_direct_2d.py" if os.environ.get("RENDER_STYLE", "2d").lower() == "2d" else "2_8_direct_shots.py",
+                      "3_tts_subs.py", "build_job.py"):
             subprocess.run([py, f"pipeline/{stage}"], cwd=ROOT, check=True)
         run_id = os.environ.get("GITHUB_RUN_ID", str(int(time.time())))
         job_branch, voice_branch = f"job-{qid}-{run_id}", f"voice-{qid}-{run_id}"

@@ -9,6 +9,7 @@ aparezca ahi se descarta.
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import sys
@@ -246,6 +247,47 @@ def overlay_ok(ov, allowed: set[str]) -> bool:
     return True
 
 
+CAT2D = load_json(Path(__file__).resolve().parent / "data" / "render2d_catalog.json", {})
+STYLE = os.environ.get("RENDER_STYLE", "2d").lower()
+ICON_TAGS = {"dinero": "money-bill-wave", "ahorro": "piggy-bank", "banco": "building-columns", "inversion": "chart-line",
+             "bolsa": "chart-line", "casa": "house", "coche": "car", "auto": "car", "telefono": "mobile-screen",
+             "celular": "mobile-screen", "tiempo": "hourglass-half", "reloj": "clock", "riesgo": "triangle-exclamation",
+             "idea": "lightbulb", "empresa": "building", "trabajo": "briefcase", "escuela": "school", "salud": "heart",
+             "comida": "utensils", "viaje": "plane", "mundo": "earth-americas", "familia": "people-roof", "persona": "user",
+             "deuda": "credit-card", "impuestos": "file-invoice-dollar", "oro": "coins", "monedas": "coins", "precio": "receipt"}
+
+
+def build2d(scenes: list, sb: dict, subs: dict, qid: str, allowed: set, fps: int) -> list:
+    """Cada escena del guion -> 1 o 2 visuales 2D partidos en el tiempo segun las palabras narradas."""
+    shots = (load_json(WORK / "shots" / f"{qid}.2d.json", {}) or {}).get("scenes", [])
+    words = subs.get("words", [])
+    out, used = [], 0
+    for i, sc in enumerate(scenes):
+        st, du = float(sc["start"]), float(sc["duration"])
+        items = [v for v in (shots[i] if i < len(shots) else []) if isinstance(v, dict) and v.get("template") in CAT2D.get("templates", {})]
+        if items:
+            used += 1
+        else:
+            tags = [strip(t).replace(" ", "_") for t in sc.get("visual_tags", []) or []] + words_of(sc)
+            ic = next((ICON_TAGS[t] for t in tags if t in ICON_TAGS), "lightbulb")
+            items = [{"template": "icon_card", "params": {"icons": [ic]}, "pill": sc.get("headline", "")}]
+        ws = [w for w in words if st - 0.05 <= float(w.get("start", -1)) < st + du]
+        cuts = [st]
+        for k in range(1, len(items)):
+            j = round(len(ws) * k / len(items))
+            t = float(ws[j]["start"]) if 0 < j < len(ws) else st + du * k / len(items)
+            cuts.append(min(st + du - 0.6, max(cuts[-1] + 0.6, t)))
+        cuts.append(st + du)
+        for k, v in enumerate(items):
+            a, b = cuts[k], cuts[k + 1]
+            pill = str(v.get("pill") or "").strip()
+            ov = [{"type": "pill", "text": pill, "color": "gold", "at": 0.25}] if pill and overlay_ok([{"type": "pill", "text": pill}], allowed) else []
+            out.append({"template": v["template"], "params": v.get("params") or {}, "overlay": ov, "start": a, "duration": b - a,
+                        "frames": max(12, int(round((b - a) * fps)) + 1), "sfx": sc.get("sfx") if k == 0 else None})
+    log(STAGE, f"2D: {len(out)} visuales para {len(scenes)} escenas (director en {used})")
+    return out
+
+
 def main() -> int:
     sb = load_json(WORK / "storyboard.json", {})
     props = load_json(WORK / "props.json", {})
@@ -267,7 +309,7 @@ def main() -> int:
     allowed = allowed_numbers(sb, scenes)
     fps = 24
     out, prev, used_shots, used = [], None, 0, set()
-    for i, sc in enumerate(scenes):
+    for i, sc in enumerate(scenes if STYLE != "2d" else []):
         shot = shot_list[i] if i < len(shot_list) and isinstance(shot_list[i], dict) else {}
         tpl, params, overlay = None, {}, None
         if shot.get("template") in TEMPLATES or (shot.get("template") and not TEMPLATES):
@@ -297,7 +339,9 @@ def main() -> int:
                     "duration": float(sc["duration"]), "frames": frames, "sfx": sc.get("sfx")})
         prev = tpl
         used.add(tpl + json.dumps(params, sort_keys=True))
-    job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "scenes": out, "words": subs.get("words", props.get("words", [])),
+    if STYLE == "2d":
+        out = build2d(scenes, sb, subs, qid, allowed, fps)
+    job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "style": STYLE, "scenes": out, "words": subs.get("words", props.get("words", [])),
            "end": "like", "samples": 10}
     jd = WORK / "job"
     if jd.exists():

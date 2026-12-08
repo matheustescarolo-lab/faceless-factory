@@ -116,6 +116,7 @@ jobs:
           RENDER_TOKEN: ${{ secrets.RENDER_TOKEN }}
           RENDER_REPO: ${{ vars.RENDER_REPO || 'matheustescarolo-lab/faceless-render' }}
           RENDER_3D: ${{ vars.RENDER_3D || '1' }}
+          RENDER_STYLE: ${{ vars.RENDER_STYLE || '2d' }}
           FORCE_ID: ${{ github.event.inputs.force_id }}
           NO3D: ${{ github.event.inputs.no3d }}
           GITHUB_TOKEN: ${{ github.token }}
