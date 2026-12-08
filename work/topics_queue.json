@@ -424,11 +424,16 @@
       "category": "lugares",
       "angle_hint": "La fosa alcanza ~10,935 m y el Everest mide 8,849 m: sobran más de 2,000 metros de agua encima",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-08T16:11:27+00:00",
-      "render_job": "job-cr14-48101890468"
+      "render_job": "job-cr14-48101890468",
+      "finished_at": "2026-12-08T16:18:26+00:00",
+      "error": null,
+      "title": "Si hundes el Everest en las Marianas aún sobran 2 km de agua",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf11",
