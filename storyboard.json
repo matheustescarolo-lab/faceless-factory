@@ -1,0 +1,342 @@
+{
+  "topic": "La burbuja de los tulipanes de 1637: mito contra realidad histórica",
+  "topic_id": "nf10",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "La burbuja de los tulipanes no fue como te la contaron",
+  "caption": "Los archivos de 1637 muestran 0 bancarrotas documentadas por tulipanes 🌷 Mito vs archivo.",
+  "hashtags": [
+    "#historia",
+    "#economia",
+    "#tulipanes",
+    "#burbuja",
+    "#datos"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "obsidian_gold",
+    "name": "Obsidian Gold",
+    "bgTop": "#161210",
+    "bgBottom": "#3b2612",
+    "surface": "#231a14",
+    "gridColor": "rgba(255,196,77,0.28)",
+    "glowColor": "rgba(255,180,50,0.22)",
+    "cubeColors": [
+      "#FFCA3A",
+      "#5CE1E6",
+      "#FF6B4A",
+      "#F4A261"
+    ],
+    "accent": "#FFCA3A",
+    "win": "#FFCA3A",
+    "lose": "#FF6B4A",
+    "neutral": "#5CE1E6",
+    "crash": "#FF4D4D",
+    "white": "#FFFFFF",
+    "muted": "#A1A1AA",
+    "ink": "#140e08",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FFCA3A",
+    "subtitleBg": "rgba(20,14,8,0.58)",
+    "subtitleStyle": "sharp",
+    "transition": "zoom"
+  },
+  "facts": [
+    {
+      "claim": "La fiebre especulativa de tulipanes en Países Bajos terminó en febrero de 1637",
+      "value": "1637",
+      "source_url": "https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/"
+    },
+    {
+      "claim": "Anne Goldgar revisó archivos notariales y encontró solo 37 personas que gastaron más de 300 florines",
+      "value": "37 personas y 300 florines",
+      "source_url": "https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/"
+    },
+    {
+      "claim": "Goldgar encontró 0 personas arruinadas o en bancarrota exclusivamente por la caída de los tulipanes",
+      "value": "0 quiebras documentadas",
+      "source_url": "https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/"
+    },
+    {
+      "claim": "Charles Mackay popularizó el mito exagerado en su libro de 1841 basándose en panfletos satíricos",
+      "value": "1841",
+      "source_url": "https://www.smithsonianmag.com/history/there-never-was-a-real-tulip-fever-180964915/"
+    }
+  ],
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MITO DEL TULIPÁN",
+      "narration": "Nos cuentan que en 1637 todo un país se arruinó comprando flores. Falso.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el mito del tulipán",
+      "visual_tags": [
+        "tulipanes",
+        "historia",
+        "burbuja"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1637"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 5.966,
+      "start": 0.0,
+      "duration": 6.346
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LEYENDA",
+      "narration": "La historia dice que obreros y nobles cambiaban mansiones por un solo bulbo.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la leyenda",
+      "visual_tags": [
+        "tulipanes",
+        "mito",
+        "historia"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 6.496,
+      "audio_dur": 3.696,
+      "start": 6.346,
+      "duration": 3.977
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO QUE SÍ PASÓ",
+      "narration": "Hubo contratos futuros sobre tulipanes raros, pero dentro de un círculo urbano muy pequeño.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for lo que sí pasó",
+      "visual_tags": [
+        "comercio",
+        "historia",
+        "economia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 10.473,
+      "audio_dur": 4.536,
+      "start": 10.323,
+      "duration": 4.816
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LOS ARCHIVOS",
+      "narration": "La historiadora Anne Goldgar pasó años revisando actas notariales y juicios originales.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for los archivos",
+      "visual_tags": [
+        "libros",
+        "historia",
+        "datos"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 15.289,
+      "audio_dur": 4.267,
+      "start": 15.139,
+      "duration": 4.547
+    },
+    {
+      "id": "s5",
+      "visual_mode": "full_chart",
+      "headline": "SOLO 37 PERSONAS",
+      "narration": "Apenas 37 compradores documentados gastaron más de 300 florines en bulbos.",
+      "sfx": "pop",
+      "type": "stat",
+      "data": {
+        "value": 37.0,
+        "prefix": "",
+        "suffix": "",
+        "decimals": 0,
+        "label": "compradores fuertes",
+        "raw": false
+      },
+      "audio_start": 19.836,
+      "audio_dur": 4.636,
+      "start": 19.686,
+      "duration": 4.916
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "NI UN COLAPSO",
+      "narration": "La economía holandesa siguió en pleno auge marítimo y comercial sin frenarse.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for ni un colapso",
+      "visual_tags": [
+        "barco",
+        "comercio",
+        "economia"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 24.752,
+      "audio_dur": 3.944,
+      "start": 24.602,
+      "duration": 4.224
+    },
+    {
+      "id": "s7",
+      "visual_mode": "full_chart",
+      "headline": "CERO QUIEBRAS",
+      "narration": "Goldgar encontró 0 bancarrotas causadas directamente por el desplome de los tulipanes.",
+      "sfx": "impact",
+      "type": "stat",
+      "data": {
+        "value": 0.0,
+        "prefix": "",
+        "suffix": "",
+        "decimals": 0,
+        "label": "quiebras probadas",
+        "raw": false
+      },
+      "audio_start": 28.976,
+      "audio_dur": 4.521,
+      "start": 28.826,
+      "duration": 4.801
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "DE DÓNDE SALIÓ",
+      "narration": "Entonces, ¿por qué todos repiten una historia de locura y ruina nacional?",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for de dónde salió",
+      "visual_tags": [
+        "duda",
+        "historia",
+        "paradoja"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 33.777,
+      "audio_dur": 3.725,
+      "start": 33.627,
+      "duration": 4.005
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SÁTIRAS",
+      "narration": "Tras 1637 circularon panfletos morales que exageraban el episodio para burlarse de la codicia.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for sátiras",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "mito"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 37.782,
+      "audio_dur": 5.893,
+      "start": 37.632,
+      "duration": 6.343
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL LIBRO DE 1841",
+      "narration": "En 1841, Charles Mackay tomó esas sátiras como hechos reales en su famoso libro.",
+      "sfx": "riser",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el libro de 1841",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "error"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1841"
+      },
+      "data": {},
+      "audio_start": 44.125,
+      "audio_dur": 5.416,
+      "start": 43.975,
+      "duration": 5.697
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ECO MODERNO",
+      "narration": "Desde entonces, economistas y periodistas repiten la sátira como lección financiera.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for eco moderno",
+      "visual_tags": [
+        "economia",
+        "burbuja",
+        "datos"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 49.822,
+      "audio_dur": 4.379,
+      "start": 49.672,
+      "duration": 4.829
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Hasta los mitos financieros necesitan revisar archivos. Guárdalo y comenta si lo sabías.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "tulipanes",
+        "historia",
+        "brujula"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "data": {},
+      "audio_start": 54.651,
+      "audio_dur": 5.525,
+      "start": 54.501,
+      "duration": 6.876
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 61.38
+}
