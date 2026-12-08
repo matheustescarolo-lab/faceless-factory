@@ -198,6 +198,16 @@
     "quote": "frase corta (max 14 palabras) del guion",
     "icon": "icono"
    }
+  },
+  "illustration": {
+   "desc": "Ilustracion low poly GENERADA A PEDIDO de un objeto, vehiculo, animal, edificio o lugar CONCRETO que la frase menciona y que no es un icono generico (coche de Formula 1, tulipan, barco portacontenedores, piramide de Egipto, lingote de oro, Torre Eiffel). Maximo 5 por video. Un solo objeto, sin texto.",
+   "params": {
+    "subject": "descripcion visual EN INGLES del objeto (ej. 'red Formula 1 race car, side view')",
+    "icon": "icono de respaldo del catalogo",
+    "label": "etiqueta corta opcional",
+    "motion": "float|drive (vehiculos)|drop (cae)|spin|zoom",
+    "color": "orange|red|green|blue"
+   }
   }
  },
  "icons": [
