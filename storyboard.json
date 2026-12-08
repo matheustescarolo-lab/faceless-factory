@@ -1,0 +1,346 @@
+{
+  "topic": "Qué pasaría si hundieras el Monte Everest dentro de la Fosa de las Marianas",
+  "topic_id": "cr14",
+  "category": "lugares",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Si hundes el Everest en las Marianas aún sobran 2 km de agua",
+  "caption": "La montaña más alta de la Tierra desaparece entera bajo el abismo del Pacífico 🏔️🌊",
+  "hashtags": [
+    "#lugares",
+    "#oceano",
+    "#everest",
+    "#geografia",
+    "#ciencia"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "velvet_teal",
+    "name": "Velvet Teal",
+    "bgTop": "#071b24",
+    "bgBottom": "#134e5e",
+    "surface": "#0d2d3b",
+    "gridColor": "rgba(94,234,212,0.30)",
+    "glowColor": "rgba(250,204,21,0.18)",
+    "cubeColors": [
+      "#FACC15",
+      "#5EEAD4",
+      "#FB7185",
+      "#A78BFA"
+    ],
+    "accent": "#FACC15",
+    "win": "#5EEAD4",
+    "lose": "#FB7185",
+    "neutral": "#A78BFA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#051218",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FACC15",
+    "subtitleBg": "rgba(5,18,24,0.54)",
+    "subtitleStyle": "pill",
+    "transition": "flip"
+  },
+  "facts": [
+    {
+      "claim": "El Monte Everest mide oficialmente 8,849 metros sobre el nivel del mar",
+      "value": "8,849 metros",
+      "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "claim": "El Abismo Challenger en la Fosa de las Marianas alcanza unos 10,935 metros de profundidad según NOAA",
+      "value": "10,935 metros",
+      "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    },
+    {
+      "claim": "Si se colocara el Everest en el fondo, su cima quedaría cubierta por más de 2,000 metros (más de 2 km) de agua",
+      "value": "2,000 metros (2 km)",
+      "source_url": "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    }
+  ],
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ABISMO DEFINITIVO",
+      "narration": "Si soltaras el Monte Everest en lo más hondo del mar, desaparecería por completo.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el abismo definitivo",
+      "visual_tags": [
+        "everest",
+        "abismo",
+        "oceano",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ABISMO MARINO"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 4.164,
+      "start": 0.0,
+      "duration": 4.544
+    },
+    {
+      "id": "s2",
+      "visual_mode": "full_chart",
+      "headline": "TECHO DEL MUNDO",
+      "narration": "La cima del Monte Everest se alza a unos imponentes 8,849 metros.",
+      "sfx": "pop",
+      "type": "stat",
+      "data": {
+        "value": 8849.0,
+        "prefix": "",
+        "suffix": " m",
+        "decimals": 0,
+        "label": "metros Everest",
+        "raw": false
+      },
+      "audio_start": 4.694,
+      "audio_dur": 4.482,
+      "start": 4.544,
+      "duration": 4.761
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "FOSA DE LAS MARIANAS",
+      "narration": "Pero en el Pacífico occidental existe una cicatriz tectónica mucho más profunda.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for fosa de las marianas",
+      "visual_tags": [
+        "fosa",
+        "pacifico",
+        "geologia",
+        "lugares"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 9.455,
+      "audio_dur": 4.1,
+      "start": 9.305,
+      "duration": 4.381
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ABISMO CHALLENGER",
+      "narration": "Su punto más bajo se llama Abismo Challenger y vive en oscuridad absoluta.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for abismo challenger",
+      "visual_tags": [
+        "oscuridad",
+        "submarino",
+        "mar",
+        "lugares"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 13.836,
+      "audio_dur": 3.674,
+      "start": 13.686,
+      "duration": 3.954
+    },
+    {
+      "id": "s5",
+      "visual_mode": "full_chart",
+      "headline": "PROFUNDIDAD REAL",
+      "narration": "Las mediciones de la NOAA sitúan ese fondo cerca de los 10,935 metros.",
+      "sfx": "riser",
+      "type": "stat",
+      "data": {
+        "value": 10935.0,
+        "prefix": "",
+        "suffix": " m",
+        "decimals": 0,
+        "label": "metros de fondo",
+        "raw": false
+      },
+      "audio_start": 17.79,
+      "audio_dur": 4.789,
+      "start": 17.64,
+      "duration": 5.069
+    },
+    {
+      "id": "s6",
+      "visual_mode": "full_chart",
+      "headline": "EVEREST VS MARIANAS",
+      "narration": "Compara la montaña más alta frente al abismo más profundo del planeta.",
+      "sfx": "impact",
+      "type": "bar_chart",
+      "data": {
+        "prefix": "",
+        "suffix": " m",
+        "bars": [
+          {
+            "label": "Everest",
+            "value": 8849.0,
+            "color": "#A78BFA"
+          },
+          {
+            "label": "Marianas",
+            "value": 10935.0,
+            "color": "#5EEAD4"
+          }
+        ]
+      },
+      "audio_start": 22.859,
+      "audio_dur": 3.487,
+      "start": 22.709,
+      "duration": 3.767
+    },
+    {
+      "id": "s7",
+      "visual_mode": "full_chart",
+      "headline": "AGUA DE SOBRA",
+      "narration": "Aun con la montaña entera abajo, sobrarían más de 2,000 metros de océano encima.",
+      "sfx": "pop",
+      "type": "stat",
+      "data": {
+        "value": 2000.0,
+        "prefix": "+",
+        "suffix": " m",
+        "decimals": 0,
+        "label": "metros encima",
+        "raw": false
+      },
+      "audio_start": 26.626,
+      "audio_dur": 5.395,
+      "start": 26.476,
+      "duration": 5.675
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRESIÓN APLASTANTE",
+      "narration": "Ahí abajo la columna de agua ejerce una presión capaz de aplastar acero común.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for presión aplastante",
+      "visual_tags": [
+        "presion",
+        "agua",
+        "fisica",
+        "lugares"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 32.301,
+      "audio_dur": 3.881,
+      "start": 32.151,
+      "duration": 4.16
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "VIDA IMPOSIBLE",
+      "narration": "Lo más asombroso es que aun sin luz solar existen organismos adaptados a ese infierno.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for vida imposible",
+      "visual_tags": [
+        "bioluminiscencia",
+        "biologia",
+        "oceano",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 36.461,
+      "audio_dur": 4.29,
+      "start": 36.311,
+      "duration": 4.741
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁS LEJOS QUE LA LUNA",
+      "narration": "Menos personas han bajado a ese fondo que las que pisaron la Luna.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "submarino",
+        "exploracion",
+        "historia",
+        "lugares"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 41.202,
+      "audio_dur": 3.1,
+      "start": 41.052,
+      "duration": 3.38
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PLANETA OCULTO",
+      "narration": "Conocemos mejor la superficie de Marte que gran parte del relieve bajo nuestros mares.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for planeta oculto",
+      "visual_tags": [
+        "planeta",
+        "oceano",
+        "ciencia",
+        "lugares"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 44.582,
+      "audio_dur": 4.253,
+      "start": 44.432,
+      "duration": 4.702
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El verdadero gigante de la Tierra no sube al cielo: se esconde bajo agua. Guárdalo.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "oceano",
+        "curiosidades",
+        "lugares"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "data": {},
+      "audio_start": 49.284,
+      "audio_dur": 5.383,
+      "start": 49.134,
+      "duration": 6.733
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 55.87
+}
