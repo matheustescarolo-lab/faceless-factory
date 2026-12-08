@@ -24,11 +24,37 @@ STYLE = ("low poly 3D illustration of {s}, faceted polygons, flat shading, vibra
          "no ground, no shadow, no text, no watermark")
 
 
-def _cf():
-    spec = importlib.util.spec_from_file_location("gv", Path(__file__).resolve().parent / "2_5_generate_visuals.py")
-    m = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(m)
-    return m.cloudflare_render
+_GV = []
+
+
+def _gv():
+    if not _GV:
+        spec = importlib.util.spec_from_file_location("gv", Path(__file__).resolve().parent / "2_5_generate_visuals.py")
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        _GV.append(m)
+    return _GV[0]
+
+
+def render_any(prompt: str, seed: int) -> Image.Image:
+    """Cloudflare Flux (si hay secrets) -> Gemini/Imagen (GEMINI_API_KEY) -> Pollinations (gratis, sin llave)."""
+    gv, errs = _gv(), []
+    if os.environ.get("CLOUDFLARE_ACCOUNT_ID") and os.environ.get("CLOUDFLARE_API_TOKEN"):
+        try:
+            return gv.cloudflare_render(prompt, seed)[0]
+        except Exception as e:
+            errs.append(f"cloudflare: {str(e)[:100]}")
+    if os.environ.get("GEMINI_API_KEY"):
+        try:
+            from google import genai
+            return gv.gemini_render(genai.Client(api_key=os.environ["GEMINI_API_KEY"]), prompt)[0]
+        except Exception as e:
+            errs.append(f"gemini: {str(e)[:100]}")
+    try:
+        return gv.pollinations_render(prompt, seed)
+    except Exception as e:
+        errs.append(f"pollinations: {str(e)[:100]}")
+    raise RuntimeError(" | ".join(errs))
 
 
 def cutout(img: Image.Image) -> Image.Image | None:
@@ -62,9 +88,8 @@ def cutout(img: Image.Image) -> Image.Image | None:
 def generate(subject: str, seed: int) -> Image.Image | None:
     os.environ["CLOUDFLARE_IMAGE_MODEL"] = os.environ.get("ILLUSTRATION_MODEL", "@cf/black-forest-labs/flux-1-schnell")
     os.environ.setdefault("CLOUDFLARE_IMAGE_STEPS", "8")
-    render = _cf()
     for k in range(2):
-        img, model = render(STYLE.format(s=subject), seed + k)
+        img = render_any(STYLE.format(s=subject), seed + k)
         cut = cutout(img)
         if cut is not None:
             return cut
