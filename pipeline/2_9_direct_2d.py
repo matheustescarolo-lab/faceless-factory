@@ -35,7 +35,10 @@ Reglas:
 7. Temas de dinero/economia: phone_app (saldo/inversion), big_number, bars, line_chart, coin_stacks, receipt, versus2d,
    icon_card (piggy-bank, coins, chart-line, building-columns, hourglass-half...). Temas de ciencia/curiosidades: icon_card,
    big_number, map_pin, versus2d, timeline2d. Historias de personas: phone_*, map_*, street_car, house_night, person_card.
-8. La primera escena es el gancho: el visual mas impactante y claro de la historia."""
+8. icon_card es el ultimo recurso: maximo 1 de cada 4 visuales. Prefiere escenas con accion o datos.
+   Historia/noticias/mitos: newspaper (titular + sello), quote_card (lo que alguien dijo o escribio), timeline2d, calendar,
+   map_pin (lugares), person_card (personajes). Años (1637, 1990) van en timeline2d, calendar o newspaper, no en big_number.
+9. La primera escena es el gancho: el visual mas impactante y claro de la historia."""
 
 
 def nums(s: str) -> set[str]:
@@ -80,6 +83,9 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
                 continue
             good.append(v)
         out.append(good)
+    flat = [v["template"] for g in out for v in g]
+    if flat and flat.count("icon_card") > max(2, len(flat) // 4):
+        errs.append(f"usaste icon_card {flat.count('icon_card')} veces de {len(flat)}; maximo {max(2, len(flat) // 4)}. Cambia varias por plantillas con accion")
     return out, errs
 
 
@@ -110,13 +116,15 @@ def main() -> int:
             if isinstance(raw, list):
                 raw = {"scenes": raw}
             good, errs = check(raw, n, allowed)
-            if best is None or sum(map(len, good)) > sum(map(len, best)):
-                best = good
+            score = sum(map(len, good)) - 2 * sum(v["template"] == "icon_card" for g in good for v in g)
+            if best is None or score > best[0]:
+                best = (score, good)
             log(STAGE, f"intento {attempt + 1}: {len(errs)} errores")
             if not errs:
                 break
         except Exception as e:
             log(STAGE, f"intento {attempt + 1} fallo: {str(e)[:150]}")
+    best = best[1] if best else None
     if not best or not any(best):
         log(STAGE, "sin shots 2D, build_job usara iconos automaticos")
         return 0
