@@ -77,6 +77,9 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
             for ic in [p.get("icon")] + list(p.get("icons") or []) + [(p.get(s) or {}).get("icon") for s in ("left", "right") if isinstance(p.get(s), dict)]:
                 if ic and ic not in icons:
                     errs.append(f"escena {i}: icono {ic} no existe")
+            if "{" in json.dumps(v, ensure_ascii=False):
+                errs.append(f"escena {i}: no uses marcadores con llaves {{...}}; escribe la cifra textual de la narracion")
+                continue
             b = bad_numbers(p, allowed) + bad_numbers(v.get("pill", ""), allowed)
             if b:
                 errs.append(f"escena {i}: cifras inventadas {sorted(set(b))} (no estan en el guion)")
@@ -100,6 +103,9 @@ def main() -> int:
         return 0
     s = load_json(sp, {})
     scenes = s.get("scenes", [])
+    sb = load_json(WORK / "storyboard.json", {})   # narracion con las cifras ya rellenadas (guiones de datos)
+    if len(sb.get("scenes", [])) == len(scenes):
+        scenes = [{**a, "narration": b.get("narration", a.get("narration", ""))} for a, b in zip(scenes, sb["scenes"])]
     n = len(scenes)
     txt = " ".join(str(x.get("narration", "")) for x in scenes) + " " + json.dumps(s.get("facts", []), ensure_ascii=False)
     allowed = nums(txt)

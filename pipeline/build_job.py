@@ -264,7 +264,8 @@ def build2d(scenes: list, sb: dict, subs: dict, qid: str, allowed: set, fps: int
     out, used = [], 0
     for i, sc in enumerate(scenes):
         st, du = float(sc["start"]), float(sc["duration"])
-        items = [v for v in (shots[i] if i < len(shots) else []) if isinstance(v, dict) and v.get("template") in CAT2D.get("templates", {})]
+        items = [v for v in (shots[i] if i < len(shots) else []) if isinstance(v, dict) and v.get("template") in CAT2D.get("templates", {})
+                 and "{" not in json.dumps(v, ensure_ascii=False)]
         if items:
             used += 1
         else:
