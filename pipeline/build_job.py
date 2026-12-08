@@ -281,6 +281,9 @@ def build2d(scenes: list, sb: dict, subs: dict, qid: str, allowed: set, fps: int
         for k, v in enumerate(items):
             a, b = cuts[k], cuts[k + 1]
             pill = str(v.get("pill") or "").strip()
+            own = ("label", "title", "note", "final", "person_label", "end_label", "sub", "tag", "minutes", "stamp", "headline")
+            if any((v.get("params") or {}).get(x) for x in own):
+                pill = ""   # la plantilla ya trae su etiqueta: una sola por toma
             ov = [{"type": "pill", "text": pill, "color": "gold", "at": 0.25}] if pill and overlay_ok([{"type": "pill", "text": pill}], allowed) else []
             out.append({"template": v["template"], "params": v.get("params") or {}, "overlay": ov, "start": a, "duration": b - a,
                         "frames": max(12, int(round((b - a) * fps)) + 1), "sfx": sc.get("sfx") if k == 0 else None})
