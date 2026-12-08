@@ -41,8 +41,34 @@ Reglas:
 9. La primera escena es el gancho: el visual mas impactante y claro de la historia."""
 
 
+def norm(x: str) -> str:
+    x = x.replace(",", "")
+    if "." in x:
+        x = x.rstrip("0").rstrip(".")
+    return x.lstrip("0") or "0"
+
+
 def nums(s: str) -> set[str]:
-    return {x.replace(",", "").lstrip("0") or "0" for x in re.findall(r"\d[\d,]*(?:\.\d+)?", str(s))}
+    return {norm(x) for x in re.findall(r"\d[\d,]*(?:\.\d+)?", str(s))}
+
+
+def widen(allowed: set[str]) -> set[str]:
+    """'10 mil' == 10,000 == 10K; '1.5 millones' == 1,500,000; 43.8 == 43,8."""
+    out = set(allowed)
+    for a in allowed:
+        try:
+            v = float(a)
+        except ValueError:
+            continue
+        for m in (1000, 1_000_000, 1_000_000_000, 0.001, 0.000001):
+            w = v * m
+            if w >= 1 and abs(w - round(w)) < 1e-6:
+                out.add(str(int(round(w))))
+            else:
+                out.add(norm(f"{w:.6f}"))
+        out.add(str(int(v)))
+        out.add(str(int(round(v))))
+    return out
 
 
 def bad_numbers(obj, allowed: set[str], key: str = "") -> list[str]:
@@ -108,7 +134,8 @@ def main() -> int:
         scenes = [{**a, "narration": b.get("narration", a.get("narration", ""))} for a, b in zip(scenes, sb["scenes"])]
     n = len(scenes)
     txt = " ".join(str(x.get("narration", "")) for x in scenes) + " " + json.dumps(s.get("facts", []), ensure_ascii=False)
-    allowed = nums(txt)
+    txt += " " + json.dumps(sb.get("scenes", []), ensure_ascii=False)
+    allowed = widen(nums(txt))
     guion = json.dumps({"title": s.get("title"), "facts": s.get("facts", []),
                         "scenes": [{"i": i, "narration": x.get("narration", ""), "words": len(str(x.get("narration", "")).split())}
                                    for i, x in enumerate(scenes)]}, ensure_ascii=False)
@@ -125,7 +152,7 @@ def main() -> int:
             score = sum(map(len, good)) - 2 * sum(v["template"] == "icon_card" for g in good for v in g)
             if best is None or score > best[0]:
                 best = (score, good)
-            log(STAGE, f"intento {attempt + 1}: {len(errs)} errores")
+            log(STAGE, f"intento {attempt + 1}: {len(errs)} errores " + " | ".join(errs[:4]))
             if not errs:
                 break
         except Exception as e:
