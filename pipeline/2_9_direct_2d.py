@@ -38,7 +38,11 @@ Reglas:
 8. icon_card es el ultimo recurso: maximo 1 de cada 4 visuales. Prefiere escenas con accion o datos.
    Historia/noticias/mitos: newspaper (titular + sello), quote_card (lo que alguien dijo o escribio), timeline2d, calendar,
    map_pin (lugares), person_card (personajes). Años (1637, 1990) van en timeline2d, calendar o newspaper, no en big_number.
-9. La primera escena es el gancho: el visual mas impactante y claro de la historia."""
+9. illustration: cuando la frase nombra un objeto, vehiculo, animal, edificio o lugar CONCRETO (un Formula 1, un tulipan,
+   el barco Ideal X, la Torre Eiffel, un lingote), pide una ilustracion low poly generada: "subject" en ingles y muy visual
+   ("red Formula 1 race car, side view"), "icon" de respaldo y "motion" (drive para vehiculos, drop si cae, float si no).
+   Entre 2 y 5 por video; nunca para ideas abstractas, personas especificas ni logos/marcas.
+10. La primera escena es el gancho: el visual mas impactante y claro de la historia."""
 
 
 def norm(x: str) -> str:

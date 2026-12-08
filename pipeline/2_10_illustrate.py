@@ -70,12 +70,20 @@ def cutout(img: Image.Image) -> Image.Image | None:
     lab, _ = ndimage.label(like)
     edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     bgmask = np.isin(lab, list(edge))
+    # huecos encerrados del mismo color del fondo (ej. entre las patas de una torre)
+    near = dist < 16
+    lab2, n2 = ndimage.label(near & ~bgmask)
+    if n2:
+        sizes = ndimage.sum(np.ones_like(lab2), lab2, range(1, n2 + 1))
+        holes = [k + 1 for k, sz in enumerate(sizes) if sz > h * w * 0.0015]
+        bgmask |= np.isin(lab2, holes)
     fg = ~bgmask
     frac = fg.mean()
     if not 0.04 < frac < 0.85:
         return None
     fg = ndimage.binary_opening(fg, iterations=2)
-    alpha = Image.fromarray((fg * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.6))
+    fg = ndimage.binary_erosion(fg, iterations=2)     # sin halo blanco en el borde
+    alpha = Image.fromarray((fg * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
     out = im.convert("RGBA")
     out.putalpha(alpha)
     bb = alpha.point(lambda v: 255 if v > 20 else 0).getbbox()
