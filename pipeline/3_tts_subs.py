@@ -302,6 +302,8 @@ def main() -> int:
     twist_extra = max(0.0, TWIST_PAUSE - GAP) * len(twist_indices)
     fixed = LEAD_IN + GAP * (len(clips) - 1) + twist_extra + TAIL
     tempo = 1.0
+    if str(sb.get("format", "")) == "v2":   # v2 admite hasta 88 s: no acelerar la voz antes de tiempo
+        max_s = 50.0 if str(sb.get("topic_id", sb.get("id", ""))).startswith("rayo01") else 88.0
     if speech + fixed > max_s - 1.2:
         tempo = min(1.10, speech / max(1.0, max_s - 1.4 - fixed))  # acelerar poco: si no, la voz suena cortada
         log(STAGE, f"Narracion de {speech:.1f}s demasiado larga: acelerando x{tempo:.3f}")
