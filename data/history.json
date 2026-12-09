@@ -449,6 +449,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-09T00:17:02+00:00",
+      "topic": "El efecto Dunning-Kruger: por qué quien sabe menos confía más",
+      "title": "Efecto Dunning-Kruger: el dato real del estudio de 1999",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "9MCGLIZr-zo",
+          "facebook": "2687186085129952",
+          "instagram": "18361677823220598"
+        },
+        "errors": {}
+      }
     }
   ]
 }
