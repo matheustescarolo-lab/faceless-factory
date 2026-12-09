@@ -266,6 +266,8 @@ def build2d(scenes: list, sb: dict, subs: dict, qid: str, allowed: set, fps: int
         st, du = float(sc["start"]), float(sc["duration"])
         items = [v for v in (shots[i] if i < len(shots) else []) if isinstance(v, dict) and v.get("template") in CAT2D.get("templates", {})
                  and not re.search(r"\{d\d+\.", json.dumps(v, ensure_ascii=False))]
+        if sc.get("cta"):   # pregunta final para comentarios
+            items = [{"template": "question_card", "params": {"question": sb.get("cta_question") or sc.get("headline", "")}}]
         if items:
             used += 1
         else:
@@ -301,7 +303,7 @@ def main() -> int:
     scenes = props.get("scenes", [])
     sbs = sb.get("scenes", [])
     if len(sbs) == len(scenes):  # props.json no trae visual_tags; se toman del storyboard
-        scenes = [{**{k: v for k, v in a.items() if k in ("visual_tags", "image_prompt", "sfx")}, **b} for a, b in zip(sbs, scenes)]
+        scenes = [{**{k: v for k, v in a.items() if k in ("visual_tags", "image_prompt", "sfx", "cta")}, **b} for a, b in zip(sbs, scenes)]
     if not scenes:
         log(STAGE, "ERROR: props.json sin escenas")
         return 1
@@ -345,7 +347,7 @@ def main() -> int:
         used.add(tpl + json.dumps(params, sort_keys=True))
     if STYLE == "2d":
         out = build2d(scenes, sb, subs, qid, allowed, fps)
-    job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "style": STYLE, "scenes": out, "words": subs.get("words", props.get("words", [])),
+    job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "style": STYLE, "cta_question": sb.get("cta_question"), "scenes": out, "words": subs.get("words", props.get("words", [])),
            "end": "like", "samples": 10}
     jd = WORK / "job"
     if jd.exists():

@@ -271,6 +271,7 @@ def produce(item: dict) -> dict:
         fallback_topic = norm(item["topic"]).startswith(norm("El inversionista que compró el S&P 500 justo antes de cada crash"))
         if sb.get("fallback") and env("ALLOW_FALLBACK_SCRIPT", "0") != "1" and not fallback_topic:
             raise RuntimeError("Gemini no genero guion (sin clave/cuota): no se produce un video de reserva repetido")
+        run_stage("2_95_question", [py, "pipeline/2_95_question.py"], envd, logf)
         run_stage("2_5_generate_visuals", [py, "pipeline/2_5_generate_visuals.py"], envd, logf)
         run_stage("3_tts_subs", [py, "pipeline/3_tts_subs.py"], envd, logf)
         run_stage("render", [find_binary("node"), "renderer/render.mjs"], envd, logf)
