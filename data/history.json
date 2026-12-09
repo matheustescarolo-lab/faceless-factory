@@ -465,6 +465,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-09T16:28:07+00:00",
+      "topic": "Dos hermanos: uno invierte a los 25 y otro a los 35",
+      "title": "Dos hermanos: uno invierte a los 25 y otro a los 35",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "TbiO-i-PnIw",
+          "facebook": "4581904012071799",
+          "instagram_pending": "18088765814418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
