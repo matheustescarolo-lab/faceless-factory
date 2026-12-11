@@ -1,0 +1,21 @@
+name: yt-reauth
+# Renovar permiso de YouTube desde el celular: 1) correr vacio y abrir el enlace del Summary; 2) correr con el enlace 127.0.0.1/?code=...
+on:
+  workflow_dispatch:
+    inputs:
+      code_url: {description: "Paso 2: pega aqui la direccion http://127.0.0.1:8765/?code=... (vacio = paso 1)", required: false, default: ""}
+jobs:
+  auth:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      SECRETS_TOKEN: ${{ secrets.SECRETS_TOKEN }}
+      CODE_URL: ${{ inputs.code_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: scripts}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pynacl
+      - run: python scripts/yt_reauth.py
