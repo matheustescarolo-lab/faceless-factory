@@ -22,7 +22,7 @@ if not cid or not secret:
 REDIRECT = "http://127.0.0.1:8765"
 url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
     "client_id": cid, "redirect_uri": REDIRECT, "response_type": "code", "access_type": "offline", "prompt": "consent",
-    "scope": "https://www.googleapis.com/auth/youtube.upload"})
+    "scope": "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl"})
 code = {}
 
 

@@ -1,0 +1,25 @@
+name: reply-comments
+# Contesta comentarios nuevos de YouTube con Gemini cada 4 horas (~1 min por corrida)
+on:
+  schedule:
+    - cron: "17 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      dry: {description: "1 = solo mostrar respuestas, no publicar", default: "0"}
+jobs:
+  reply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      DRY_RUN: ${{ inputs.dry || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "pipeline\nscripts\nconfig"}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests google-genai python-dotenv
+      - run: python scripts/reply_comments.py
