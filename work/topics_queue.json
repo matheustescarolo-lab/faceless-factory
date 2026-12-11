@@ -518,11 +518,16 @@
       "category": "motos",
       "angle_hint": "Desde 20 km/h empujar el manillar derecho hace caer la moto a la derecha para tomar la curva",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-11T00:11:46+00:00",
-      "render_job": "job-cr10-48678669463"
+      "render_job": "job-cr10-48678669463",
+      "finished_at": "2026-12-11T00:18:39+00:00",
+      "error": null,
+      "title": "Contramanillar: por qué en moto giras al revés para doblar",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf14",
