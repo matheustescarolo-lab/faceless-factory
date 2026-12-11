@@ -38,10 +38,14 @@ COMENTARIOS:
 {items}"""
 
 
+def _e(k: str) -> str:
+    return os.environ.get(k, "").strip().strip('"').strip("'")
+
+
 def token() -> str:
     r = requests.post("https://oauth2.googleapis.com/token", data={
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=30)
+        "client_id": _e("YT_CLIENT_ID"), "client_secret": _e("YT_CLIENT_SECRET"),
+        "refresh_token": _e("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}, timeout=30)
     r.raise_for_status()
     return r.json()["access_token"]
 
