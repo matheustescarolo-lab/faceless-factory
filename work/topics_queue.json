@@ -518,9 +518,11 @@
       "category": "motos",
       "angle_hint": "Desde 20 km/h empujar el manillar derecho hace caer la moto a la derecha para tomar la curva",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-11T00:11:46+00:00",
+      "render_job": "job-cr10-48678669463"
     },
     {
       "id": "nf14",
