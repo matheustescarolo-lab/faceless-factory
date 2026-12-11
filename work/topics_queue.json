@@ -535,11 +535,16 @@
       "script_type": "factual_verified",
       "topic": "Cómo la luz matutina sincroniza el reloj biológico humano",
       "angle_hint": "El núcleo supraquiasmático tiene ~20,000 neuronas que coordinan ciclos de 24 horas vía retina",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "created_at": "2026-11-27T20:16:53+00:00",
       "rendering_at": "2026-12-11T16:14:31+00:00",
-      "render_job": "job-nf14-48821274227"
+      "render_job": "job-nf14-48821274227",
+      "finished_at": "2026-12-11T16:19:18+00:00",
+      "error": null,
+      "title": "El reloj de 20,000 neuronas que controla tu día",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "seed10",
