@@ -550,12 +550,17 @@
       "id": "seed10",
       "topic": "La burbuja puntocom: cuánto tardó el S&P 500 en recuperarse",
       "angle_hint": "Seis años para recuperar el máximo de 2000 con dividendos reinvertidos y luego el golpe de 2008",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "crisis_historicas",
       "rendering_at": "2026-12-12T00:10:20+00:00",
-      "render_job": "job-seed10-48903307572"
+      "render_job": "job-seed10-48903307572",
+      "finished_at": "2026-12-12T00:17:38+00:00",
+      "error": null,
+      "title": "La burbuja puntocom: cuánto tardó el S&P 500 en recuperarse",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf15",

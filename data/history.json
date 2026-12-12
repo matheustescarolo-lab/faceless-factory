@@ -545,6 +545,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-12T00:17:38+00:00",
+      "topic": "La burbuja puntocom: cuánto tardó el S&P 500 en recuperarse",
+      "title": "La burbuja puntocom: cuánto tardó el S&P 500 en recuperarse",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "1UhX_6xxIwQ",
+          "facebook": "1520206333340071",
+          "instagram_pending": "18089427389418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
