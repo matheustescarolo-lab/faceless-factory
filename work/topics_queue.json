@@ -568,9 +568,11 @@
       "script_type": "factual_verified",
       "topic": "Por qué las aerolíneas venden más boletos que asientos disponibles",
       "angle_hint": "Entre 5% y 15% de pasajeros no se presentan; la sobreventa optimiza ocupación y el DOT audita rechazos",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
+      "status": "rendering",
+      "attempts": 1,
+      "created_at": "2026-11-27T20:16:53+00:00",
+      "rendering_at": "2026-12-12T16:18:01+00:00",
+      "render_job": "job-nf15-48995525383"
     },
     {
       "id": "cr03",
