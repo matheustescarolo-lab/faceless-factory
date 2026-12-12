@@ -561,6 +561,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-12T16:25:11+00:00",
+      "topic": "Por qué las aerolíneas venden más boletos que asientos disponibles",
+      "title": "Por qué las aerolíneas sobrevenden vuelos a propósito",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "Ka1EccZfi48",
+          "facebook": "1176327054801908",
+          "instagram_pending": "18089651150418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
