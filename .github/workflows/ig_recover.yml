@@ -1,0 +1,28 @@
+name: ig-recover
+on:
+  workflow_dispatch:
+    inputs:
+      dry: {description: "1 = solo listar los que faltan", default: "1"}
+      max: {description: "maximo a subir", default: "8"}
+permissions:
+  contents: write
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests python-dotenv && (which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg))
+      - run: python scripts/ig_recover.py ${{ inputs.dry == '1' && '--dry' || '' }} --max ${{ inputs.max }}
+      - name: Guardar cola de Instagram
+        if: inputs.dry != '1'
+        run: |
+          git config user.name "faceless-bot" && git config user.email "bot@users.noreply.github.com"
+          git add data/ig_pending.json && (git commit -qm "Instagram: recuperados y cola limpia" && git pull -q --rebase && git push -q || true)
