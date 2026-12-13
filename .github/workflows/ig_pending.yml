@@ -1,6 +1,9 @@
 name: ig-pending
 # Publica en Instagram los Reels pendientes que Meta ya termino de procesar (tarda ~1 min).
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */3 * * *"   # cada 3 h: Meta a veces falla (2207076) y se arregla solo al reintentar
 permissions:
   contents: write
 jobs:
