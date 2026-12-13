@@ -359,7 +359,7 @@ def flux_169(prompt: str, seed: int) -> Image.Image:
     full = f"{prompt}. {IMG_STYLE}"[:1900]
     u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
     r = requests.post(u, headers=H, files={"prompt": (None, full), "width": (None, "1344"), "height": (None, "768"),
-                                           "steps": (None, "6"), "seed": (None, str(seed))}, timeout=120)
+                                           "steps": (None, "4"), "seed": (None, str(seed))}, timeout=120)
     if r.ok:
         d = r.json().get("result", {})
         b = d.get("image") if isinstance(d, dict) else None
@@ -387,6 +387,9 @@ def illustrate(scenes: list[dict], script: dict) -> None:
             n += 1
         except Exception as e:
             log(STAGE, f"imagen {name} fallo: {str(e)[:140]}")
+    need = min(len(jobs), MAX_IMAGES + 1)
+    if n < max(8, int(0.6 * need)):   # nunca publicar un largo sin imagenes (cuota de Cloudflare agotada, etc.)
+        raise RuntimeError(f"solo {n}/{need} imagenes: no se publica (cuota de imagenes?)")
     for i, s in enumerate(scenes):
         if s["visual"]["template"] == "L_illustration":
             f = JOB / "img" / f"s{i:03d}.jpg"
