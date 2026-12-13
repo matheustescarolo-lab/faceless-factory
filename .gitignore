@@ -7,6 +7,7 @@ work/*
 !work/shots/
 !work/long/
 !work/long_queue.json
+!work/long_notes/
 output/
 *.mp4
 __pycache__/
