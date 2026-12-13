@@ -57,3 +57,16 @@ save_json(WORK / "long_queue.json", q)
 h = load_json(ROOT / "data" / "long_history.json", {"videos": []})
 h["videos"].append({"id": qid, "title": meta.get("title"), "youtube": vid, "minutes": meta.get("minutes"), "at": int(time.time())})
 save_json(ROOT / "data" / "long_history.json", h)
+
+# avance en Shorts (de vez en cuando) que manda al video completo
+try:
+    sys.path.insert(0, str(ROOT / "pipeline"))
+    import long_teaser
+    if long_teaser.due(h["videos"]):
+        ch = requests.get("https://www.googleapis.com/youtube/v3/channels", params={"part": "snippet", "mine": "true"},
+                          headers=H, timeout=30).json().get("items", [{}])[0]
+        handle = ch.get("snippet", {}).get("customUrl", "")
+        ch_url = f"https://youtube.com/{handle}" if handle else (f"https://youtube.com/channel/{ch['id']}" if ch.get("id") else "")
+        print(f"[largo] avance: {long_teaser.make(meta, vid, ch_url)}")
+except Exception as e:
+    print(f"[largo] avance omitido: {str(e)[:200]}")

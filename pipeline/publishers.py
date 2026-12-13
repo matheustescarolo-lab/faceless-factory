@@ -280,22 +280,28 @@ def publish_direct(video: Path, sb: dict) -> dict:
     disclaimer = sb.get("disclaimer", DISCLAIMER) or ""
     parts = [sb.get("caption", ""), disclaimer, " ".join(tags)]
     caption = "\n\n".join(x.strip() for x in parts if x and x.strip())
+    cap_yt = cap_fb = cap_ig = caption
+    if sb.get("long_url"):   # avance de un video largo
+        cap_yt = f"🎬 Video completo: {sb['long_url']}\n\n{caption}"
+        cap_fb = f"🎬 Mira el video completo en nuestro canal de YouTube: {sb['long_url']}\n\n{caption}"
+        ch = sb.get("channel_url") or "búscanos como Faceless Factory"
+        cap_ig = f"🎬 El video completo está en nuestro canal de YouTube (link en la bio): {ch}\n\n{caption}"
     results, errors = {}, {}
     if youtube_ready():
         try:
-            results.update(youtube_upload(video, sb.get("title", ""), caption, tags))
+            results.update(youtube_upload(video, sb.get("title", ""), cap_yt, tags))
         except Exception as e:
             errors["youtube"] = str(e)[:300]
     fb_url = None
     if facebook_ready():  # Facebook primero: su copia del video le sirve a Instagram como video_url
         try:
-            results.update(facebook_upload(video, caption))
+            results.update(facebook_upload(video, cap_fb))
             fb_url = facebook_source(results["facebook"])
         except Exception as e:
             errors["facebook"] = str(e)[:300]
     if instagram_ready():
         try:
-            results.update(instagram_queue(video, caption, title=sb.get("title", ""), video_url=fb_url,
+            results.update(instagram_queue(video, cap_ig, title=sb.get("title", ""), video_url=fb_url,
                                            fb_vid=results.get("facebook")))
         except Exception as e:
             errors["instagram"] = str(e)[:300]

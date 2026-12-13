@@ -563,6 +563,7 @@ def normalize(
           "hashtags": [h if h.startswith("#") else f"#{h}" for h in raw.get("hashtags", [])][:10],
           "brand_handle": cfg.get("video", {}).get("brand_handle", ""),
           "palette": palette, "facts": facts or [],
+          "long_url": str(raw.get("long_url", "")), "channel_url": str(raw.get("channel_url", "")),
           "datasets": datasets, "scenes": scenes}
     return sb, missing
 

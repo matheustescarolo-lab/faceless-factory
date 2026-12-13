@@ -1,0 +1,17 @@
+name: teaser-test
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests google-genai python-dotenv
+      - run: python pipeline/long_teaser.py ${{ inputs.id }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

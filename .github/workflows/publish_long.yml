@@ -34,5 +34,5 @@ jobs:
         if: always()
         run: |
           git config user.name faceless-bot && git config user.email bot@users.noreply.github.com
-          git add work/long_queue.json data/long_history.json && git commit -qm "largo publicado: ${{ inputs.queue_id }} [skip ci]" && git pull -q --rebase && git push -q || true
+          git add work/long_queue.json data/long_history.json work/scripts work/topics_queue.json && git commit -qm "largo publicado: ${{ inputs.queue_id }} [skip ci]" && git pull -q --rebase && git push -q || true
           curl -s -X DELETE -H "Authorization: Bearer $T" "https://api.github.com/repos/matheustescarolo-lab/faceless-render/git/refs/heads/${{ inputs.job_branch }}" > /dev/null || true

@@ -39,6 +39,15 @@ def main() -> int:
     scenes = sb.get("scenes") or []
     if not scenes or sb.get("cta_question"):
         return 0
+    if sb.get("long_url"):   # avance de un video largo
+        scenes.append({"narration": "Si te interesó, la historia completa está en nuestro canal. Te dejo el video completo.",
+                       "headline": "VIDEO COMPLETO EN EL CANAL", "visual_tags": ["video completo"], "cta": True, "sfx": "ding",
+                       "image_prompt": "a glowing play button on a dark cinematic background, dramatic light"})
+        sb["scenes"] = scenes
+        sb["cta_question"] = "Video completo en el canal"
+        save_json(sp, sb)
+        log(STAGE, "avance: cierre con invitacion al video largo")
+        return 0
     narr = "\n".join(str(s.get("narration", "")) for s in scenes)
     q = None
     try:
