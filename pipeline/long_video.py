@@ -69,9 +69,11 @@ CLAVADA hasta el final. Propone {n} temas NUEVOS, muy interesantes y algo contro
 - "Esto fue lo que pasó en..." (eventos reales impactantes: desastres, crimenes famosos ya juzgados, misterios, experimentos)
 - "Cómo se hace / cómo funciona..." (procesos sorprendentes, ingenieria, dinero)
 - "Cómo pasó..." (caídas de imperios, fraudes, burbujas, inventos)
+- "¿Qué pasó con...?" (misterios sin resolver contados paso a paso como investigacion: aviones o barcos desaparecidos,
+  expediciones perdidas, tesoros nunca encontrados; ej. "¿Qué pasó con el vuelo MH370?"). Prioriza este tipo (1 de cada 3).
 Reglas: temas con hechos verificables; nada de politica partidista actual, odio, ni crimenes con victimas menores; evita lo ya hecho.
 Ya hechos: {done}
-Devuelve SOLO JSON: {{"topics": [{{"id": "slug-corto", "type": "que_pasaria|que_paso|como_se_hace|como_paso",
+Devuelve SOLO JSON: {{"topics": [{{"id": "slug-corto", "type": "que_pasaria|que_paso|como_se_hace|como_paso|misterio",
 "idea": "el tema en una frase", "hook": "por que nadie lo deja de ver"}}]}}"""
 
 
