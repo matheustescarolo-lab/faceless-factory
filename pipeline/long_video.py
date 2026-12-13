@@ -32,7 +32,7 @@ CAT = load_json(Path(__file__).resolve().parent / "data" / "render_long_catalog.
 SR = 24000
 VOICE, RATE, PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
 MIN_SECONDS = 492            # 8:12 -> pasa de 8:00 (anuncios a mitad del video)
-MAX_IMAGES = 48
+MAX_IMAGES = 65
 IMG_STYLE = ("cinematic digital painting, dramatic volumetric lighting, rich detail, muted warm color palette, documentary "
              "illustration style, wide 16:9 composition, no text, no letters, no logos, no watermark")
 
@@ -300,10 +300,12 @@ def illustrate(scenes: list[dict], script: dict) -> None:
             f = JOB / "img" / f"s{i:03d}.jpg"
             if f.exists():
                 s["visual"]["params"]["image"] = f"img/{f.name}"
-            else:   # sin imagen: reusar la anterior con otro movimiento
-                prev = next((x["visual"]["params"].get("image") for x in reversed(scenes[:i]) if x["visual"]["params"].get("image")), None)
-                s["visual"]["params"]["image"] = prev
-                s["visual"]["params"]["motion"] = "pan_right"
+            else:   # sin imagen: rotar entre las ya generadas (nunca la misma varias veces seguidas)
+                pool = sorted((JOB / "img").glob("s*.jpg"))
+                if pool:
+                    s["visual"]["params"]["image"] = f"img/{pool[(i * 7) % len(pool)].name}"
+                    s["visual"]["params"]["motion"] = ["pan_left", "pan_right", "zoom_out", "pan_up"][i % 4]
+                    s["visual"]["params"].pop("callouts", None)
     log(STAGE, f"ilustraciones: {n}")
 
 
