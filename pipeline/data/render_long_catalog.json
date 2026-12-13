@@ -1,0 +1,11 @@
+{"templates": {
+ "L_illustration": {"desc": "Ilustracion pintada a pantalla completa generada para esta escena, con movimiento de camara y flechas opcionales.", "params": {"prompt": "escena EN INGLES", "motion": "zoom_in|zoom_out|pan_left|pan_right|pan_up", "callouts": "[{text, x, y}] opcional, x/y de 0 a 1", "label": "texto corto opcional arriba"}},
+ "L_map": {"desc": "Mapa real con paises resaltados uno por uno, flechas entre paises y etiquetas.", "params": {"countries": "[paises]", "color": "red|orange|blue|green", "arrows": "[{from, to}] opcional", "labels": "[{country, text}] opcional", "region": "world|europe|americas|north_america|latin_america|south_america|asia|middle_east|africa|east_asia|oceania|mexico (opcional)"}},
+ "L_globe": {"desc": "Globo terraqueo que gira hacia un pais, con paises resaltados y arcos de rutas.", "params": {"focus": "pais", "countries": "[paises]", "arcs": "[{from, to}] opcional", "label": "texto corto"}},
+ "L_document": {"desc": "Documento en papel sobre escritorio: titulo, filas que aparecen, total encerrado en circulo y sello.", "params": {"title": "titulo del documento", "subtitle": "fecha o lugar", "rows": "[[concepto, valor]] max 9 (o usa text)", "text": "texto corto si no hay filas", "total": "cifra textual opcional", "stamp": "SECRETO|CONFIDENCIAL|FALSO|APROBADO opcional"}},
+ "L_number": {"desc": "Cifra gigante que cuenta hasta el valor, con explicacion.", "params": {"value": "cifra textual", "label": "que significa", "sub": "etiqueta pequeña", "icon": "icono Font Awesome (ej. skull, coins, users, bomb, clock)", "color": "orange|red|green|blue"}},
+ "L_timeline": {"desc": "Linea de tiempo con 2 a 6 fechas y notas cortas.", "params": {"labels": "[fechas]", "notes": "[notas cortas]"}},
+ "L_versus": {"desc": "Dos tarjetas comparadas con icono, etiqueta y cifra.", "params": {"left": "{icon, label, value?}", "right": "{icon, label, value?}"}},
+ "L_quote": {"desc": "Cita textual de una persona que se escribe palabra por palabra.", "params": {"name": "quien", "role": "cargo/año", "quote": "frase corta textual", "icon": "user"}},
+ "L_bars": {"desc": "Barras que crecen comparando 2 a 5 cifras.", "params": {"values": "[numeros]", "labels": "[etiquetas]", "texts": "[cifras como texto]"}}
+}}

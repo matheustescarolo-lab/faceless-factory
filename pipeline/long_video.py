@@ -1,0 +1,372 @@
+"""Video LARGO diario para YouTube (16:9, ~8-9 min): tema -> investigacion (Gemini + Google Search) -> guion por capitulos
+-> voz con tiempos por palabra -> director (plantillas L_*) -> ilustraciones Flux 16:9 -> job para faceless-render.
+Uso: python pipeline/long_video.py [--dry] [--id ID]
+Salidas: work/long/<id>.json (guion y metadatos), work/long_job/ (job.json, voice.wav, img/)."""
+from __future__ import annotations
+
+import asyncio
+import base64
+import io
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+import requests
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import WORK, env, find_binary, gemini_generate, load_json, log, parse_json_loose, save_json  # noqa: E402
+
+STAGE = "largo"
+ROOT = Path(__file__).resolve().parent.parent
+QUEUE = WORK / "long_queue.json"
+LDIR = WORK / "long"
+JOB = WORK / "long_job"
+CAT = load_json(Path(__file__).resolve().parent / "data" / "render_long_catalog.json", {})
+SR = 24000
+VOICE, RATE, PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
+MIN_SECONDS = 492            # 8:12 -> pasa de 8:00 (anuncios a mitad del video)
+MAX_IMAGES = 42
+IMG_STYLE = ("cinematic digital painting, dramatic volumetric lighting, rich detail, muted warm color palette, documentary "
+             "illustration style, wide 16:9 composition, no text, no letters, no logos, no watermark")
+
+
+# ---------------------------------------------------------------- Gemini con busqueda
+def gemini_grounded(prompt: str, temperature: float = 0.4) -> str:
+    """Gemini con Google Search (hechos verificables). Si no hay busqueda disponible, cae a Gemini normal."""
+    try:
+        from google import genai
+        from google.genai import types
+        client = genai.Client(api_key=env("GEMINI_API_KEY"))
+        for model in ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"):
+            try:
+                r = client.models.generate_content(model=model, contents=prompt, config=types.GenerateContentConfig(
+                    temperature=temperature, tools=[types.Tool(google_search=types.GoogleSearch())]))
+                if r.text:
+                    log(STAGE, f"investigacion con busqueda ({model})")
+                    return r.text
+            except Exception as e:
+                log(STAGE, f"busqueda {model} fallo: {str(e)[:120]}")
+    except Exception as e:
+        log(STAGE, f"sin google-genai: {e}")
+    return gemini_generate(prompt, json_mode=False, temperature=temperature)
+
+
+# ---------------------------------------------------------------- 1. cola de temas
+TOPICS_PROMPT = """Eres estratega de un canal de YouTube en español (Faceless Factory) de videos largos (8-9 min) que dejan a la gente
+CLAVADA hasta el final. Propone {n} temas NUEVOS, muy interesantes y algo controversiales, de estos tipos:
+- "¿Qué pasaría si...?" (historia alternativa o escenarios extremos con base real)
+- "Esto fue lo que pasó en..." (eventos reales impactantes: desastres, crimenes famosos ya juzgados, misterios, experimentos)
+- "Cómo se hace / cómo funciona..." (procesos sorprendentes, ingenieria, dinero)
+- "Cómo pasó..." (caídas de imperios, fraudes, burbujas, inventos)
+Reglas: temas con hechos verificables; nada de politica partidista actual, odio, ni crimenes con victimas menores; evita lo ya hecho.
+Ya hechos: {done}
+Devuelve SOLO JSON: {{"topics": [{{"id": "slug-corto", "type": "que_pasaria|que_paso|como_se_hace|como_paso",
+"idea": "el tema en una frase", "hook": "por que nadie lo deja de ver"}}]}}"""
+
+
+def ensure_queue() -> dict:
+    q = load_json(QUEUE, {"items": []})
+    pend = [i for i in q["items"] if i.get("status") == "pending"]
+    if len(pend) >= 4:
+        return q
+    done = [i["idea"] for i in q["items"]][-60:]
+    r = parse_json_loose(gemini_generate(TOPICS_PROMPT.format(n=15, done=json.dumps(done, ensure_ascii=False)), temperature=0.95))
+    ids = {i["id"] for i in q["items"]}
+    for t in (r.get("topics", []) if isinstance(r, dict) else []):
+        tid = re.sub(r"[^a-z0-9-]", "", str(t.get("id", "")).lower())[:40] or f"t{int(time.time())}"
+        if tid in ids:
+            continue
+        q["items"].append({"id": tid, "type": t.get("type"), "idea": t.get("idea"), "hook": t.get("hook"), "status": "pending"})
+        ids.add(tid)
+    save_json(QUEUE, q)
+    log(STAGE, f"cola de temas largos: {sum(i['status'] == 'pending' for i in q['items'])} pendientes")
+    return q
+
+
+# ---------------------------------------------------------------- 2. investigacion + guion
+RESEARCH = """Investiga a fondo este tema para un video documental de YouTube de 8-9 minutos en español:
+TEMA: {idea}
+Busca hechos verificables: fechas, lugares, personas, cifras, citas textuales cortas, detalles sorprendentes y poco conocidos,
+y el dato mas impactante. Si el tema es hipotetico ("que pasaria si"), reune los hechos reales que lo sustentan y lo que dicen
+historiadores o cientificos. Escribe NOTAS en español en vinetas (40-70 vinetas), cada una con su fuente entre corchetes."""
+
+SCRIPT = """Escribe el guion de un video de YouTube de 8 a 9 minutos en español neutro (tuteo), narrado por una sola voz.
+TEMA: {idea}
+GANCHO: {hook}
+NOTAS DE INVESTIGACION (usa SOLO estos hechos y cifras; no inventes nada):
+{notes}
+
+Estructura para retener al espectador:
+1. INTRO (5-7 escenas): abre con el momento mas impactante o una pregunta fuerte; promete lo que vera ("al final vas a entender...").
+2. 5 o 6 CAPITULOS con titulo corto y llamativo. Cada capitulo termina con un mini gancho hacia el siguiente ("pero lo peor aun no habia pasado").
+3. Cambia el ritmo cada 30-40 segundos: una cifra, una comparacion, una pregunta al espectador, un giro.
+4. CIERRE: conclusion fuerte + una pregunta que provoque comentarios (que opinen, elijan bando o se pongan en la situacion).
+Reglas: 1,450-1,650 palabras en total. Cada escena = 1 o 2 frases (10-28 palabras). Nada de "en este video", ni pedir suscripcion
+al inicio. Si es hipotetico, dilo claramente ("probablemente", "segun historiadores"). Sin contenido grafico ni odio.
+Devuelve SOLO JSON:
+{{"title": "titulo de YouTube (max 70 caracteres, curiosidad, sin clickbait falso)",
+"thumbnail_text": "2 a 4 palabras para la miniatura", "thumbnail_prompt": "escena visual EN INGLES para la miniatura",
+"description": "2 parrafos para la descripcion", "tags": ["10 etiquetas"],
+"chapters": [{{"title": "Introducción", "scenes": ["frase", "frase"]}}, {{"title": "...", "scenes": [...]}}],
+"question": "pregunta final para comentarios"}}"""
+
+
+def make_script(item: dict) -> dict:
+    notes = gemini_grounded(RESEARCH.format(idea=item["idea"]))
+    best = None
+    for k in range(3):
+        try:
+            s = parse_json_loose(gemini_generate(SCRIPT.format(idea=item["idea"], hook=item.get("hook", ""), notes=notes[:14000]),
+                                                 temperature=0.8))
+            words = sum(len(x.split()) for ch in s.get("chapters", []) for x in ch.get("scenes", []))
+            log(STAGE, f"guion intento {k + 1}: {words} palabras, {len(s.get('chapters', []))} capitulos")
+            if best is None or abs(words - 1550) < abs(best[0] - 1550):
+                best = (words, s)
+            if 1350 <= words <= 1800 and len(s.get("chapters", [])) >= 4:
+                break
+        except Exception as e:
+            log(STAGE, f"guion intento {k + 1} fallo: {str(e)[:150]}")
+    if not best:
+        raise RuntimeError("sin guion")
+    s = best[1]
+    s["notes"] = notes
+    return s
+
+
+# ---------------------------------------------------------------- 3. voz con tiempos por palabra
+async def _tts(text: str, out: Path) -> list[dict]:
+    import edge_tts
+    comm = edge_tts.Communicate(text, VOICE, rate=RATE, pitch=PITCH, boundary="WordBoundary")
+    words = []
+    with open(out, "wb") as fh:
+        async for ch in comm.stream():
+            if ch["type"] == "audio":
+                fh.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                words.append({"text": ch["text"], "start": ch["offset"] / 1e7, "end": (ch["offset"] + ch["duration"]) / 1e7})
+    return words
+
+
+def pcm(mp3: Path) -> np.ndarray:
+    raw = subprocess.run([find_binary("ffmpeg"), "-v", "error", "-i", str(mp3), "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"],
+                         capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+
+
+def voice(scenes: list[dict]) -> float:
+    tmp = JOB / "tts"
+    tmp.mkdir(parents=True, exist_ok=True)
+    clips, wlists = [], []
+    for i, s in enumerate(scenes):
+        p = tmp / f"{i:03d}.mp3"
+        for k in range(3):
+            try:
+                wl = asyncio.run(_tts(s["narration"], p))
+                break
+            except Exception as e:
+                log(STAGE, f"voz escena {i} intento {k + 1}: {e}")
+                time.sleep(3)
+        else:
+            raise RuntimeError(f"voz fallo en escena {i}")
+        clips.append(pcm(p)); wlists.append(wl)
+    speech = sum(len(c) for c in clips) / SR
+    gap = 0.34 + 0.25 * sum(1 for s in scenes if s.get("chapter_start"))  / max(1, len(scenes))
+    lead, tail = 0.3, 1.2
+    total = lead + speech + gap * (len(clips) - 1) + tail
+    if total < MIN_SECONDS:   # alargar pausas para pasar de 8:00 (maximo 0.9 s entre frases)
+        gap = min(0.9, gap + (MIN_SECONDS - total) / max(1, len(clips) - 1))
+    parts, t, words = [np.zeros(int(lead * SR), np.float32)], lead, []
+    for i, (s, c, wl) in enumerate(zip(scenes, clips, wlists)):
+        s["audio_start"] = round(t, 3)
+        words += [{"text": w["text"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)} for w in wl]
+        parts.append(c); t += len(c) / SR
+        pause = (gap + (0.5 if i + 1 < len(scenes) and scenes[i + 1].get("chapter_start") else 0)) if i < len(clips) - 1 else tail
+        parts.append(np.zeros(int(pause * SR), np.float32)); t += pause
+    v = np.concatenate(parts)
+    wav = JOB / "voice.wav"
+    import wave
+    with wave.open(str(wav), "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
+        wf.writeframes((np.clip(v, -1, 1) * 32767).astype(np.int16).tobytes())
+    try:   # misma cadena de voz que los Shorts
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("tts", Path(__file__).resolve().parent / "3_tts_subs.py")
+        m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+        m.voice_fx(wav)
+    except Exception as e:
+        log(STAGE, f"voice_fx omitido: {e}")
+    for i, s in enumerate(scenes):
+        s["start"] = 0.0 if i == 0 else round(max(0.0, s["audio_start"] - 0.15), 3)
+    for i, s in enumerate(scenes):
+        s["duration"] = round((scenes[i + 1]["start"] if i + 1 < len(scenes) else t) - s["start"], 3)
+    save_json(JOB / "words.json", words)
+    shutil.rmtree(tmp, ignore_errors=True)
+    log(STAGE, f"voz: {t / 60:.2f} min, {len(words)} palabras, pausa {gap:.2f}s")
+    return t
+
+
+# ---------------------------------------------------------------- 4. director
+DIRECTOR = """Eres director de arte de un documental de YouTube 16:9 ilustrado (estilo videos virales de historia: mapas reales,
+documentos, ilustraciones pintadas, cifras grandes). Para CADA escena elige UN visual que muestre LITERALMENTE lo que dice la frase.
+Plantillas y parametros (usa solo estas):
+{cat}
+Reglas:
+- L_illustration es la base (55-65% de escenas): "prompt" EN INGLES describiendo la escena concreta (lugar, epoca, objetos,
+  personas anonimas, accion, luz). Nunca personas reales reconocibles, ni simbolos de odio, ni sangre/violencia grafica.
+  motion: zoom_in|zoom_out|pan_left|pan_right|pan_up. callouts opcionales [{{"text","x","y"}}] (x,y de 0 a 1) para senalar algo.
+- Geografia (paises, invasiones, rutas, comercio) -> L_map (countries con nombres de paises en español o ingles, arrows from/to,
+  region: world|europe|americas|north_america|latin_america|south_america|asia|middle_east|africa|east_asia|oceania|mexico) o L_globe.
+- Documentos, planes, listas, cartas, presupuestos -> L_document (stamp: SECRETO, CONFIDENCIAL, FALSO...).
+- Cifras -> L_number / L_bars. Fechas en secuencia -> L_timeline. Comparaciones -> L_versus. Lo que alguien dijo -> L_quote.
+- CIFRAS SOLO TEXTUALES DE LA NARRACION. No repitas la misma plantilla mas de 3 escenas seguidas.
+Devuelve SOLO JSON: {{"scenes": [{{"i": <indice>, "template": "...", "params": {{...}}}}]}}
+ESCENAS:
+{scenes}"""
+
+
+def direct(scenes: list[dict]) -> None:
+    cat = json.dumps(CAT.get("templates", {}), ensure_ascii=False)
+    allowed = set(re.findall(r"\d[\d,.]*", " ".join(s["narration"] for s in scenes)))
+    allowed = {a.replace(",", "").rstrip(".") for a in allowed}
+    for a in range(0, len(scenes), 18):
+        chunk = [{"i": i, "narration": scenes[i]["narration"], "chapter": scenes[i].get("chapter")} for i in range(a, min(len(scenes), a + 18))]
+        for k in range(2):
+            try:
+                r = parse_json_loose(gemini_generate(DIRECTOR.format(cat=cat, scenes=json.dumps(chunk, ensure_ascii=False)), temperature=0.6))
+                for v in (r.get("scenes", []) if isinstance(r, dict) else []):
+                    i = int(v.get("i", -1))
+                    if not a <= i < a + 18 or v.get("template") not in CAT.get("templates", {}):
+                        continue
+                    nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", json.dumps(v.get("params", {}), ensure_ascii=False))}
+                    if v["template"] != "L_illustration" and any(n not in allowed and len(n) > 1 for n in nums):
+                        continue   # cifra inventada -> se queda con ilustracion
+                    scenes[i]["visual"] = {"template": v["template"], "params": v.get("params") or {}}
+                break
+            except Exception as e:
+                log(STAGE, f"director bloque {a}: {str(e)[:150]}")
+    for s in scenes:   # escenas sin visual -> ilustracion de la frase
+        s.setdefault("visual", {"template": "L_illustration", "params": {"prompt": s["narration"], "motion": "zoom_in"}})
+    log(STAGE, "visuales: " + json.dumps({t: sum(s["visual"]["template"] == t for s in scenes) for t in CAT.get("templates", {})}))
+
+
+# ---------------------------------------------------------------- 5. ilustraciones 16:9
+def flux_169(prompt: str, seed: int) -> Image.Image:
+    acc, tok = env("CLOUDFLARE_ACCOUNT_ID").strip(), env("CLOUDFLARE_API_TOKEN").strip()
+    H = {"Authorization": f"Bearer {tok}"}
+    full = f"{prompt}. {IMG_STYLE}"[:1900]
+    u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
+    r = requests.post(u, headers=H, files={"prompt": (None, full), "width": (None, "1344"), "height": (None, "768"),
+                                           "steps": (None, "4"), "seed": (None, str(seed))}, timeout=120)
+    if r.ok:
+        d = r.json().get("result", {})
+        b = d.get("image") if isinstance(d, dict) else None
+        if b:
+            return Image.open(io.BytesIO(base64.b64decode(b))).convert("RGB")
+    u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+    r = requests.post(u, headers=H, json={"prompt": full + ", wide cinematic framing", "steps": 6, "seed": seed}, timeout=120)
+    r.raise_for_status()
+    im = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
+    w, h = im.size
+    nh = int(w * 9 / 16)
+    return im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+
+
+def illustrate(scenes: list[dict], script: dict) -> None:
+    (JOB / "img").mkdir(parents=True, exist_ok=True)
+    n = 0
+    jobs = [("thumb", script.get("thumbnail_prompt") or scenes[0]["narration"])]
+    jobs += [(f"s{i:03d}", s["visual"]["params"].get("prompt") or s["narration"]) for i, s in enumerate(scenes)
+             if s["visual"]["template"] == "L_illustration"]
+    for name, prompt in jobs[:MAX_IMAGES + 1]:
+        try:
+            im = flux_169(prompt, 4000 + n)
+            im.save(JOB / "img" / f"{name}.jpg", quality=90)
+            n += 1
+        except Exception as e:
+            log(STAGE, f"imagen {name} fallo: {str(e)[:140]}")
+    for i, s in enumerate(scenes):
+        if s["visual"]["template"] == "L_illustration":
+            f = JOB / "img" / f"s{i:03d}.jpg"
+            if f.exists():
+                s["visual"]["params"]["image"] = f"img/{f.name}"
+            else:   # sin imagen: reusar la anterior con otro movimiento
+                prev = next((x["visual"]["params"].get("image") for x in reversed(scenes[:i]) if x["visual"]["params"].get("image")), None)
+                s["visual"]["params"]["image"] = prev
+                s["visual"]["params"]["motion"] = "pan_right"
+    log(STAGE, f"ilustraciones: {n}")
+
+
+# ---------------------------------------------------------------- 6. job para el render
+def build_job(item: dict, script: dict, scenes: list[dict], total: float) -> dict:
+    fps, out = 24, []
+    chapters = []
+    for i, s in enumerate(scenes):
+        st, du = s["start"], s["duration"]
+        if s.get("chapter_start") and i > 0:
+            chapters.append((st, s["chapter"]))
+            cd = min(2.4, du * 0.45)
+            out.append({"template": "L_chapter", "params": {"number": f"Capítulo {s['chapter_n']}", "title": s["chapter"],
+                                                             "image": s["visual"]["params"].get("image")},
+                        "start": st, "duration": cd, "frames": int(round(cd * fps)) + 1, "sfx": "whoosh"})
+            st, du = st + cd, du - cd
+        out.append({"template": s["visual"]["template"], "params": s["visual"]["params"], "start": st, "duration": du,
+                    "frames": int(round(du * fps)) + 1})
+    return {"id": item["id"], "title": script["title"], "fps": fps, "style": "2d", "orientation": "landscape",
+            "total": total, "words": load_json(JOB / "words.json", []), "scenes": out,
+            "thumb": {"image": "img/thumb.jpg", "text": script.get("thumbnail_text", "")},
+            "chapters": [[0.0, "Introducción"]] + [[round(a, 1), b] for a, b in chapters]}
+
+
+def main() -> int:
+    dry = "--dry" in sys.argv
+    q = ensure_queue()
+    want = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else None
+    item = next((i for i in q["items"] if (i["id"] == want if want else i["status"] == "pending")), None)
+    if not item:
+        log(STAGE, "no hay temas")
+        return 1
+    log(STAGE, f"tema: {item['idea']}")
+    shutil.rmtree(JOB, ignore_errors=True); JOB.mkdir(parents=True)
+    script = make_script(item)
+    scenes = []
+    for n, ch in enumerate(script["chapters"]):
+        for k, sent in enumerate(ch.get("scenes", [])):
+            if str(sent).strip():
+                scenes.append({"narration": str(sent).strip(), "chapter": ch.get("title", ""), "chapter_n": n,
+                               "chapter_start": k == 0})
+    if script.get("question"):
+        scenes.append({"narration": script["question"], "chapter": "Cierre", "chapter_n": len(script["chapters"]), "cta": True})
+    total = voice(scenes)
+    direct(scenes)
+    for s in scenes:
+        if s.get("cta"):
+            s["visual"] = {"template": "L_quote", "params": {"name": "¿Y tú qué opinas?", "quote": script["question"],
+                                                             "icon": "comments"}}
+    illustrate(scenes, script)
+    job = build_job(item, script, scenes, total)
+    save_json(JOB / "job.json", job)
+    LDIR.mkdir(parents=True, exist_ok=True)
+    meta = {k: script.get(k) for k in ("title", "description", "tags", "question", "thumbnail_text")}
+    meta.update({"id": item["id"], "idea": item["idea"], "chapters": job["chapters"], "minutes": round(total / 60, 2),
+                 "scenes": [s["narration"] for s in scenes], "notes": script.get("notes", "")[:6000]})
+    save_json(LDIR / f"{item['id']}.json", meta)
+    if not dry:
+        item["status"] = "rendering"
+        save_json(QUEUE, q)
+    log(STAGE, f"listo: {job['title']} ({total / 60:.1f} min, {len(job['scenes'])} tomas)")
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as f:
+            f.write(f"id={item['id']}\n")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

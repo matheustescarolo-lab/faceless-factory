@@ -5,6 +5,8 @@ work/*
 !work/topics_queue.json
 !work/scripts/
 !work/shots/
+!work/long/
+!work/long_queue.json
 output/
 *.mp4
 __pycache__/

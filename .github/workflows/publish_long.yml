@@ -1,0 +1,38 @@
+name: publish-long
+on:
+  workflow_dispatch:
+    inputs:
+      render_run: {required: true}
+      queue_id: {required: true}
+      job_branch: {required: true}
+permissions:
+  contents: write
+concurrency: {group: publish, cancel-in-progress: false}
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      T: ${{ secrets.RENDER_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests python-dotenv
+      - name: Bajar video del render
+        run: |
+          R=matheustescarolo-lab/faceless-render
+          A=$(curl -s -H "Authorization: Bearer $T" "https://api.github.com/repos/$R/actions/runs/${{ inputs.render_run }}/artifacts" | python -c "import sys,json;print([a['id'] for a in json.load(sys.stdin)['artifacts'] if a['name']=='final-long'][0])")
+          curl -sL -H "Authorization: Bearer $T" -o /tmp/a.zip "https://api.github.com/repos/$R/actions/artifacts/$A/zip"
+          cd /tmp && unzip -o -q a.zip && ls -la final.mp4 thumb.jpg
+      - run: python scripts/publish_long.py /tmp/final.mp4 /tmp/thumb.jpg ${{ inputs.queue_id }}
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name faceless-bot && git config user.email bot@users.noreply.github.com
+          git add work/long_queue.json data/long_history.json && git commit -qm "largo publicado: ${{ inputs.queue_id }} [skip ci]" && git pull -q --rebase && git push -q || true
+          curl -s -X DELETE -H "Authorization: Bearer $T" "https://api.github.com/repos/matheustescarolo-lab/faceless-render/git/refs/heads/${{ inputs.job_branch }}" > /dev/null || true

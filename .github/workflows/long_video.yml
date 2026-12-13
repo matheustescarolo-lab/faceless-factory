@@ -1,0 +1,47 @@
+name: long-video
+# Video largo diario (16:9, 8-9 min) solo para YouTube
+on:
+  schedule:
+    - cron: "41 18 * * *"     # 12:41 CDMX -> sale ~13:15
+  workflow_dispatch:
+    inputs:
+      dry: {description: "1 = generar y renderizar sin publicar", default: "0"}
+      id: {description: "id de tema (vacio = siguiente)", default: ""}
+permissions:
+  contents: write
+concurrency: {group: long-video, cancel-in-progress: false}
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          pip install -q requests numpy pillow edge-tts google-genai python-dotenv imageio-ffmpeg
+          which ffmpeg || sudo apt-get install -y -q ffmpeg
+      - name: Generar guion, voz, visuales
+        id: gen
+        run: python pipeline/long_video.py ${{ inputs.dry == '1' && '--dry' || '' }} ${{ inputs.id && format('--id {0}', inputs.id) || '' }}
+      - name: Mandar al render (faceless-render)
+        env: {T: "${{ secrets.RENDER_TOKEN }}"}
+        run: |
+          B="long-${{ steps.gen.outputs.id }}-${{ github.run_id }}"
+          mkdir -p /tmp/j && cp -r work/long_job/job.json work/long_job/voice.wav work/long_job/img /tmp/j/
+          cd /tmp/j && git init -q && git checkout -q -b j && git config user.name faceless-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -qm "$B" && git push -q "https://x-access-token:$T@github.com/matheustescarolo-lab/faceless-render.git" HEAD:refs/heads/$B
+          PUB=${{ inputs.dry == '1' && '0' || '1' }}
+          curl -sf -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/matheustescarolo-lab/faceless-render/actions/workflows/render_long.yml/dispatches" \
+            -d "{\"ref\":\"main\",\"inputs\":{\"job_branch\":\"$B\",\"queue_id\":\"${{ steps.gen.outputs.id }}\",\"publish\":\"$PUB\"}}"
+          echo "render pedido: $B (publicar=$PUB)"
+      - name: Guardar guion y cola
+        run: |
+          git config user.name faceless-bot && git config user.email bot@users.noreply.github.com
+          git add work/long work/long_queue.json && git commit -qm "largo: ${{ steps.gen.outputs.id }} [skip ci]" && git pull -q --rebase && git push -q || true
