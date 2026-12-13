@@ -585,9 +585,11 @@
       "category": "autos",
       "angle_hint": "Nils Bohlin creó el cinturón de tres puntos y Volvo liberó la patente gratis para toda la industria",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-13T00:11:13+00:00",
+      "render_job": "job-cr03-49043863981"
     },
     {
       "id": "nf16",
