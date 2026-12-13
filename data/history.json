@@ -577,6 +577,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-13T00:18:25+00:00",
+      "topic": "El invento que Volvo regaló gratis en 1959 y salvó más de un millón de vidas",
+      "title": "La patente que Volvo regaló gratis y salvó 1 millón de vidas",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "UGelLydGLrA",
+          "facebook": "2430855154412130",
+          "instagram_pending": "18089745641418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
