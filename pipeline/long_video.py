@@ -32,7 +32,7 @@ CAT = load_json(Path(__file__).resolve().parent / "data" / "render_long_catalog.
 SR = 24000
 VOICE, RATE, PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
 MIN_SECONDS = 492            # 8:12 -> pasa de 8:00 (anuncios a mitad del video)
-MAX_IMAGES = 42
+MAX_IMAGES = 48
 IMG_STYLE = ("cinematic digital painting, dramatic volumetric lighting, rich detail, muted warm color palette, documentary "
              "illustration style, wide 16:9 composition, no text, no letters, no logos, no watermark")
 
@@ -43,8 +43,9 @@ def gemini_grounded(prompt: str, temperature: float = 0.4) -> str:
     try:
         from google import genai
         from google.genai import types
+        from common import discover_flash_models
         client = genai.Client(api_key=env("GEMINI_API_KEY"))
-        for model in ("gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"):
+        for model in list(dict.fromkeys(discover_flash_models(client)))[:4]:
             try:
                 r = client.models.generate_content(model=model, contents=prompt, config=types.GenerateContentConfig(
                     temperature=temperature, tools=[types.Tool(google_search=types.GoogleSearch())]))
@@ -108,7 +109,7 @@ Estructura para retener al espectador:
 2. 5 o 6 CAPITULOS con titulo corto y llamativo. Cada capitulo termina con un mini gancho hacia el siguiente ("pero lo peor aun no habia pasado").
 3. Cambia el ritmo cada 30-40 segundos: una cifra, una comparacion, una pregunta al espectador, un giro.
 4. CIERRE: conclusion fuerte + una pregunta que provoque comentarios (que opinen, elijan bando o se pongan en la situacion).
-Reglas: 1,450-1,650 palabras en total. Cada escena = 1 o 2 frases (10-28 palabras). Nada de "en este video", ni pedir suscripcion
+Reglas: 1,250-1,400 palabras en total (8 a 9 minutos narrados; ni una mas). Cada escena = 1 o 2 frases (10-28 palabras). Nada de "en este video", ni pedir suscripcion
 al inicio. Si es hipotetico, dilo claramente ("probablemente", "segun historiadores"). Sin contenido grafico ni odio.
 Devuelve SOLO JSON:
 {{"title": "titulo de YouTube (max 70 caracteres, curiosidad, sin clickbait falso)",
@@ -127,9 +128,9 @@ def make_script(item: dict) -> dict:
                                                  temperature=0.8))
             words = sum(len(x.split()) for ch in s.get("chapters", []) for x in ch.get("scenes", []))
             log(STAGE, f"guion intento {k + 1}: {words} palabras, {len(s.get('chapters', []))} capitulos")
-            if best is None or abs(words - 1550) < abs(best[0] - 1550):
+            if best is None or abs(words - 1320) < abs(best[0] - 1320):
                 best = (words, s)
-            if 1350 <= words <= 1800 and len(s.get("chapters", [])) >= 4:
+            if 1180 <= words <= 1480 and len(s.get("chapters", [])) >= 4:
                 break
         except Exception as e:
             log(STAGE, f"guion intento {k + 1} fallo: {str(e)[:150]}")
@@ -218,7 +219,9 @@ documentos, ilustraciones pintadas, cifras grandes). Para CADA escena elige UN v
 Plantillas y parametros (usa solo estas):
 {cat}
 Reglas:
-- L_illustration es la base (55-65% de escenas): "prompt" EN INGLES describiendo la escena concreta (lugar, epoca, objetos,
+- Variedad: en cada bloque de 10 escenas usa al menos 3 plantillas que NO sean L_illustration (mapas, documentos, cifras,
+  linea de tiempo, versus, cita, barras) cuando la frase lo permita.
+- L_illustration es la base (50-60% de escenas): "prompt" EN INGLES describiendo la escena concreta (lugar, epoca, objetos,
   personas anonimas, accion, luz). Nunca personas reales reconocibles, ni simbolos de odio, ni sangre/violencia grafica.
   motion: zoom_in|zoom_out|pan_left|pan_right|pan_up. callouts opcionales [{{"text","x","y"}}] (x,y de 0 a 1) para senalar algo.
 - Geografia (paises, invasiones, rutas, comercio) -> L_map (countries con nombres de paises en español o ingles, arrows from/to,
@@ -235,14 +238,15 @@ def direct(scenes: list[dict]) -> None:
     cat = json.dumps(CAT.get("templates", {}), ensure_ascii=False)
     allowed = set(re.findall(r"\d[\d,.]*", " ".join(s["narration"] for s in scenes)))
     allowed = {a.replace(",", "").rstrip(".") for a in allowed}
-    for a in range(0, len(scenes), 18):
-        chunk = [{"i": i, "narration": scenes[i]["narration"], "chapter": scenes[i].get("chapter")} for i in range(a, min(len(scenes), a + 18))]
-        for k in range(2):
+    B = 10
+    for a in range(0, len(scenes), B):
+        chunk = [{"i": i, "narration": scenes[i]["narration"], "chapter": scenes[i].get("chapter")} for i in range(a, min(len(scenes), a + B))]
+        for k in range(3):
             try:
                 r = parse_json_loose(gemini_generate(DIRECTOR.format(cat=cat, scenes=json.dumps(chunk, ensure_ascii=False)), temperature=0.6))
                 for v in (r.get("scenes", []) if isinstance(r, dict) else []):
                     i = int(v.get("i", -1))
-                    if not a <= i < a + 18 or v.get("template") not in CAT.get("templates", {}):
+                    if not a <= i < a + B or v.get("template") not in CAT.get("templates", {}):
                         continue
                     nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", json.dumps(v.get("params", {}), ensure_ascii=False))}
                     if v["template"] != "L_illustration" and any(n not in allowed and len(n) > 1 for n in nums):
