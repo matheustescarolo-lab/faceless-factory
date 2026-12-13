@@ -243,8 +243,9 @@ def ig_publish_pending() -> None:
     d = _pending_load()
     quedan = []
     for it in d.get("pending", []):
-        estados = {cid: _ig_status(cid, token).get("status_code") for cid in it["cids"]}
-        print(f"[ig-pendiente] {it['title'][:50]}: {estados}", flush=True)
+        full = {cid: _ig_status(cid, token) for cid in it["cids"]}
+        estados = {cid: st.get("status_code") for cid, st in full.items()}
+        print(f"[ig-pendiente] {it['title'][:50]}: {full}", flush=True)
         mid = None
         for cid, stc in estados.items():
             if stc == "FINISHED":
