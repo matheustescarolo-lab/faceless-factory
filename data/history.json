@@ -593,6 +593,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-13T16:18:57+00:00",
+      "topic": "La paradoja del cumpleaños: por qué 23 personas bastan para coincidir",
+      "title": "Paradoja del cumpleaños: por qué solo 23 personas bastan",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "Sov5qEHGCMI",
+          "facebook": "1784744125941803",
+          "instagram": "17966494485258633"
+        },
+        "errors": {}
+      }
     }
   ]
 }
