@@ -34,7 +34,10 @@ VOICE, RATE, PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
 MIN_SECONDS = 492            # 8:12 -> pasa de 8:00 (anuncios a mitad del video)
 MAX_IMAGES = 65
 IMG_STYLE = ("cinematic digital painting, dramatic volumetric lighting, rich detail, muted warm color palette, documentary "
-             "illustration style, wide 16:9 composition, no text, no letters, no logos, no watermark")
+             "illustration style, wide establishing shot, 16:9 composition, people only as small distant figures or silhouettes, "
+             "no close-up faces, no hands in focus, no text, no letters, no signs, no logos, no watermark")
+ACTOR_STYLE = ("digital painting of {s}, cinematic documentary illustration style, warm dramatic lighting, single object fully "
+               "visible with margin, side view, isolated on a plain pure white background, no ground, no shadow, no text")
 
 
 # ---------------------------------------------------------------- Gemini con busqueda
@@ -109,7 +112,7 @@ Estructura para retener al espectador:
 2. 5 o 6 CAPITULOS con titulo corto y llamativo. Cada capitulo termina con un mini gancho hacia el siguiente ("pero lo peor aun no habia pasado").
 3. Cambia el ritmo cada 30-40 segundos: una cifra, una comparacion, una pregunta al espectador, un giro.
 4. CIERRE: conclusion fuerte + una pregunta que provoque comentarios (que opinen, elijan bando o se pongan en la situacion).
-Reglas: 1,250-1,400 palabras en total (8 a 9 minutos narrados; ni una mas). Cada escena = 1 o 2 frases (10-28 palabras). Nada de "en este video", ni pedir suscripcion
+Reglas: 1,350-1,500 palabras en total (8.5 a 9.5 minutos narrados; ni una mas). Cada escena = 1 o 2 frases (10-28 palabras). Nada de "en este video", ni pedir suscripcion
 al inicio. Si es hipotetico, dilo claramente ("probablemente", "segun historiadores"). Sin contenido grafico ni odio.
 Devuelve SOLO JSON:
 {{"title": "titulo de YouTube (max 70 caracteres, curiosidad, sin clickbait falso)",
@@ -128,9 +131,9 @@ def make_script(item: dict) -> dict:
                                                  temperature=0.8))
             words = sum(len(x.split()) for ch in s.get("chapters", []) for x in ch.get("scenes", []))
             log(STAGE, f"guion intento {k + 1}: {words} palabras, {len(s.get('chapters', []))} capitulos")
-            if best is None or abs(words - 1320) < abs(best[0] - 1320):
+            if best is None or abs(words - 1420) < abs(best[0] - 1420):
                 best = (words, s)
-            if 1180 <= words <= 1480 and len(s.get("chapters", [])) >= 4:
+            if 1280 <= words <= 1580 and len(s.get("chapters", [])) >= 4:
                 break
         except Exception as e:
             log(STAGE, f"guion intento {k + 1} fallo: {str(e)[:150]}")
@@ -161,34 +164,52 @@ def pcm(mp3: Path) -> np.ndarray:
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
 
 
-def voice(scenes: list[dict]) -> float:
+def _norm(w: str) -> str:
+    return re.sub(r"[^0-9a-záéíóúüñ]", "", w.lower())
+
+
+def voice(scenes: list[dict], rate: str = RATE) -> float:
+    """Una sintesis por CAPITULO (entonacion continua, sin uniones raras); las escenas se ubican con WordBoundary."""
+    import difflib
     tmp = JOB / "tts"
     tmp.mkdir(parents=True, exist_ok=True)
-    clips, wlists = [], []
+    groups = {}
     for i, s in enumerate(scenes):
-        p = tmp / f"{i:03d}.mp3"
+        groups.setdefault(s.get("chapter_n", 0), []).append(i)
+    lead, between, tail = 0.4, 0.75, 1.4
+    parts, t, words = [np.zeros(int(lead * SR), np.float32)], lead, []
+    for gi, (g, idx) in enumerate(sorted(groups.items())):
+        text_ = " ".join(scenes[i]["narration"] for i in idx)
+        p = tmp / f"c{g:02d}.mp3"
         for k in range(3):
             try:
-                wl = asyncio.run(_tts(s["narration"], p))
+                wl = asyncio.run(_tts_rate(text_, p, rate))
                 break
             except Exception as e:
-                log(STAGE, f"voz escena {i} intento {k + 1}: {e}")
+                log(STAGE, f"voz capitulo {g} intento {k + 1}: {e}")
                 time.sleep(3)
         else:
-            raise RuntimeError(f"voz fallo en escena {i}")
-        clips.append(pcm(p)); wlists.append(wl)
-    speech = sum(len(c) for c in clips) / SR
-    gap = 0.34 + 0.25 * sum(1 for s in scenes if s.get("chapter_start"))  / max(1, len(scenes))
-    lead, tail = 0.3, 1.2
-    total = lead + speech + gap * (len(clips) - 1) + tail
-    if total < MIN_SECONDS:   # alargar pausas para pasar de 8:00 (maximo 0.9 s entre frases)
-        gap = min(0.9, gap + (MIN_SECONDS - total) / max(1, len(clips) - 1))
-    parts, t, words = [np.zeros(int(lead * SR), np.float32)], lead, []
-    for i, (s, c, wl) in enumerate(zip(scenes, clips, wlists)):
-        s["audio_start"] = round(t, 3)
+            raise RuntimeError(f"voz fallo en capitulo {g}")
+        clip = pcm(p)
+        toks, owner = [], []
+        for i in idx:
+            for w in scenes[i]["narration"].split():
+                if _norm(w):
+                    toks.append(_norm(w)); owner.append(i)
+        heard = [_norm(w["text"]) for w in wl]
+        sm = difflib.SequenceMatcher(a=toks, b=heard, autojunk=False)
+        first = {}
+        for blk in sm.get_matching_blocks():
+            for k in range(blk.size):
+                first.setdefault(owner[blk.a + k], wl[blk.b + k]["start"])
+        prev = 0.0
+        for j, i in enumerate(idx):
+            st = first.get(i)
+            st = prev if st is None or st < prev else st
+            scenes[i]["audio_start"] = round(t + st, 3); prev = st
         words += [{"text": w["text"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)} for w in wl]
-        parts.append(c); t += len(c) / SR
-        pause = (gap + (0.5 if i + 1 < len(scenes) and scenes[i + 1].get("chapter_start") else 0)) if i < len(clips) - 1 else tail
+        parts.append(clip); t += len(clip) / SR
+        pause = between if gi < len(groups) - 1 else tail
         parts.append(np.zeros(int(pause * SR), np.float32)); t += pause
     v = np.concatenate(parts)
     wav = JOB / "voice.wav"
@@ -204,13 +225,26 @@ def voice(scenes: list[dict]) -> float:
     except Exception as e:
         log(STAGE, f"voice_fx omitido: {e}")
     for i, s in enumerate(scenes):
-        s["start"] = 0.0 if i == 0 else round(max(0.0, s["audio_start"] - 0.15), 3)
+        s["start"] = 0.0 if i == 0 else round(max(0.0, s["audio_start"] - 0.12), 3)
     for i, s in enumerate(scenes):
-        s["duration"] = round((scenes[i + 1]["start"] if i + 1 < len(scenes) else t) - s["start"], 3)
+        s["duration"] = round(max(0.6, (scenes[i + 1]["start"] if i + 1 < len(scenes) else t) - s["start"]), 3)
     save_json(JOB / "words.json", words)
     shutil.rmtree(tmp, ignore_errors=True)
-    log(STAGE, f"voz: {t / 60:.2f} min, {len(words)} palabras, pausa {gap:.2f}s")
+    log(STAGE, f"voz por capitulos: {t / 60:.2f} min, {len(words)} palabras (tasa {rate})")
     return t
+
+
+async def _tts_rate(text: str, out: Path, rate: str) -> list[dict]:
+    import edge_tts
+    comm = edge_tts.Communicate(text, VOICE, rate=rate, pitch=PITCH, boundary="WordBoundary")
+    words = []
+    with open(out, "wb") as fh:
+        async for ch in comm.stream():
+            if ch["type"] == "audio":
+                fh.write(ch["data"])
+            elif ch["type"] == "WordBoundary":
+                words.append({"text": ch["text"], "start": ch["offset"] / 1e7, "end": (ch["offset"] + ch["duration"]) / 1e7})
+    return words
 
 
 # ---------------------------------------------------------------- 4. director
@@ -222,7 +256,13 @@ Reglas:
 - Variedad: en cada bloque de 10 escenas usa al menos 3 plantillas que NO sean L_illustration (mapas, documentos, cifras,
   linea de tiempo, versus, cita, barras) cuando la frase lo permita.
 - L_illustration es la base (50-60% de escenas): "prompt" EN INGLES describiendo la escena concreta (lugar, epoca, objetos,
-  personas anonimas, accion, luz). Nunca personas reales reconocibles, ni simbolos de odio, ni sangre/violencia grafica.
+  accion, luz), en plano general o medio. Personas SOLO pequenas y lejanas o en silueta (nada de caras, manos ni cuerpos de cerca:
+  la IA los deforma). Nada de texto ni letreros. Nunca personas reales reconocibles, simbolos de odio ni sangre.
+  ANIMACION (obligatoria en 2 de cada 3 ilustraciones):
+  "fx": dust|embers|rain|snow|smoke|fog|rays|sparks|water|fireflies segun el ambiente de la escena;
+  "actor": {{"subject": "objeto EN INGLES que se mueve (barco, avion, tren, coche, carreta, ola, globo, cohete, caballo, silueta de persona caminando)",
+            "motion": "drive_right|drive_left|fly|fall|rise|walk|float", "x": 0-1, "y": 0-1, "scale": 0.2-0.45}}
+  usa "actor" cuando la frase hable de algo que se mueve, llega, cae o viaja (maximo 1 de cada 3 ilustraciones).
   motion: zoom_in|zoom_out|pan_left|pan_right|pan_up. callouts opcionales [{{"text","x","y"}}] (x,y de 0 a 1) para senalar algo.
 - Geografia (paises, invasiones, rutas, comercio) -> L_map (countries con nombres de paises en español o ingles, arrows from/to,
   region: world|europe|americas|north_america|latin_america|south_america|asia|middle_east|africa|east_asia|oceania|mexico) o L_globe.
@@ -267,14 +307,14 @@ def flux_169(prompt: str, seed: int) -> Image.Image:
     full = f"{prompt}. {IMG_STYLE}"[:1900]
     u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
     r = requests.post(u, headers=H, files={"prompt": (None, full), "width": (None, "1344"), "height": (None, "768"),
-                                           "steps": (None, "4"), "seed": (None, str(seed))}, timeout=120)
+                                           "steps": (None, "6"), "seed": (None, str(seed))}, timeout=120)
     if r.ok:
         d = r.json().get("result", {})
         b = d.get("image") if isinstance(d, dict) else None
         if b:
             return Image.open(io.BytesIO(base64.b64decode(b))).convert("RGB")
     u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-    r = requests.post(u, headers=H, json={"prompt": full + ", wide cinematic framing", "steps": 6, "seed": seed}, timeout=120)
+    r = requests.post(u, headers=H, json={"prompt": full + ", wide cinematic framing", "steps": 8, "seed": seed}, timeout=120)
     r.raise_for_status()
     im = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
     w, h = im.size
@@ -306,7 +346,33 @@ def illustrate(scenes: list[dict], script: dict) -> None:
                     s["visual"]["params"]["image"] = f"img/{pool[(i * 7) % len(pool)].name}"
                     s["visual"]["params"]["motion"] = ["pan_left", "pan_right", "zoom_out", "pan_up"][i % 4]
                     s["visual"]["params"].pop("callouts", None)
-    log(STAGE, f"ilustraciones: {n}")
+    # objetos animados (recortados del fondo blanco)
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("ill", Path(__file__).resolve().parent / "2_10_illustrate.py")
+    ill = importlib.util.module_from_spec(spec); spec.loader.exec_module(ill)
+    na = 0
+    for i, s in enumerate(scenes):
+        a = s["visual"]["params"].get("actor") if s["visual"]["template"] == "L_illustration" else None
+        if not isinstance(a, dict) or not a.get("subject") or na >= 18:
+            s["visual"]["params"].pop("actor", None)
+            continue
+        try:
+            cut = None
+            for k in range(2):
+                img = ill.render_any(ACTOR_STYLE.format(s=a["subject"]), 7000 + i + k)
+                cut = ill.cutout(img)
+                if cut is not None:
+                    break
+            if cut is None:
+                raise RuntimeError("recorte dudoso")
+            cut.thumbnail((900, 900))
+            cut.save(JOB / "img" / f"a{i:03d}.png")
+            a["image"] = f"img/a{i:03d}.png"
+            na += 1
+        except Exception as e:
+            log(STAGE, f"actor {i} ({a.get('subject')}) fallo: {str(e)[:120]}")
+            s["visual"]["params"].pop("actor", None)
+    log(STAGE, f"ilustraciones: {n}, objetos animados: {na}")
 
 
 # ---------------------------------------------------------------- 6. job para el render
@@ -350,6 +416,9 @@ def main() -> int:
     if script.get("question"):
         scenes.append({"narration": script["question"], "chapter": "Cierre", "chapter_n": len(script["chapters"]), "cta": True})
     total = voice(scenes)
+    if total < MIN_SECONDS:
+        log(STAGE, f"{total:.0f}s < {MIN_SECONDS}s: narrando mas pausado")
+        total = voice(scenes, "-4%")
     direct(scenes)
     for s in scenes:
         if s.get("cta"):

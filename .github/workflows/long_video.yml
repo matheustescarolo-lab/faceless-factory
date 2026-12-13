@@ -24,7 +24,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: |
-          pip install -q requests numpy pillow edge-tts google-genai python-dotenv imageio-ffmpeg
+          pip install -q requests numpy pillow scipy edge-tts google-genai python-dotenv imageio-ffmpeg
           which ffmpeg || sudo apt-get install -y -q ffmpeg
       - name: Generar guion, voz, visuales
         id: gen
