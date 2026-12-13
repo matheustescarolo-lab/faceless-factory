@@ -262,9 +262,10 @@ Reglas:
   la IA los deforma). Nada de texto ni letreros. Nunca personas reales reconocibles, simbolos de odio ni sangre.
   ANIMACION (obligatoria en 2 de cada 3 ilustraciones):
   "fx": dust|embers|rain|snow|smoke|fog|rays|sparks|water|fireflies segun el ambiente de la escena;
-  "actor": {{"subject": "objeto EN INGLES que se mueve (barco, avion, tren, coche, carreta, ola, globo, cohete, caballo, silueta de persona caminando)",
+  "actor": {{"subject": "objeto SOLIDO EN INGLES que se mueve (barco, avion, helicoptero, tren, coche, carreta, globo, cohete, caballo, ave)",
             "motion": "drive_right|drive_left|fly|fall|rise|walk|float", "x": 0-1, "y": 0-1, "scale": 0.2-0.45}}
   usa "actor" cuando la frase hable de algo que se mueve, llega, cae o viaja (maximo 1 de cada 3 ilustraciones).
+  NUNCA actor de agua, olas, fuego, humo, nubes, rocas ni personas: eso va en la ilustracion o en "fx".
   motion: zoom_in|zoom_out|pan_left|pan_right|pan_up. callouts opcionales [{{"text","x","y"}}] (x,y de 0 a 1) para senalar algo.
 - Geografia (paises, invasiones, rutas, comercio) -> L_map (countries con nombres de paises en español o ingles, arrows from/to,
   region: world|europe|americas|north_america|latin_america|south_america|asia|middle_east|africa|east_asia|oceania|mexico) o L_globe.
