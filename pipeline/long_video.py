@@ -59,7 +59,56 @@ def gemini_grounded(prompt: str, temperature: float = 0.4) -> str:
                 log(STAGE, f"busqueda {model} fallo: {str(e)[:120]}")
     except Exception as e:
         log(STAGE, f"sin google-genai: {e}")
-    return gemini_generate(prompt, json_mode=False, temperature=temperature)
+    return ""
+
+
+def wiki_sources(idea: str) -> str:
+    """Plan B sin cuota: articulos de Wikipedia (es + en) sobre el tema."""
+    import requests
+    H = {"User-Agent": "FacelessFactory/1.0 (github.com/matheustescarolo-lab)"}
+    try:
+        kw = parse_json_loose(gemini_generate(
+            'Para investigar este tema en Wikipedia, da los titulos de articulo mas probables. TEMA: ' + idea +
+            ' Devuelve SOLO JSON: {"es": ["2-3 busquedas en espanol"], "en": ["2-3 busquedas en ingles"]}', temperature=0.2))
+    except Exception:
+        kw = {"es": [idea[:80]], "en": []}
+    out, seen = [], set()
+    for lang in ("es", "en"):
+        for q in (kw.get(lang) or [])[:3]:
+            try:
+                r = requests.get(f"https://{lang}.wikipedia.org/w/api.php", headers=H, timeout=20, params={
+                    "action": "query", "list": "search", "srsearch": q, "srlimit": 2, "format": "json"}).json()
+                for hit in r.get("query", {}).get("search", []):
+                    t = hit["title"]
+                    if (lang, t) in seen:
+                        continue
+                    seen.add((lang, t))
+                    e = requests.get(f"https://{lang}.wikipedia.org/w/api.php", headers=H, timeout=20, params={
+                        "action": "query", "prop": "extracts", "explaintext": 1, "titles": t, "format": "json",
+                        "redirects": 1}).json()
+                    for pg in e.get("query", {}).get("pages", {}).values():
+                        txt = (pg.get("extract") or "")[:9000]
+                        if len(txt) > 800:
+                            out.append(f"### Wikipedia ({lang}): {t}\n{txt}")
+            except Exception as ex:
+                log(STAGE, f"wikipedia {lang} '{q}': {ex}")
+    log(STAGE, f"plan B wikipedia: {len(out)} articulos")
+    return "\n\n".join(out)[:45000]
+
+
+def research(idea: str, tid: str = "") -> str:
+    man = ROOT / "work" / "long_notes" / f"{tid}.md"     # notas que dejo el guardian (Claude) si todo lo demas fallo
+    if tid and man.exists() and len(man.read_text(encoding="utf-8")) > 1500:
+        log(STAGE, f"investigacion: notas manuales {man.name}")
+        return man.read_text(encoding="utf-8")
+    notes = gemini_grounded(RESEARCH.format(idea=idea))
+    if notes:
+        return notes
+    src = wiki_sources(idea)
+    if not src:
+        raise RuntimeError("sin investigacion: Gemini con busqueda y Wikipedia fallaron (no se publica sin fuentes)")
+    return gemini_generate(RESEARCH.format(idea=idea) + "\n\nUSA SOLO ESTAS FUENTES (no agregues datos de memoria):\n" + src,
+                           json_mode=False, temperature=0.3)
 
 
 # ---------------------------------------------------------------- 1. cola de temas
@@ -125,7 +174,7 @@ Devuelve SOLO JSON:
 
 
 def make_script(item: dict) -> dict:
-    notes = gemini_grounded(RESEARCH.format(idea=item["idea"]))
+    notes = research(item["idea"], item.get("id", ""))
     best = None
     for k in range(3):
         try:
