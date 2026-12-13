@@ -1,117 +1,116 @@
 {
-  "items": [
-    {
-      "id": "fallo-cascadia-megaterremoto",
-      "type": "que_pasaria",
-      "idea": "¿Qué pasaría si la falla submarina de Cascadia se fractura mañana con toda su fuerza?",
-      "hook": "La costa oeste tiene un reloj geológico en cuenta regresiva que no provocará una evacuación normal: generará una ola que viajará a la velocidad de un avión comercial y borrará ciudades enteras en minutos según los modelos de la FEMA.",
-      "status": "done",
-      "youtube": "N6EDU3Zspak"
-    },
-    {
-      "id": "que-paso-mh370",
-      "type": "misterio",
-      "idea": "¿Qué pasó con el vuelo MH370? La desaparición del avión de Malaysia Airlines en 2014, contada paso a paso: la última transmisión, el giro inesperado, la búsqueda más cara de la historia y las teorías",
-      "hook": "239 personas y un avión gigante desaparecieron sin dejar rastro",
-      "status": "pending"
-    },
-    {
-      "id": "desastre-lago-peigneur",
-      "type": "que_paso",
-      "idea": "El error de cálculo que succionó un lago entero, barcos y árboles hacia el fondo de la Tierra.",
-      "hook": "Una broca petrolera se desvió solo unos metros y perforó el techo de una mina de sal activa: en cuestión de horas el lago se convirtió en el remolino más grande creado por el ser humano.",
-      "status": "pending"
-    },
-    {
-      "id": "lavado-dinero-comercio-global",
-      "type": "como_se_hace",
-      "idea": "Cómo los cárteles mueven miles de millones legalmente usando contenedores de ropa y fruta.",
-      "hook": "El dinero negro ya casi no viaja en maletas: te mostramos la ingeniería contable del 'Trade-Based Money Laundering', donde camisetas de tres dólares blanquean la fortuna de un imperio criminal ante los ojos de las aduanas.",
-      "status": "pending"
-    },
-    {
-      "id": "fraude-bre-x-oro-falso",
-      "type": "como_paso",
-      "idea": "Cómo un geólogo engañó a Wall Street con anillos de boda triturados para inventar la mayor mina de oro.",
-      "hook": "Durante años, los fondos de inversión creyeron que habían descubierto el tesoro del siglo en la selva de Borneo, hasta que el hombre clave 'saltó' de un helicóptero dejando un fraude de 6.000 millones de dólares.",
-      "status": "pending"
-    },
-    {
-      "id": "paneles-solares-desierto-sahara",
-      "type": "que_pasaria",
-      "idea": "¿Qué pasaría si cubrimos todo el desierto del Sahara con paneles solares para generar energía infinita?",
-      "hook": "La solución soñada para la crisis energética desataría una catástrofe climática global: al alterar el albedo de la Tierra, las lluvias matarían la selva del Amazonas y crearían ciclones imparables en el Atlántico.",
-      "status": "pending"
-    },
-    {
-      "id": "pozo-superprofundo-kola",
-      "type": "que_paso",
-      "idea": "El experimento soviético que perforó 12 kilómetros hacia el interior del planeta.",
-      "hook": "Lejos del mito de las 'voces del infierno', los científicos hallaron roca que se comportaba como plástico, agua hirviendo donde no debía existir y temperaturas que fundieron la maquinaria más avanzada del bloque soviético.",
-      "status": "pending"
-    },
-    {
-      "id": "ciudadelas-barcos-contra-piratas",
-      "type": "como_se_hace",
-      "idea": "Cómo la tripulación de un buque carguero sobrevive cuando piratas armados asaltan la nave.",
-      "hook": "Desde alambre de púas electrificado hasta cuartos de pánico blindados capaces de soportar lanzacohetes mientras los marineros controlan el timón a oscuras sin ser detectados.",
-      "status": "pending"
-    },
-    {
-      "id": "colapso-bancario-islandia-2008",
-      "type": "como_paso",
-      "idea": "Cómo una pequeña isla dejó quebrar a sus mayores bancos y encarceló a sus ejecutivos.",
-      "hook": "Mientras el resto del mundo rescataba a Wall Street con dinero público, un país entero vio cómo su economía se evaporaba en 72 horas y decidió hacer exactamente lo opuesto a lo que dictaban los manuales financieros.",
-      "status": "pending"
-    },
-    {
-      "id": "tormenta-solar-carrington-hoy",
-      "type": "que_pasaria",
-      "idea": "¿Qué pasaría si una tormenta solar de nivel Carrington impacta contra el mundo hiperconectado de hoy?",
-      "hook": "No verías una explosión, solo un corte de energía instantáneo que tardaría hasta diez años en repararse porque las fábricas que producen los transformadores destruidos se quedarían, a su vez, sin electricidad.",
-      "status": "pending"
-    },
-    {
-      "id": "gran-niebla-toxica-londres-1952",
-      "type": "que_paso",
-      "idea": "La nube química invisible que asfixió a 12.000 personas en cinco días en el centro de Londres.",
-      "hook": "La gente entraba al cine y no podía ver la pantalla por el humo acumulado dentro de las salas; los hospitales se saturaron de cadáveres mientras el gobierno aseguraba que solo se trataba de una 'niebla densa'.",
-      "status": "pending"
-    },
-    {
-      "id": "impresion-moneda-secreta-delarue",
-      "type": "como_se_hace",
-      "idea": "El proceso ultra-secreto con el que empresas privadas imprimen el dinero de más de 140 países.",
-      "hook": "Cámaras sin ventanas, tintas ópticas prohibidas para civiles y fábricas con estatus similar a búnkeres militares donde un solo gramo de desperdicio extraviado paraliza toda la producción.",
-      "status": "pending"
-    },
-    {
-      "id": "burbuja-ferrocarriles-george-hudson",
-      "type": "como_paso",
-      "idea": "La primera gran burbuja tecnológica de la historia: la 'Manía del Ferrocarril' de 1840.",
-      "hook": "Un ex-comerciante de telas se convirtió en el hombre más poderoso del Imperio Británico vendiendo líneas de tren que ni siquiera tenían planos, arrastrando a nobles y campesinos a la ruina absoluta.",
-      "status": "pending"
-    },
-    {
-      "id": "bomba-nuclear-fosa-marianas",
-      "type": "que_pasaria",
-      "idea": "¿Qué pasaría realmente si detonamos la bomba termonuclear más potente en el punto más profundo del océano?",
-      "hook": "Contrario a las películas de tsunamis apocalípticos, la física de la presión hidrostática extrema contiene la explosión en una burbuja mortal que colapsa sobre sí misma con un resultado mucho más perturbador.",
-      "status": "pending"
-    },
-    {
-      "id": "almacenes-oscuros-automatizados",
-      "type": "como_se_hace",
-      "idea": "Cómo funcionan los centros logísticos totalmente a oscuras donde ningún humano pone un pie.",
-      "hook": "Miles de robots coordinados por algoritmos predictivos se mueven a centímetros de distancia en la negrura absoluta, preparando envíos antes incluso de que el cliente haya terminado de presionar 'comprar'.",
-      "status": "pending"
-    },
-    {
-      "id": "operacion-muerte-plomo-gasolina",
-      "type": "como_paso",
-      "idea": "Cómo las petroleras defendieron el plomo en la gasolina sabiendo que reducía el coeficiente intelectual mundial.",
-      "hook": "Un científico aislado financiado por su propia cuenta tuvo que inventar salas esterilizadas de ultra-precisión para demostrarle al mundo que el aire que respiraban contenía veneno comercializado a sabiendas durante medio siglo.",
-      "status": "pending"
-    }
-  ]
+ "items": [
+  {
+   "id": "fallo-cascadia-megaterremoto",
+   "type": "que_pasaria",
+   "idea": "¿Qué pasaría si la falla submarina de Cascadia se fractura mañana con toda su fuerza?",
+   "hook": "La costa oeste tiene un reloj geológico en cuenta regresiva que no provocará una evacuación normal: generará una ola que viajará a la velocidad de un avión comercial y borrará ciudades enteras en minutos según los modelos de la FEMA.",
+   "status": "pending"
+  },
+  {
+   "id": "que-paso-mh370",
+   "type": "misterio",
+   "idea": "¿Qué pasó con el vuelo MH370? La desaparición del avión de Malaysia Airlines en 2014, contada paso a paso: la última transmisión, el giro inesperado, la búsqueda más cara de la historia y las teorías",
+   "hook": "239 personas y un avión gigante desaparecieron sin dejar rastro",
+   "status": "pending"
+  },
+  {
+   "id": "desastre-lago-peigneur",
+   "type": "que_paso",
+   "idea": "El error de cálculo que succionó un lago entero, barcos y árboles hacia el fondo de la Tierra.",
+   "hook": "Una broca petrolera se desvió solo unos metros y perforó el techo de una mina de sal activa: en cuestión de horas el lago se convirtió en el remolino más grande creado por el ser humano.",
+   "status": "pending"
+  },
+  {
+   "id": "lavado-dinero-comercio-global",
+   "type": "como_se_hace",
+   "idea": "Cómo los cárteles mueven miles de millones legalmente usando contenedores de ropa y fruta.",
+   "hook": "El dinero negro ya casi no viaja en maletas: te mostramos la ingeniería contable del 'Trade-Based Money Laundering', donde camisetas de tres dólares blanquean la fortuna de un imperio criminal ante los ojos de las aduanas.",
+   "status": "pending"
+  },
+  {
+   "id": "fraude-bre-x-oro-falso",
+   "type": "como_paso",
+   "idea": "Cómo un geólogo engañó a Wall Street con anillos de boda triturados para inventar la mayor mina de oro.",
+   "hook": "Durante años, los fondos de inversión creyeron que habían descubierto el tesoro del siglo en la selva de Borneo, hasta que el hombre clave 'saltó' de un helicóptero dejando un fraude de 6.000 millones de dólares.",
+   "status": "pending"
+  },
+  {
+   "id": "paneles-solares-desierto-sahara",
+   "type": "que_pasaria",
+   "idea": "¿Qué pasaría si cubrimos todo el desierto del Sahara con paneles solares para generar energía infinita?",
+   "hook": "La solución soñada para la crisis energética desataría una catástrofe climática global: al alterar el albedo de la Tierra, las lluvias matarían la selva del Amazonas y crearían ciclones imparables en el Atlántico.",
+   "status": "pending"
+  },
+  {
+   "id": "pozo-superprofundo-kola",
+   "type": "que_paso",
+   "idea": "El experimento soviético que perforó 12 kilómetros hacia el interior del planeta.",
+   "hook": "Lejos del mito de las 'voces del infierno', los científicos hallaron roca que se comportaba como plástico, agua hirviendo donde no debía existir y temperaturas que fundieron la maquinaria más avanzada del bloque soviético.",
+   "status": "pending"
+  },
+  {
+   "id": "ciudadelas-barcos-contra-piratas",
+   "type": "como_se_hace",
+   "idea": "Cómo la tripulación de un buque carguero sobrevive cuando piratas armados asaltan la nave.",
+   "hook": "Desde alambre de púas electrificado hasta cuartos de pánico blindados capaces de soportar lanzacohetes mientras los marineros controlan el timón a oscuras sin ser detectados.",
+   "status": "pending"
+  },
+  {
+   "id": "colapso-bancario-islandia-2008",
+   "type": "como_paso",
+   "idea": "Cómo una pequeña isla dejó quebrar a sus mayores bancos y encarceló a sus ejecutivos.",
+   "hook": "Mientras el resto del mundo rescataba a Wall Street con dinero público, un país entero vio cómo su economía se evaporaba en 72 horas y decidió hacer exactamente lo opuesto a lo que dictaban los manuales financieros.",
+   "status": "pending"
+  },
+  {
+   "id": "tormenta-solar-carrington-hoy",
+   "type": "que_pasaria",
+   "idea": "¿Qué pasaría si una tormenta solar de nivel Carrington impacta contra el mundo hiperconectado de hoy?",
+   "hook": "No verías una explosión, solo un corte de energía instantáneo que tardaría hasta diez años en repararse porque las fábricas que producen los transformadores destruidos se quedarían, a su vez, sin electricidad.",
+   "status": "pending"
+  },
+  {
+   "id": "gran-niebla-toxica-londres-1952",
+   "type": "que_paso",
+   "idea": "La nube química invisible que asfixió a 12.000 personas en cinco días en el centro de Londres.",
+   "hook": "La gente entraba al cine y no podía ver la pantalla por el humo acumulado dentro de las salas; los hospitales se saturaron de cadáveres mientras el gobierno aseguraba que solo se trataba de una 'niebla densa'.",
+   "status": "pending"
+  },
+  {
+   "id": "impresion-moneda-secreta-delarue",
+   "type": "como_se_hace",
+   "idea": "El proceso ultra-secreto con el que empresas privadas imprimen el dinero de más de 140 países.",
+   "hook": "Cámaras sin ventanas, tintas ópticas prohibidas para civiles y fábricas con estatus similar a búnkeres militares donde un solo gramo de desperdicio extraviado paraliza toda la producción.",
+   "status": "pending"
+  },
+  {
+   "id": "burbuja-ferrocarriles-george-hudson",
+   "type": "como_paso",
+   "idea": "La primera gran burbuja tecnológica de la historia: la 'Manía del Ferrocarril' de 1840.",
+   "hook": "Un ex-comerciante de telas se convirtió en el hombre más poderoso del Imperio Británico vendiendo líneas de tren que ni siquiera tenían planos, arrastrando a nobles y campesinos a la ruina absoluta.",
+   "status": "pending"
+  },
+  {
+   "id": "bomba-nuclear-fosa-marianas",
+   "type": "que_pasaria",
+   "idea": "¿Qué pasaría realmente si detonamos la bomba termonuclear más potente en el punto más profundo del océano?",
+   "hook": "Contrario a las películas de tsunamis apocalípticos, la física de la presión hidrostática extrema contiene la explosión en una burbuja mortal que colapsa sobre sí misma con un resultado mucho más perturbador.",
+   "status": "pending"
+  },
+  {
+   "id": "almacenes-oscuros-automatizados",
+   "type": "como_se_hace",
+   "idea": "Cómo funcionan los centros logísticos totalmente a oscuras donde ningún humano pone un pie.",
+   "hook": "Miles de robots coordinados por algoritmos predictivos se mueven a centímetros de distancia en la negrura absoluta, preparando envíos antes incluso de que el cliente haya terminado de presionar 'comprar'.",
+   "status": "pending"
+  },
+  {
+   "id": "operacion-muerte-plomo-gasolina",
+   "type": "como_paso",
+   "idea": "Cómo las petroleras defendieron el plomo en la gasolina sabiendo que reducía el coeficiente intelectual mundial.",
+   "hook": "Un científico aislado financiado por su propia cuenta tuvo que inventar salas esterilizadas de ultra-precisión para demostrarle al mundo que el aire que respiraban contenía veneno comercializado a sabiendas durante medio siglo.",
+   "status": "pending"
+  }
+ ]
 }
