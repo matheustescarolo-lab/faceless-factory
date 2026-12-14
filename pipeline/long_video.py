@@ -378,7 +378,7 @@ def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
         return im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
     errs.append(f"schnell {r.status_code}: {r.text[:120]}")
     import urllib.parse
-    for k in range(3):
+    for k in range(4):
         try:
             r = requests.get("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full[:900]), timeout=150, params={
                 "width": 1344, "height": 768, "model": "flux", "seed": seed + k, "nologo": "true", "private": "true"})
@@ -386,10 +386,10 @@ def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
                 im = Image.open(io.BytesIO(r.content)).convert("RGB")
                 if im.width >= 1000:
                     return im
-            errs.append(f"pollinations {r.status_code}")
+            errs.append(f"pollinations {r.status_code} {r.text[:60]}")
         except Exception as e:
             errs.append(f"pollinations: {str(e)[:80]}")
-        time.sleep(4)
+        time.sleep(12 + 12 * k)   # la version gratis limita la frecuencia
     raise RuntimeError(" | ".join(errs))
 
 
@@ -405,7 +405,7 @@ def illustrate(scenes: list[dict], script: dict) -> None:
             im.save(JOB / "img" / f"{name}.jpg", quality=90)
             n += 1
         except Exception as e:
-            log(STAGE, f"imagen {name} fallo: {str(e)[:140]}")
+            log(STAGE, f"imagen {name} fallo: {str(e)[-260:]}")
     need = min(len(jobs), MAX_IMAGES + 1)
     if n < max(8, int(0.6 * need)):   # nunca publicar un largo sin imagenes (cuota de Cloudflare agotada, etc.)
         raise RuntimeError(f"solo {n}/{need} imagenes: no se publica (cuota de imagenes?)")
