@@ -110,5 +110,8 @@ def make(meta: dict, video_id: str, channel_url: str) -> str | None:
 
 if __name__ == "__main__":   # prueba: python pipeline/long_teaser.py <id del largo>
     m = load_json(WORK / "long" / f"{sys.argv[1]}.json", {})
-    t = make(m, "TEST123", "https://youtube.com/@prueba")
+    vid = sys.argv[2] if len(sys.argv) > 2 else ""
+    if vid:   # de verdad: borra el guion previo para regenerarlo con el link correcto
+        (WORK / "scripts" / f"lt-{re.sub(r'[^a-z0-9-]', '', m['id'])[:36]}.json").unlink(missing_ok=True)
+    t = make(m, vid or "TEST123", "" if vid else "https://youtube.com/@prueba")
     print(json.dumps(load_json(WORK / "scripts" / f"{t}.json", {}), ensure_ascii=False, indent=1) if t else "sin avance")

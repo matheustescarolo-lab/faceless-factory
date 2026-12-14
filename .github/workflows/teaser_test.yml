@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       id: {required: true}
+      video: {description: 'id de YouTube del largo publicado (crea el avance de verdad)', required: false, default: ''}
+permissions:
+  contents: write
 jobs:
   t:
     runs-on: ubuntu-latest
@@ -12,6 +15,10 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - run: pip install -q requests google-genai python-dotenv
-      - run: python pipeline/long_teaser.py ${{ inputs.id }}
+      - run: python pipeline/long_teaser.py ${{ inputs.id }} ${{ inputs.video }}
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - if: inputs.video != ''
+        run: |
+          git config user.name faceless-bot && git config user.email faceless-bot@users.noreply.github.com
+          git add work/scripts work/topics_queue.json && git commit -qm "avance: ${{ inputs.id }} [skip ci]" && git pull -q --rebase && git push -q
