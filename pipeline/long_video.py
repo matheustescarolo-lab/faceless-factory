@@ -32,7 +32,7 @@ CAT = load_json(Path(__file__).resolve().parent / "data" / "render_long_catalog.
 SR = 24000
 VOICE, RATE, PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
 MIN_SECONDS = 492            # 8:12 -> pasa de 8:00 (anuncios a mitad del video)
-MAX_IMAGES = 65
+MAX_IMAGES = 50
 IMG_STYLE = ("cinematic digital painting, dramatic volumetric lighting, rich detail, muted warm color palette, documentary "
              "illustration style, wide establishing shot, 16:9 composition, people only as small distant figures or silhouettes, "
              "no close-up faces, no hands in focus, no text, no letters, no signs, no logos, no watermark")
@@ -353,27 +353,44 @@ def direct(scenes: list[dict]) -> None:
 
 
 # ---------------------------------------------------------------- 5. ilustraciones 16:9
-def flux_169(prompt: str, seed: int) -> Image.Image:
+def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
+    """16:9. Cuota gratis de Cloudflare = 10k neuronas/dia: klein (caro) solo para la miniatura; escenas con schnell
+    (barato, cuadrado recortado); si se acaba la cuota, Pollinations (gratis) directo en 16:9."""
     acc, tok = env("CLOUDFLARE_ACCOUNT_ID").strip(), env("CLOUDFLARE_API_TOKEN").strip()
     H = {"Authorization": f"Bearer {tok}"}
     full = f"{prompt}. {IMG_STYLE}"[:1900]
-    u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
-    r = requests.post(u, headers=H, files={"prompt": (None, full), "width": (None, "1344"), "height": (None, "768"),
-                                           "steps": (None, "4"), "seed": (None, str(seed))}, timeout=120)
-    if r.ok:
-        d = r.json().get("result", {})
+    errs = []
+    if hq:
+        u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
+        r = requests.post(u, headers=H, files={"prompt": (None, full), "width": (None, "1344"), "height": (None, "768"),
+                                               "steps": (None, "4"), "seed": (None, str(seed))}, timeout=120)
+        d = r.json().get("result", {}) if r.ok else {}
         b = d.get("image") if isinstance(d, dict) else None
         if b:
             return Image.open(io.BytesIO(base64.b64decode(b))).convert("RGB")
-    e1 = f"klein {r.status_code}: {r.text[:160]}"
+        errs.append(f"klein {r.status_code}: {r.text[:120]}")
     u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-    r = requests.post(u, headers=H, json={"prompt": (full + ", wide cinematic framing")[:2000], "steps": 8, "seed": seed}, timeout=120)
-    if not r.ok:
-        raise RuntimeError(f"{e1} | schnell {r.status_code}: {r.text[:160]}")
-    im = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
-    w, h = im.size
-    nh = int(w * 9 / 16)
-    return im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    r = requests.post(u, headers=H, json={"prompt": (full + ", wide cinematic framing")[:2000], "steps": 6}, timeout=120)
+    if r.ok and r.json().get("result", {}).get("image"):
+        im = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
+        w, h = im.size
+        nh = int(w * 9 / 16)
+        return im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    errs.append(f"schnell {r.status_code}: {r.text[:120]}")
+    import urllib.parse
+    for k in range(3):
+        try:
+            r = requests.get("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full[:900]), timeout=150, params={
+                "width": 1344, "height": 768, "model": "flux", "seed": seed + k, "nologo": "true", "private": "true"})
+            if r.ok and r.headers.get("content-type", "").startswith("image"):
+                im = Image.open(io.BytesIO(r.content)).convert("RGB")
+                if im.width >= 1000:
+                    return im
+            errs.append(f"pollinations {r.status_code}")
+        except Exception as e:
+            errs.append(f"pollinations: {str(e)[:80]}")
+        time.sleep(4)
+    raise RuntimeError(" | ".join(errs))
 
 
 def illustrate(scenes: list[dict], script: dict) -> None:
@@ -384,7 +401,7 @@ def illustrate(scenes: list[dict], script: dict) -> None:
              if s["visual"]["template"] == "L_illustration"]
     for name, prompt in jobs[:MAX_IMAGES + 1]:
         try:
-            im = flux_169(prompt, 4000 + n)
+            im = flux_169(prompt, 4000 + n, hq=(name == "thumb"))
             im.save(JOB / "img" / f"{name}.jpg", quality=90)
             n += 1
         except Exception as e:
