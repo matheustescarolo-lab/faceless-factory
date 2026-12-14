@@ -159,6 +159,10 @@ NOTAS DE INVESTIGACION (usa SOLO estos hechos y cifras; no inventes nada):
 {notes}
 
 Estructura para retener al espectador:
+0. ARRANQUE RECREADO ("cold_open", 3 a 5 frases, 35-55 palabras, 12-18 segundos): cuenta RAPIDO y en orden el momento clave
+   como si lo vieramos pasar: quien, donde, que se movia (avion, carruaje, barco, coche...) y que paso de golpe. Debe poder
+   animarse con mapas, rutas y vehiculos. La ultima frase remata: "Esta es la historia de..." / "Asi empezo...". Si el tema
+   es hipotetico, recrea el escenario hipotetico ("imagina que..."). Solo hechos de las notas.
 1. INTRO (5-7 escenas): abre con el momento mas impactante o una pregunta fuerte; promete lo que vera ("al final vas a entender...").
 2. 5 o 6 CAPITULOS con titulo corto y llamativo. Cada capitulo termina con un mini gancho hacia el siguiente ("pero lo peor aun no habia pasado").
 3. Cambia el ritmo cada 30-40 segundos: una cifra, una comparacion, una pregunta al espectador, un giro.
@@ -169,6 +173,7 @@ Devuelve SOLO JSON:
 {{"title": "titulo de YouTube (max 70 caracteres, curiosidad, sin clickbait falso)",
 "thumbnail_text": "2 a 4 palabras para la miniatura", "thumbnail_prompt": "escena visual EN INGLES para la miniatura",
 "description": "2 parrafos para la descripcion", "tags": ["10 etiquetas"],
+"cold_open": ["frase", "frase", "frase"],
 "chapters": [{{"title": "Introducción", "scenes": ["frase", "frase"]}}, {{"title": "...", "scenes": [...]}}],
 "question": "pregunta final para comentarios"}}"""
 
@@ -326,13 +331,69 @@ ESCENAS:
 {scenes}"""
 
 
+SIM = """Eres animador de un documental de YouTube. Las primeras frases del video son una RECREACION rapida del momento clave
+y cada frase se ve como una mini animacion 2D (estilo infografia animada): vehiculos que recorren rutas, radar, explosiones,
+disparos, senal perdida, reloj corriendo. Disena UNA animacion por frase, con continuidad entre frases (el mismo vehiculo sigue
+desde donde se quedo). Que se vea lo que dice la frase, literal y claro.
+TEMA: {title}
+FRASES:
+{frases}
+Para cada frase devuelve params de la plantilla L_sim:
+- "bg": "radar" (control aereo/naval, señal), "map" (rutas entre paises/ciudades), "street" (ciudad desde arriba, de noche),
+  "sea" (oceano visto desde arriba) o "sky" (cielo, vista lateral).
+- Con "map" o "radar" pon "region": [lon_min, lat_min, lon_max, lat_max] ajustada a la zona (o "countries": [...]) y TODAS las
+  coordenadas como [lon, lat] reales. Con street/sea/sky las coordenadas son [x, y] de 0 a 1 (x derecha, y abajo).
+- "actors" (1 a 3): {{"id": "a", "icon": "plane|helicopter|ship|sailboat|car-side|truck|train|carriage|horse|person|person-walking",
+  "label": "nombre corto (vuelo, barco, persona)", "color": "orange|red|cream|blue|green", "path": [[..],[..],...] (2-6 puntos),
+  "start": 0-1, "end": 0-1 (fraccion de la frase en que recorre la ruta)}}. Un actor quieto = path de 1 punto.
+- "events" (0-4): {{"at": 0-1, "type": "explode|shot|vanish|signal_lost|ping|label|flash|stop", "actor": "id" o "where": [..],
+  "text": "texto corto en español (para label/signal_lost)"}}.
+- "places" opcional (0-3): {{"at": [..], "icon": "tower-broadcast|location-dot|flag|building|anchor|house", "label": "nombre"}}.
+- "clock" opcional ["HH:MM","HH:MM"] si la hora es parte de la historia; "caption" opcional: fecha y lugar ("Sarajevo, 1914").
+Solo datos de las frases o hechos muy conocidos del tema. Sin sangre ni personas reales dibujadas: solo iconos.
+Devuelve SOLO JSON: {{"scenes": [{{"i": <indice>, "params": {{...}}}}]}}"""
+
+
+def _ok_sim(P: dict) -> bool:
+    try:
+        acts = [a for a in P.get("actors", []) if isinstance(a.get("path"), list) and a["path"]
+                and all(isinstance(q, list) and len(q) == 2 and all(isinstance(v, (int, float)) for v in q) for q in a["path"])]
+        return P.get("bg") in ("radar", "map", "street", "sea", "sky") and len(acts) >= 1
+    except Exception:
+        return False
+
+
+def direct_cold(scenes: list[dict], title: str) -> None:
+    idx = [i for i, s in enumerate(scenes) if s.get("cold")]
+    if not idx:
+        return
+    frases = json.dumps([{"i": i, "frase": scenes[i]["narration"]} for i in idx], ensure_ascii=False)
+    for k in range(3):
+        try:
+            r = parse_json_loose(gemini_generate(SIM.format(title=title, frases=frases), temperature=0.5))
+            got = 0
+            for v in r.get("scenes", []):
+                i = int(v.get("i", -1))
+                if i in idx and isinstance(v.get("params"), dict) and _ok_sim(v["params"]):
+                    scenes[i]["visual"] = {"template": "L_sim", "params": v["params"]}
+                    got += 1
+            log(STAGE, f"recreacion: {got}/{len(idx)} escenas animadas")
+            if got >= len(idx) - 1:
+                return
+        except Exception as e:
+            log(STAGE, f"recreacion intento {k + 1}: {str(e)[:150]}")
+
+
 def direct(scenes: list[dict]) -> None:
     cat = json.dumps(CAT.get("templates", {}), ensure_ascii=False)
     allowed = set(re.findall(r"\d[\d,.]*", " ".join(s["narration"] for s in scenes)))
     allowed = {a.replace(",", "").rstrip(".") for a in allowed}
     B = 10
     for a in range(0, len(scenes), B):
-        chunk = [{"i": i, "narration": scenes[i]["narration"], "chapter": scenes[i].get("chapter")} for i in range(a, min(len(scenes), a + B))]
+        chunk = [{"i": i, "narration": scenes[i]["narration"], "chapter": scenes[i].get("chapter")} for i in range(a, min(len(scenes), a + B))
+                 if "visual" not in scenes[i]]
+        if not chunk:
+            continue
         for k in range(3):
             try:
                 r = parse_json_loose(gemini_generate(DIRECTOR.format(cat=cat, scenes=json.dumps(chunk, ensure_ascii=False)), temperature=0.6))
@@ -343,7 +404,8 @@ def direct(scenes: list[dict]) -> None:
                     nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", json.dumps(v.get("params", {}), ensure_ascii=False))}
                     if v["template"] != "L_illustration" and any(n not in allowed and len(n) > 1 for n in nums):
                         continue   # cifra inventada -> se queda con ilustracion
-                    scenes[i]["visual"] = {"template": v["template"], "params": v.get("params") or {}}
+                    if "visual" not in scenes[i]:
+                        scenes[i]["visual"] = {"template": v["template"], "params": v.get("params") or {}}
                 break
             except Exception as e:
                 log(STAGE, f"director bloque {a}: {str(e)[:150]}")
@@ -462,9 +524,12 @@ def build_job(item: dict, script: dict, scenes: list[dict], total: float) -> dic
     for i, s in enumerate(scenes):
         st, du = s["start"], s["duration"]
         if s.get("chapter_start") and i > 0:
-            chapters.append((st, s["chapter"]))
+            if s["chapter_n"] > 0:
+                chapters.append((st, s["chapter"]))
             cd = min(2.4, du * 0.45)
-            out.append({"template": "L_chapter", "params": {"number": f"Capítulo {s['chapter_n']}", "title": s["chapter"],
+            out.append({"template": "L_chapter", "params": {
+                        "number": f"Capítulo {s['chapter_n']}" if s["chapter_n"] > 0 else "",
+                        "title": s["chapter"] if s["chapter_n"] > 0 else script["title"],
                                                              "image": s["visual"]["params"].get("image")},
                         "start": st, "duration": cd, "frames": int(round(cd * fps)) + 1, "sfx": "whoosh"})
             st, du = st + cd, du - cd
@@ -487,7 +552,15 @@ def main() -> int:
     log(STAGE, f"tema: {item['idea']}")
     shutil.rmtree(JOB, ignore_errors=True); JOB.mkdir(parents=True)
     script = make_script(item)
+    if "--cold-test" in sys.argv:   # prueba barata: solo guion + recreacion animada
+        sc = [{"narration": x, "cold": True} for x in script.get("cold_open", [])]
+        direct_cold(sc, script.get("title", ""))
+        print("COLD_JSON=" + json.dumps({"title": script.get("title"), "scenes": sc}, ensure_ascii=False))
+        return 0
     scenes = []
+    for sent in (script.get("cold_open") or [])[:6]:
+        if str(sent).strip():
+            scenes.append({"narration": str(sent).strip(), "chapter": "Introducción", "chapter_n": -1, "cold": True})
     for n, ch in enumerate(script["chapters"]):
         for k, sent in enumerate(ch.get("scenes", [])):
             if str(sent).strip():
@@ -499,6 +572,7 @@ def main() -> int:
     if total < MIN_SECONDS:
         log(STAGE, f"{total:.0f}s < {MIN_SECONDS}s: narrando mas pausado")
         total = voice(scenes, "-4%")
+    direct_cold(scenes, script.get("title", ""))
     direct(scenes)
     for s in scenes:
         if s.get("cta"):

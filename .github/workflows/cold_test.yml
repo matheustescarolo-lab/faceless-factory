@@ -1,0 +1,18 @@
+name: cold-test
+on:
+  workflow_dispatch:
+    inputs:
+      id: {required: true}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q requests numpy pillow google-genai python-dotenv
+      - run: python pipeline/long_video.py --id ${{ inputs.id }} --cold-test
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PYTHONIOENCODING: utf-8
