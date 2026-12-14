@@ -2410,6 +2410,17 @@
       "title": "¿Qué te pasa si te cae un rayo? ⚡",
       "published": true,
       "style": "3d"
+    },
+    {
+      "id": "lt-fallo-cascadia-megaterremoto",
+      "topic": "El peligro inminente del megaterremoto de la falla de Cascadia",
+      "category": "fenomenos",
+      "angle_hint": "Avance del video largo: ¿Qué pasaría si la falla de Cascadia despierta mañana con fuerza 9?",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-14",
+      "attempts": 0
     }
   ]
 }

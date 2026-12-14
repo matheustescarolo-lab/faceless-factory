@@ -1,0 +1,228 @@
+{
+  "id": "lt-fallo-cascadia-megaterremoto",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "topic": "El peligro inminente del megaterremoto de la falla de Cascadia",
+  "angle_hint": "Avance del video largo: ¿Qué pasaría si la falla de Cascadia despierta mañana con fuerza 9?",
+  "title": "¿Qué pasaría si la falla de Cascadia despierta?",
+  "caption": "Una bomba geológica amenaza la costa noroeste de Norteamérica. 🌊💥",
+  "hashtags": [
+    "#cascadia",
+    "#terremoto",
+    "#ciencia",
+    "#tsunami",
+    "#geologia"
+  ],
+  "facts": [
+    {
+      "claim": "Todo lo que se encuentre al oeste de la Interestatal Cinco quedará reducido a cenizas segun FEMA",
+      "value": "140000 km2",
+      "source_url": "https://www.newyorker.com/magazine/2015/07/20/the-really-big-one"
+    },
+    {
+      "claim": "Falla submarina de longitud según el USGS",
+      "value": "1000 km",
+      "source_url": "https://earthquake.usgs.gov/earthquakes/hazards/cascadia/"
+    },
+    {
+      "claim": "Megaterremoto de magnitud estimada por el USGS",
+      "value": "9.0 a 9.2",
+      "source_url": "https://pubs.usgs.gov/of/2007/1437/"
+    },
+    {
+      "claim": "Ultima fractura masiva registrada el martes 26 de enero de 1700",
+      "value": "1700",
+      "source_url": "https://www.nature.com/articles/379646a0"
+    },
+    {
+      "claim": "Megaterremotos descubiertos en diez mil años por Chris Goldfinger",
+      "value": "41",
+      "source_url": "https://pubs.usgs.gov/sir/2012/5053/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BOMBA GEOLÓGICA",
+      "narration": "Según FEMA, todo lo que esté al oeste de la Interestatal Cinco quedará reducido a cenizas.",
+      "_raw": "Según FEMA, todo lo que esté al oeste de la Interestatal Cinco quedará reducido a cenizas.",
+      "visual_tags": [
+        "mapa de estados unidos",
+        "carretera interestatal",
+        "alerta roja"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for BOMBA GEOLÓGICA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BOMBA GEOLÓGICA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ZONA DE SUBDUCCIÓN",
+      "narration": "Oculta bajo el océano Pacífico se extiende la falla de Cascadia, con mil kilómetros de longitud.",
+      "_raw": "Oculta bajo el océano Pacífico se extiende la falla de Cascadia, con mil kilómetros de longitud.",
+      "visual_tags": [
+        "oceano pacifico",
+        "animacion submarina",
+        "placas tectonicas"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for ZONA DE SUBDUCCIÓN",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ZONA DE SUBDUCCIÓN"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CHOQUE DE PLACAS",
+      "narration": "Tres placas oceánicas se hunden bajo la placa Norteamericana a un ritmo constante.",
+      "_raw": "Tres placas oceánicas se hunden bajo la placa Norteamericana a un ritmo constante.",
+      "visual_tags": [
+        "placa de juan de fuca",
+        "movimiento sismico",
+        "profundidad marina"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CHOQUE DE PLACAS",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CHOQUE DE PLACAS"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RESORTE GIGANTE",
+      "narration": "La fricción mantiene ambas placas trabadas, acumulando una enorme tensión elástica continua.",
+      "_raw": "La fricción mantiene ambas placas trabadas, acumulando una enorme tensión elástica continua.",
+      "visual_tags": [
+        "falla bloqueada",
+        "presion geologica",
+        "tension acumulada"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for RESORTE GIGANTE",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RESORTE GIGANTE"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MEGATERREMOTO",
+      "narration": "Su ruptura total desatará un megaterremoto de magnitud entre nueve punto cero y nueve punto dos.",
+      "_raw": "Su ruptura total desatará un megaterremoto de magnitud entre nueve punto cero y nueve punto dos.",
+      "visual_tags": [
+        "escala richter",
+        "terremoto masivo",
+        "sismografo"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MEGATERREMOTO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MEGATERREMOTO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TSUNAMI HUÉRFANO",
+      "narration": "En el año mil setecientos, un tsunami cruzó el Pacífico y golpeó Japón sin temblor previo.",
+      "_raw": "En el año mil setecientos, un tsunami cruzó el Pacífico y golpeó Japón sin temblor previo.",
+      "visual_tags": [
+        "olas gigantes",
+        "costa de japon",
+        "registro historico"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for TSUNAMI HUÉRFANO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "TSUNAMI HUÉRFANO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BOSQUES FANTASMA",
+      "narration": "El geólogo Brian Atwater descubrió cedros muertos por agua salada a orillas del río Copalis.",
+      "_raw": "El geólogo Brian Atwater descubrió cedros muertos por agua salada a orillas del río Copalis.",
+      "visual_tags": [
+        "arboles secos",
+        "rio copalis",
+        "evidencia cientifica"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for BOSQUES FANTASMA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BOSQUES FANTASMA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RELOJ BIOLÓGICO",
+      "narration": "Según el paleosismólogo Chris Goldfinger, se han registrado cuarenta y un megaterremotos en diez mil años.",
+      "_raw": "Según el paleosismólogo Chris Goldfinger, se han registrado cuarenta y un megaterremotos en diez mil años.",
+      "visual_tags": [
+        "sedimentos marinos",
+        "investigacion",
+        "capas de arena"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for RELOJ BIOLÓGICO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RELOJ BIOLÓGICO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SACUDIDA EXTREMA",
+      "narration": "El sismo durará entre cuatro y seis minutos ininterrumpidos con una aceleración del terreno brutal.",
+      "_raw": "El sismo durará entre cuatro y seis minutos ininterrumpidos con una aceleración del terreno brutal.",
+      "visual_tags": [
+        "edificios tambaleandose",
+        "suelo agrietado",
+        "caos urbano"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for SACUDIDA EXTREMA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SACUDIDA EXTREMA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DESPERTAR",
+      "narration": "Y lo que los científicos descubrieron al analizar los registros de la falla lo cambió todo.",
+      "_raw": "Y lo que los científicos descubrieron al analizar los registros de la falla lo cambió todo.",
+      "visual_tags": [
+        "documentos antiguos",
+        "cientificos analizando",
+        "misterio geologico"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL DESPERTAR",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL DESPERTAR"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=xkId-u1CTZ0",
+  "channel_url": "",
+  "long_title": "¿Qué pasaría si la falla de Cascadia despierta mañana con fuerza 9?"
+}
