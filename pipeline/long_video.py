@@ -195,6 +195,21 @@ def make_script(item: dict) -> dict:
             log(STAGE, f"guion intento {k + 1} fallo: {str(e)[:150]}")
     if not best:
         raise RuntimeError("sin guion")
+    for k in range(2):   # guion corto -> ampliarlo (8+ min hacen falta para anuncios a mitad del video)
+        if best[0] >= 1250:
+            break
+        try:
+            s = parse_json_loose(gemini_generate(
+                f"Este guion de YouTube tiene {best[0]} palabras y necesita 1,350-1,500. AMPLIALO: agrega escenas a cada capitulo "
+                "con mas detalle, contexto, consecuencias y datos de las NOTAS (no inventes nada), manteniendo el estilo, el "
+                "cold_open y los titulos. Devuelve el JSON completo con la misma estructura.\nNOTAS:\n" + notes[:12000] +
+                "\nGUION:\n" + json.dumps(best[1], ensure_ascii=False), temperature=0.6))
+            words = sum(len(x.split()) for ch in s.get("chapters", []) for x in ch.get("scenes", []))
+            log(STAGE, f"guion ampliado: {words} palabras")
+            if words > best[0] and len(s.get("chapters", [])) >= 4:
+                best = (words, s)
+        except Exception as e:
+            log(STAGE, f"ampliar guion fallo: {str(e)[:150]}")
     s = best[1]
     s["notes"] = notes
     return s
