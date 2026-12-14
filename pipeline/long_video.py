@@ -365,9 +365,11 @@ def flux_169(prompt: str, seed: int) -> Image.Image:
         b = d.get("image") if isinstance(d, dict) else None
         if b:
             return Image.open(io.BytesIO(base64.b64decode(b))).convert("RGB")
+    e1 = f"klein {r.status_code}: {r.text[:160]}"
     u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-    r = requests.post(u, headers=H, json={"prompt": full + ", wide cinematic framing", "steps": 8, "seed": seed}, timeout=120)
-    r.raise_for_status()
+    r = requests.post(u, headers=H, json={"prompt": (full + ", wide cinematic framing")[:2000], "steps": 8, "seed": seed}, timeout=120)
+    if not r.ok:
+        raise RuntimeError(f"{e1} | schnell {r.status_code}: {r.text[:160]}")
     im = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
     w, h = im.size
     nh = int(w * 9 / 16)
