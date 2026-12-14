@@ -32,7 +32,7 @@ CAT = load_json(Path(__file__).resolve().parent / "data" / "render_long_catalog.
 SR = 24000
 VOICE, RATE, PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
 MIN_SECONDS = 492            # 8:12 -> pasa de 8:00 (anuncios a mitad del video)
-MAX_IMAGES = 50
+MAX_IMAGES = 30
 IMG_STYLE = ("cinematic digital painting, dramatic volumetric lighting, rich detail, muted warm color palette, documentary "
              "illustration style, wide establishing shot, 16:9 composition, people only as small distant figures or silhouettes, "
              "no close-up faces, no hands in focus, no text, no letters, no signs, no logos, no watermark")
@@ -324,9 +324,13 @@ documentos, ilustraciones pintadas, cifras grandes). Para CADA escena elige UN v
 Plantillas y parametros (usa solo estas):
 {cat}
 Reglas:
-- Variedad: en cada bloque de 10 escenas usa al menos 3 plantillas que NO sean L_illustration (mapas, documentos, cifras,
-  linea de tiempo, versus, cita, barras) cuando la frase lo permita.
-- L_illustration es la base (50-60% de escenas): "prompt" EN INGLES describiendo la escena concreta (lugar, epoca, objetos,
+- ANIMACION PRIMERO: la gente se queda con animaciones, no con imagenes quietas. En cada bloque de 10 escenas usa MAXIMO 3
+  L_illustration (como respiro visual, en momentos emotivos o para mostrar como se veia un lugar/epoca). El resto, plantillas
+  animadas: L_sim (todo lo que se mueve, viaja, llega, choca, desaparece; recreaciones), L_flow (como funciona / como paso,
+  causas), L_icons (cantidades de personas o cosas), L_map, L_timeline, L_number, L_bars, L_versus, L_document, L_quote.
+- L_sim: con map/radar usa coordenadas reales [lon, lat] y "region" ajustada; con street/sea/sky usa [x, y] de 0 a 1.
+  Mantén continuidad: si el mismo avion/barco aparece en escenas seguidas, que siga desde donde se quedo.
+- L_illustration: "prompt" EN INGLES describiendo la escena concreta (lugar, epoca, objetos,
   accion, luz), en plano general o medio. Personas SOLO pequenas y lejanas o en silueta (nada de caras, manos ni cuerpos de cerca:
   la IA los deforma). Nada de texto ni letreros. Nunca personas reales reconocibles, simbolos de odio ni sangre.
   ANIMACION (obligatoria en 2 de cada 3 ilustraciones):
@@ -399,6 +403,25 @@ def direct_cold(scenes: list[dict], title: str) -> None:
             log(STAGE, f"recreacion intento {k + 1}: {str(e)[:150]}")
 
 
+def _num_text(P) -> str:
+    """Textos que se ven en pantalla (las coordenadas, tiempos y horas de las animaciones no cuentan como cifras)."""
+    out = []
+
+    def walk(x, key=""):
+        if key in ("path", "region", "at", "where", "start", "end", "size", "clock", "x", "y", "scale"):
+            return
+        if isinstance(x, dict):
+            for k, v in x.items():
+                walk(v, k)
+        elif isinstance(x, list):
+            for v in x:
+                walk(v, key)
+        elif isinstance(x, str) or (key == "values" and isinstance(x, (int, float))):
+            out.append(str(x))
+    walk(P)
+    return " ".join(out)
+
+
 def direct(scenes: list[dict]) -> None:
     cat = json.dumps(CAT.get("templates", {}), ensure_ascii=False)
     allowed = set(re.findall(r"\d[\d,.]*", " ".join(s["narration"] for s in scenes)))
@@ -416,7 +439,9 @@ def direct(scenes: list[dict]) -> None:
                     i = int(v.get("i", -1))
                     if not a <= i < a + B or v.get("template") not in CAT.get("templates", {}):
                         continue
-                    nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", json.dumps(v.get("params", {}), ensure_ascii=False))}
+                    nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", _num_text(v.get("params", {})))}
+                    if v["template"] == "L_sim" and not _ok_sim(v.get("params") or {}):
+                        continue
                     if v["template"] != "L_illustration" and any(n not in allowed and len(n) > 1 for n in nums):
                         continue   # cifra inventada -> se queda con ilustracion
                     if "visual" not in scenes[i]:
