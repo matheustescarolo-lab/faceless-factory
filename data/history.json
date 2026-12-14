@@ -609,6 +609,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-14T00:17:29+00:00",
+      "topic": "Qué pasa de verdad cuando un rayo golpea a un avión en pleno vuelo",
+      "title": "Por qué a un avión le cae un rayo al año y no pasa nada",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "CwNRAquseN4",
+          "facebook": "1133694489464844",
+          "instagram": "18101019005655681"
+        },
+        "errors": {}
+      }
     }
   ]
 }
