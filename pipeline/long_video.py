@@ -353,6 +353,9 @@ def direct(scenes: list[dict]) -> None:
 
 
 # ---------------------------------------------------------------- 5. ilustraciones 16:9
+DEAD: dict = {}
+
+
 def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
     """16:9. Cuota gratis de Cloudflare = 10k neuronas/dia: klein (caro) solo para la miniatura; escenas con schnell
     (barato, cuadrado recortado); si se acaba la cuota, Pollinations (gratis) directo en 16:9."""
@@ -378,7 +381,7 @@ def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
         return im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
     errs.append(f"schnell {r.status_code}: {r.text[:120]}")
     import urllib.parse
-    for k in range(4):
+    for k in range(0 if DEAD.get("poll") else 4):
         try:
             r = requests.get("https://image.pollinations.ai/prompt/" + urllib.parse.quote(full[:900]), timeout=150, params={
                 "width": 1344, "height": 768, "model": "flux", "seed": seed + k, "nologo": "true", "private": "true"})
@@ -387,6 +390,9 @@ def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
                 if im.width >= 1000:
                     return im
             errs.append(f"pollinations {r.status_code} {r.text[:60]}")
+            if "FREE_LIMIT" in r.text:   # sin cuota en todo el dia: no seguir esperando
+                DEAD["poll"] = True
+                break
         except Exception as e:
             errs.append(f"pollinations: {str(e)[:80]}")
         time.sleep(12 + 12 * k)   # la version gratis limita la frecuencia
