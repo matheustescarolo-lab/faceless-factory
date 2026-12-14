@@ -619,9 +619,11 @@
       "category": "aviacion",
       "angle_hint": "Cada avión recibe 1 a 2 rayos al año y el fuselaje actúa como jaula de Faraday",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-14T00:12:27+00:00",
+      "render_job": "job-cr07-49182846625"
     },
     {
       "id": "nf17",
