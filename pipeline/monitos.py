@@ -636,7 +636,7 @@ def best_story(item: dict) -> dict:
         log(STAGE, f"historia {k + 1}: nota final {sc}")
         if sc is None:   # sin editor (cuota): no se puede juzgar, sale con las reglas fisicas
             return best[1] if best else st
-        if best is None or (st.get("ok"), sc) > (best[1].get("ok"), best[0]):   # primero que dure lo correcto
+        if best is None or (bool(st.get("ok")), sc) > (bool(best[1].get("ok")), best[0]):   # primero que dure lo correcto
             best = (sc, st)
         if sc >= ACCEPT:
             break
