@@ -41,6 +41,11 @@ vidas ("el que invierte su salario" vs "el que lo gasta", "TU YO DE 20" vs "TU Y
 cero, levantarse despues de caer) e INFORMATIVOS simples (como funciona la bolsa, que es la inflacion, por que suben las
 acciones, que es un ETF). {trends}
 Mezcla los 5 tipos. Historias originales, contadas a nuestra manera (no copies escenas de otros canales).
+IMPORTANTE: el motor SOLO sabe dibujar monitos con etiqueta que caminan, corren, suben escaleras o montaña, empujan una
+roca, cargan una caja, se sientan en una oficina, duermen, se caen, celebran; props: monedas, grafica que sube, roca, muro,
+meta, lluvia de billetes; y escenarios (pista, gym, ciudad, lluvia, cuarto, oficina, escalera, montaña, podio, banco) o
+un lugar armado con iconos (tienda, casa, hospital, escuela, playa...). Cada idea se tiene que poder contar SOLO con eso:
+nada de construir cosas, bloques, maquinas, transformaciones ni objetos especiales.
 Ya hechos: {done}
 Propon {n} ideas NUEVAS y variadas. Devuelve SOLO JSON: {{"ideas": [{{"id": "slug-corto", "idea": "la historia en 2 frases",
 "arc": "inicio / desarrollo / final", "type": "metafora|comparacion|regla|motivacion|informativo", "hero": true|false}}]}}"""
@@ -583,12 +588,16 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
 ACCEPT, FLOOR = 7.5, 5.0
 
 
+class LowSanity(RuntimeError):
+    pass
+
+
 def best_story(item: dict) -> dict:
     """Hasta 2 historias: si la primera no pasa de ACCEPT tras el editor, se escribe otra y gana la mejor.
     Si ninguna llega a FLOOR, falla (auto_retry lo vuelve a intentar) antes que publicar algo sin sentido."""
     best = None
     for k in range(2):
-        st = sanity(write_story(item), item)
+        st = sanity(write_story(item), item, rounds=3 if k == 0 else 2)
         sc = (st.get("sanity") or {}).get("score")
         log(STAGE, f"historia {k + 1}: nota final {sc}")
         if sc is None:   # sin editor (cuota): no se puede juzgar, sale con las reglas fisicas
@@ -597,8 +606,8 @@ def best_story(item: dict) -> dict:
             best = (sc, st)
         if sc >= ACCEPT:
             break
-    if best[0] < FLOOR:
-        raise RuntimeError(f"la mejor historia saco {best[0]}/10 en cordura: no se publica")
+    if best[0] < FLOOR or not best[1].get("ok"):
+        raise LowSanity(f"la mejor historia saco {best[0]}/10 en cordura (duracion ok={bool(best[1].get('ok'))})")
     best[1]["sanity"]["attempts"] = k + 1
     return best[1]
 
@@ -606,15 +615,22 @@ def best_story(item: dict) -> dict:
 def write_story(item: dict) -> dict:
     hero = ("VIAJE DEL HEROE: mundo normal -> llamado -> prueba y caida (momento mas oscuro, mood low/rain) -> "
             "se levanta -> victoria (high).") if item.get("hero") else ""
-    best = None
+    best, note = None, ""
     for k in range(3):
         try:
             r = parse_json_loose(gemini_generate(STORY.format(
                 idea=item["idea"], arc=item.get("arc", ""), hero=hero, scenes="|".join(SCENES), moods="|".join(MOODS),
                 cams="|".join(CAMS), fx="|".join(FX), colors="|".join(COLORS), holds="|".join(HOLDS), acts="|".join(ACTS),
-                props="|".join(PROPS), looks="|".join(LOOKS), icons=" ".join(sorted(ICONS))), temperature=0.8))
+                props="|".join(PROPS), looks="|".join(LOOKS), icons=" ".join(sorted(ICONS))) + note, temperature=0.8))
             beats = [b for b in (clean_beat(x) for x in r.get("beats", []) if isinstance(x, dict)) if b]
             total = sum(b["duration"] for b in beats)
+            if 12 <= len(beats) <= 18 and total < 60:   # bien contada pero apurada: estira los beats (max 5.5 s)
+                f = min(62 / max(total, 1), 5.5 / max(b["duration"] for b in beats))
+                for b in beats:
+                    b["duration"] = round(b["duration"] * f, 2)
+                total = sum(b["duration"] for b in beats)
+            note = (f"\n\nATENCION: tu intento anterior tuvo {len(beats)} beats y {total:.0f} s. NECESITO 13 a 17 beats "
+                    "(cuentalos) y 58-72 s en total.")
             ok = 12 <= len(beats) <= 18 and 56 <= total <= 74 and beats[-1]["template"] == "S_title" and any(
                 b["params"].get("mood") == "high" for b in beats if b["template"] == "S_beat")
             log(STAGE, f"historia intento {k + 1}: {len(beats)} beats, {total:.0f}s, ok={ok}")
@@ -638,8 +654,21 @@ def main() -> int:
     item = next((i for i in q["items"] if (i["id"] == want if want else i.get("status") == "pending")), None)
     if not item:
         raise SystemExit("sin ideas pendientes")
-    log(STAGE, f"idea: {item['idea']}")
-    story = best_story(item)
+    for tries in range(2):
+        log(STAGE, f"idea: {item['idea']}")
+        try:
+            story = best_story(item)
+            break
+        except LowSanity as e:
+            log(STAGE, f"idea descartada: {e}")
+            if want or tries:
+                raise
+            if "--dry" not in sys.argv:   # no se puede contar bien con el motor: fuera de la cola
+                item["status"] = "rejected"; item["reason"] = str(e)[:120]
+                save_json(QF, q)
+            item = next((i for i in q["items"] if i.get("status") == "pending" and i is not item), None)
+            if not item:
+                raise
     scenes, t = [], 0.0
     for b in story["beats"]:
         scenes.append({"template": b["template"], "params": b["params"], "start": round(t, 3), "duration": b["duration"]})
