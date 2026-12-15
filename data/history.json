@@ -641,6 +641,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-15T00:19:47+00:00",
+      "topic": "Por qué el universo observable mide 93 mil millones de años luz si tiene 13.8 mil millones",
+      "title": "Cómo mide 93 mil millones de años luz un universo de 13.8",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "N29HBjSDbUo",
+          "facebook": "1677950913733367",
+          "instagram_pending": "18090396389418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
