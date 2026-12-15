@@ -2,7 +2,7 @@ name: reply-comments
 # Contesta comentarios nuevos de YouTube con Gemini cada 4 horas (~1 min por corrida)
 on:
   schedule:
-    - cron: "17 */4 * * *"
+    - cron: "17 3,15 * * *"
   workflow_dispatch:
     inputs:
       dry: {description: "1 = solo mostrar respuestas, no publicar", default: "0"}

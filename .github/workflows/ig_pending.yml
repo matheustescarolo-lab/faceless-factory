@@ -3,7 +3,7 @@ name: ig-pending
 on:
   workflow_dispatch:
   schedule:
-    - cron: "23 */3 * * *"   # cada 3 h: Meta a veces falla (2207076) y se arregla solo al reintentar
+    - cron: "23 */6 * * *"   # cada 6 h: Meta a veces falla (2207076) y se arregla solo al reintentar
 permissions:
   contents: write
 jobs:
