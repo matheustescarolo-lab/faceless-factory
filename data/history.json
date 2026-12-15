@@ -657,6 +657,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-15T16:23:11+00:00",
+      "topic": "El interés compuesto explicado con 10 mil dólares y 35 años",
+      "title": "El interés compuesto explicado con 10 mil dólares y 35 años",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "9hrnjRod0qI",
+          "facebook": "1149988407627334",
+          "instagram": "18023734487972876"
+        },
+        "errors": {}
+      }
     }
   ]
 }
