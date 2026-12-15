@@ -47,7 +47,7 @@ def gemini_grounded(prompt: str, temperature: float = 0.4) -> str:
         from google import genai
         from google.genai import types
         from common import discover_flash_models
-        client = genai.Client(api_key=env("GEMINI_API_KEY"))
+        client = genai.Client(api_key=env("GEMINI_API_KEY"), http_options=types.HttpOptions(timeout=180_000))
         for model in list(dict.fromkeys(discover_flash_models(client)))[:4]:
             try:
                 r = client.models.generate_content(model=model, contents=prompt, config=types.GenerateContentConfig(

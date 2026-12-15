@@ -135,7 +135,8 @@ def gemini_generate(contents, *, json_mode: bool = True, temperature: float = 0.
     key = env("GEMINI_API_KEY") or env("GOOGLE_API_KEY")
     if not key:
         raise RuntimeError("GEMINI_API_KEY no definido")
-    client = genai.Client(api_key=key)
+    # timeout por llamada: el 15/12 una llamada se colgo 35 min sin respuesta y el largo murio por el limite de 40 min
+    client = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=180_000))
     models = [_WORKING_MODEL, env("GEMINI_MODEL")] + discover_flash_models(client) + GEMINI_FALLBACK_MODELS
     candidates = list(dict.fromkeys(m for m in models if m))
     cfg = types.GenerateContentConfig(
