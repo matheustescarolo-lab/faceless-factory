@@ -1,0 +1,429 @@
+{
+  "id": "habilidad-t-vs-especialista",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "¿Todos *ganan* igual con diferente perfil?",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "look_up"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "SOLO UNA HABILID",
+            "x": 0.7,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "look_up"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "wall",
+            "x": 0.5,
+            "size": 1.2,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 0.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Construye tu *camino* con estrategia clara",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "carry"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 4.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Combina ventas, diseño y *código*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 8.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Arma una *escalera* muy sólida",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.4
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 12.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "SOLO UNA HABILIDAD *apila* bloques",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "SOLO UNA HABILID",
+            "x": 0.7,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "push"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 16.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Crea un *poste* altísimo pero delgado",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "SOLO UNA HABILID",
+            "x": 0.7,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.8
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 20.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El peligro *acecha* en la tormenta",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "b",
+            "label": "SOLO UNA HABILID",
+            "x": 0.7,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              }
+            ]
+          },
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 24.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Estructura débil *colapsa* sin aviso",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "b",
+            "label": "SOLO UNA HABILID",
+            "x": 0.7,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "fall"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 29.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Especialista *cae* por falta de base",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "b",
+            "label": "SOLO UNA HABILID",
+            "x": 0.7,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sad"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 33.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "HABILIDAD T *avanza* firme y seguro",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.4,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.6
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 37.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Llega a la *cima* con éxito total",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.1,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 41.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "podium",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Obtiene más *premios* y reconocimiento",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "HABILIDAD T",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.2,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "place": 1
+          }
+        ],
+        "props": []
+      },
+      "start": 45.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Diversifica tus *talentos*",
+        "sub": "Construye una base sólida",
+        "act": "idle"
+      },
+      "start": 49.5,
+      "duration": 4.0
+    }
+  ]
+}
