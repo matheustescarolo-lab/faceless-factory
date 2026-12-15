@@ -673,6 +673,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-15T21:30:57+00:00",
+      "topic": "Dos amigos reciben el mismo salario: uno invierte una parte cada mes y el otro lo gasta todo en lujos. Al principio el que gasta parece ir ganando, pero con los años el interés compuesto cambia todo.",
+      "title": "Mismo sueldo, vidas opuestas: el poder del interés compuesto",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "cPtWeWB-w5Q",
+          "facebook": "1982012653161633",
+          "instagram_pending": "18090674513418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }

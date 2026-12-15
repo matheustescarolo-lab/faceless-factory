@@ -6,8 +6,17 @@
       "arc": "inicio: mismo salario / desarrollo: uno gasta y presume, el otro invierte en silencio y aguanta / final: años después el inversionista es libre y el otro sigue atrapado",
       "type": "comparacion",
       "hero": false,
-      "status": "pending",
-      "added": "2026-12-15"
+      "status": "done",
+      "added": "2026-12-15",
+      "published_at": "2026-12-15T21:30:57+00:00",
+      "upload": {
+        "published": {
+          "youtube": "cPtWeWB-w5Q",
+          "facebook": "1982012653161633",
+          "instagram_pending": "18090674513418963"
+        },
+        "errors": {}
+      }
     },
     {
       "id": "habilidad-t-vs-especialista",
