@@ -69,6 +69,9 @@ Formato de cada beat S_beat ("params"):
             "size": 0.8-1.2, "speed": 0.6-1.4, "place": 1|2|3 (solo podium), "hold": {holds} (opcional),
             "timeline": [{{"at": 0-1, "act": {acts}, "to": 0.1-0.9 (opcional, se mueve hasta ahi)}}]}}]
   props (opcional): [{{"kind": {props}, "x": 0-1, "size": 0.6-1.4, "at": 0-1, "count": 0.3-1.5}}]
+Movimiento natural: casi siempre "walk"; "run"/"sprint" solo en carreras o persecuciones (pista o calle). Para que alguien
+llegue a un lugar usa "to" (camina hasta ahi). En track/city/rain el que va primero en "actors" es el protagonista: la camara
+lo sigue y el fondo avanza a su paso. "sit"/"type" van en office (se sienta en su silla frente a la computadora).
 Ideas de puesta: pista = competencia; gym = esfuerzo en soledad; rain = momento duro; bedroom = despertar temprano o flojera;
 office = trabajo/estudio de noche; stairs = progreso paso a paso; mountain = meta lejana; bank = dinero; podium = resultado;
 void = reflexion. Con scroll>0 los que corren se quedan en su lugar y el mundo pasa.
