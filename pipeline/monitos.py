@@ -65,7 +65,8 @@ Reglas de historia:
   conocidos; nada inventado como si fuera dato real.
 - Ultimo beat: template "S_title" con la moraleja (max 8 palabras) y "sub" opcional (2a linea corta).
 - "text" de cada beat: max 9 palabras y max 3 renglones de 17 caracteres, español neutro, *palabra* clave entre
-  asteriscos (1 por texto). Que se entienda sin voz. Llama a cada personaje IGUAL que su etiqueta (nada de sinonimos).
+  asteriscos (1 por texto). Que se entienda sin voz. Nombra a cada personaje con la palabra de su etiqueta, en
+  minusculas y con articulo ("el gastador", nunca "GASTADOR" ni un sinonimo como "el derrochador").
 - Lo que dice el texto se tiene que VER: comprar/gastar = "hold": "bag" o una tienda "custom"; ahorrar = "coins",
   alcancia o banco; deuda = carga una caja, empuja una roca o cae; crecer = "chart"; trabajar = office; ganar = celebrate,
   podium o confetti. Si un beat solo tiene a alguien caminando sin objeto, el espectador no entiende nada.
@@ -232,6 +233,30 @@ def rules(beat: dict) -> list[str]:
                 seated = a["id"]
             if e["act"] == "sleep":
                 sleeper = a["id"]
+    xs = [a["x"] for a in P["actors"]] + [e["to"] for a in P["actors"] for e in a["timeline"] if e.get("to") is not None]
+    for pr in P["props"]:   # la grafica (52% del ancho) no tapa a nadie y cabe completa en el cuadro
+        if pr["kind"] != "chart":
+            continue
+        for size in (pr["size"], min(pr["size"], 0.75)):
+            half = 0.24 * size
+            lo, hi = half + 0.02, 0.98 - half
+            cands = [min(hi, max(lo, pr["x"]))] + [lo + (hi - lo) * k / 12 for k in range(13)]
+            ok = next((c for c in cands if all(abs(c - x) >= half + 0.06 for x in xs)), None)
+            if ok is not None:
+                break
+        if ok is None:   # no hay hueco: la grafica va del lado contrario y los monitos se recorren al otro lado
+            right = sum(xs) / len(xs) < 0.5
+            ok = hi if right else lo
+            edge = ok - half - 0.06 if right else ok + half + 0.06
+            for a in P["actors"]:
+                for obj in [a] + [e for e in a["timeline"] if e.get("to") is not None]:
+                    k_ = "x" if obj is a else "to"
+                    if (right and obj[k_] > edge) or (not right and obj[k_] < edge):
+                        obj[k_] = round(edge, 2)
+            fixed.append("monitos recorridos para que la grafica no los tape")
+        if abs(ok - pr["x"]) > 0.01 or size != pr["size"]:
+            fixed.append(f"grafica x{pr['x']:.2f}->x{ok:.2f} tamaño {size:.2f} (tapaba a alguien o se salia)")
+            pr["x"], pr["size"] = round(ok, 2), size
     keep = []
     for pr in P["props"]:
         if pr["kind"] == "boulder" and not pushes:
@@ -453,7 +478,8 @@ Checklist OBLIGATORIO para CADA beat (todos, sin saltarte ninguno, incluido el c
 - lugar: ¿el escenario es el lugar logico para esa accion?
 - objetos: ¿props, iconos y lo que sostiene apoyan la idea? ¿falta el objeto que la haria obvia? ¿sobra algo raro?
 - continuidad: mismos personajes, etiquetas y colores; el texto llama a cada personaje IGUAL que su etiqueta (si la
-  etiqueta es GASTADOR, el texto no puede decir "derrochador"); sigue logicamente del beat anterior.
+  etiqueta es GASTADOR, el texto dice "el gastador", no "derrochador" ni "GASTADOR" en mayusculas); sigue logicamente
+  del beat anterior.
 - ritmo: ¿aporta algo nuevo o repite lo anterior?
 Cada campo vale "ok", "debil" (se entiende a medias o es generico) o "mal" (no se entiende o contradice).
 Nota de cada beat 0-10: 9-10 solo si es claro, especifico y memorable; generico = 6-7; con un "debil" max 7; con un
@@ -550,7 +576,7 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
         for f in r.get("fixed") or []:
             try:
                 i = int(f.get("i"))
-                raw = (f.get("beat") or {}).get("params") or {}
+                raw = (f.get("beat") or {}).get("params") or f.get("beat") or {}
                 bad = [o.get("icon") for o in ((raw.get("set") or {}).get("objects") or []) if isinstance(o, dict) and o.get("icon") not in ICONS]
                 bad += [e.get("act") for a in raw.get("actors") or [] if isinstance(a, dict)
                         for e in a.get("timeline") or [] if isinstance(e, dict) and e.get("act") not in ACTS]
@@ -558,7 +584,15 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
                     bad.append(raw["scene"])
                 if bad:
                     lost.append((i, "DURA", f"tu arreglo anterior uso cosas que el motor no tiene y se borraron: {', '.join(map(str, bad))}"))
-                nb = clean_beat(f.get("beat") or {})
+                fb = f.get("beat") or {}
+                if "params" not in fb and ("scene" in fb or "text" in fb):   # a veces lo manda sin "params"
+                    fb = {"template": fb.get("template", "S_beat"), "duration": fb.get("duration"), "params": fb}
+                if fb.get("duration") is None and 0 <= i < len(beats):
+                    fb["duration"] = beats[i]["duration"]
+                nb = clean_beat(fb)
+                if nb and nb["template"] == "S_beat" and not (nb["params"]["text"].strip() and nb["params"]["actors"]):
+                    lost.append((i, "DURA", "tu arreglo anterior llego sin texto o sin personajes y se ignoro"))
+                    continue
                 if nb and 0 <= i < len(beats) and nb["template"] == beats[i]["template"]:
                     rules(nb)
                     beats[i] = nb; fixed += 1
