@@ -7,6 +7,7 @@ on:
     inputs:
       dry: {description: "1 = no publicar (deja vista previa en rama preview-monitos-<run>)", required: false, default: "0"}
       id: {description: "id de una idea especifica (opcional)", required: false, default: ""}
+      from_preview: {description: "run id de una vista previa aprobada: se publica ESE video (mismo job.json, render completo)", required: false, default: ""}
 permissions:
   contents: write
 concurrency: {group: monitos, cancel-in-progress: false}
@@ -37,10 +38,26 @@ jobs:
       - name: Historia
         id: gen
         run: |
-          ARGS=""
-          [ "${{ github.event.inputs.dry }}" = "1" ] && ARGS="$ARGS --dry"
-          [ -n "${{ github.event.inputs.id }}" ] && ARGS="$ARGS --id ${{ github.event.inputs.id }}"
-          python pipeline/monitos.py $ARGS
+          # vista previa aprobada por Matheus: input from_preview o work/monitos_pin.json (lo usa la corrida programada)
+          PIN="${{ github.event.inputs.from_preview }}"
+          if [ -z "$PIN" ] && [ -f work/monitos_pin.json ]; then PIN=$(python -c "import json;print(json.load(open('work/monitos_pin.json'))['run'])"); fi
+          if [ -n "$PIN" ]; then
+            git fetch -q --depth 1 origin "refs/heads/preview-monitos-$PIN"
+            mkdir -p work/monitos_job work/monitos && git show FETCH_HEAD:job.json > work/monitos_job/job.json
+            ID=$(python -c "import json;print(json.load(open('work/monitos_job/job.json'))['id'])")
+            git show FETCH_HEAD:meta.json > "work/monitos/$ID.json"
+            if [ "${{ github.event.inputs.dry }}" != "1" ]; then
+              python -c "import json,sys;p='work/monitos_queue.json';q=json.load(open(p));[i.update(status='rendering') for i in q['items'] if i['id']==sys.argv[1]];json.dump(q,open(p,'w'),ensure_ascii=False,indent=2)" "$ID"
+              rm -f work/monitos_pin.json
+            fi
+            echo "vista previa aprobada $PIN -> $ID"
+            echo "id=$ID" >> "$GITHUB_OUTPUT"
+          else
+            ARGS=""
+            [ "${{ github.event.inputs.dry }}" = "1" ] && ARGS="$ARGS --dry"
+            [ -n "${{ github.event.inputs.id }}" ] && ARGS="$ARGS --id ${{ github.event.inputs.id }}"
+            python pipeline/monitos.py $ARGS
+          fi
       - name: Animar
         run: |
           N=$(python -c "import json;print(len(json.load(open('work/monitos_job/job.json'))['scenes']))")
@@ -65,6 +82,7 @@ jobs:
         run: |
           git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
           git add work/monitos_queue.json work/monitos data/history.json data/ig_pending.json 2>/dev/null || true
+          git add -A -- work/monitos_pin.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -qm "chore: monitos ${{ steps.gen.outputs.id }} [skip ci]"
             git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"
