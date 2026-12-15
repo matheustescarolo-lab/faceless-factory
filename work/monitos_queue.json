@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "salario-invierte-vs-gasta",
+      "idea": "Dos amigos reciben el mismo salario: uno invierte una parte cada mes y el otro lo gasta todo en lujos. Al principio el que gasta parece ir ganando, pero con los años el interés compuesto cambia todo.",
+      "arc": "inicio: mismo salario / desarrollo: uno gasta y presume, el otro invierte en silencio y aguanta / final: años después el inversionista es libre y el otro sigue atrapado",
+      "type": "comparacion",
+      "hero": false,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
       "id": "habilidad-t-vs-especialista",
       "idea": "Un monito llamado HABILIDAD T combina bloques de diferentes colores (ventas, diseño, código) para construir una escalera estable y escalar un muro alto. El monito SOLO UNA HABILIDAD construye un poste altísimo pero tan delgado que se quiebra al intentar subir.",
       "arc": "Dos monitos frente a un muro enorme / Uno crea una estructura diversa mientras el otro solo apila un tipo de bloque / El de habilidades combinadas llega a la cima y el especialista cae.",

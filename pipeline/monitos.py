@@ -29,24 +29,31 @@ MOODS = ["calm", "low", "build", "tense", "high"]
 CAMS = ["static", "push", "pull", "follow", "pan"]
 COLORS = ["white", "red", "orange", "green", "blue", "gold", "gray", "purple"]
 
-IDEAS = """Eres creador de un canal de Shorts de animacion con monitos (stickman) SIN VOZ, solo musica y textos cortos.
-Cada video es una METAFORA visual sobre dinero, inversion, habitos, disciplina, deudas, tiempo, mentalidad o carrera, con
-personajes que son conceptos (con etiqueta): p. ej. "INTERES COMPUESTO" vs "AHORRO EN EL COLCHON", "DEUDA" que jala al heroe,
-"PACIENCIA" vs "PRISA", "TU YO DE 20" vs "TU YO DE 40". Historias originales (no copies a otros canales).
+IDEAS = """Eres creador de un canal de Shorts de animacion con monitos (stickman) SIN VOZ, solo musica y textos cortos
+(60-70 segundos). Los formatos que mas retienen en este estilo son: METAFORAS con personajes-concepto con etiqueta
+("INTERES COMPUESTO" vs "AHORRO EN EL COLCHON", "DEUDA" que jala al heroe, "PACIENCIA" vs "PRISA"), COMPARACIONES de dos
+vidas ("el que invierte su salario" vs "el que lo gasta", "TU YO DE 20" vs "TU YO DE 60"), REGLAS explicadas con una historia
+(regla del 50/30/20, pagate primero, fondo de emergencia, la regla del 72), MOTIVACION (disciplina vs talento, empezar de
+cero, levantarse despues de caer) e INFORMATIVOS simples (como funciona la bolsa, que es la inflacion, por que suben las
+acciones, que es un ETF). {trends}
+Mezcla los 5 tipos. Historias originales, contadas a nuestra manera (no copies escenas de otros canales).
 Ya hechos: {done}
 Propon {n} ideas NUEVAS y variadas. Devuelve SOLO JSON: {{"ideas": [{{"id": "slug-corto", "idea": "la historia en 2 frases",
-"arc": "inicio / desarrollo / final", "hero": true|false}}]}}"""
+"arc": "inicio / desarrollo / final", "type": "metafora|comparacion|regla|motivacion|informativo", "hero": true|false}}]}}"""
 
 STORY = """Escribe el guion visual de un Short vertical de MONITOS animados, SIN VOZ (solo musica y texto en pantalla).
 IDEA: {idea}
 ARCO: {arc}
 
 Reglas de historia:
-- 8 a 11 beats; cada beat dura 2.8 a 5.5 s; total 34 a 50 s.
+- 13 a 17 beats; cada beat dura 3 a 5.5 s; total 58 a 72 s (el video debe sentirse COMPLETO, sin prisa).
 - Beat 1 = GANCHO: el texto mas intrigante ("Dos personas ganan lo mismo...") y ya hay accion.
 - INICIO (2-3 beats): presenta a los personajes-concepto con su etiqueta. DESARROLLO (3-5): conflicto, prueba, caida o
   tentacion; el esfuerzo se nota (lluvia, cansancio, empujar, levantar, subir). FINAL (2-3): giro y resultado claro.
   {hero}
+- INFORMATIVO/REGLA/COMPARACION: explica con la historia (un beat por idea) y usa props "chart" (crece), "coins" o
+  "money_rain" para mostrar dinero. Si usas cifras, que sean ejemplos redondos y marcados ("ejemplo: 10% al año") o datos muy
+  conocidos; nada inventado como si fuera dato real.
 - Ultimo beat: template "S_title" con la moraleja (max 8 palabras) y "sub" opcional (2a linea corta).
 - "text" de cada beat: max 9 palabras, español neutro, *palabra* clave entre asteriscos (1 por texto). Que se entienda sin voz.
 - Continuidad: el mismo personaje conserva id, etiqueta y color en todos los beats. Max 3 personajes por beat.
@@ -78,14 +85,27 @@ def ensure_queue() -> dict:
     if sum(1 for i in q["items"] if i.get("status") == "pending") >= 3:
         return q
     done = ", ".join(i["idea"][:60] for i in q["items"][-25:])
+    trends = ""
+    try:   # que Gemini vea que metaforas y comparaciones animadas funcionan hoy (si hay cuota de busqueda)
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import long_video
+        trends = long_video.gemini_grounded(
+            "Busca que temas y metaforas usan hoy los Shorts virales de animacion con monitos (stickman) sin voz sobre dinero, "
+            "inversion, habitos y motivacion (p. ej. canales de 'motion habits', 'stickman finance'). Resume en 8 viñetas los "
+            "TEMAS y RECURSOS que mas funcionan (no copies videos concretos).")[:2500]
+        if trends:
+            trends = "Lo que funciona hoy en este estilo (inspiracion, no copiar):\n" + trends
+    except Exception as e:
+        log(STAGE, f"sin tendencias: {str(e)[:100]}")
     for k in range(3):
         try:
-            r = parse_json_loose(gemini_generate(IDEAS.format(n=10, done=done or "ninguno"), temperature=0.95))
+            r = parse_json_loose(gemini_generate(IDEAS.format(n=10, done=done or "ninguno", trends=trends), temperature=0.95))
             have = {i["id"] for i in q["items"]}
             for it in r.get("ideas", []):
                 sid = re.sub(r"[^a-z0-9-]", "", str(it.get("id", "")).lower())[:40]
                 if sid and sid not in have and it.get("idea"):
                     q["items"].append({"id": sid, "idea": it["idea"], "arc": it.get("arc", ""), "hero": bool(it.get("hero")),
+                                       "type": it.get("type", ""),
                                        "status": "pending", "added": dt.date.today().isoformat()})
             save_json(QF, q)
             log(STAGE, f"cola: {sum(1 for i in q['items'] if i.get('status') == 'pending')} ideas pendientes")
@@ -153,13 +173,13 @@ def write_story(item: dict) -> dict:
                 props="|".join(PROPS)), temperature=0.8))
             beats = [b for b in (clean_beat(x) for x in r.get("beats", []) if isinstance(x, dict)) if b]
             total = sum(b["duration"] for b in beats)
-            ok = 7 <= len(beats) <= 12 and 30 <= total <= 55 and beats[-1]["template"] == "S_title" and any(
+            ok = 12 <= len(beats) <= 18 and 56 <= total <= 74 and beats[-1]["template"] == "S_title" and any(
                 b["params"].get("mood") == "high" for b in beats if b["template"] == "S_beat")
             log(STAGE, f"historia intento {k + 1}: {len(beats)} beats, {total:.0f}s, ok={ok}")
             if ok:
                 r["beats"] = beats
                 return r
-            if beats and (best is None or abs(total - 42) < abs(sum(b["duration"] for b in best["beats"]) - 42)):
+            if beats and (best is None or abs(total - 65) < abs(sum(b["duration"] for b in best["beats"]) - 65)):
                 r["beats"] = beats; best = r
         except Exception as e:
             log(STAGE, f"historia intento {k + 1} fallo: {str(e)[:150]}")
