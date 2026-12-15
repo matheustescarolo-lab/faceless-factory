@@ -1,15 +1,19 @@
 {
   "id": "salario-invierte-vs-gasta",
-  "title": "Dos amigos ganan lo mismo, pero solo uno se vuelve rico",
-  "caption": "Mismo sueldo, distintas decisiones. El interés compuesto puede cambiar tu vida si empiezas hoy. ¿En qué lado estás tú?",
+  "title": "¿Gastar o Invertir? La diferencia tras 10 años",
+  "caption": "Mismo sueldo, dos mentalidades completamente opuestas. ¿De qué lado estás tú?",
   "hashtags": [
     "#finanzaspersonales",
+    "#educacionfinanciera",
     "#interescompuesto",
     "#inversiones",
-    "#educacionfinanciera",
     "#libertadfinanciera",
     "#shorts"
   ],
-  "seconds": 61.5,
-  "beats": 14
+  "seconds": 58.6,
+  "beats": 14,
+  "sanity": {
+    "score": 9.5,
+    "problems": []
+  }
 }
