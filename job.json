@@ -1,0 +1,420 @@
+{
+  "id": "fomo-vs-enfoque",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Dos personas *ganan* lo mismo al iniciar",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el distraído",
+            "x": 0.3,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "el enfocado",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.5,
+            "size": 0.5,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El distraído busca *tendencias* rápidas",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el distraído",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.79,
+            "size": 0.8,
+            "at": 0.5,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 4.0,
+      "duration": 4.35
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El enfocado elige una *pala* y comienza",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el enfocado",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "crouch"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 8.35,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "build",
+        "camera": "follow",
+        "scroll": 1.2,
+        "text": "El distraído persigue *cripto* hoy",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el distraído",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.4,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run"
+              }
+            ],
+            "hold": "phone"
+          }
+        ],
+        "props": []
+      },
+      "start": 12.35,
+      "duration": 4.89
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "build",
+        "camera": "follow",
+        "scroll": 1.2,
+        "text": "Luego salta a la *moda* AI",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el distraído",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.4,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 17.24,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "build",
+        "camera": "follow",
+        "scroll": 1.2,
+        "text": "Corre tras *dinero* rápido siempre",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el distraído",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.4,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sprint"
+              }
+            ],
+            "hold": "bag"
+          }
+        ],
+        "props": []
+      },
+      "start": 21.24,
+      "duration": 4.89
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El enfocado mantiene su *enfoque* diario",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el enfocado",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "crouch"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 26.13,
+      "duration": 4.35
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El distraído *colapsa* agotado",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el distraído",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "fall"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 30.48,
+      "duration": 4.89
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Sin nada en sus *manos*",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el distraído",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 35.37,
+      "duration": 4.35
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El enfocado alcanza un *yacimiento*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el enfocado",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              }
+            ],
+            "hold": "coins"
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.7,
+            "size": 0.8,
+            "at": 0,
+            "count": 1.6
+          }
+        ]
+      },
+      "start": 39.72,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "podium",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Cosecha *frutos* de su constancia",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el enfocado",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.2,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "place": 1
+          }
+        ],
+        "props": []
+      },
+      "start": 43.72,
+      "duration": 4.89
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El *valor* real requiere tiempo",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el enfocado",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 48.61,
+      "duration": 4.89
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "El *enfoque* vence a la distracción",
+        "sub": "Persiste y verás resultados reales",
+        "act": "idle"
+      },
+      "start": 53.5,
+      "duration": 5.44
+    }
+  ]
+}

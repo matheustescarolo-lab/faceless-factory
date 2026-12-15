@@ -1,0 +1,49 @@
+{
+  "id": "fomo-vs-enfoque",
+  "title": "Dos personas con la misma meta, resultados opuestos",
+  "caption": "A veces, la clave no es correr más, sino cavar en el lugar correcto. ¿En qué te estás enfocando hoy?",
+  "hashtags": [
+    "#productividad",
+    "#enfoque",
+    "#exito",
+    "#finanzas",
+    "#disciplina",
+    "#shorts"
+  ],
+  "seconds": 58.9,
+  "beats": 13,
+  "sanity": {
+    "score": 5.4,
+    "gemini": 7,
+    "weak": [
+      2,
+      4,
+      6,
+      9
+    ],
+    "hard": 0,
+    "soft": 2,
+    "beats": [
+      "0: 8 Establece la premisa correctamente, aunque la acción es estática.",
+      "1: 9 La acción de señalar la gráfica define bien la búsqueda de tendencias.",
+      "2: 7 Falta el objeto pala para que la acción de agacharse sea interpretada como cavar.",
+      "3: 9 El uso del celular refuerza la idea de cripto.",
+      "4: 5 No hay nada que indique AI, el personaje solo camina en el vacío.",
+      "5: 9 La bolsa de compras comunica bien la búsqueda de dinero rápido.",
+      "6: 7 Debería mostrarse cavando con la pala para contrastar con el distraído.",
+      "7: 9 La lluvia y la caída comunican perfectamente el agotamiento.",
+      "8: 9 La acción de cansancio es clara.",
+      "9: 7 El personaje está parado; debería estar levantando algo del suelo.",
+      "10: 9 El podio y el confeti cierran bien el éxito.",
+      "11: 9 Cierre reflexivo adecuado.",
+      "12: 10 Cierre contundente."
+    ],
+    "arco": "El conflicto se siente un poco repetitivo en los beats 4 y 6 por falta de props claros.",
+    "alerts": [
+      "[revisar] 0: todos estan parados sin hacer nada",
+      "[revisar] 9: todos estan parados sin hacer nada"
+    ],
+    "rounds": 4,
+    "attempts": 2
+  }
+}
