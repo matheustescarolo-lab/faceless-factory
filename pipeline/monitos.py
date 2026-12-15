@@ -619,18 +619,18 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
     return story
 
 
-ACCEPT, FLOOR = 7.5, 5.0
+ACCEPT, FLOOR = 7.5, 6.0
 
 
 class LowSanity(RuntimeError):
     pass
 
 
-def best_story(item: dict) -> dict:
+def best_story(item: dict, stories: int = 2) -> dict:
     """Hasta 2 historias: si la primera no pasa de ACCEPT tras el editor, se escribe otra y gana la mejor.
     Si ninguna llega a FLOOR, falla (auto_retry lo vuelve a intentar) antes que publicar algo sin sentido."""
     best = None
-    for k in range(2):
+    for k in range(stories):
         st = sanity(write_story(item), item, rounds=3 if k == 0 else 2)
         sc = (st.get("sanity") or {}).get("score")
         log(STAGE, f"historia {k + 1}: nota final {sc}")
@@ -688,19 +688,21 @@ def main() -> int:
     item = next((i for i in q["items"] if (i["id"] == want if want else i.get("status") == "pending")), None)
     if not item:
         raise SystemExit("sin ideas pendientes")
-    for tries in range(2):
+    tried = set()
+    for tries in range(3):   # idea 1: hasta 2 historias; si no se puede contar bien, ideas 2 y 3 con 1 historia
         log(STAGE, f"idea: {item['idea']}")
         try:
-            story = best_story(item)
+            story = best_story(item, 2 if tries == 0 else 1)
             break
         except LowSanity as e:
             log(STAGE, f"idea descartada: {e}")
-            if want or tries:
+            if want or tries == 2:
                 raise
             if "--dry" not in sys.argv:   # no se puede contar bien con el motor: fuera de la cola
                 item["status"] = "rejected"; item["reason"] = str(e)[:120]
                 save_json(QF, q)
-            item = next((i for i in q["items"] if i.get("status") == "pending" and i is not item), None)
+            tried.add(item["id"])
+            item = next((i for i in q["items"] if i.get("status") == "pending" and i["id"] not in tried), None)
             if not item:
                 raise
     scenes, t = [], 0.0
