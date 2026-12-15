@@ -53,7 +53,7 @@ jobs:
         run: |
           FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           mkdir -p /tmp/pv && $FF -v error -y -i /tmp/final.mp4 -vf scale=720:-2 -c:v libx264 -crf 24 -preset veryfast -c:a copy /tmp/pv/p.mp4
-          cp work/monitos/${{ steps.gen.outputs.id }}.json /tmp/pv/meta.json
+          cp work/monitos/${{ steps.gen.outputs.id }}.json /tmp/pv/meta.json && cp work/monitos_job/job.json /tmp/pv/job.json
           cd /tmp/pv && git init -q && git checkout -q -b preview-monitos-${{ github.run_id }} && git add . \
             && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm preview \
             && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD
