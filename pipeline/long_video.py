@@ -575,7 +575,7 @@ def build_job(item: dict, script: dict, scenes: list[dict], total: float) -> dic
             st, du = st + cd, du - cd
         out.append({"template": s["visual"]["template"], "params": s["visual"]["params"], "start": st, "duration": du,
                     "frames": int(round(du * fps)) + 1})
-    return {"id": item["id"], "title": script["title"], "fps": fps, "style": "2d", "orientation": "landscape",
+    return {"id": item["id"], "title": script["title"], "fps": fps, "style": "2d", "orientation": "landscape", "watermark": "@facelessfactorytv",
             "total": total, "words": load_json(JOB / "words.json", []), "scenes": out,
             "thumb": {"image": "img/thumb.jpg", "text": script.get("thumbnail_text", "")},
             "chapters": [[0.0, "Introducción"]] + [[round(a, 1), b] for a, b in chapters]}
