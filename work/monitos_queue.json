@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "id": "habilidad-t-vs-especialista",
+      "idea": "Un monito llamado HABILIDAD T combina bloques de diferentes colores (ventas, diseño, código) para construir una escalera estable y escalar un muro alto. El monito SOLO UNA HABILIDAD construye un poste altísimo pero tan delgado que se quiebra al intentar subir.",
+      "arc": "Dos monitos frente a un muro enorme / Uno crea una estructura diversa mientras el otro solo apila un tipo de bloque / El de habilidades combinadas llega a la cima y el especialista cae.",
+      "hero": true,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "inflacion-de-estilo-de-vida",
+      "idea": "Un monito recibe el globo AUMENTO DE SUELDO, pero en lugar de atarlo a su ancla INVERSIONES, le cuelga el yunque ESTILO DE VIDA DE LUJO. El peso del yunque lo arrastra directo al fondo de un pozo llamado TRABAJO DE POR VIDA.",
+      "arc": "El protagonista sube de nivel económico / Empieza a comprar pasivos pesados disfrazados de éxito / Termina atrapado cargando equipaje demasiado pesado para avanzar.",
+      "hero": false,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "interes-compuesto-semilla",
+      "idea": "Un monito planta una minúscula semilla etiquetada 1% DIARIO y la riega pacientemente mientras otro monito gasta su dinero en un helado instantáneo DOPAMINA. Con el tiempo, la semilla crece hasta ser un árbol gigante de monedas que alimenta al primer monito por siempre.",
+      "arc": "Elección entre gratificación instantánea o esfuerzo microscópico constante / Pasan los años y la pequeña semilla explota en crecimiento / El disciplinado descansa bajo la sombra de su árbol mientras el otro no tiene nada.",
+      "hero": true,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "deuda-de-consumo-monstruo",
+      "idea": "Un monito firma un contrato por un auto de lujo y nace una pequeña sombra llamada DEUDA DE CONSUMO. Con cada compra a crédito la sombra crece hasta convertirse en un monstruo gigante que monta al monito y lo obliga a correr en una caminadora llamada 9 A 5.",
+      "arc": "El monito acepta crédito fácil para aparentar / La sombra absorbe su salario y aumenta de tamaño / El monito termina exhausto corriendo sin avanzar para alimentar al monstruo.",
+      "hero": false,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "reloj-de-arena-automatizado",
+      "idea": "Un monito vende la arena de su reloj TIEMPO grano por grano a una máquina a cambio de monedas. Otro monito usa sus primeras monedas para construir un engranaje SISTEMA AUTOMÁTICO que empieza a llenar su reloj de arena por sí solo.",
+      "arc": "Ambos empiezan con la misma cantidad de tiempo / Uno cambia tiempo por dinero directamente y el otro invierte en automatización / El creador de sistemas recupera su libertad mientras al otro se le acaba el tiempo.",
+      "hero": true,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "fomo-vs-enfoque",
+      "idea": "Un monito corre desesperado persiguiendo mariposas brillantes etiquetadas CRIPTO HOY, MODA AI y DINERO RÁPIDO, quedando exhausto sin atrapar nada. Al lado, otro monito cava en un solo lugar con la pala ENFOQUE hasta encontrar un yacimiento de oro.",
+      "arc": "La tentación de las tendencias distrae al protagonista mientras el vecino persiste en una sola tarea / El distraído cae agotado con las manos vacías / El enfocado cosecha frutos profundos.",
+      "hero": false,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "red-de-seguridad-financiera",
+      "idea": "Un monito camina por la cuerda floja de la vida y teje abajo una red llamada FONDO DE EMERGENCIA. Cuando la tormenta DESPIDO sopla y lo tira de la cuerda, rebota a salvo en la red, mientras que otro monito sin red cae al vacío de las deudas.",
+      "arc": "Dos monitos cruzando un abismo / Uno invierte tiempo en construir protección antes de avanzar más / Un imprevisto cae sobre ambos, salvando únicamente al preparado.",
+      "hero": true,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "bola-de-nieve-ingreso-pasivo",
+      "idea": "Un monito empuja cuesta arriba una piedra enorme llamada EMPLEO ACTIVO que se regresa si deja de empujar. Otro monito moldea una pequeña bola de nieve llamada DIVIDENDOS y la deja rodar cuesta abajo, viendo cómo crece sola hasta ser imparable.",
+      "arc": "Comparativa entre el esfuerzo físico continuo vs el apalancamiento / El primer monito se agota tratando de sostener la piedra / El segundo se sienta a tomar café mientras su bola de nieve hace el trabajo.",
+      "hero": true,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "el-circulo-social-cohete",
+      "idea": "Un monito está atado a cuatro monitos pesados etiquetados QUEJAS, FIESTA, DUDAS y CHISMES que lo arrastran cerro abajo. Con una tijera llamada DISCIPLINA corta las cuerdas y se ata a tres monitos cohete etiquetados AMBICIÓN, APRENDIZAJE y SALUD.",
+      "arc": "El entorno frena el crecimiento del protagonista / Toma la difícil decisión de cortar lazos tóxicos / Se conecta con personas elevadas y despega hacia sus metas.",
+      "hero": true,
+      "status": "pending",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "tu-yo-de-20-vs-tu-yo-de-60",
+      "idea": "El monito TU YO DE 20 AÑOS gasta todo en fiestas y ropa, tirando los recibos al suelo sin mirar. Con esos recibos, el tiempo construye una jaula de ladrillos sin puerta alrededor del monito TU YO DE 60 AÑOS, dejándolo atrapado sin poder retirarse.",
+      "arc": "La juventud malgasta recursos buscando aprobación inmediata / Cada gasto innecesario se transforma en una barrera física futura / El viejo despierta encerrado por las decisiones de su juventud.",
+      "hero": false,
+      "status": "pending",
+      "added": "2026-12-15"
+    }
+  ]
+}
