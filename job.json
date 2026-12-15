@@ -1,0 +1,340 @@
+{
+  "id": "salario-invierte-vs-gasta",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0.5,
+        "text": "Dos personas ganan el mismo *salario*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "Gastador",
+            "x": 0.3,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "Inversor",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El Gastador compra *lujos*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "Gastador",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "push"
+              }
+            ],
+            "hold": "bag"
+          }
+        ],
+        "props": []
+      },
+      "start": 4.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El Inversor *ahorra* monedas.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "Inversor",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "push"
+              }
+            ],
+            "hold": "coins"
+          }
+        ],
+        "props": []
+      },
+      "start": 8.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El Gastador compra más *cosas*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "Gastador",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type"
+              }
+            ],
+            "hold": "bag"
+          }
+        ],
+        "props": []
+      },
+      "start": 12.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El Inversor *invierte* en silencio.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "Inversor",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type"
+              }
+            ],
+            "hold": "coins"
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.8,
+            "size": 0.8,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 16.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "La vida *presiona* a ambos.",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "Gastador",
+            "x": 0.3,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              }
+            ],
+            "hold": "bag"
+          },
+          {
+            "id": "b",
+            "label": "Inversor",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 20.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "high",
+        "camera": "push",
+        "scroll": 0,
+        "text": "El Inversor ve su capital *crecer*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "Inversor",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.8
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.7,
+            "size": 1.2,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 24.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El Gastador *colapsa* por deudas.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "Gastador",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "fall"
+              }
+            ],
+            "hold": "bag"
+          }
+        ],
+        "props": []
+      },
+      "start": 28.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "podium",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El Inversor alcanzó su *libertad*.",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "b",
+            "label": "Inversor",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "place": 1
+          }
+        ],
+        "props": []
+      },
+      "start": 32.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "El *interés* compuesto premia la paciencia.",
+        "sub": "Empieza a invertir hoy mismo.",
+        "act": "idle"
+      },
+      "start": 36.0,
+      "duration": 4.0
+    }
+  ]
+}
