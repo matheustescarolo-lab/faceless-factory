@@ -1,15 +1,47 @@
 {
   "id": "habilidad-t-vs-especialista",
-  "title": "¿Especialista o Generalista? La habilidad T que te hará escalar",
-  "caption": "Aprende por qué combinar diferentes habilidades te dará una estructura sólida en tu carrera profesional. ¿Qué otra habilidad te gustaría añadir hoy?",
+  "title": "¿Especialista o multifuncional? La trampa del éxito laboral",
+  "caption": "A veces enfocarse en una sola cosa no basta para llegar a la cima. ¿Tú qué opinas?",
   "hashtags": [
-    "#DesarrolloPersonal",
-    "#HabilidadesT",
-    "#ExitoLaboral",
-    "#Productividad",
-    "#Aprendizaje",
+    "#empleo",
+    "#carrera",
+    "#habilidades",
+    "#productividad",
+    "#exito",
     "#shorts"
   ],
-  "seconds": 37.4,
-  "beats": 9
+  "seconds": 53.5,
+  "beats": 13,
+  "sanity": {
+    "score": 5.7,
+    "gemini": 7,
+    "weak": [
+      2,
+      3,
+      5
+    ],
+    "hard": 0,
+    "soft": 1,
+    "beats": [
+      "0: 9 Establece bien el contraste entre los dos personajes frente al muro.",
+      "1: 9 La grafica de tendencia apoya la idea de estrategia.",
+      "2: 4 El monito esta parado sin hacer nada. Debe mostrar la accion de combinar elementos.",
+      "3: 7 Falta visualizar la escalera, solo sube en el aire.",
+      "4: 8 La accion de empujar bloques es clara.",
+      "5: 7 El poste no se ve, solo camina.",
+      "6: 8 El contraste entre ambos personajes es claro.",
+      "7: 9 La caida es coherente con la estructura debil.",
+      "8: 9 El estado de animo refleja la consecuencia.",
+      "9: 9 Muestra el progreso firme.",
+      "10: 9 Cierre de exito claro.",
+      "11: 9 Recompensa visual clara.",
+      "12: 10 Cierre directo y efectivo."
+    ],
+    "arco": "La historia es clara, pero el beat 2 rompe el ritmo visual al no mostrar la accion de combinar.",
+    "alerts": [
+      "[revisar] 2: todos estan parados sin hacer nada"
+    ],
+    "rounds": 3,
+    "attempts": 2
+  }
 }
