@@ -19,7 +19,9 @@ from common import WORK, gemini_generate, load_json, log, parse_json_loose, save
 STAGE = "monitos"
 QF = WORK / "monitos_queue.json"
 JOB = WORK / "monitos_job"
-SCENES = ["track", "gym", "city", "rain", "bedroom", "office", "stairs", "mountain", "void", "podium", "bank"]
+SCENES = ["track", "gym", "city", "rain", "bedroom", "office", "stairs", "mountain", "void", "podium", "bank", "custom"]
+ICONS = set("""store shop cart-shopping basket-shopping house house-chimney building city hospital school graduation-cap building-columns landmark church industry warehouse tree tree-city mountain umbrella-beach sun moon cloud cloud-rain snowflake car car-side bus taxi truck motorcycle bicycle plane ship sailboat train-subway anchor fish dog cat horse cow piggy-bank money-bill-wave coins sack-dollar wallet credit-card receipt chart-line chart-column arrow-trend-up arrow-trend-down briefcase laptop computer desktop mobile-screen tv gamepad couch bed bath chair table lightbulb clock hourglass calendar book book-open newspaper envelope phone gift cake-candles mug-hot utensils burger pizza-slice wine-glass champagne-glasses gem crown trophy medal flag rocket fire bolt skull ghost heart heart-crack star hammer wrench screwdriver-wrench toolbox seedling leaf apple-whole lock key shield door-open door-closed stairs road signs-post traffic-light gas-pump bag-shopping shirt glasses dumbbell person-running stethoscope pills syringe brain scale-balanced handcuffs gavel ticket film music guitar camera microphone""".split())
+LOOKS = ["day", "dusk", "night", "indoor_warm", "indoor_cool", "dark", "beach", "snow"]
 ACTS = ["idle", "walk", "run", "sprint", "tired", "climb", "push", "carry", "sit", "type", "phone", "sleep", "kneel", "crouch",
         "lift", "celebrate", "jump", "fall", "point", "wave", "think", "look_up", "sad"]
 PROPS = ["coins", "chart", "boulder", "wall", "finish", "money_rain"]
@@ -72,6 +74,10 @@ Formato de cada beat S_beat ("params"):
 Movimiento natural: casi siempre "walk"; "run"/"sprint" solo en carreras o persecuciones (pista o calle). Para que alguien
 llegue a un lugar usa "to" (camina hasta ahi). En track/city/rain el que va primero en "actors" es el protagonista: la camara
 lo sigue y el fondo avanza a su paso. "sit"/"type" van en office (se sienta en su silla frente a la computadora).
+ESCENARIO NUEVO ("custom"): si ningun escenario fijo encaja (supermercado, hospital, escuela, playa, casa, banco de
+la calle, fabrica, parque...), usa scene "custom" con "set": {{"look": {looks}, "skyline": "city|hills|trees|none",
+"light": "sun|moon|lamp|window|none", "objects": [{{"icon": uno de [{icons}], "x": 0-1, "size": 0.5-2,
+"color": opcional, "layer": "back|front"}}] (2-6 objetos que digan claramente DONDE estamos)}}.
 Ideas de puesta: pista = competencia; gym = esfuerzo en soledad; rain = momento duro; bedroom = despertar temprano o flojera;
 office = trabajo/estudio de noche; stairs = progreso paso a paso; mountain = meta lejana; bank = dinero; podium = resultado;
 void = reflexion. Con scroll>0 los que corren se quedan en su lugar y el mundo pasa.
@@ -157,11 +163,119 @@ def clean_beat(b: dict) -> dict | None:
         if out["scene"] == "podium":
             aa["place"] = int(a["place"]) if a.get("place") in (1, 2, 3, "1", "2", "3") else len(out["actors"]) + 1
         out["actors"].append(aa)
+    if out["scene"] == "custom":
+        S = P.get("set") if isinstance(P.get("set"), dict) else {}
+        objs = [{"icon": o["icon"], "x": _num(o.get("x", 0.5), 0, 1, 0.5), "size": _num(o.get("size", 1), 0.4, 2.2, 1),
+                 **({"color": o["color"]} if o.get("color") in COLORS else {}),
+                 "layer": "back" if o.get("layer") == "back" else "front"}
+                for o in (S.get("objects") or [])[:6] if isinstance(o, dict) and o.get("icon") in ICONS]
+        if not objs:
+            out["scene"] = "void"
+        else:
+            out["set"] = {"look": S.get("look") if S.get("look") in LOOKS else "dusk", "objects": objs,
+                          "skyline": S.get("skyline") if S.get("skyline") in ("city", "hills", "trees", "none") else "none",
+                          "light": S.get("light") if S.get("light") in ("sun", "moon", "lamp", "window", "none") else "none"}
     for pr in (P.get("props") or [])[:4]:
         if isinstance(pr, dict) and pr.get("kind") in PROPS:
             out["props"].append({"kind": pr["kind"], "x": _num(pr.get("x", 0.5), 0, 1, 0.5), "size": _num(pr.get("size", 1), 0.5, 1.5, 1),
                                  "at": _num(pr.get("at", 0), 0, 0.9, 0), "count": _num(pr.get("count", 1), 0.2, 1.6, 1)})
     return {"template": "S_beat", "duration": du, "params": out}
+
+
+OUTDOOR = {"track", "city", "rain", "mountain", "custom"}
+
+
+def rules(beat: dict) -> list[str]:
+    """Corrige lo que no tiene sentido fisico. Devuelve lo que cambio (para el registro)."""
+    if beat["template"] != "S_beat":
+        return []
+    P, fixed = beat["params"], []
+    sc = P["scene"]
+    pushes = False
+    for a in P["actors"]:
+        for e in a["timeline"]:
+            act = e["act"]
+            new = act
+            if act == "lift" and sc != "gym":
+                new = "idle"
+            elif act in ("type", "sit") and sc not in ("office", "bedroom", "custom", "void"):
+                new = "idle"
+            elif act == "type" and sc != "office":
+                new = "phone"
+            elif act == "sleep" and sc != "bedroom":
+                new = "sad"
+            elif act in ("run", "sprint") and sc not in OUTDOOR:
+                new = "walk"
+            elif act == "climb" and sc not in ("stairs", "mountain"):
+                new = "walk"
+            if new != act:
+                fixed.append(f"{a['label'] or a['id']}: {act}->{new} en {sc}")
+                e["act"] = new
+            pushes |= e["act"] == "push"
+    keep = []
+    for pr in P["props"]:
+        if pr["kind"] == "boulder" and not pushes:
+            fixed.append("roca sin nadie que la empuje: fuera"); continue
+        if pr["kind"] == "finish" and sc != "track":
+            fixed.append("meta fuera de la pista: fuera"); continue
+        keep.append(pr)
+    P["props"] = keep
+    if sc == "podium":
+        for k, a in enumerate(P["actors"]):
+            a.setdefault("place", k + 1)
+    return fixed
+
+
+CRITIC = """Eres el editor de calidad (la "cordura") de un Short animado de monitos SIN VOZ. Revisa la historia beat por beat.
+IDEA: {idea}
+HISTORIA (JSON): {story}
+
+Busca SOLO problemas reales:
+1. La escena/accion no muestra lo que dice el texto (ej.: el texto habla de ahorrar y el monito levanta pesas).
+2. Acciones sin sentido para ese personaje o lugar (levantar pesas fuera del gym, correr dentro de una oficina, objetos que no
+   tienen que ver).
+3. Continuidad: un personaje cambia de etiqueta/color, aparece sin explicacion, o la historia salta sin logica.
+4. El arco no se entiende sin voz (falta inicio claro, conflicto o final con resultado).
+5. Personajes que se enciman (mismo x) o mas de 3 en un beat.
+Para cada beat con problema, reescribe ese beat COMPLETO (mismo formato) usando escenarios fijos o "custom".
+Devuelve SOLO JSON: {{"score": 0-10 (sentido general), "problems": ["beat N: ..."], "fixed": [{{"i": N, "beat": {{...}}}}]}}"""
+
+
+def sanity(story: dict, item: dict) -> dict:
+    """Capa de cordura: reglas fisicas + un editor (Gemini) que revisa que cada escena tenga sentido y la corrige."""
+    for b in story["beats"]:
+        ch = rules(b)
+        if ch:
+            log(STAGE, "reglas: " + "; ".join(ch))
+    for rnd in range(2):
+        try:
+            r = parse_json_loose(gemini_generate(CRITIC.format(idea=item["idea"], story=json.dumps(
+                [{"i": i, **b} for i, b in enumerate(story["beats"])], ensure_ascii=False)), temperature=0.2))
+        except Exception as e:
+            log(STAGE, f"cordura sin respuesta: {str(e)[:120]}")
+            break
+        probs = r.get("problems") or []
+        log(STAGE, f"cordura ronda {rnd + 1}: {r.get('score')}/10, {len(probs)} problemas {probs[:3]}")
+        story["sanity"] = {"score": r.get("score"), "problems": probs}
+        if not probs:
+            break
+        for f in r.get("fixed") or []:
+            try:
+                i = int(f.get("i"))
+                nb = clean_beat(f.get("beat") or {})
+                if nb and 0 <= i < len(story["beats"]) and nb["template"] == story["beats"][i]["template"]:
+                    rules(nb)
+                    story["beats"][i] = nb
+            except Exception:
+                pass
+    # separa a los que arrancan encimados
+    for b in story["beats"]:
+        acts = b["params"].get("actors") or [] if b["template"] == "S_beat" else []
+        xs = sorted(acts, key=lambda a: a["x"])
+        for j in range(1, len(xs)):
+            if xs[j]["x"] - xs[j - 1]["x"] < 0.22:
+                xs[j]["x"] = min(0.9, xs[j - 1]["x"] + 0.25)
+    return story
 
 
 def write_story(item: dict) -> dict:
@@ -173,7 +287,7 @@ def write_story(item: dict) -> dict:
             r = parse_json_loose(gemini_generate(STORY.format(
                 idea=item["idea"], arc=item.get("arc", ""), hero=hero, scenes="|".join(SCENES), moods="|".join(MOODS),
                 cams="|".join(CAMS), fx="|".join(FX), colors="|".join(COLORS), holds="|".join(HOLDS), acts="|".join(ACTS),
-                props="|".join(PROPS)), temperature=0.8))
+                props="|".join(PROPS), looks="|".join(LOOKS), icons=" ".join(sorted(ICONS))), temperature=0.8))
             beats = [b for b in (clean_beat(x) for x in r.get("beats", []) if isinstance(x, dict)) if b]
             total = sum(b["duration"] for b in beats)
             ok = 12 <= len(beats) <= 18 and 56 <= total <= 74 and beats[-1]["template"] == "S_title" and any(
@@ -200,7 +314,7 @@ def main() -> int:
     if not item:
         raise SystemExit("sin ideas pendientes")
     log(STAGE, f"idea: {item['idea']}")
-    story = write_story(item)
+    story = sanity(write_story(item), item)
     scenes, t = [], 0.0
     for b in story["beats"]:
         scenes.append({"template": b["template"], "params": b["params"], "start": round(t, 3), "duration": b["duration"]})
@@ -210,7 +324,7 @@ def main() -> int:
     title = re.sub(r"\s*(en|de|para)?\s*20\d\d\b", "", str(story.get("title") or item["idea"])).strip()
     meta = {"id": item["id"], "title": title[:95], "caption": story.get("caption", ""),
             "hashtags": [h if str(h).startswith("#") else f"#{h}" for h in (story.get("hashtags") or [])][:6] + ["#shorts"],
-            "seconds": round(t, 1), "beats": len(scenes)}
+            "seconds": round(t, 1), "beats": len(scenes), "sanity": story.get("sanity")}
     save_json(WORK / "monitos" / f"{item['id']}.json", meta)
     if "--dry" not in sys.argv:
         item["status"] = "rendering"
