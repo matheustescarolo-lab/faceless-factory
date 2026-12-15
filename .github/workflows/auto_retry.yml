@@ -2,7 +2,7 @@ name: auto_retry
 # Reintenta UNA vez (gratis, sin Claude) lo que falle por algo pasajero.
 on:
   workflow_run:
-    workflows: ["daily-video", "long-video", "publish-long"]
+    workflows: ["daily-video", "long-video", "publish-long", "monitos"]
     types: [completed]
 permissions:
   actions: write

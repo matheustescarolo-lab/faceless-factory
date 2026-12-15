@@ -1,0 +1,71 @@
+name: monitos
+# Short diario de monitos animados (sin voz, musica original). 14:07 CDMX, entre los dos Shorts.
+on:
+  schedule:
+    - cron: "7 20 * * *"
+  workflow_dispatch:
+    inputs:
+      dry: {description: "1 = no publicar (deja vista previa en rama preview-monitos-<run>)", required: false, default: "0"}
+      id: {description: "id de una idea especifica (opcional)", required: false, default: ""}
+permissions:
+  contents: write
+concurrency: {group: monitos, cancel-in-progress: false}
+jobs:
+  monitos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with: {repository: matheustescarolo-lab/faceless-render, path: render}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: Dependencias
+        run: |
+          pip install -q requests python-dotenv google-genai numpy scipy skia-python imageio-ffmpeg==0.6.0
+          python -c "import skia" || (sudo apt-get update -q && sudo apt-get install -y -q libegl1 libgl1)
+      - name: Historia
+        id: gen
+        run: |
+          ARGS=""
+          [ "${{ github.event.inputs.dry }}" = "1" ] && ARGS="$ARGS --dry"
+          [ -n "${{ github.event.inputs.id }}" ] && ARGS="$ARGS --id ${{ github.event.inputs.id }}"
+          python pipeline/monitos.py $ARGS
+      - name: Animar
+        run: |
+          N=$(python -c "import json;print(len(json.load(open('work/monitos_job/job.json'))['scenes']))")
+          mkdir -p /tmp/clips
+          seq 0 $((N-1)) | xargs -P 4 -I{} python render/engine2d/render2d.py work/monitos_job/job.json /tmp/clips {}
+          python render/engine2d/compose_monitos.py work/monitos_job /tmp/clips /tmp/final.mp4
+          ls -la /tmp/final.mp4
+      - name: Vista previa
+        if: github.event.inputs.dry == '1'
+        run: |
+          FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
+          mkdir -p /tmp/pv && $FF -v error -y -i /tmp/final.mp4 -vf scale=720:-2 -c:v libx264 -crf 24 -preset veryfast -c:a copy /tmp/pv/p.mp4
+          cp work/monitos/${{ steps.gen.outputs.id }}.json /tmp/pv/meta.json
+          cd /tmp/pv && git init -q && git checkout -q -b preview-monitos-${{ github.run_id }} && git add . \
+            && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm preview \
+            && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD
+      - name: Publicar
+        if: github.event.inputs.dry != '1'
+        run: python scripts/publish_monitos.py /tmp/final.mp4 ${{ steps.gen.outputs.id }}
+      - name: Guardar cola e historial
+        if: always()
+        run: |
+          git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
+          git add work/monitos_queue.json work/monitos data/history.json data/ig_pending.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -qm "chore: monitos ${{ steps.gen.outputs.id }} [skip ci]"
+            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"
+          fi

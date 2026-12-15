@@ -1,0 +1,28 @@
+"""Publica el Short de monitos en YT/FB/IG y lo registra. Uso: python scripts/publish_monitos.py <final.mp4> <id>"""
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "pipeline"))
+from publishers import publish_direct  # noqa: E402
+
+video, mid = Path(sys.argv[1]), sys.argv[2]
+meta = json.loads((ROOT / "work" / "monitos" / f"{mid}.json").read_text(encoding="utf-8"))
+qf = ROOT / "work" / "monitos_queue.json"
+q = json.loads(qf.read_text(encoding="utf-8"))
+item = next(i for i in q["items"] if i["id"] == mid)
+if item.get("status") == "done":
+    sys.exit(f"{mid} ya estaba publicado")
+sb = {"title": meta["title"], "caption": meta.get("caption", ""), "hashtags": meta.get("hashtags", []), "disclaimer": ""}
+upload = publish_direct(video, sb)
+print("upload:", upload, flush=True)
+now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+item.update(status="done", published_at=now, upload=upload)
+qf.write_text(json.dumps(q, ensure_ascii=False, indent=2), encoding="utf-8")
+hf = ROOT / "data" / "history.json"
+hist = json.loads(hf.read_text(encoding="utf-8")) if hf.exists() else {"videos": []}
+hist.setdefault("videos", []).append({"date": now, "topic": item.get("idea"), "title": meta["title"], "source": "monitos",
+                                      "style": "monitos", "published": True, "upload": upload})
+hf.write_text(json.dumps(hist, ensure_ascii=False, indent=2), encoding="utf-8")

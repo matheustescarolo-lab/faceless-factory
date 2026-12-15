@@ -8,6 +8,8 @@ work/*
 !work/long/
 !work/long_queue.json
 !work/long_notes/
+!work/monitos_queue.json
+!work/monitos/
 output/
 *.mp4
 __pycache__/
