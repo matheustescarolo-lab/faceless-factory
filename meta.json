@@ -1,0 +1,46 @@
+{
+  "id": "salario-invierte-vs-gasta",
+  "title": "Mismo sueldo, vidas opuestas: el poder del interés compuesto",
+  "caption": "Dos amigos ganan exactamente lo mismo, pero toman decisiones contrarias con su dinero. ¿De qué lado estás tú?",
+  "hashtags": [
+    "#finanzaspersonales",
+    "#educacionfinanciera",
+    "#interescompuesto",
+    "#inversiones",
+    "#libertadfinanciera",
+    "#shorts"
+  ],
+  "seconds": 62.5,
+  "beats": 14,
+  "sanity": {
+    "score": 7.7,
+    "gemini": 8,
+    "weak": [
+      10
+    ],
+    "hard": 0,
+    "soft": 1,
+    "beats": [
+      "0: 9 Establece bien los personajes y el conflicto inicial.",
+      "1: 9 Acción clara y directa con el objeto bolsa de compras.",
+      "2: 9 La gráfica apoya visualmente la acción de invertir.",
+      "3: 9 Contraste claro entre la celebración del gastador y la reflexión del inversor.",
+      "4: 9 El efecto de lluvia refuerza la idea de resistencia.",
+      "5: 9 La gráfica ascendente comunica el crecimiento silencioso.",
+      "6: 9 Los iconos de deuda y tienda explican perfectamente la situación.",
+      "7: 9 La roca es una metáfora visual excelente para la carga de la deuda.",
+      "8: 9 La nieve y la gráfica comunican bien el interés compuesto.",
+      "9: 9 La oficina y la acción de teclear muestran el estancamiento.",
+      "10: 7 El texto dice que el dinero trabaja, pero el personaje solo celebra; falta una acción de 'gestión' o 'dinero activo'.",
+      "11: 9 El contraste de escenarios (playa vs carga) es muy potente.",
+      "12: 9 El podio cierra la historia con una jerarquía clara.",
+      "13: 9 Cierre efectivo y directo."
+    ],
+    "arco": "La progresión narrativa es lógica y visualmente coherente.",
+    "alerts": [
+      "[revisar] 10: el texto habla de «trabajar/estudiar» pero el dibujo no lo muestra"
+    ],
+    "rounds": 3,
+    "attempts": 2
+  }
+}
