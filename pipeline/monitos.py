@@ -50,6 +50,8 @@ Reglas de historia:
 - Ultimo beat: template "S_title" con la moraleja (max 8 palabras) y "sub" opcional (2a linea corta).
 - "text" de cada beat: max 9 palabras, español neutro, *palabra* clave entre asteriscos (1 por texto). Que se entienda sin voz.
 - Continuidad: el mismo personaje conserva id, etiqueta y color en todos los beats. Max 3 personajes por beat.
+- Cada beat MUESTRA literalmente lo que dice su texto (si dice "colapsa", algo cae; si dice "sube", alguien sube).
+  Los objetos tienen sentido con la escena (nada de pesas en una montaña). Sin años ni fechas en textos ni titulo.
 - Mood guia la musica y la luz: empieza calm/low, sube a build/tense, climax "high" en el resultado, cierra calm.
 
 Formato de cada beat S_beat ("params"):
@@ -129,8 +131,8 @@ def clean_beat(b: dict) -> dict | None:
             aa["face"] = a["face"]
         if a.get("hold") in HOLDS:
             aa["hold"] = a["hold"]
-        if out["scene"] == "podium" and a.get("place") in (1, 2, 3, "1", "2", "3"):
-            aa["place"] = int(a["place"])
+        if out["scene"] == "podium":
+            aa["place"] = int(a["place"]) if a.get("place") in (1, 2, 3, "1", "2", "3") else len(out["actors"]) + 1
         out["actors"].append(aa)
     for pr in (P.get("props") or [])[:4]:
         if isinstance(pr, dict) and pr.get("kind") in PROPS:
@@ -182,7 +184,8 @@ def main() -> int:
         t += b["duration"]
     shutil.rmtree(JOB, ignore_errors=True); JOB.mkdir(parents=True)
     save_json(JOB / "job.json", {"id": item["id"], "fps": 30, "style": "monitos", "watermark": "@facelessfactorytv", "scenes": scenes})
-    meta = {"id": item["id"], "title": str(story.get("title") or item["idea"])[:95], "caption": story.get("caption", ""),
+    title = re.sub(r"\s*(en|de|para)?\s*20\d\d\b", "", str(story.get("title") or item["idea"])).strip()
+    meta = {"id": item["id"], "title": title[:95], "caption": story.get("caption", ""),
             "hashtags": [h if str(h).startswith("#") else f"#{h}" for h in (story.get("hashtags") or [])][:6] + ["#shorts"],
             "seconds": round(t, 1), "beats": len(scenes)}
     save_json(WORK / "monitos" / f"{item['id']}.json", meta)
