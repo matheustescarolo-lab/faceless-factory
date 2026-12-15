@@ -1,19 +1,42 @@
 {
   "id": "salario-invierte-vs-gasta",
-  "title": "¿Gastar o Invertir? La diferencia tras 10 años",
-  "caption": "Mismo sueldo, dos mentalidades completamente opuestas. ¿De qué lado estás tú?",
+  "title": "Dos personas, mismo salario: ¿Por qué uno es libre?",
+  "caption": "La diferencia no está en cuánto ganas, sino en qué haces con ello. ¿Tú ahorras o gastas?",
   "hashtags": [
-    "#finanzaspersonales",
-    "#educacionfinanciera",
-    "#interescompuesto",
-    "#inversiones",
+    "#finanzas",
+    "#dinero",
+    "#ahorro",
+    "#inversion",
     "#libertadfinanciera",
     "#shorts"
   ],
-  "seconds": 58.6,
-  "beats": 14,
+  "seconds": 40.0,
+  "beats": 10,
   "sanity": {
-    "score": 9.5,
-    "problems": []
+    "score": 8.0,
+    "gemini": 8,
+    "weak": [
+      1,
+      3,
+      7
+    ],
+    "hard": 0,
+    "soft": 0,
+    "beats": [
+      "0: 9 Establece claramente a los dos personajes con sus colores distintivos.",
+      "1: 7 El escenario 'void' es vago. Debería ser una tienda o centro comercial para contextualizar el gasto.",
+      "2: 9 El banco es el lugar lógico para ahorrar.",
+      "3: 7 El Gastador teclea en la computadora mientras sostiene una bolsa; la acción de 'comprar' no se ve clara.",
+      "4: 9 La gráfica subiendo apoya visualmente la idea de inversión.",
+      "5: 9 La lluvia y la acción 'tired' comunican bien la presión.",
+      "6: 9 La escalera y la gráfica refuerzan el crecimiento del capital.",
+      "7: 6 El Gastador se cae en el vacío. Falta un objeto que represente la deuda (ej. 'credit-card' o 'handcuffs').",
+      "8: 9 El podio y el confeti cierran bien el arco de éxito.",
+      "9: 10 Cierre claro y directo."
+    ],
+    "arco": "La historia es coherente y sigue la estructura de causa-efecto.",
+    "alerts": [],
+    "rounds": 3,
+    "attempts": 2
   }
 }
