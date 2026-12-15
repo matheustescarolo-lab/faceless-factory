@@ -372,6 +372,9 @@ def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
         out.append((-1, "DURA", "ningun beat tiene mood high: falta el climax"))
     if sb and sb[0][1]["params"]["mood"] == "high":
         out.append((sb[0][0], "revisar", "arranca en mood high: no queda a donde subir"))
+    total = sum(b["duration"] for b in beats)
+    if not (12 <= len(beats) <= 18 and 56 <= total <= 74):
+        out.append((-1, "DURA", f"{len(beats)} beats / {total:.0f}s: debe ser 13-17 beats y 58-72 s"))
     prev, run = None, 0
     for i, b in enumerate(beats):
         P = b["params"]
@@ -401,6 +404,14 @@ def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
         if any(re.search(r"(dor|dora|ista)$", n) for n in names) and roles - names:
             out.append((i, "revisar", f"el texto llama «{', '.join(sorted(roles - names))}» a alguien: usa su etiqueta"))
         v = _Seen(P)
+        if "push" in v.acts and not v.props & {"boulder", "wall"}:
+            out.append((i, "DURA", "alguien empuja pero no hay roca ni muro: empuja la nada"))
+        for a in P["actors"]:
+            odd = {e["act"] for e in a["timeline"]} & {"push", "climb", "lift", "type", "sleep", "fall"}
+            if a.get("hold") and odd:
+                out.append((i, "revisar", f"{a['label'] or a['id']} sostiene {HOLD_ES[a['hold']]} mientras {ACT_ES[min(odd)]}"))
+        if P["scene"] == "void" and any(re.search(rx, _plain(txt)) for _, rx, _ in EVIDENCE):
+            out.append((i, "revisar", "escena void (fondo vacio) para una accion concreta: no se sabe donde estamos"))
         clean_txt = " ".join(w for w in re.findall(r"[a-z0-9]+", _plain(txt)) if w not in names)
         clean_txt = re.sub(r"\bcompr\w* (su|tu|la) (libertad|paz|tiempo)", "", clean_txt)   # metafora, no compras
         for name, rx, ok in EVIDENCE:
@@ -499,10 +510,10 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
         ch = rules(b)
         if ch:
             log(STAGE, "reglas: " + "; ".join(ch))
-    best = None
+    best, lost = None, []
     for rnd in range(rounds + 1):
         beats = story["beats"]
-        alerts = lint(beats)
+        alerts = lint(beats) + lost
         seen = "\n".join(describe(i, b) for i, b in enumerate(beats))
         al = "\n".join(f"- [{k}] beat {i}: {m}" if i >= 0 else f"- [{k}] historia: {m}" for i, k, m in alerts) or "- ninguna"
         g, r = None, {}
@@ -530,10 +541,18 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
             best = (g, copy.deepcopy(beats))
         if (g["score"] >= 8.5 and not g["hard"]) or rnd == rounds:
             break
-        fixed = 0
+        fixed, lost = 0, []
         for f in r.get("fixed") or []:
             try:
                 i = int(f.get("i"))
+                raw = (f.get("beat") or {}).get("params") or {}
+                bad = [o.get("icon") for o in ((raw.get("set") or {}).get("objects") or []) if isinstance(o, dict) and o.get("icon") not in ICONS]
+                bad += [e.get("act") for a in raw.get("actors") or [] if isinstance(a, dict)
+                        for e in a.get("timeline") or [] if isinstance(e, dict) and e.get("act") not in ACTS]
+                if raw.get("scene") and raw.get("scene") not in SCENES:
+                    bad.append(raw["scene"])
+                if bad:
+                    lost.append((i, "DURA", f"tu arreglo anterior uso cosas que el motor no tiene y se borraron: {', '.join(map(str, bad))}"))
                 nb = clean_beat(f.get("beat") or {})
                 if nb and 0 <= i < len(beats) and nb["template"] == beats[i]["template"]:
                     rules(nb)
@@ -546,6 +565,12 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
     if best:
         story["sanity"], story["beats"] = best[0], best[1]
         lint(story["beats"])   # vuelve a unificar etiquetas/colores en la version elegida
+    for b in story["beats"]:   # ultima red: nadie empuja la nada
+        if b["template"] == "S_beat" and not {p["kind"] for p in b["params"]["props"]} & {"boulder", "wall"}:
+            for a in b["params"]["actors"]:
+                for e in a["timeline"]:
+                    if e["act"] == "push":
+                        e["act"] = "walk"; log(STAGE, f"reglas: {a['label']} empujaba la nada -> walk")
     for b in story["beats"]:   # separa a los que arrancan encimados
         acts = b["params"].get("actors") or [] if b["template"] == "S_beat" else []
         xs = sorted(acts, key=lambda a: a["x"])
@@ -568,7 +593,7 @@ def best_story(item: dict) -> dict:
         log(STAGE, f"historia {k + 1}: nota final {sc}")
         if sc is None:   # sin editor (cuota): no se puede juzgar, sale con las reglas fisicas
             return best[1] if best else st
-        if best is None or sc > best[0]:
+        if best is None or (st.get("ok"), sc) > (best[1].get("ok"), best[0]):   # primero que dure lo correcto
             best = (sc, st)
         if sc >= ACCEPT:
             break
@@ -594,7 +619,7 @@ def write_story(item: dict) -> dict:
                 b["params"].get("mood") == "high" for b in beats if b["template"] == "S_beat")
             log(STAGE, f"historia intento {k + 1}: {len(beats)} beats, {total:.0f}s, ok={ok}")
             if ok:
-                r["beats"] = beats
+                r["beats"] = beats; r["ok"] = True
                 return r
             if beats and (best is None or abs(total - 65) < abs(sum(b["duration"] for b in best["beats"]) - 65)):
                 r["beats"] = beats; best = r
