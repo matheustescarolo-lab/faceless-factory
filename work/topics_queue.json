@@ -2449,6 +2449,17 @@
       "title": "¿Qué pasaría si la falla de Cascadia despierta?",
       "published": true,
       "style": "3d"
+    },
+    {
+      "id": "lt-desastre-lago-peigneur",
+      "topic": "El desastre del lago Peigneur provocado por un error de perforación en 1980.",
+      "category": "fenomenos",
+      "angle_hint": "Avance del video largo: El error de cálculo que succionó un lago entero bajo tierra",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-16",
+      "attempts": 0
     }
   ]
 }

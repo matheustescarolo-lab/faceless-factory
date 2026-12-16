@@ -1,0 +1,215 @@
+{
+  "id": "lt-desastre-lago-peigneur",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "topic": "El desastre del lago Peigneur provocado por un error de perforación en 1980.",
+  "angle_hint": "Avance del video largo: El error de cálculo que succionó un lago entero bajo tierra",
+  "title": "El error que se tragó un lago entero en minutos",
+  "caption": "Un pequeño error de cálculo creó el mayor remolino artificial de la historia. 🌊💥",
+  "hashtags": [
+    "#Historia",
+    "#Desastres",
+    "#Curiosidades",
+    "#Ciencia",
+    "#Geologia"
+  ],
+  "facts": [
+    {
+      "claim": "Diámetro de la broca que inició el colapso",
+      "value": "36 centímetros",
+      "source_url": "Wikipedia (en): Lake Peigneur"
+    },
+    {
+      "claim": "Superficie del lago Peigneur antes del desastre",
+      "value": "530 hectáreas",
+      "source_url": "Wikipedia (en): Whirlpool"
+    },
+    {
+      "claim": "Barcazas succionadas por el vórtice",
+      "value": "11 barcazas",
+      "source_url": "Wikipedia (en): Lake Peigneur"
+    },
+    {
+      "claim": "Terreno circundante engullido por el socavón",
+      "value": "26 hectáreas",
+      "source_url": "Wikipedia (en): Lake Peigneur"
+    },
+    {
+      "claim": "Altura de la catarata temporal generada",
+      "value": "50 metros",
+      "source_url": "Wikipedia (en): Lake Peigneur"
+    },
+    {
+      "claim": "Profundidad final del lago Peigneur",
+      "value": "60 metros",
+      "source_url": "Wikipedia (en): Lake Peigneur"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REMOLINO GIGANTESCO",
+      "narration": "Una broca de treinta y seis centímetros provocó el remolino artificial más gigantesco de la historia.",
+      "_raw": "Una broca de treinta y seis centímetros provocó el remolino artificial más gigantesco de la historia.",
+      "visual_tags": [
+        "whirlpool",
+        "water vortex",
+        "drilling rig"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for REMOLINO GIGANTESCO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REMOLINO GIGANTESCO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PARAÍSO DE AGUA",
+      "narration": "En mil novecientos ochenta, el apacible lago Peigneur cubría quinientas treinta hectáreas de agua dulce.",
+      "_raw": "En mil novecientos ochenta, el apacible lago Peigneur cubría quinientas treinta hectáreas de agua dulce.",
+      "visual_tags": [
+        "peaceful lake",
+        "nature panorama",
+        "louisiana landscape"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for PARAÍSO DE AGUA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PARAÍSO DE AGUA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FALLO DE CÁLCULO",
+      "narration": "Una plataforma petrolera perforó por error el techo de una inmensa mina de sal subterránea.",
+      "_raw": "Una plataforma petrolera perforó por error el techo de una inmensa mina de sal subterránea.",
+      "visual_tags": [
+        "oil rig drill",
+        "salt mine cross section",
+        "underground cavern"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for FALLO DE CÁLCULO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FALLO DE CÁLCULO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VÓRTICE DESATADO",
+      "narration": "El agua dulce disolvió la sal a ritmo frenético, convirtiendo la filtración en un monstruoso vórtice.",
+      "_raw": "El agua dulce disolvió la sal a ritmo frenético, convirtiendo la filtración en un monstruoso vórtice.",
+      "visual_tags": [
+        "water rushing underground",
+        "collapsing salt pillar",
+        "massive whirlpool"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for VÓRTICE DESATADO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VÓRTICE DESATADO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRAGADO POR TIERRA",
+      "narration": "El abismo devoró la enorme plataforma, once barcazas y veintiséis hectáreas de terreno en horas.",
+      "_raw": "El abismo devoró la enorme plataforma, once barcazas y veintiséis hectáreas de terreno en horas.",
+      "visual_tags": [
+        "sinking oil platform",
+        "barge disappearing",
+        "collapsing shoreline"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for TRAGADO POR TIERRA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "TRAGADO POR TIERRA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CASCADA INVERTIDA",
+      "narration": "La succión invirtió un canal costero, creando una catarata salada de cincuenta metros de altura.",
+      "_raw": "La succión invirtió un canal costero, creando una catarata salada de cincuenta metros de altura.",
+      "visual_tags": [
+        "reverse water current",
+        "massive waterfall",
+        "ocean surge"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CASCADA INVERTIDA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CASCADA INVERTIDA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PÁNICO SUBTERRÁNEO",
+      "narration": "Bajo tierra, cincuenta y cinco mineros atrapados luchaban desesperadamente contra la disolución total del complejo.",
+      "_raw": "Bajo tierra, cincuenta y cinco mineros atrapados luchaban desesperadamente contra la disolución total del complejo.",
+      "visual_tags": [
+        "miners running",
+        "flooding mine shaft",
+        "emergency elevator"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for PÁNICO SUBTERRÁNEO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PÁNICO SUBTERRÁNEO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRANSFORMACIÓN RADICAL",
+      "narration": "Milagrosamente no hubo muertos, pero el lago pasó de tres a sesenta metros de profundidad.",
+      "_raw": "Milagrosamente no hubo muertos, pero el lago pasó de tres a sesenta metros de profundidad.",
+      "visual_tags": [
+        "lake depth scale",
+        "deep abyss",
+        "aerial lake shot"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for TRANSFORMACIÓN RADICAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "TRANSFORMACIÓN RADICAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISTERIO EN FONDO",
+      "narration": "Días después, lo que emergió repentinamente desde las profundidades del lecho devastado desconcertó a todos.",
+      "_raw": "Días después, lo que emergió repentinamente desde las profundidades del lecho devastado desconcertó a todos.",
+      "visual_tags": [
+        "floating wreckage",
+        "mysteriously resurfaced barges",
+        "mysterious water surface"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MISTERIO EN FONDO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MISTERIO EN FONDO"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=Jty2VWki7GM",
+  "channel_url": "",
+  "long_title": "El error de cálculo que succionó un lago entero bajo tierra"
+}
