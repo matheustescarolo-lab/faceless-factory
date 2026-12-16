@@ -59,12 +59,16 @@ def main() -> int:
             a.write_bytes(requests.get(src, timeout=300).content)
             subprocess.run([FF, "-v", "error", "-y", "-i", str(a), "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ar", "48000",
                             "-ac", "2", "-movflags", "+faststart", str(b)], check=True)
-            try:
-                res = P.instagram_upload(b, cap)
-                ok += 1
-                print(f"  OK {title[:50]}: {res}")
-            except Exception as e:
-                print(f"  ! {title[:50]}: {str(e)[:250]}")
+            info = subprocess.run([FF, "-hide_banner", "-i", str(a)], capture_output=True, text=True).stderr
+            print("  copia FB:", " | ".join(l.strip() for l in info.splitlines() if "Stream" in l or "Duration" in l)[:400])
+            for intento, f in enumerate((b, None)):
+                try:
+                    res = P.instagram_upload(f or P.ig_reencode(a), cap)
+                    ok += 1
+                    print(f"  OK {title[:50]}: {res}" + (" (recodificado)" if intento else ""))
+                    break
+                except Exception as e:
+                    print(f"  ! {title[:50]}{' (recodificado)' if intento else ''}: {str(e)[:250]}")
         time.sleep(20)
     # los pendientes viejos ya no sirven (mismo audio malo): se limpian
     d = P._pending_load()

@@ -239,6 +239,22 @@ def fb_copy_file(fb_vid: str) -> Path | None:
     return b if r.returncode == 0 and b.exists() else a
 
 
+def ig_reencode(src: Path) -> Path:
+    """Ultimo recurso cuando Instagram rechaza el archivo (ProcessingFailedError): lo recodifica completo a la
+    especificacion de Reels (H.264 High 4.1, 1080x1920, 30 fps constantes, yuv420p, <=8 Mbps, AAC 48 kHz estereo)."""
+    import subprocess
+    out = src.with_name(src.stem + "_ig.mp4")
+    r = subprocess.run([_ffmpeg(), "-v", "error", "-y", "-i", str(src),
+                        "-vf", "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
+                        "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-crf", "20",
+                        "-maxrate", "8M", "-bufsize", "16M", "-g", "60", "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
+                        "-movflags", "+faststart", str(out)])
+    if r.returncode != 0 or not out.exists():
+        raise RuntimeError("no se pudo recodificar para Instagram")
+    log(STAGE, f"Instagram: archivo recodificado ({out.stat().st_size // 1024} KB)")
+    return out
+
+
 def _ig_wait_publish(uid: str, token: str, cids: list[str], wait_s: int) -> str | None:
     """Espera a que algun contenedor termine y lo publica. Sale antes si todos fallaron."""
     t0 = time.time()
@@ -265,6 +281,11 @@ def instagram_queue(video: Path | None, caption: str, title: str = "", video_url
     uid, token = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
     cids = []
     for ronda in range(2):
+        if ronda == 1 and video:   # la 2a ronda va con el archivo recodificado (por si Instagram rechaza el original)
+            try:
+                video = ig_reencode(video)
+            except Exception as e:
+                log(STAGE, f"Instagram: {e}")
         if not video_url and fb_vid:   # Facebook tarda en tener lista su copia
             for _ in range(12):
                 video_url = facebook_source(fb_vid)
@@ -323,6 +344,8 @@ def ig_publish_pending() -> None:
         if (not vivos or viejo) and it.get("fb_vid") and it.get("retries", 0) < 5:
             try:   # contenedor nuevo: se baja la copia de Facebook y se sube como archivo (la url de FB da 2207076)
                 f = fb_copy_file(it["fb_vid"])
+                if f and it.get("retries", 0) % 2 == 1:
+                    f = ig_reencode(f)
                 it["cids"] = [_ig_container(uid, token, it["caption"], f, None)] if f else it["cids"]
                 it["created"], it["retries"] = int(time.time()), it.get("retries", 0) + 1
                 log(STAGE, f"Instagram: contenedor nuevo para '{it['title'][:40]}' (reintento {it['retries']})")
