@@ -88,11 +88,17 @@ def _ig_container(uid: str, token: str, caption: str, video: Path, video_url: st
                        headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data)),
                                 "Content-Type": "application/octet-stream"}, data=data, timeout=900)
     if not up.ok:
-        st = _ig_status(cid, token)
-        # a veces Meta responde error aunque si recibio el video: solo seguir si ya esta procesando/listo
-        if st.get("status_code") not in ("IN_PROGRESS", "FINISHED"):
-            _ig_check(up, "subir video")
-        log(STAGE, f"Instagram: respuesta de subida {up.status_code}, pero el contenedor esta {st.get('status_code')}; sigo")
+        # Antes se seguia si el contenedor decia IN_PROGRESS, pero esos acaban en ERROR 2207076 (la subida si fallo).
+        # Ahora: se espera 40 s; si no llega a FINISHED, la subida cuenta como fallida y quien llama crea otro contenedor.
+        log(STAGE, f"Instagram: la subida respondio {up.status_code}: {up.text[:300]}")
+        st = {}
+        for _ in range(4):
+            time.sleep(10)
+            st = _ig_status(cid, token)
+            if st.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
+                break
+        if st.get("status_code") != "FINISHED":
+            raise RuntimeError(f"Instagram (subir video) {up.status_code}; contenedor {st.get('status_code')}")
     return cid
 
 
@@ -207,32 +213,88 @@ def _ig_publish_cid(uid: str, token: str, cid: str) -> str | None:
     return pub.json().get("id") if pub.ok else None
 
 
+def _ffmpeg() -> str:
+    import shutil
+    if shutil.which("ffmpeg"):
+        return "ffmpeg"
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return "ffmpeg"
+
+
+def fb_copy_file(fb_vid: str) -> Path | None:
+    """Baja la copia de Facebook y deja el audio en 48 kHz estereo (sin recodificar el video), como ig_recover."""
+    import subprocess
+    import tempfile
+    url = facebook_source(fb_vid)
+    if not url:
+        return None
+    d = Path(tempfile.mkdtemp())
+    a, b = d / "fb.mp4", d / "ig.mp4"
+    a.write_bytes(requests.get(url, timeout=300).content)
+    r = subprocess.run([_ffmpeg(), "-v", "error", "-y", "-i", str(a), "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
+                        "-ar", "48000", "-ac", "2", "-movflags", "+faststart", str(b)])
+    return b if r.returncode == 0 and b.exists() else a
+
+
+def _ig_wait_publish(uid: str, token: str, cids: list[str], wait_s: int) -> str | None:
+    """Espera a que algun contenedor termine y lo publica. Sale antes si todos fallaron."""
+    t0 = time.time()
+    while time.time() - t0 < wait_s:
+        sts = {cid: _ig_status(cid, token).get("status_code") for cid in cids}
+        for cid, stc in sts.items():
+            if stc == "FINISHED":
+                for k in range(5):   # 9007 = aun no esta listo para publicar
+                    mid = _ig_publish_cid(uid, token, cid)
+                    if mid:
+                        return mid
+                    time.sleep(20 + 20 * k)
+        if all(stc in ("ERROR", "EXPIRED") for stc in sts.values()):
+            log(STAGE, f"Instagram: todos los contenedores fallaron: {sts}")
+            return None
+        time.sleep(15)
+    return None
+
+
 def instagram_queue(video: Path | None, caption: str, title: str = "", video_url: str | None = None,
-                    fb_vid: str | None = None, wait_s: int = 120) -> dict:
-    """Crea contenedores (url de FB y/o archivo), espera poco; si no estan listos los deja en data/ig_pending.json."""
+                    fb_vid: str | None = None, wait_s: int = 480) -> dict:
+    """Publica el Reel en la misma corrida (minutos ilimitados): archivo + copia de Facebook, hasta 2 rondas.
+    Si aun asi no queda, lo deja en data/ig_pending.json (lo reintentan las corridas de publicacion)."""
     uid, token = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
     cids = []
-    for src in ([video_url] if video_url else []) + ([None] if video else []):
-        try:
-            cids.append(_ig_container(uid, token, caption, video, src))
-        except Exception as e:
-            log(STAGE, f"Instagram: no se creo contenedor ({'url' if src else 'archivo'}): {str(e)[:200]}")
+    for ronda in range(2):
+        if not video_url and fb_vid:   # Facebook tarda en tener lista su copia
+            for _ in range(12):
+                video_url = facebook_source(fb_vid)
+                if video_url:
+                    break
+                time.sleep(15)
+        nuevos = []
+        for src in ([video_url] if video_url else []) + ([None] if video else []):
+            for intento in range(2):
+                try:
+                    nuevos.append(_ig_container(uid, token, caption, video, src))
+                    break
+                except Exception as e:
+                    log(STAGE, f"Instagram: contenedor ({'url' if src else 'archivo'}) fallo, intento {intento + 1}: {str(e)[:200]}")
+                    time.sleep(20)
+        cids += nuevos
+        if nuevos:
+            mid = _ig_wait_publish(uid, token, nuevos, wait_s if ronda == 0 else 300)
+            if mid:
+                log(STAGE, f"Instagram OK: media {mid}")
+                return {"instagram": mid}
+        log(STAGE, f"Instagram: ronda {ronda + 1} sin publicar")
     if not cids:
         raise RuntimeError("Instagram: no se pudo crear ningun contenedor")
-    for _ in range(max(1, wait_s // 10)):
-        for cid in cids:
-            if _ig_status(cid, token).get("status_code") == "FINISHED":
-                mid = _ig_publish_cid(uid, token, cid)
-                if mid:
-                    log(STAGE, f"Instagram OK: media {mid}")
-                    return {"instagram": mid}
-        time.sleep(10)
     d = _pending_load()
-    d["pending"].append({"title": title, "caption": caption, "cids": cids, "fb_vid": fb_vid,
+    d["pending"].append({"title": title, "caption": caption, "cids": cids[-2:], "fb_vid": fb_vid,
                          "created": int(time.time()), "retries": 0})
     _pending_save(d)
-    log(STAGE, f"Instagram: en proceso, queda pendiente para la siguiente corrida ({title[:50]})")
-    return {"instagram_pending": cids[0]}
+    log(STAGE, f"Instagram: queda pendiente para la siguiente corrida ({title[:50]})")
+    return {"instagram_pending": cids[-1]}
 
 
 def ig_publish_pending() -> None:
@@ -258,12 +320,17 @@ def ig_publish_pending() -> None:
             continue
         vivos = [c for c, stc in estados.items() if stc in ("IN_PROGRESS", "FINISHED")]
         viejo = time.time() - it["created"] > 22 * 3600
-        if (not vivos or viejo) and it.get("fb_vid") and it.get("retries", 0) < 3:
-            url = facebook_source(it["fb_vid"])  # contenedor nuevo desde la copia de Facebook
-            try:
-                it["cids"] = [_ig_container(uid, token, it["caption"], None, url)] if url else it["cids"]
+        if (not vivos or viejo) and it.get("fb_vid") and it.get("retries", 0) < 5:
+            try:   # contenedor nuevo: se baja la copia de Facebook y se sube como archivo (la url de FB da 2207076)
+                f = fb_copy_file(it["fb_vid"])
+                it["cids"] = [_ig_container(uid, token, it["caption"], f, None)] if f else it["cids"]
                 it["created"], it["retries"] = int(time.time()), it.get("retries", 0) + 1
                 log(STAGE, f"Instagram: contenedor nuevo para '{it['title'][:40]}' (reintento {it['retries']})")
+                mid = _ig_wait_publish(uid, token, it["cids"], 360)
+                if mid:
+                    log(STAGE, f"Instagram OK (pendiente): media {mid} - {it['title'][:50]}")
+                    d.setdefault("done", []).append({"title": it["title"], "media": mid, "at": int(time.time())})
+                    continue
             except Exception as e:
                 log(STAGE, f"Instagram: no se pudo recrear '{it['title'][:40]}': {str(e)[:200]}")
         elif not vivos or viejo:

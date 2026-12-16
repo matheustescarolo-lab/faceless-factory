@@ -13,7 +13,7 @@ concurrency: {group: publish, cancel-in-progress: false}
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install requests python-dotenv
+      - run: pip install requests python-dotenv imageio-ffmpeg
       - name: Traer video y guion
         run: |
           VR="${{ github.event.inputs.video_repo }}"
@@ -36,6 +36,11 @@ jobs:
           git fetch -q --depth 1 origin "${{ github.event.inputs.voice_branch }}" && git show FETCH_HEAD:storyboard.json > /tmp/storyboard.json
           ls -la /tmp/final.mp4
       - run: python scripts/publish_external.py /tmp/final.mp4 /tmp/storyboard.json ${{ github.event.inputs.queue_id }}
+      - name: Instagram pendientes (no depende del cron de GitHub, que casi no corre)
+        if: always() && github.event.inputs.dry != '1'
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python -c "import sys; sys.path.insert(0, 'pipeline'); from publishers import ig_publish_pending; ig_publish_pending()"
       - name: Guardar historial y cola
         if: always()
         run: |

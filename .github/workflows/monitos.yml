@@ -14,7 +14,7 @@ concurrency: {group: monitos, cancel-in-progress: false}
 jobs:
   monitos:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 75
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -77,6 +77,11 @@ jobs:
       - name: Publicar
         if: github.event.inputs.dry != '1'
         run: python scripts/publish_monitos.py /tmp/final.mp4 ${{ steps.gen.outputs.id }}
+      - name: Instagram pendientes (no depende del cron de GitHub, que casi no corre)
+        if: always() && github.event.inputs.dry != '1'
+        continue-on-error: true
+        timeout-minutes: 25
+        run: python -c "import sys; sys.path.insert(0, 'pipeline'); from publishers import ig_publish_pending; ig_publish_pending()"
       - name: Guardar cola e historial
         if: always()
         run: |
