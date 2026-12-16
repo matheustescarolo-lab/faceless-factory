@@ -2456,10 +2456,12 @@
       "category": "fenomenos",
       "angle_hint": "Avance del video largo: El error de cálculo que succionó un lago entero bajo tierra",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "priority": true,
       "added_at": "2026-12-16",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-16T16:16:41+00:00",
+      "render_job": "job-lt-desastre-lago-peigneur-49841657238"
     }
   ]
 }
