@@ -2456,12 +2456,17 @@
       "category": "fenomenos",
       "angle_hint": "Avance del video largo: El error de cálculo que succionó un lago entero bajo tierra",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "priority": true,
       "added_at": "2026-12-16",
       "attempts": 1,
       "rendering_at": "2026-12-16T16:16:41+00:00",
-      "render_job": "job-lt-desastre-lago-peigneur-49841657238"
+      "render_job": "job-lt-desastre-lago-peigneur-49841657238",
+      "finished_at": "2026-12-16T16:29:04+00:00",
+      "error": null,
+      "title": "El error que se tragó un lago entero en minutos",
+      "published": true,
+      "style": "3d"
     }
   ]
 }
