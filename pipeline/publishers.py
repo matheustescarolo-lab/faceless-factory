@@ -255,6 +255,33 @@ def ig_reencode(src: Path) -> Path:
     return out
 
 
+def public_url(video: Path) -> tuple[str, str] | None:
+    """Sube el mp4 a una rama temporal del repo (publico) y da su URL raw: Instagram lo descarga por video_url y no
+    pasa por la subida resumable, que a veces responde 400 ProcessingFailedError. Devuelve (url, rama)."""
+    import os
+    import subprocess
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not repo:
+        return None
+    try:
+        g = lambda *a, **k: subprocess.run(["git", *a], capture_output=True, text=True, check=True, **k).stdout.strip()
+        blob = g("hash-object", "-w", str(video))
+        tree = g("mktree", input=f"100644 blob {blob}\tv.mp4\n")
+        commit = g("-c", "user.name=faceless-bot", "-c", "user.email=bot@users.noreply.github.com", "commit-tree", tree, "-m", "ig tmp")
+        br = f"ig-tmp-{int(time.time())}"
+        g("push", "-q", "origin", f"{commit}:refs/heads/{br}")
+        return f"https://raw.githubusercontent.com/{repo}/{br}/v.mp4", br
+    except Exception as e:
+        log(STAGE, f"Instagram: no se pudo crear la URL publica: {str(e)[:200]}")
+        return None
+
+
+def drop_branch(br: str | None) -> None:
+    import subprocess
+    if br:
+        subprocess.run(["git", "push", "-q", "origin", "--delete", br], capture_output=True)
+
+
 def _ig_wait_publish(uid: str, token: str, cids: list[str], wait_s: int) -> str | None:
     """Espera a que algun contenedor termine y lo publica. Sale antes si todos fallaron."""
     t0 = time.time()
@@ -280,7 +307,13 @@ def instagram_queue(video: Path | None, caption: str, title: str = "", video_url
     Si aun asi no queda, lo deja en data/ig_pending.json (lo reintentan las corridas de publicacion)."""
     uid, token = env("IG_USER_ID"), env("IG_ACCESS_TOKEN")
     cids = []
-    for ronda in range(2):
+    for ronda in range(3):
+        if ronda == 2:   # 3a ronda: sin subida resumable, Instagram baja el archivo de una URL publica
+            pu = public_url(video) if video else None
+            if not pu:
+                break
+            video_url, video = pu[0], None
+
         if ronda == 1 and video:   # la 2a ronda va con el archivo recodificado (por si Instagram rechaza el original)
             try:
                 video = ig_reencode(video)
@@ -304,6 +337,8 @@ def instagram_queue(video: Path | None, caption: str, title: str = "", video_url
         cids += nuevos
         if nuevos:
             mid = _ig_wait_publish(uid, token, nuevos, wait_s if ronda == 0 else 300)
+            if ronda == 2:
+                drop_branch(pu[1])
             if mid:
                 log(STAGE, f"Instagram OK: media {mid}")
                 return {"instagram": mid}
@@ -344,12 +379,17 @@ def ig_publish_pending() -> None:
         if (not vivos or viejo) and it.get("fb_vid") and it.get("retries", 0) < 5:
             try:   # contenedor nuevo: se baja la copia de Facebook y se sube como archivo (la url de FB da 2207076)
                 f = fb_copy_file(it["fb_vid"])
-                if f and it.get("retries", 0) % 2 == 1:
-                    f = ig_reencode(f)
-                it["cids"] = [_ig_container(uid, token, it["caption"], f, None)] if f else it["cids"]
+                pu = None
+                if f and it.get("retries", 0) % 2 == 1:   # reintentos impares: recodificado y por URL publica
+                    pu = public_url(ig_reencode(f))
+                if pu:
+                    it["cids"] = [_ig_container(uid, token, it["caption"], None, pu[0])]
+                else:
+                    it["cids"] = [_ig_container(uid, token, it["caption"], f, None)] if f else it["cids"]
                 it["created"], it["retries"] = int(time.time()), it.get("retries", 0) + 1
                 log(STAGE, f"Instagram: contenedor nuevo para '{it['title'][:40]}' (reintento {it['retries']})")
                 mid = _ig_wait_publish(uid, token, it["cids"], 360)
+                drop_branch(pu[1] if pu else None)
                 if mid:
                     log(STAGE, f"Instagram OK (pendiente): media {mid} - {it['title'][:50]}")
                     d.setdefault("done", []).append({"title": it["title"], "media": mid, "at": int(time.time())})
