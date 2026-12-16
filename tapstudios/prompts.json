@@ -1,0 +1,122 @@
+[
+ {
+  "name": "pizza_hero",
+  "w": 1024,
+  "h": 768,
+  "prompt": "Wood-fired Neapolitan margherita pizza with leopard-spotted crust, fresh basil and melted mozzarella on a wooden peel, glowing brick oven with flames softly blurred behind, warm evening light, wide composition"
+ },
+ {
+  "name": "pizza_dough",
+  "w": 800,
+  "h": 800,
+  "prompt": "Close-up of a pizza maker's hands stretching fresh pizza dough on a floured marble counter, flour dust in the air, warm light"
+ },
+ {
+  "name": "pizza_oven",
+  "w": 800,
+  "h": 800,
+  "prompt": "Inside a domed wood-fired brick oven, two pizzas baking next to bright flames and glowing embers"
+ },
+ {
+  "name": "pizza_room",
+  "w": 1024,
+  "h": 768,
+  "prompt": "Cozy small neighborhood pizzeria interior in the evening, wooden tables, red chairs, warm pendant lights, plants, open kitchen with brick oven in the back, empty, wide composition"
+ },
+ {
+  "name": "pizza_slice",
+  "w": 800,
+  "h": 800,
+  "prompt": "Close-up of a slice of pepperoni pizza being lifted from the whole pizza with long stretchy melted mozzarella, rustic wooden table"
+ },
+ {
+  "name": "dental_hero",
+  "w": 1024,
+  "h": 768,
+  "prompt": "Modern bright dental treatment room with a mint green dental chair, large window with daylight, clean white cabinets and a small plant, empty, calm and welcoming, wide composition"
+ },
+ {
+  "name": "dental_reception",
+  "w": 800,
+  "h": 800,
+  "prompt": "Welcoming reception area of a family dental clinic with a light wood front desk, comfortable chairs, green plants and soft daylight, empty"
+ },
+ {
+  "name": "dental_kid",
+  "w": 800,
+  "h": 800,
+  "prompt": "Friendly female dentist in teal scrubs showing a toothbrush to a smiling child sitting in a dental chair, bright clinic, both looking happy"
+ },
+ {
+  "name": "dental_tools",
+  "w": 800,
+  "h": 800,
+  "prompt": "Close-up of clean sterilized dental instruments neatly arranged on a white tray, soft teal and white tones"
+ },
+ {
+  "name": "dental_team",
+  "w": 720,
+  "h": 900,
+  "prompt": "Portrait of a smiling team of three dental professionals in teal scrubs standing in a bright modern clinic hallway"
+ },
+ {
+  "name": "car_hero",
+  "w": 1024,
+  "h": 768,
+  "prompt": "Mechanic in navy blue work overalls inspecting the underside of a car raised on a lift in a clean, well-lit auto repair shop, yellow safety accents, wide composition"
+ },
+ {
+  "name": "car_brakes",
+  "w": 800,
+  "h": 800,
+  "prompt": "Close-up of a new brake disc and caliper on a car wheel hub in an auto repair shop, mechanic gloved hand with a wrench"
+ },
+ {
+  "name": "car_scan",
+  "w": 800,
+  "h": 800,
+  "prompt": "Mechanic holding a diagnostic tablet connected by cable to a car with the hood open, engine bay visible, workshop lighting"
+ },
+ {
+  "name": "car_tools",
+  "w": 800,
+  "h": 800,
+  "prompt": "Neatly organized wall of mechanic tools hanging on a pegboard, wrenches and sockets in rows, clean workshop"
+ },
+ {
+  "name": "car_team",
+  "w": 720,
+  "h": 900,
+  "prompt": "Two smiling mechanics in navy blue overalls standing with arms crossed in front of a car in a clean garage bay"
+ },
+ {
+  "name": "plant_hero",
+  "w": 1024,
+  "h": 768,
+  "prompt": "Bright indoor plant shop full of monstera, pothos, ficus and calathea plants in ceramic pots on wooden shelves, sunlight through large windows, wide composition"
+ },
+ {
+  "name": "plant_repot",
+  "w": 800,
+  "h": 800,
+  "prompt": "Hands repotting a small monstera plant into a glazed ceramic pot on a wooden table with soil and a small trowel"
+ },
+ {
+  "name": "plant_shelf",
+  "w": 800,
+  "h": 800,
+  "prompt": "Wooden shelves with trailing pothos, calathea and small succulents in colorful ceramic pots, soft daylight"
+ },
+ {
+  "name": "plant_pots",
+  "w": 800,
+  "h": 800,
+  "prompt": "Row of handmade glazed ceramic plant pots in lilac, sage green and butter yellow on a wooden table"
+ },
+ {
+  "name": "plant_owner",
+  "w": 720,
+  "h": 900,
+  "prompt": "Smiling young woman plant shop owner wearing a green apron holding a potted fiddle leaf fig inside her bright plant shop"
+ }
+]
