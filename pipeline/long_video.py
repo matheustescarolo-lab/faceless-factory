@@ -465,7 +465,9 @@ def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
     H = {"Authorization": f"Bearer {tok}"}
     full = f"{prompt}. {IMG_STYLE}"[:1900]
     errs = []
-    if hq:
+    if DEAD.get("cf"):   # cuota diaria de Cloudflare agotada en esta corrida: no gastar tiempo
+        acc = ""
+    if hq and acc:
         u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-2-klein-4b"
         r = requests.post(u, headers=H, files={"prompt": (None, full), "width": (None, "1344"), "height": (None, "768"),
                                                "steps": (None, "4"), "seed": (None, str(seed))}, timeout=120)
@@ -474,14 +476,17 @@ def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
         if b:
             return Image.open(io.BytesIO(base64.b64decode(b))).convert("RGB")
         errs.append(f"klein {r.status_code}: {r.text[:120]}")
-    u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
-    r = requests.post(u, headers=H, json={"prompt": (full + ", wide cinematic framing")[:2000], "steps": 6}, timeout=120)
-    if r.ok and r.json().get("result", {}).get("image"):
-        im = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
-        w, h = im.size
-        nh = int(w * 9 / 16)
-        return im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
-    errs.append(f"schnell {r.status_code}: {r.text[:120]}")
+    if acc:
+        u = f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/@cf/black-forest-labs/flux-1-schnell"
+        r = requests.post(u, headers=H, json={"prompt": (full + ", wide cinematic framing")[:2000], "steps": 6}, timeout=120)
+        if r.ok and r.json().get("result", {}).get("image"):
+            im = Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB")
+            w, h = im.size
+            nh = int(w * 9 / 16)
+            return im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+        errs.append(f"schnell {r.status_code}: {r.text[:120]}")
+        if "daily free allocation" in r.text:
+            DEAD["cf"] = True
     import urllib.parse
     for k in range(0 if DEAD.get("poll") else 4):
         try:
@@ -501,7 +506,139 @@ def flux_169(prompt: str, seed: int, hq: bool = False) -> Image.Image:
     raise RuntimeError(" | ".join(errs))
 
 
-def illustrate(scenes: list[dict], script: dict) -> None:
+# ---- respaldo si se acaban las cuotas de IA: fotos libres (Wikimedia Commons -> Openverse) -> fondos hechos con codigo
+UA = {"User-Agent": "FacelessFactory/1.0 (https://github.com/matheustescarolo-lab/faceless-factory)"}
+CREDITS: list[str] = []
+STOP = {"el", "la", "los", "las", "un", "una", "que", "qué", "por", "cómo", "como", "cuando", "cuándo", "donde", "dónde",
+        "the", "how", "why", "del", "de", "y", "en", "se", "su", "sus", "lo", "historia", "misterio", "verdad", "caso"}
+
+
+def _cover169(im: Image.Image, W: int = 1344, H: int = 756) -> Image.Image:
+    im = im.convert("RGB")
+    w, h = im.size
+    if w / h > W / H:
+        nw = int(h * W / H)
+        im = im.crop(((w - nw) // 2, 0, (w - nw) // 2 + nw, h))
+    else:
+        nh = int(w * H / W)
+        im = im.crop((0, (h - nh) // 2, w, (h - nh) // 2 + nh))
+    return im.resize((W, H), Image.LANCZOS)
+
+
+def _queries(item: dict, script: dict) -> list[str]:
+    """Busquedas para fotos del tema: nombres propios (lugares, personas, eventos) y luego frases completas."""
+    text = f"{item.get('idea', '')}. {script.get('title', '')}"
+    names = re.findall(r"[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+(?:\s+(?:de |del |la |of )?[A-ZÁÉÍÓÚÑ0-9][\wáéíóúñü'-]+)*", text)
+    names = [x for x in dict.fromkeys(names) if x.lower() not in STOP and len(x) > 3]
+    words = [w for w in re.findall(r"[\wáéíóúñü]+", item.get("idea", "")) if w.lower() not in STOP and len(w) > 3]
+    q = names[:4] + [" ".join(words[:4]), " ".join(words[:2])]
+    return [x for x in dict.fromkeys(q) if x.strip()]
+
+
+def _strip(html: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", html or "")).strip()[:50]
+
+
+def stock_pool(queries: list[str], want: int) -> list[tuple[str, str]]:
+    """(url, credito) de fotos con licencia libre que permite uso comercial y modificacion."""
+    out, seen = [], set()
+    for q in queries:
+        if len(out) >= want:
+            break
+        try:
+            r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+                "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{q} filetype:bitmap",
+                "gsrnamespace": 6, "gsrlimit": 40, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1600})
+            pages = sorted(r.json().get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+            for p in pages:
+                ii = (p.get("imageinfo") or [{}])[0]
+                lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")
+                ll = lic.lower()
+                if ii.get("mime") not in ("image/jpeg", "image/png") or ii.get("width", 0) < 1000 \
+                        or ii.get("width", 0) < 1.15 * ii.get("height", 1):
+                    continue
+                if not ll.startswith(("cc0", "public domain", "cc by", "cc-by", "pd")) or re.search(r"\b(nc|nd)\b", ll):
+                    continue
+                u = ii.get("thumburl") or ii.get("url")
+                if u and u not in seen:
+                    seen.add(u)
+                    who = _strip(ii.get("extmetadata", {}).get("Artist", {}).get("value", "")) or "Wikimedia Commons"
+                    out.append((u, f"{who} ({lic}, Wikimedia Commons)"))
+        except Exception as e:
+            log(STAGE, f"commons '{q}': {str(e)[:100]}")
+    for q in queries:
+        if len(out) >= want:
+            break
+        try:
+            r = requests.get("https://api.openverse.org/v1/images/", headers=UA, timeout=30, params={
+                "q": q, "license_type": "commercial,modification", "aspect_ratio": "wide", "size": "large", "page_size": 20})
+            for x in r.json().get("results", []):
+                u = x.get("url")
+                if u and u not in seen and (x.get("width") or 1200) >= 1000:
+                    seen.add(u)
+                    lic = f"CC {str(x.get('license', '')).upper()} {x.get('license_version', '')}".replace("CC CC0", "CC0").strip()
+                    out.append((u, f"{(x.get('creator') or x.get('source') or 'Openverse')[:50]} ({lic}, Openverse)"))
+        except Exception as e:
+            log(STAGE, f"openverse '{q}': {str(e)[:100]}")
+    log(STAGE, f"fotos libres encontradas: {len(out)}")
+    return out
+
+
+def code_image(seed: int) -> Image.Image:
+    """Ultimo recurso sin internet: fondo cinematografico abstracto (degradado, luces suaves, vineta y grano)."""
+    from PIL import ImageFilter
+    W, H = 1344, 756
+    pals = [((18, 24, 38), (70, 52, 40), (230, 160, 90)), ((12, 28, 32), (40, 70, 72), (200, 220, 190)),
+            ((30, 18, 22), (90, 40, 36), (240, 150, 110)), ((16, 18, 30), (50, 56, 96), (170, 190, 255)),
+            ((26, 24, 18), (80, 70, 44), (250, 210, 140))]
+    top, bot, glow = (np.array(c, float) for c in pals[seed % len(pals)])
+    rng = np.random.default_rng(seed)
+    y = np.linspace(0, 1, H)[:, None, None]
+    img = (1 - y) * top + y * bot + np.zeros((1, W, 3))
+    yy, xx = np.mgrid[0:H, 0:W]
+    for _ in range(int(rng.integers(3, 6))):
+        cx, cy, r = rng.uniform(0, W), rng.uniform(0, H * 0.8), rng.uniform(140, 420)
+        a = np.exp(-(((xx - cx) ** 2 + (yy - cy) ** 2) / (2 * r * r)))[..., None] * rng.uniform(0.15, 0.4)
+        img = img * (1 - a) + glow * a
+    v = 1 - 0.55 * (((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)[..., None] / 2
+    img = img * np.clip(v, 0.35, 1) + rng.normal(0, 5, (H, W, 1))
+    return Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+
+
+def fill_missing(names: list[str], n: int, need_n: int, item: dict, script: dict) -> int:
+    """Completa las imagenes que la IA no pudo hacer, para que el largo salga si o si."""
+    d = JOB / "img"
+    miss = [nm for nm in names if not (d / f"{nm}.jpg").exists()]
+    if n < need_n and miss:
+        log(STAGE, f"faltan {len(miss)} imagenes de IA: uso fotos libres del tema")
+        pool = stock_pool(_queries(item, script), len(miss) + 6)
+        for nm in miss:
+            while pool:
+                u, cred = pool.pop(0)
+                try:
+                    r = requests.get(u, headers=UA, timeout=60)
+                    im = Image.open(io.BytesIO(r.content))
+                    if im.width < 900:
+                        continue
+                    _cover169(im).save(d / f"{nm}.jpg", quality=90)
+                    CREDITS.append(cred)
+                    n += 1
+                    break
+                except Exception as e:
+                    log(STAGE, f"foto {u[-60:]}: {str(e)[:80]}")
+    miss = [nm for nm in names if not (d / f"{nm}.jpg").exists()]
+    if n < need_n and miss:
+        log(STAGE, f"aun faltan: {need_n - n} fondos hechos con codigo")
+        for k, nm in enumerate(miss[:need_n - n]):
+            code_image(5000 + k).save(d / f"{nm}.jpg", quality=92)
+            n += 1
+    if not (d / "thumb.jpg").exists():   # miniatura: la mejor imagen disponible
+        pool = sorted(d.glob("s*.jpg"))
+        (shutil.copy(pool[0], d / "thumb.jpg") if pool else code_image(1).save(d / "thumb.jpg", quality=92))
+    return n
+
+
+def illustrate(scenes: list[dict], script: dict, item: dict | None = None) -> None:
     (JOB / "img").mkdir(parents=True, exist_ok=True)
     n = 0
     jobs = [("thumb", script.get("thumbnail_prompt") or scenes[0]["narration"])]
@@ -515,7 +652,8 @@ def illustrate(scenes: list[dict], script: dict) -> None:
         except Exception as e:
             log(STAGE, f"imagen {name} fallo: {str(e)[-260:]}")
     need = min(len(jobs), MAX_IMAGES + 1)
-    if n < max(8, int(0.6 * need)):   # nunca publicar un largo sin imagenes (cuota de Cloudflare agotada, etc.)
+    n = fill_missing([nm for nm, _ in jobs[:MAX_IMAGES + 1]], n, min(need, max(8, int(0.6 * need))), item or {}, script)
+    if n < min(need, max(8, int(0.6 * need))):   # ya no deberia pasar: los respaldos completan
         raise RuntimeError(f"solo {n}/{need} imagenes: no se publica (cuota de imagenes?)")
     for i, s in enumerate(scenes):
         if s["visual"]["template"] == "L_illustration":
@@ -583,6 +721,11 @@ def build_job(item: dict, script: dict, scenes: list[dict], total: float) -> dic
 
 def main() -> int:
     dry = "--dry" in sys.argv
+    if "--img-test" in sys.argv:   # prueba barata de los respaldos de imagen (sin IA): --img-test "tema"
+        (JOB / "img").mkdir(parents=True, exist_ok=True)
+        n = fill_missing([f"s{i:03d}" for i in range(12)], 0, 12, {"idea": sys.argv[sys.argv.index("--img-test") + 1]}, {})
+        log(STAGE, f"prueba: {n} imagenes | " + "; ".join(CREDITS)[:800])
+        return 0
     q = ensure_queue()
     want = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else None
     item = next((i for i in q["items"] if (i["id"] == want if want else i["status"] == "pending")), None)
@@ -618,13 +761,15 @@ def main() -> int:
         if s.get("cta"):
             s["visual"] = {"template": "L_quote", "params": {"name": "¿Y tú qué opinas?", "quote": script["question"],
                                                              "icon": "comments"}}
-    illustrate(scenes, script)
+    illustrate(scenes, script, item)
     job = build_job(item, script, scenes, total)
     save_json(JOB / "job.json", job)
     LDIR.mkdir(parents=True, exist_ok=True)
     meta = {k: script.get(k) for k in ("title", "description", "tags", "question", "thumbnail_text")}
     meta.update({"id": item["id"], "idea": item["idea"], "chapters": job["chapters"], "minutes": round(total / 60, 2),
                  "scenes": [s["narration"] for s in scenes], "notes": script.get("notes", "")[:6000]})
+    if CREDITS:   # licencias CC BY / BY-SA piden atribucion
+        meta["credits"] = ("Imágenes: " + "; ".join(dict.fromkeys(CREDITS)))[:1200]
     save_json(LDIR / f"{item['id']}.json", meta)
     if not dry:
         item["status"] = "rendering"

@@ -24,7 +24,7 @@ def ts(s: float) -> str:
 chap = [c for c in meta.get("chapters", []) if c and len(c) == 2]
 chap_txt = "\n".join(f"{ts(a)} {b}" for a, b in chap) if len(chap) >= 3 else ""
 desc = "\n\n".join(x for x in [meta.get("question", ""), meta.get("description", ""), ("Capítulos:\n" + chap_txt) if chap_txt else "",
-                              "Contenido creado con ayuda de IA y revisado con fuentes públicas."] if x)
+                              "Contenido creado con ayuda de IA y revisado con fuentes públicas.", meta.get("credits", "")] if x)
 tok = requests.post("https://oauth2.googleapis.com/token", data={
     "client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
     "refresh_token": env("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}, timeout=60)
