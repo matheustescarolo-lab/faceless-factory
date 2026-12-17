@@ -686,9 +686,11 @@
       "category": "lugares",
       "angle_hint": "Inaugurado en 1914, mide 82 km, sube barcos al Lago Gatún por gravedad y ahorra 13,000 km",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-17T00:11:06+00:00",
+      "render_job": "job-cr15-49938175271"
     },
     {
       "id": "nf19",
