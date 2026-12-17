@@ -686,11 +686,16 @@
       "category": "lugares",
       "angle_hint": "Inaugurado en 1914, mide 82 km, sube barcos al Lago Gatún por gravedad y ahorra 13,000 km",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-17T00:11:06+00:00",
-      "render_job": "job-cr15-49938175271"
+      "render_job": "job-cr15-49938175271",
+      "finished_at": "2026-12-17T00:17:26+00:00",
+      "error": null,
+      "title": "Por qué el Canal de Panamá levanta barcos 26 metros sobre el mar",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf19",
