@@ -703,9 +703,11 @@
       "script_type": "factual_verified",
       "topic": "El sesgo del costo hundido: por qué cuesta tanto abandonar algo malo",
       "angle_hint": "Estudio Arkes y Blumer 1985: el 85% siguió un proyecto condenado solo por recordar el dinero ya gastado",
-      "status": "pending",
-      "attempts": 0,
-      "created_at": "2026-11-27T20:16:53+00:00"
+      "status": "rendering",
+      "attempts": 1,
+      "created_at": "2026-11-27T20:16:53+00:00",
+      "rendering_at": "2026-12-17T16:14:36+00:00",
+      "render_job": "job-nf19-50096428364"
     },
     {
       "id": "cr19",
