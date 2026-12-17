@@ -2481,6 +2481,17 @@
       "title": "El error que se tragó un lago entero en minutos",
       "published": true,
       "style": "3d"
+    },
+    {
+      "id": "lt-fraude-bre-x-oro-falso",
+      "topic": "El mayor fraude minero de la historia con oro falso",
+      "category": "economia",
+      "angle_hint": "Avance del video largo: El fraude de 6.000 millones: Inventaron una mina con anillos",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-17",
+      "attempts": 0
     }
   ]
 }

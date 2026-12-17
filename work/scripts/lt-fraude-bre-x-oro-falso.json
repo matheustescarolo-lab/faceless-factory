@@ -1,0 +1,218 @@
+{
+  "id": "lt-fraude-bre-x-oro-falso",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "El mayor fraude minero de la historia con oro falso",
+  "angle_hint": "Avance del video largo: El fraude de 6.000 millones: Inventaron una mina con anillos",
+  "title": "El fraude de 6.000 millones que engañó a Wall Street",
+  "caption": "Una montaña de oro falso que sacudió la economía mundial. 🤯⛏️",
+  "hashtags": [
+    "#historia",
+    "#finanzas",
+    "#oro",
+    "#fraude",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Fraude bursátil de seis mil millones de dólares",
+      "value": "6.000 millones de dólares",
+      "source_url": "https://es.wikipedia.org/wiki/Bre-X"
+    },
+    {
+      "claim": "Acciones multiplicadas por veintiocho mil veces",
+      "value": "28.000 veces",
+      "source_url": "https://es.wikipedia.org/wiki/Bre-X"
+    },
+    {
+      "claim": "Caída del geólogo Michael de Guzmán desde el helicóptero",
+      "value": "marzo de mil novecientos noventa y siete",
+      "source_url": "https://es.wikipedia.org/wiki/Bre-X"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GRAN ENGAÑO",
+      "narration": "Un geólogo cayó al vacío desde un helicóptero destapando un fraude de seis mil millones de dólares.",
+      "_raw": "Un geólogo cayó al vacío desde un helicóptero destapando un fraude de seis mil millones de dólares.",
+      "visual_tags": [
+        "helicoptero",
+        "jungla",
+        "caida"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL GRAN ENGAÑO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL GRAN ENGAÑO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TESORO EN LA JUNGLA",
+      "narration": "La compañía Bre-X afirmaba poseer una montaña de oro puro en las profundidades de la selva indonesia.",
+      "_raw": "La compañía Bre-X afirmaba poseer una montaña de oro puro en las profundidades de la selva indonesia.",
+      "visual_tags": [
+        "selva",
+        "montaña",
+        "mapa"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for TESORO EN LA JUNGLA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "TESORO EN LA JUNGLA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EUFORIA BURSÁTIL",
+      "narration": "Wall Street aplaudió el descubrimiento y el valor de las acciones se multiplicó por veintiocho mil veces.",
+      "_raw": "Wall Street aplaudió el descubrimiento y el valor de las acciones se multiplicó por veintiocho mil veces.",
+      "visual_tags": [
+        "wall street",
+        "acciones",
+        "grafico"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EUFORIA BURSÁTIL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EUFORIA BURSÁTIL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MILLONES EN JUEGO",
+      "narration": "La capitalización bursátil de la empresa superó los seis mil millones de dólares canadienses.",
+      "_raw": "La capitalización bursátil de la empresa superó los seis mil millones de dólares canadienses.",
+      "visual_tags": [
+        "dinero",
+        "bolsa",
+        "inversores"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MILLONES EN JUEGO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MILLONES EN JUEGO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DUDAS EN LA MINA",
+      "narration": "En febrero de mil novecientos noventa y siete, la empresa Freeport comenzó a revisar las instalaciones subterráneas.",
+      "_raw": "En febrero de mil novecientos noventa y siete, la empresa Freeport comenzó a revisar las instalaciones subterráneas.",
+      "visual_tags": [
+        "ingenieros",
+        "roca",
+        "perforacion"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for DUDAS EN LA MINA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DUDAS EN LA MINA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FALTA DE ORO",
+      "narration": "Las perforaciones de verificación arrojaron cantidades de oro totalmente insignificantes en el terreno.",
+      "_raw": "Las perforaciones de verificación arrojaron cantidades de oro totalmente insignificantes en el terreno.",
+      "visual_tags": [
+        "muestras",
+        "laboratorio",
+        "roca estéril"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for FALTA DE ORO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FALTA DE ORO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MUERTE MISTERIOSA",
+      "narration": "Veinte minutos después de despegar, el geólogo Michael de Guzmán se precipitó mortalmente al vacío.",
+      "_raw": "Veinte minutos después de despegar, el geólogo Michael de Guzmán se precipitó mortalmente al vacío.",
+      "visual_tags": [
+        "cielo",
+        "selva",
+        "misterio"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MUERTE MISTERIOSA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MUERTE MISTERIOSA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VEREDICTO DEVASTADOR",
+      "narration": "La consultora Strathcona emitió un veredicto devastador sobre las muestras analizadas en la mina.",
+      "_raw": "La consultora Strathcona emitió un veredicto devastador sobre las muestras analizadas en la mina.",
+      "visual_tags": [
+        "informe",
+        "auditoria",
+        "documentos"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for VEREDICTO DEVASTADOR",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VEREDICTO DEVASTADOR"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JOYAS TRITURADAS",
+      "narration": "El oro detectado no era de formación geológica, sino virutas finamente limadas de anillos y joyería.",
+      "_raw": "El oro detectado no era de formación geológica, sino virutas finamente limadas de anillos y joyería.",
+      "visual_tags": [
+        "anillos",
+        "oro",
+        "polvo"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for JOYAS TRITURADAS",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "JOYAS TRITURADAS"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GRAN SECRETO",
+      "narration": "Toda la supuesta riqueza había sido fabricada raspando joyas y lo que encontraron después lo cambió todo.",
+      "_raw": "Toda la supuesta riqueza había sido fabricada raspando joyas y lo que encontraron después lo cambió todo.",
+      "visual_tags": [
+        "joyeria",
+        "estafa",
+        "revelacion"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL GRAN SECRETO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL GRAN SECRETO"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=aRFfLB0fkYU",
+  "channel_url": "",
+  "long_title": "El fraude de 6.000 millones: Inventaron una mina con anillos"
+}
