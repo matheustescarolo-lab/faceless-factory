@@ -785,6 +785,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-17T23:46:58+00:00",
+      "topic": "Un monito vende la arena de su reloj TIEMPO grano por grano a una máquina a cambio de monedas. Otro monito usa sus primeras monedas para construir un engranaje SISTEMA AUTOMÁTICO que empieza a llenar su reloj de arena por sí solo.",
+      "title": "¿Vendes tu tiempo o construyes sistemas? La cruda realidad",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "EPAhAjrqd1k",
+          "facebook": "2615214655621234",
+          "instagram": "18119137501857697"
+        },
+        "errors": {}
+      }
     }
   ]
 }

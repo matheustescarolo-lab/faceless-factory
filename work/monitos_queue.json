@@ -75,8 +75,17 @@
       "idea": "Un monito vende la arena de su reloj TIEMPO grano por grano a una máquina a cambio de monedas. Otro monito usa sus primeras monedas para construir un engranaje SISTEMA AUTOMÁTICO que empieza a llenar su reloj de arena por sí solo.",
       "arc": "Ambos empiezan con la misma cantidad de tiempo / Uno cambia tiempo por dinero directamente y el otro invierte en automatización / El creador de sistemas recupera su libertad mientras al otro se le acaba el tiempo.",
       "hero": true,
-      "status": "pending",
-      "added": "2026-12-15"
+      "status": "done",
+      "added": "2026-12-15",
+      "published_at": "2026-12-17T23:46:58+00:00",
+      "upload": {
+        "published": {
+          "youtube": "EPAhAjrqd1k",
+          "facebook": "2615214655621234",
+          "instagram": "18119137501857697"
+        },
+        "errors": {}
+      }
     },
     {
       "id": "fomo-vs-enfoque",

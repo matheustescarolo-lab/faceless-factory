@@ -1,0 +1,48 @@
+{
+  "id": "reloj-de-arena-automatizado",
+  "title": "¿Vendes tu tiempo o construyes sistemas? La cruda realidad",
+  "caption": "Cambiar horas por dinero tiene un límite biológico; los sistemas trabajan mientras duermes. ¿En cuál estás invirtiendo hoy?",
+  "hashtags": [
+    "#finanzaspersonales",
+    "#ingresospasivos",
+    "#mentalidadfinanciera",
+    "#automatizacion",
+    "#libertadfinanciera",
+    "#shorts"
+  ],
+  "seconds": 63.0,
+  "beats": 14,
+  "sanity": {
+    "score": 7.0,
+    "gemini": 7,
+    "weak": [
+      0,
+      1,
+      2,
+      3,
+      7
+    ],
+    "hard": 0,
+    "soft": 0,
+    "beats": [
+      "0: 7 Los personajes solo miran hacia arriba en lugar de estar contemplando o interactuando de forma obvia con los relojes de arena.",
+      "1: 7 El empleado corre sin sostener dinero ni interactuar directamente con un saco o elemento de riqueza rápida.",
+      "2: 7 El empleo de 'carry' con 'box' es genérico; no refleja con claridad la venta literal de tiempo por dinero.",
+      "3: 7 El texto omite nombrar explícitamente a 'El empleado' para mantener continuidad estricta con la etiqueta del personaje.",
+      "4: 9 El creador se agacha con monedas junto a la alcancía, mostrando claramente la acción de invertir.",
+      "5: 8 Los iconos de herramientas e industria junto con el efecto de chispas transmiten la construcción del sistema.",
+      "6: 8 La escena de oficina con el personaje tecleando transmite estar atrapado en la rutina laboral.",
+      "7: 7 La postura 'look_up' no transmite la urgencia o tristeza de ver su tiempo agotarse.",
+      "8: 9 La transición de cansado a caerse bajo la lluvia refleja perfectamente el agotamiento.",
+      "9: 8 La acción de señalar a la industria con chispas representa la activación de la máquina.",
+      "10: 8 La lluvia de dinero y la gráfica ascendente refuerzan el concepto de riqueza automática.",
+      "11: 8 La playa, el confeti y el reloj de arena junto al sol comunican el disfrute del tiempo libre.",
+      "12: 8 El contraste de expresiones entre triste y celebrando resume el desenlace dual de la historia.",
+      "13: 9 El cierre remata con una enseñanza clara relacionada al título del canal."
+    ],
+    "arco": "El contraste narrativo entre las decisiones del empleado y el creador evoluciona con claridad hasta un final consecuente.",
+    "alerts": [],
+    "rounds": 3,
+    "attempts": 2
+  }
+}
