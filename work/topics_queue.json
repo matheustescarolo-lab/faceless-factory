@@ -2488,10 +2488,12 @@
       "category": "economia",
       "angle_hint": "Avance del video largo: El fraude de 6.000 millones: Inventaron una mina con anillos",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "priority": true,
       "added_at": "2026-12-17",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-18T00:13:04+00:00",
+      "render_job": "job-lt-fraude-bre-x-oro-falso-50189336726"
     }
   ]
 }
