@@ -817,6 +817,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-18T16:25:09+00:00",
+      "topic": "Por qué las auroras boreales brillan en verde, rojo y violeta en el cielo ártico",
+      "title": "El secreto químico detrás de los colores de las auroras boreales",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "30ylk1uB0vc",
+          "facebook": "2242697933270878",
+          "instagram": "17903608008612897"
+        },
+        "errors": {}
+      }
     }
   ]
 }
