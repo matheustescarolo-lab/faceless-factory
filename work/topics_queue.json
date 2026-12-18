@@ -491,9 +491,11 @@
       "category": "fenomenos",
       "angle_hint": "Partículas solares chocan con oxígeno a 100 km (verde), oxígeno a 200 km (rojo) y nitrógeno (<100 km, violeta)",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-18T16:12:33+00:00",
+      "render_job": "job-cr18-50334196134"
     },
     {
       "id": "nf13",
