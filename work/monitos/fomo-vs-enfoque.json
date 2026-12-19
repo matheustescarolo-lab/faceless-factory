@@ -1,49 +1,49 @@
 {
   "id": "fomo-vs-enfoque",
-  "title": "Dos personas con la misma meta, resultados opuestos",
-  "caption": "A veces, la clave no es correr más, sino cavar en el lugar correcto. ¿En qué te estás enfocando hoy?",
+  "title": "La trampa de perseguir tendencias vs el poder del enfoque",
+  "caption": "¿Sueles saltar de tendencia en tendencia o te enfocas en una sola meta hasta triunfar? Comenta tu experiencia.",
   "hashtags": [
-    "#productividad",
-    "#enfoque",
-    "#exito",
-    "#finanzas",
+    "#enfocate",
     "#disciplina",
+    "#exito",
+    "#constancia",
+    "#desarrollopersonal",
     "#shorts"
   ],
-  "seconds": 58.9,
-  "beats": 13,
+  "seconds": 61.5,
+  "beats": 14,
   "sanity": {
-    "score": 5.4,
+    "score": 6.4,
     "gemini": 7,
     "weak": [
-      2,
-      4,
-      6,
-      9
+      3,
+      5,
+      8
     ],
     "hard": 0,
     "soft": 2,
     "beats": [
-      "0: 8 Establece la premisa correctamente, aunque la acción es estática.",
-      "1: 9 La acción de señalar la gráfica define bien la búsqueda de tendencias.",
-      "2: 7 Falta el objeto pala para que la acción de agacharse sea interpretada como cavar.",
-      "3: 9 El uso del celular refuerza la idea de cripto.",
-      "4: 5 No hay nada que indique AI, el personaje solo camina en el vacío.",
-      "5: 9 La bolsa de compras comunica bien la búsqueda de dinero rápido.",
-      "6: 7 Debería mostrarse cavando con la pala para contrastar con el distraído.",
-      "7: 9 La lluvia y la caída comunican perfectamente el agotamiento.",
-      "8: 9 La acción de cansancio es clara.",
-      "9: 7 El personaje está parado; debería estar levantando algo del suelo.",
-      "10: 9 El podio y el confeti cierran bien el éxito.",
-      "11: 9 Cierre reflexivo adecuado.",
-      "12: 10 Cierre contundente."
+      "0: 9 Presenta claramente a ambos personajes y sus posturas iniciales con elementos lógicos de día y paisaje.",
+      "1: 9 El distraído corre hacia la señal mientras el enfocado sigue agachado, manteniendo la consistencia de la narrativa.",
+      "2: 9 La inclusión del gráfico y la laptop refuerza visualmente la temática de cripto y tendencias.",
+      "3: 7 El texto menciona que trabaja, pero usa el escenario 'mountain' genérico y una caja sin mostrar una herramienta de trabajo clara.",
+      "4: 9 El salto del distraído y los iconos de cerebro y escritorio justifican perfectamente la moda de inteligencia artificial.",
+      "5: 7 Usa la escena 'void' que resulta vacía y poco descriptiva para mostrar al enfocado ignorando distracciones.",
+      "6: 9 El saco de dinero y el banco (building-columns) comunican de inmediato la búsqueda de dinero rápido.",
+      "7: 9 La caída del distraído por cansancio tras tanto correr cierra de manera lógica la secuencia de desgaste.",
+      "8: 7 El texto habla de gastar energía y no obtener nada, pero visualmente solo muestra tristeza sin reflejar el acto de gastar.",
+      "9: 10 La gema gigante y las monedas hacen sumamente obvio que encontró la mina de oro.",
+      "10: 10 El trofeo, el confeti y la lluvia de dinero representan a la perfección la fortuna lograda.",
+      "11: 9 El distraído pensando de rodillas contrasta muy bien con el enfocado celebrando con su bolsa de compras.",
+      "12: 9 Cierra conceptualmente la idea del contraste entre disciplina y dispersión.",
+      "13: 10 El cierre resume perfectamente la moraleja del video con tipografía clara."
     ],
-    "arco": "El conflicto se siente un poco repetitivo en los beats 4 y 6 por falta de props claros.",
+    "arco": "La estructura general es sólida, pero algunos beats intermedios (3, 5 y 8) pecan de usar escenarios vacíos o poco descriptivos para las acciones mencionadas en el texto.",
     "alerts": [
-      "[revisar] 0: todos estan parados sin hacer nada",
-      "[revisar] 9: todos estan parados sin hacer nada"
+      "[revisar] 3: el texto habla de «trabajar/estudiar» pero el dibujo no lo muestra",
+      "[revisar] 8: el texto habla de «gastar/comprar» pero el dibujo no lo muestra"
     ],
-    "rounds": 4,
+    "rounds": 3,
     "attempts": 2
   }
 }
