@@ -2520,6 +2520,17 @@
       "title": "El fraude de 6.000 millones que engañó a Wall Street",
       "published": true,
       "style": "3d"
+    },
+    {
+      "id": "lt-pozo-superprofundo-kola",
+      "topic": "El pozo superprofundo de Kola y los misterios hallados bajo la corteza terrestre",
+      "category": "ciencia",
+      "angle_hint": "Avance del video largo: El misterioso experimento soviético que perforó el infierno de hielo",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-19",
+      "attempts": 0
     }
   ]
 }

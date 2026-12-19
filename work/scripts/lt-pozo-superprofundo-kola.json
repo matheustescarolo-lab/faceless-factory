@@ -1,0 +1,253 @@
+{
+  "id": "lt-pozo-superprofundo-kola",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "El pozo superprofundo de Kola y los misterios hallados bajo la corteza terrestre",
+  "angle_hint": "Avance del video largo: El misterioso experimento soviético que perforó el infierno de hielo",
+  "title": "El pozo soviético que perforó el abismo terrestre",
+  "caption": "La URSS intentó llegar a 15 000 metros bajo tierra y desafió las leyes de la geología. 🌍⛏️",
+  "hashtags": [
+    "#ciencia",
+    "#historia",
+    "#misterio",
+    "#geologia",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Objetivo inicial de profundidad del pozo SG-3",
+      "value": "15 000 metros",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Año en que el pozo SG-3 batió el récord mundial de profundidad",
+      "value": "1979",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Profundidad del récord anterior de Bertha Rogers",
+      "value": "9 583 metros",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Profundidad aproximada donde ocurrió la rotura de la columna",
+      "value": "12 066 metros",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Longitud de la columna de perforación que se rompió",
+      "value": "5 kilómetros",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Profundidad desde la que se reiniciaron los trabajos tras el accidente",
+      "value": "7 000 metros",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Profundidad donde se hallaron fósiles de plancton microscópico",
+      "value": "6 kilómetros",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Año en que se alcanzó la profundidad máxima definitiva",
+      "value": "1989",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Profundidad máxima histórica alcanzada por el pozo SG-3",
+      "value": "12 262 metros",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    },
+    {
+      "claim": "Temperaturas extremas registradas en el fondo del pozo",
+      "value": "180 °C a 185 °C",
+      "source_url": "https://es.wikipedia.org/wiki/Pozo_superprofundo_de_Kola"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AMBICIÓN EXTREMA",
+      "narration": "En plena Guerra Fría, la Unión Soviética intentó perforar quince mil metros bajo tierra.",
+      "_raw": "En plena Guerra Fría, la Unión Soviética intentó perforar quince mil metros bajo tierra.",
+      "visual_tags": [
+        "maquinaria soviética",
+        "perforación terrestre",
+        "mapa península kola"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for AMBICIÓN EXTREMA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AMBICIÓN EXTREMA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TORRE GIGANTESCA",
+      "narration": "En la península de Kola, instalaron una torre colosal para esta ambiciosa misión científica.",
+      "_raw": "En la península de Kola, instalaron una torre colosal para esta ambiciosa misión científica.",
+      "visual_tags": [
+        "torre uralmash",
+        "paisaje ártico",
+        "complejo industrial"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for TORRE GIGANTESCA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "TORRE GIGANTESCA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RÉCORD MUNDIAL",
+      "narration": "Para 1979 batieron el récord mundial superando los nueve mil quinientos ochenta metros.",
+      "_raw": "Para 1979 batieron el récord mundial superando los nueve mil quinientos ochenta metros.",
+      "visual_tags": [
+        "taladro gigante",
+        "indicador profundidad",
+        "científicos celebrando"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for RÉCORD MUNDIAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RÉCORD MUNDIAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DESASTRE SUBTERRÁNEO",
+      "narration": "Pero a doce mil metros, cinco kilómetros de tuberías se retorcieron y rompieron.",
+      "_raw": "Pero a doce mil metros, cinco kilómetros de tuberías se retorcieron y rompieron.",
+      "visual_tags": [
+        "metal retorcido",
+        "falla mecánica",
+        "pozo profundo"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for DESASTRE SUBTERRÁNEO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DESASTRE SUBTERRÁNEO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REINICIO FORZADO",
+      "narration": "Tuvieron que reiniciar todo desde siete mil metros tras este grave accidente.",
+      "_raw": "Tuvieron que reiniciar todo desde siete mil metros tras este grave accidente.",
+      "visual_tags": [
+        "maquinaria pesada",
+        "diagrama pozo",
+        "ingenieros trabajando"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for REINICIO FORZADO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REINICIO FORZADO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VIDA INEXPLICABLE",
+      "narration": "Al bajar, hallaron fósiles microscópicos a seis kilómetros bajo la superficie sólida.",
+      "_raw": "Al bajar, hallaron fósiles microscópicos a seis kilómetros bajo la superficie sólida.",
+      "visual_tags": [
+        "microscopio científico",
+        "fósiles antiguos",
+        "estrato rocoso"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for VIDA INEXPLICABLE",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VIDA INEXPLICABLE"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LODO HIRVIENDO",
+      "narration": "Además, del abismo comenzó a brotar lodo hirviendo con gas hidrógeno.",
+      "_raw": "Además, del abismo comenzó a brotar lodo hirviendo con gas hidrógeno.",
+      "visual_tags": [
+        "lodo burbujeante",
+        "vapor químico",
+        "boca del pozo"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LODO HIRVIENDO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LODO HIRVIENDO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LÍMITE HISTÓRICO",
+      "narration": "En 1989 alcanzaron la marca máxima de doce mil doscientos sesenta y dos metros.",
+      "_raw": "En 1989 alcanzaron la marca máxima de doce mil doscientos sesenta y dos metros.",
+      "visual_tags": [
+        "marca récord",
+        "espesor corteza",
+        "pantalla mediciones"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LÍMITE HISTÓRICO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LÍMITE HISTÓRICO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CALOR INFERNAL",
+      "narration": "Allí soportaron ciento ochenta grados y la roca actuaba casi como plástico.",
+      "_raw": "Allí soportaron ciento ochenta grados y la roca actuaba casi como plástico.",
+      "visual_tags": [
+        "termómetro extremo",
+        "roca fundida",
+        "profundidad ardiente"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CALOR INFERNAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CALOR INFERNAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISTERIO INTACTO",
+      "narration": "Las máquinas no resistieron más, y lo que hallaron dentro desafió a la ciencia.",
+      "_raw": "Las máquinas no resistieron más, y lo que hallaron dentro desafió a la ciencia.",
+      "visual_tags": [
+        "pozo sellado",
+        "instalación abandonada",
+        "archivo secreto"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MISTERIO INTACTO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MISTERIO INTACTO"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=e1MvR5Cy8Ts",
+  "channel_url": "",
+  "long_title": "El misterioso experimento soviético que perforó el infierno de hielo"
+}
