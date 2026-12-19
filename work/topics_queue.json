@@ -727,9 +727,11 @@
       "category": "fenomenos",
       "angle_hint": "Al congelarse el agua se expande ~9% bajando su densidad a 0.917 g/cm³ y aislando el fondo",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-19T00:16:03+00:00",
+      "render_job": "job-cr19-50415574319"
     },
     {
       "id": "nf20",
