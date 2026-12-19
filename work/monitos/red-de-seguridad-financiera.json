@@ -1,0 +1,46 @@
+{
+  "id": "red-de-seguridad-financiera",
+  "title": "¿Tienes una red si caes al vacío? 🧗‍♂️💸",
+  "caption": "Ganar bien no basta si caminas en la cuerda floja sin protección. ¿Cuántos meses cubre tu fondo de emergencia?",
+  "hashtags": [
+    "#finanzaspersonales",
+    "#fondodeemergencia",
+    "#ahorro",
+    "#educacionfinanciera",
+    "#libertadfinanciera",
+    "#shorts"
+  ],
+  "seconds": 60.5,
+  "beats": 14,
+  "sanity": {
+    "score": 7.2,
+    "gemini": 7.5,
+    "weak": [
+      4
+    ],
+    "hard": 0,
+    "soft": 1,
+    "beats": [
+      "0: 8 Ambos personajes caminan con monedas en mano, estableciendo ingresos idénticos y equidad inicial.",
+      "1: 8 La escena mountain transmite la altura peligrosa; el precavido se agacha con cautela mientras el confiado avanza.",
+      "2: 8 Confiado celebra con bolsa de compras frente a iconos de tarjeta de crédito y carrito de compras.",
+      "3: 7 El escudo y candado simbolizan protección, aunque la acción crouch para 'tejer' es algo abstracta sin herramienta.",
+      "4: 5 Teletransporta repentinamente a un interior de banco, rompiendo la continuidad espacial exterior de la cuerda floja y la montaña.",
+      "5: 7 Confiado corre a toda velocidad distraído con el celular al borde del precipicio.",
+      "6: 8 Carga una caja y termina agotado con reloj de arena y monedas, reflejando disciplina acumulada en el tiempo.",
+      "7: 8 Iconos de maletín, rayo y lluvia representan con precisión el impacto sorpresivo del despido laboral.",
+      "8: 8 La lluvia y el viento hacen trastabillar a ambos; el confiado pierde el equilibrio y cae de su camino.",
+      "9: 8 Ambos monitos caen al vacío en la montaña, materializando la crisis compartida.",
+      "10: 9 El muro con facturas y esposas muestra con crudeza el impacto seco contra las deudas acumuladas.",
+      "11: 9 El precavido amortigua la caída rebotando y celebrando sobre el gran escudo de reserva financiera.",
+      "12: 8 Subir escaleras junto a la gráfica en ascenso comunica con claridad la recuperación económica.",
+      "13: 9 Cierre directo y conciso con llamado a la acción enfocado en el fondo de emergencia."
+    ],
+    "arco": "La analogía de la cuerda floja con la red de emergencia funciona muy bien y contrasta con fuerza ambos destinos tras el despido.",
+    "alerts": [
+      "[revisar] 4: el texto habla de «gastar/comprar» pero el dibujo no lo muestra"
+    ],
+    "rounds": 4,
+    "attempts": 2
+  }
+}
