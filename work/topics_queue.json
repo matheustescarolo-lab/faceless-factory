@@ -2527,12 +2527,17 @@
       "category": "ciencia",
       "angle_hint": "Avance del video largo: El misterioso experimento soviético que perforó el infierno de hielo",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "priority": true,
       "added_at": "2026-12-19",
       "attempts": 1,
       "rendering_at": "2026-12-20T00:11:05+00:00",
-      "render_job": "job-lt-pozo-superprofundo-kola-50557472999"
+      "render_job": "job-lt-pozo-superprofundo-kola-50557472999",
+      "finished_at": "2026-12-20T00:23:26+00:00",
+      "error": null,
+      "title": "El pozo soviético que perforó el abismo terrestre",
+      "published": true,
+      "style": "3d"
     }
   ]
 }
