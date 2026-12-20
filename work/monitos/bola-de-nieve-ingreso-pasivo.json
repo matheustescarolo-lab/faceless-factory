@@ -1,0 +1,44 @@
+{
+  "id": "bola-de-nieve-ingreso-pasivo",
+  "title": "¿Tu dinero sube una montaña o rueda solo? 🏔️💸",
+  "caption": "Trabajar por dinero tiene un límite físico. Descubre el poder de construir activos que ruedan y crecen por ti. ¿Cuál estás construyendo hoy?",
+  "hashtags": [
+    "#finanzaspersonales",
+    "#dividendos",
+    "#libertadfinanciera",
+    "#ingresospasivos",
+    "#inversiones",
+    "#shorts"
+  ],
+  "seconds": 60.0,
+  "beats": 14,
+  "sanity": {
+    "score": 9.2,
+    "gemini": 10,
+    "weak": [],
+    "hard": 1,
+    "soft": 0,
+    "beats": [
+      "0: 10 Presenta claramente a los dos personajes en la montaña iniciando su camino con el mismo punto de partida.",
+      "1: 10 Muestra visualmente la acción de empujar una roca pesada con el efecto de polvo adecuado.",
+      "2: 10 El escenario custom tiene suficientes objetos (montaña y copo de nieve) y muestra al monito moldeando la nieve.",
+      "3: 10 Refuerza el esfuerzo de la subida con la acción de escalar y efecto de polvo.",
+      "4: 9 Se corrigió la alerta agregando un segundo objeto (copo de nieve) en el escenario custom para cumplir con el mínimo requerido.",
+      "5: 10 El cambio al escenario de lluvia y la acción cansada reflejan perfectamente el agotamiento.",
+      "6: 10 La caída del personaje ilustra de forma muy directa que la roca retrocede al frenar.",
+      "7: 10 El personaje observa hacia arriba mientras la bola de nieve avanza con fuerza.",
+      "8: 10 El escenario custom con silla, taza y árbol muestra claramente al personaje descansando.",
+      "9: 10 La gráfica ascendente prop en la montaña comunica eficazmente la multiplicación del capital.",
+      "10: 10 La oficina y la acción de teclear seguida de cansancio representan la esclavitud del tiempo.",
+      "11: 10 El banco, la lluvia de dinero y las monedas en la mano hacen evidente el flujo continuo.",
+      "12: 10 El podio en primer lugar con confeti corona visualmente la libertad financiera.",
+      "13: 10 El cierre resume perfectamente la moraleja con un título claro y directo."
+    ],
+    "arco": "El contraste entre el empleo activo que sufre y se agota frente al dividendo que crece solo y triunfa está perfectamente estructurado y se entiende sin voz.",
+    "alerts": [
+      "[DURA] 4: escenario custom con menos de 2 objetos: no se entiende donde estamos"
+    ],
+    "rounds": 3,
+    "attempts": 1
+  }
+}

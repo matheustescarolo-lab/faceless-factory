@@ -126,8 +126,17 @@
       "idea": "Un monito empuja cuesta arriba una piedra enorme llamada EMPLEO ACTIVO que se regresa si deja de empujar. Otro monito moldea una pequeña bola de nieve llamada DIVIDENDOS y la deja rodar cuesta abajo, viendo cómo crece sola hasta ser imparable.",
       "arc": "Comparativa entre el esfuerzo físico continuo vs el apalancamiento / El primer monito se agota tratando de sostener la piedra / El segundo se sienta a tomar café mientras su bola de nieve hace el trabajo.",
       "hero": true,
-      "status": "pending",
-      "added": "2026-12-15"
+      "status": "done",
+      "added": "2026-12-15",
+      "published_at": "2026-12-20T23:31:59+00:00",
+      "upload": {
+        "published": {
+          "youtube": "EH7Tdlq_3UE",
+          "facebook": "1731083738738455",
+          "instagram": "18110332970647044"
+        },
+        "errors": {}
+      }
     },
     {
       "id": "el-circulo-social-cohete",
