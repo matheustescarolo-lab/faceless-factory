@@ -2527,10 +2527,12 @@
       "category": "ciencia",
       "angle_hint": "Avance del video largo: El misterioso experimento soviético que perforó el infierno de hielo",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "priority": true,
       "added_at": "2026-12-19",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-20T00:11:05+00:00",
+      "render_job": "job-lt-pozo-superprofundo-kola-50557472999"
     }
   ]
 }
