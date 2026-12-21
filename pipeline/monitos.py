@@ -347,6 +347,38 @@ def rules(beat: dict) -> list[str]:
         if abs(ok - pr["x"]) > 0.01 or size != pr["size"]:
             fixed.append(f"grafica x{pr['x']:.2f}->x{ok:.2f} tamaño {size:.2f} (tapaba a alguien o se salia)")
             pr["x"], pr["size"] = round(ok, 2), size
+    HALF = {"car": 0.2, "house": 0.18, "scale": 0.25, "piggy": 0.13, "plant": 0.18, "hourglass": 0.09, "bills": 0.09, "coins": 0.07}
+    paths = [(min(xs_), max(xs_)) for a in P["actors"] for xs_ in [[a["x"]] + [e["to"] for e in a["timeline"] if e.get("to") is not None]]]
+    placed = []
+    for pr in P["props"]:   # objetos grandes: nunca encima de un monito ni de su recorrido, ni encimados entre ellos
+        h0 = HALF.get(pr["kind"])
+        if h0 is None:
+            continue
+
+        def free(x, h):
+            return all(x + h + 0.05 < lo or x - h - 0.05 > hi for lo, hi in paths) and all(abs(x - ox) >= h + oh for ox, oh in placed)
+        ok = None
+        for size in (pr["size"], min(pr["size"], 0.75)):
+            h = h0 * size
+            if free(pr["x"], h):
+                ok = pr["x"]; break
+            cands = sorted([0.08 + h + k * 0.02 for k in range(int((0.84 - 2 * h) / 0.02) + 1)], key=lambda v: abs(v - pr["x"]))
+            ok = next((v for v in cands if free(v, h)), None)
+            if ok is not None:
+                break
+        if ok is None:   # no cabe: el objeto va al lado contrario de los monitos y ellos se quedan de su lado
+            right = sum(lo + hi for lo, hi in paths) / max(1, 2 * len(paths)) < 0.5 if paths else True
+            ok = 0.92 - h if right else 0.08 + h
+            edge = ok - h - 0.06 if right else ok + h + 0.06
+            for a in P["actors"]:
+                for obj, k_ in [(a, "x")] + [(e, "to") for e in a["timeline"] if e.get("to") is not None]:
+                    if (right and obj[k_] > edge) or (not right and obj[k_] < edge):
+                        obj[k_] = round(edge, 2)
+            fixed.append(f"{pr['kind']} sin hueco: va al lado y los monitos se recorren")
+        if abs(ok - pr["x"]) > 0.01 or size != pr["size"]:
+            fixed.append(f"{pr['kind']} x{pr['x']:.2f}->x{ok:.2f} tamaño {size:.2f} (tapaba a un monito u otro objeto)")
+        pr["x"], pr["size"] = round(ok, 2), size
+        placed.append((pr["x"], h))
     keep = []
     for pr in P["props"]:
         if pr["kind"] in ("chart", "house", "car", "scale", "piggy", "plant") and sc in ("stairs", "mountain", "podium"):
@@ -896,6 +928,12 @@ def write_story(item: dict) -> dict:
                     "(cuentalos) y 58-72 s en total.")
             ok = 12 <= len(beats) <= 18 and 56 <= total <= 74 and beats[-1]["template"] == "S_title" and any(
                 b["params"].get("mood") == "high" for b in beats if b["template"] == "S_beat")
+            places = [b["params"]["scene"] for b in beats if b["template"] == "S_beat"]
+            nchg = sum(1 for x, y in zip(places, places[1:]) if x != y)
+            if ok and (len(set(places)) > 5 or nchg > len(places) * 0.55):   # brinca de lugar: se reescribe completa
+                ok = False
+                note += (f"\nY usaste {len(set(places))} lugares cambiando {nchg} veces: maximo 4 lugares y cada uno 2-4 beats "
+                         "SEGUIDOS (la historia avanza dentro del lugar).")
             log(STAGE, f"historia intento {k + 1}: {len(beats)} beats, {total:.0f}s, ok={ok}")
             if ok:
                 r["beats"] = beats; r["ok"] = True
