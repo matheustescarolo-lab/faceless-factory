@@ -123,7 +123,7 @@
    "desc": "ESTUDIO: fondo oscuro con reflector y UN objeto al centro (recorte realista) + un dato animado: contador con medidor, pasos numerados, diagrama de iconos conectados o etiqueta colgando. Para explicar COMO funciona algo, piezas, cantidades de un objeto.",
    "params": {
     "subject": "objeto concreto EN INGLES para recortar (ej. 'aircraft tire', 'gold bar', 'vintage telephone') o vacio si va icono",
-    "icon": "icono Font Awesome si no hay subject",
+    "icon": "icono Font Awesome de RESPALDO, SIEMPRE (ej. 'building-columns', 'plane', 'coins', 'gavel'), por si no se puede recortar el objeto",
     "counter": "{value, unit, label} cifra TEXTUAL",
     "steps": "[2 a 4 pasos cortos de max 5 palabras]",
     "hub": "[{icon, label}] 3 a 6 factores conectados",

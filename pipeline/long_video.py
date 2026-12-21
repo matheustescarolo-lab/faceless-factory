@@ -372,7 +372,8 @@ Para cada frase elige UNA:
 - "L_studio" con "subject" (objeto EN INGLES) y "counter" o "tag" cuando la frase da una cifra impactante de un objeto.
 - "L_map" si el gancho es un lugar del mundo.
 Regla: al menos la mitad L_stock; la primera frase SIEMPRE L_stock o L_sim (movimiento desde el cuadro 1). Sin texto largo
-en pantalla. Solo cifras textuales de las frases.
+en pantalla. Solo cifras textuales de las frases. TODO texto en pantalla (label, unit, label del counter, tag) en ESPAÑOL
+(PIB, no GDP; "72 horas", no "72 hours"); en ingles solo query y subject. L_studio lleva siempre "icon" (Font Awesome).
 Devuelve SOLO JSON: {{"scenes": [{{"i": <indice>, "template": "...", "params": {{...}}}}]}}"""
 
 
@@ -450,6 +451,7 @@ def _num_text(P) -> str:
 
 
 TOPIC = [""]
+TOPIC_EN = [""]
 _second = [False]
 
 
@@ -517,8 +519,10 @@ def direct(scenes: list[dict]) -> None:
         sub = [scenes[i] for i in miss]
         direct(sub)
         return
-    for s in scenes:   # escenas sin visual -> ilustracion de la frase (marcada: no se convierte en busqueda de stock)
-        s.setdefault("visual", {"template": "L_illustration", "params": {"prompt": s["narration"], "motion": "zoom_in", "_auto": True}})
+    for s in scenes:   # escenas sin visual -> video real del tema (pasa por el ojo); si no hay tema, ilustracion marcada
+        if "visual" not in s:
+            s["visual"] = ({"template": "L_stock", "params": {"query": TOPIC_EN[0], "_auto": True}} if TOPIC_EN[0] else
+                           {"template": "L_illustration", "params": {"prompt": s["narration"], "motion": "zoom_in", "_auto": True}})
     log(STAGE, "visuales: " + json.dumps({t: sum(s["visual"]["template"] == t for s in scenes) for t in CAT.get("templates", {})}))
 
 
@@ -861,7 +865,7 @@ def _queries(item: dict, script: dict) -> list[str]:
     names = re.findall(r"[A-ZÁÉÍÓÚÑ][\wáéíóúñü'-]+(?:\s+(?:de |del |la |of )?[A-ZÁÉÍÓÚÑ0-9][\wáéíóúñü'-]+)*", text)
     names = [x for x in dict.fromkeys(names) if x.lower() not in STOP and len(x) > 3]
     words = [w for w in re.findall(r"[\wáéíóúñü]+", item.get("idea", "")) if w.lower() not in STOP and len(w) > 3]
-    q = names[:4] + [" ".join(words[:4]), " ".join(words[:2])]
+    q = ([script["topic_en"]] if script.get("topic_en") else []) + names[:4] + [" ".join(words[:4]), " ".join(words[:2])]
     return [x for x in dict.fromkeys(q) if x.strip()]
 
 
@@ -1090,6 +1094,7 @@ def main() -> int:
         log(STAGE, f"{total:.0f}s < {MIN_SECONDS}s: narrando mas pausado")
         total = voice(scenes, "-4%")
     TOPIC[0] = f"{item['idea']} ({script.get('topic_en', '')})"
+    TOPIC_EN[0] = " ".join(str(script.get("topic_en", "")).split()[:4])
     direct_hook(scenes, TOPIC[0])
     direct(scenes)
     balance(scenes)
