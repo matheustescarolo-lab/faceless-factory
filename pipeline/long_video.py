@@ -450,6 +450,7 @@ def _num_text(P) -> str:
 
 
 TOPIC = [""]
+_second = [False]
 
 
 def _clean_numbers(P: dict) -> None:
@@ -493,8 +494,15 @@ def direct(scenes: list[dict]) -> None:
                 break
             except Exception as e:
                 log(STAGE, f"director bloque {a}: {str(e)[:150]}")
-    for s in scenes:   # escenas sin visual -> ilustracion de la frase
-        s.setdefault("visual", {"template": "L_illustration", "params": {"prompt": s["narration"], "motion": "zoom_in"}})
+    miss = [i for i, s in enumerate(scenes) if "visual" not in s]
+    if miss and not _second[0]:   # una segunda pasada solo con las que faltaron (JSON roto, indices saltados)
+        _second[0] = True
+        log(STAGE, f"director: {len(miss)} escenas sin visual, segunda pasada")
+        sub = [scenes[i] for i in miss]
+        direct(sub)
+        return
+    for s in scenes:   # escenas sin visual -> ilustracion de la frase (marcada: no se convierte en busqueda de stock)
+        s.setdefault("visual", {"template": "L_illustration", "params": {"prompt": s["narration"], "motion": "zoom_in", "_auto": True}})
     log(STAGE, "visuales: " + json.dumps({t: sum(s["visual"]["template"] == t for s in scenes) for t in CAT.get("templates", {})}))
 
 
@@ -561,7 +569,7 @@ def balance(scenes: list[dict]) -> None:
         idx = [i for i, s in enumerate(scenes) if s.get("visual", {}).get("template") == tp and not s.get("cold")]
         for i in idx[int(frac * n):]:
             P = scenes[i]["visual"]["params"]
-            q = P.get("query") or P.get("subject") or P.get("prompt")
+            q = P.get("query") or P.get("subject") or (None if P.get("_auto") else P.get("prompt"))
             if q:
                 scenes[i]["visual"] = {"template": "L_stock", "params": {"query": " ".join(str(q).split()[:4]), "label": P.get("label")}}
     log(STAGE, "mezcla: " + json.dumps({t: sum(s.get("visual", {}).get("template") == t for s in scenes)
@@ -625,9 +633,10 @@ def pixabay_video(query: str, need: float, n: int = 3) -> list[dict]:
 
 EYE = """Eres el editor de un documental de YouTube sobre: {topic}
 Cada imagen es el primer cuadro de un VIDEO DE STOCK que va a salir mientras la voz dice la frase indicada. Decide si la
-toma muestra de verdad lo que dice la frase en el contexto del tema (o una ilustracion directa y creible: si la frase habla de
-un banco islandes, sirve un edificio de banco, billetes, una pantalla de bolsa o Reykjavik; NO sirve una fogata, un campo de
-flores, un mar al atardecer, otra ciudad con letreros de otro pais, una guitarra). Se estricto: si dudas, "ok": false.
+toma sirve para lo que dice la frase en el contexto del tema: o muestra lo que se nombra, o es una toma de apoyo creible
+y relacionada (si la frase habla de un banco islandes, sirve un edificio de banco, billetes, una pantalla de bolsa, gente en
+una oficina o un paisaje de Islandia). Rechaza solo lo que no tiene relacion o contradice: una fogata para una crisis, un
+campo de flores, un mar al atardecer para una economia, una ciudad con letreros de otro pais, una guitarra.
 TOMAS:
 {shots}
 Devuelve SOLO JSON: {{"shots": [{{"n": 0, "ok": true, "why": "max 8 palabras"}}]}}"""
@@ -949,16 +958,18 @@ def illustrate(scenes: list[dict], script: dict, item: dict | None = None) -> No
     jobs = [("thumb", script.get("thumbnail_prompt") or scenes[0]["narration"])]
     jobs += [(f"s{i:03d}", s["visual"]["params"].get("prompt") or s["narration"]) for i, s in enumerate(scenes)
              if s["visual"]["template"] == "L_illustration"]
-    for name, prompt in jobs[:MAX_IMAGES + 1]:
+    for name, prompt in (jobs[:MAX_IMAGES + 1] if MAX_IMAGES > 0 else []):
         try:
             im = flux_169(prompt, 4000 + n, hq=(name == "thumb"))
             im.save(JOB / "img" / f"{name}.jpg", quality=90)
             n += 1
         except Exception as e:
             log(STAGE, f"imagen {name} fallo: {str(e)[-260:]}")
-    need = min(len(jobs), MAX_IMAGES + 1)
-    n = fill_missing([nm for nm, _ in jobs[:MAX_IMAGES + 1]], n, min(need, max(8, int(0.6 * need))), item or {}, script)
-    if n < min(need, max(8, int(0.6 * need))):   # ya no deberia pasar: los respaldos completan
+    cap = MAX_IMAGES + 1 if MAX_IMAGES > 0 else 31   # MAX_IMAGES=0 (pruebas): ni una imagen de IA, todo con fotos libres
+    need = min(len(jobs), cap)
+    floor = min(need, max(8, int(0.6 * need))) if MAX_IMAGES > 0 else need
+    n = fill_missing([nm for nm, _ in jobs[:cap]], n, floor, item or {}, script)
+    if n < floor:   # ya no deberia pasar: los respaldos completan
         raise RuntimeError(f"solo {n}/{need} imagenes: no se publica (cuota de imagenes?)")
     for i, s in enumerate(scenes):
         if s["visual"]["template"] == "L_illustration":
