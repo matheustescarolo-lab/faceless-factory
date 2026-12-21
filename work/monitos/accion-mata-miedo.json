@@ -1,0 +1,50 @@
+{
+  "id": "accion-mata-miedo",
+  "title": "La diferencia entre esperar el momento y empezar a subir",
+  "caption": "¿Te quedas esperando o das el primer paso? Descubre cómo cambia todo cuando decides actuar.",
+  "hashtags": [
+    "#motivacion",
+    "#crecimiento",
+    "#metas",
+    "#esfuerzo",
+    "#exito",
+    "#shorts"
+  ],
+  "seconds": 62.0,
+  "beats": 13,
+  "sanity": {
+    "score": 7.2,
+    "gemini": 9,
+    "weak": [
+      3
+    ],
+    "hard": 0,
+    "soft": 2,
+    "vision": true,
+    "visual": [
+      "3: El texto menciona que el reloj avanza pero visualmente no hay un reloj claro o dinámico que lo enfatice."
+    ],
+    "beats": [
+      "0: 10 Presenta claramente a los dos personajes y sus posturas contrastantes desde el inicio.",
+      "1: 10 Muestra al soñador en la cama con un globo de pensamiento que refleja su actitud pasiva.",
+      "2: 10 Consistente con el beat anterior, refuerza la idea de imaginar trofeos sin actuar.",
+      "3: 7 El cambio de escenario a la oficina es bueno, pero falta el elemento visual del reloj mencionado en el texto.",
+      "4: 10 El monito activo llega claramente a las escaleras iniciando su recorrido.",
+      "5: 10 Muestra la transición a la dificultad y el miedo al empezar a subir.",
+      "6: 10 La postura cansada transmite perfectamente el esfuerzo físico de cada paso.",
+      "7: 10 El cambio a la montaña con actitud positiva refleja el ganado de confianza.",
+      "8: 10 Mantiene el ritmo y la constancia del personaje activo subiendo las escaleras.",
+      "9: 10 Premio claro en el podio con efectos de confetti y celebración.",
+      "10: 10 Contraste efectivo con el éxito del activo, mostrando al soñador aún en la cama.",
+      "11: 10 Refuerza la consecuencia de la inacción con una actitud de frustración.",
+      "12: 10 Cierre contundente que resume la moraleja del video de forma limpia."
+    ],
+    "arco": "El contraste entre el personaje que actúa y el que solo imagina se desarrolla de manera lógica y directa.",
+    "alerts": [
+      "[revisar] 3: el texto habla de «tiempo» pero el dibujo no lo muestra",
+      "[revisar] 9: el texto habla de «subir» pero el dibujo no lo muestra"
+    ],
+    "rounds": 4,
+    "attempts": 2
+  }
+}
