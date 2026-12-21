@@ -1,0 +1,548 @@
+{
+  "id": "regla-dos-minutos",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Un *pendiente* pequeño parece inofensivo.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.45,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              },
+              {
+                "at": 0.5,
+                "act": "shrug"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "low",
+        "camera": "push",
+        "scroll": 0,
+        "text": "Dejarlo para después acumula *estrés*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.45,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type",
+                "to": 0.36
+              },
+              {
+                "at": 0.6,
+                "act": "stress"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 4.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pronto se levanta un enorme *muro*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "crouch"
+              },
+              {
+                "at": 0.5,
+                "act": "stress"
+              }
+            ],
+            "chain": "DESIDIA"
+          }
+        ],
+        "props": []
+      },
+      "start": 8.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "tense",
+        "camera": "push",
+        "scroll": 0,
+        "text": "Nadie puede *avanzar* con tanto peso.",
+        "fx": "dust",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.4,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "push"
+              },
+              {
+                "at": 0.7,
+                "act": "fall"
+              }
+            ],
+            "chain": "DESIDIA"
+          }
+        ],
+        "props": [
+          {
+            "kind": "wall",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 12.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "pull",
+        "scroll": 0,
+        "text": "Aprende la *regla* de oro del tiempo.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              },
+              {
+                "at": 0.5,
+                "act": "point"
+              }
+            ],
+            "bubble": "clock"
+          }
+        ],
+        "props": [
+          {
+            "kind": "hourglass",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 16.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Si toma *dos* minutos, hazlo ya.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              },
+              {
+                "at": 0.6,
+                "act": "walk",
+                "to": 0.5
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "hourglass",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0.2,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 21.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "build",
+        "camera": "push",
+        "scroll": 0,
+        "text": "Hacerlo al instante evita la *pesadez*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "look_up"
+              },
+              {
+                "at": 0.5,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "scale",
+            "x": 0.75,
+            "size": 1.0,
+            "at": 0.1,
+            "count": 1.0,
+            "dir": "right",
+            "labels": [
+              "PESO",
+              "ACCION"
+            ]
+          }
+        ]
+      },
+      "start": 25.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El ocupado regresa con nuevo *enfoque*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.2,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.45
+              },
+              {
+                "at": 0.6,
+                "act": "sit",
+                "to": 0.36
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 29.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "high",
+        "camera": "push",
+        "scroll": 0,
+        "text": "Resuelve cada mensaje de *inmediato*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.45,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type",
+                "to": 0.36
+              },
+              {
+                "at": 0.7,
+                "act": "point"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 33.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "high",
+        "camera": "follow",
+        "scroll": 0,
+        "text": "Despacha tareas sin dejar *rastros*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.45,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "carry"
+              },
+              {
+                "at": 0.4,
+                "act": "walk",
+                "to": 0.8
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 37.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "gym",
+        "mood": "high",
+        "camera": "pull",
+        "scroll": 0,
+        "text": "Su espacio queda limpio y *despejado*.",
+        "fx": "sparks",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.45,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              },
+              {
+                "at": 0.6,
+                "act": "dance"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 42.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "high",
+        "camera": "follow",
+        "scroll": 1.1,
+        "text": "Sin estorbos puedes *correr* veloz.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.4,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.2,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 46.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "La disciplina te lleva a la *meta*.",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.3,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run",
+                "to": 0.55
+              },
+              {
+                "at": 0.6,
+                "act": "jump"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "finish",
+            "x": 0.75,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 51.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "calm",
+        "camera": "pull",
+        "scroll": 0,
+        "text": "La acción *vence* a la pereza.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "EL OCUPADO",
+            "x": 0.5,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              },
+              {
+                "at": 0.6,
+                "act": "wave"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 55.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Regla de dos minutos: *actúa ya*.",
+        "sub": "No cargues lo que puedes resolver hoy",
+        "act": "celebrate"
+      },
+      "start": 59.5,
+      "duration": 3.5
+    }
+  ]
+}
