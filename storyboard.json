@@ -1,0 +1,354 @@
+{
+  "topic": "La imprenta de Gutenberg: cómo derrumbó 80% el precio de los libros",
+  "topic_id": "nf22",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Cómo Gutenberg hundió un 80% el precio del conocimiento",
+  "caption": "¿Tener información tan barata nos hace más sabios?\n\n¿Crees que la información barata nos hizo más inteligentes? 📚\n\nAntes de 1450 copiar un libro tomaba meses; en menos de 20 años su precio cayó 80% 📖⚙️",
+  "hashtags": [
+    "#historia",
+    "#gutenberg",
+    "#libros",
+    "#economia",
+    "#innovacion"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "crimson_slate",
+    "name": "Crimson Slate",
+    "bgTop": "#1c0e1c",
+    "bgBottom": "#4a152c",
+    "surface": "#2b1325",
+    "gridColor": "rgba(255,120,150,0.28)",
+    "glowColor": "rgba(255,90,110,0.20)",
+    "cubeColors": [
+      "#FF9F1C",
+      "#2EC4B6",
+      "#FF4D6D",
+      "#C77DFF"
+    ],
+    "accent": "#FF9F1C",
+    "win": "#2EC4B6",
+    "lose": "#FF4D6D",
+    "neutral": "#C77DFF",
+    "crash": "#FF3355",
+    "white": "#FFFFFF",
+    "muted": "#9CA3AF",
+    "ink": "#170912",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FF9F1C",
+    "subtitleBg": "rgba(24,9,18,0.56)",
+    "subtitleStyle": "pill",
+    "transition": "wipe"
+  },
+  "facts": [
+    {
+      "claim": "Johannes Gutenberg desarrolló la imprenta de tipos móviles en Maguncia hacia 1450",
+      "value": "1450",
+      "source_url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+    },
+    {
+      "claim": "En 1468 Giovanni Andrea Bussi reportó al papa Pablo II que el precio de los libros había caído cerca de 80%",
+      "value": "1468: caída del 80%",
+      "source_url": "https://www.britannica.com/biography/Johannes-Gutenberg"
+    },
+    {
+      "claim": "Estudios de historia económica hallan que ciudades europeas que adoptaron imprentas crecieron hasta 60% más rápido en el siglo siguiente",
+      "value": "60% mayor crecimiento urbano",
+      "source_url": "https://www.lse.ac.uk/economic-history"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PRIMER INTERNET",
+      "narration": "Antes de 1450, tener un libro equivalía a poseer un artículo de lujo extremo.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el primer internet",
+      "visual_tags": [
+        "imprenta",
+        "libros",
+        "historia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1450"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 4.928,
+      "start": 0.0,
+      "duration": 5.308
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "COPIADO A MANO",
+      "narration": "Cada ejemplar se transcribía a mano durante meses sobre cientos de pergaminos costosos.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for copiado a mano",
+      "visual_tags": [
+        "historia",
+        "tiempo",
+        "trabajo"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 5.458,
+      "audio_dur": 4.325,
+      "start": 5.308,
+      "duration": 4.605
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "GUTENBERG",
+      "narration": "Hacia 1450 en Maguncia, Johannes Gutenberg combinó tipos móviles de metal, tinta y prensa.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for gutenberg",
+      "visual_tags": [
+        "imprenta",
+        "gutenberg",
+        "engranajes"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 10.063,
+      "audio_dur": 5.865,
+      "start": 9.913,
+      "duration": 6.145
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESCALA REAL",
+      "narration": "Montar el molde era caro, pero cada copia adicional salía muchísimo más barata.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for escala real",
+      "visual_tags": [
+        "economia",
+        "industria",
+        "imprenta"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 16.208,
+      "audio_dur": 4.318,
+      "start": 16.058,
+      "duration": 4.598
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN 1468",
+      "narration": "Menos de dos décadas después, en 1468, el obispo Bussi escribió asombrado al papa.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for en 1468",
+      "visual_tags": [
+        "historia",
+        "libros",
+        "europa"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1468"
+      },
+      "data": {},
+      "audio_start": 20.806,
+      "audio_dur": 5.863,
+      "start": 20.656,
+      "duration": 6.143
+    },
+    {
+      "id": "s6",
+      "visual_mode": "full_chart",
+      "headline": "DESPLOME DE PRECIOS",
+      "narration": "Reportó que el precio de los libros ya había caído alrededor de un 80%.",
+      "sfx": "impact",
+      "type": "stat",
+      "data": {
+        "value": 80.0,
+        "prefix": "-",
+        "suffix": "%",
+        "decimals": 0,
+        "label": "% más baratos",
+        "raw": false
+      },
+      "audio_start": 26.949,
+      "audio_dur": 4.194,
+      "start": 26.799,
+      "duration": 4.475
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MONOPOLIO ROTO",
+      "narration": "El conocimiento dejó de pertenecer solo a palacios y monasterios cerrados.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for monopolio roto",
+      "visual_tags": [
+        "libros",
+        "libertad",
+        "historia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 31.424,
+      "audio_dur": 3.904,
+      "start": 31.274,
+      "duration": 4.183
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CIENCIA Y DEBATE",
+      "narration": "Mapas, tratados científicos e ideas nuevas empezaron a viajar por toda Europa.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for ciencia y debate",
+      "visual_tags": [
+        "mapa",
+        "ciencia",
+        "europa"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 35.607,
+      "audio_dur": 4.327,
+      "start": 35.457,
+      "duration": 4.607
+    },
+    {
+      "id": "s9",
+      "visual_mode": "full_chart",
+      "headline": "IMPACTO URBANO",
+      "narration": "Estudios económicos hallan que las ciudades con imprenta crecieron hasta 60% más rápido.",
+      "sfx": "riser",
+      "type": "stat",
+      "data": {
+        "value": 60.0,
+        "prefix": "+",
+        "suffix": "%",
+        "decimals": 0,
+        "label": "% más crecimiento",
+        "raw": false
+      },
+      "audio_start": 40.214,
+      "audio_dur": 5.095,
+      "start": 40.064,
+      "duration": 5.545
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL VERDADERO CAMBIO",
+      "narration": "Bajar el costo de copiar información desató el Renacimiento y la ciencia moderna.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el verdadero cambio",
+      "visual_tags": [
+        "idea",
+        "progreso",
+        "historia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 45.759,
+      "audio_dur": 4.014,
+      "start": 45.609,
+      "duration": 4.294
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ECO ACTUAL",
+      "narration": "Cada vez que el costo de distribuir conocimiento cae, el mundo cambia de era.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for eco actual",
+      "visual_tags": [
+        "internet",
+        "tecnologia",
+        "progreso"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 50.053,
+      "audio_dur": 3.977,
+      "start": 49.903,
+      "duration": 4.426
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Abaratar el acceso a las ideas transforma civilizaciones. Guárdalo y comenta qué opinas.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "imprenta",
+        "historia",
+        "libros"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "data": {},
+      "audio_start": 54.479,
+      "audio_dur": 5.429,
+      "start": 54.329,
+      "duration": 5.71
+    },
+    {
+      "narration": "Sé honesto: ¿crees que tener información tan barata nos hace más sabios? Te leo.",
+      "headline": "¿Tener información tan barata nos hace más sabios?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 60.189,
+      "audio_dur": 5.135,
+      "start": 60.039,
+      "duration": 6.485
+    }
+  ],
+  "cta_question": "¿Tener información tan barata nos hace más sabios?",
+  "tts_engine": "edge-tts",
+  "duration": 66.52
+}
