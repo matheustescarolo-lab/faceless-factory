@@ -22,6 +22,9 @@ Si la frase dice "le llego un mensaje" -> phone_chat. "La llamo once veces" -> p
 minutos" -> map_route "40 min". "El barco choco con el iceberg" -> V_sim (sea) con el barco, el iceberg y explode/vanish.
 "El taxi la siguio por la ciudad" -> V_sim (street) con dos actores. "Asi se fabrica" -> V_flow. "1 de cada 10" -> V_icons.
 "Un Formula 1" -> illustration con motion drive.
+Las ilustraciones SIGUEN la explicacion paso a paso, una pieza distinta por frase. Ejemplo "como funciona el kit de arrastre
+de una moto": "sport motorcycle side view" -> "motorcycle front sprocket gear" -> "motorcycle rear sprocket with teeth" ->
+"metal roller chain links close-up" -> "worn chain and sprocket set". Nunca la misma imagen (ni casi la misma) dos veces.
 
 Reglas:
 1. Devuelve SOLO JSON: {{"id": "{id}", "scenes": [ [visual, visual?], ... ]}} con EXACTAMENTE {n} elementos (uno por escena, en orden).
@@ -145,6 +148,18 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
                 continue
             good.append(v)
         out.append(good)
+    subs = []   # ilustraciones repetidas: la misma pieza dos veces no cuenta nada nuevo
+    STOP = {"a", "an", "the", "of", "with", "and", "on", "in", "view", "side", "front", "close", "up", "low", "poly", "3d", "isolated"}
+    for i, g in enumerate(out):
+        for v in g:
+            if v["template"] != "illustration":
+                continue
+            w = {x for x in re.findall(r"[a-z]+", str((v.get("params") or {}).get("subject", "")).lower()) if x not in STOP}
+            for j, w2 in subs:
+                if w and w2 and len(w & w2) / len(w | w2) >= 0.6:
+                    errs.append(f"escena {i}: la ilustracion repite la de la escena {j}; usa otra pieza u objeto distinto del tema")
+                    break
+            subs.append((i, w))
     flat = [v["template"] for g in out for v in g]
     if flat and flat.count("icon_card") > 1:
         errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por V_sim, V_flow o illustration")
