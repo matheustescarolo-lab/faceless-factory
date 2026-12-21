@@ -383,7 +383,9 @@ def rules(beat: dict) -> list[str]:
     for pr in P["props"]:
         if pr["kind"] in ("chart", "house", "car", "scale", "piggy", "plant") and sc in ("stairs", "mountain", "podium"):
             fixed.append(f"{pr['kind']} en {sc}: fuera (el monito sube y lo taparia)"); continue
-        if pr["kind"] == "wall" and sc in ("office", "bedroom", "bank", "gym", "podium", "stairs"):
+        if pr["kind"] not in ("chart", "coins", "bills", "money_rain") and sc in ("office", "bedroom"):
+            fixed.append(f"{pr['kind']} en {sc}: fuera (se encima con los muebles)"); continue
+        if pr["kind"] == "wall" and sc in ("office", "bedroom", "bank", "gym", "podium", "stairs", "mountain"):
             fixed.append(f"muro dentro de {sc}: fuera (atraviesa los muebles)"); continue
         if pr["kind"] == "boulder" and not pushes:
             fixed.append("roca sin nadie que la empuje: fuera"); continue
@@ -677,6 +679,40 @@ un monito que no hace lo que dice el texto, una escena vacia o que no se entiend
 VFIELD = """- imagen: mirando los 2 cuadros de ese beat, ¿se entiende lo que dice el texto y se ve limpio? Lista en "fallas" cada
   problema visual concreto que veas (vacio si no hay).
 """
+EYE = """Mira esta hoja: son 2 cuadros REALES de cada beat de un Short de monitos (rotulados BEAT 0, BEAT 1...). Olvida la
+intencion del guion: solo cuenta lo que se VE. Para CADA beat contesta:
+- "muestra": ¿un espectador que solo ve los cuadros entiende lo que dice el texto? "si" o "no".
+- "falta": si es "no", que cosa concreta del texto no aparece (ej. "el texto dice muro y no hay muro").
+- "fallas": problemas visuales concretos: algo flotando o atravesando muebles o el piso, objetos encimados o tapando a un
+  monito o un texto, algo cortado en el borde, iconos amontonados, un monito haciendo algo absurdo para el lugar.
+Textos de cada beat:
+{texts}
+Se estricto: un ojo de editor profesional. Devuelve SOLO JSON:
+{{"beats": [{{"i": 0, "muestra": "si|no", "falta": "", "fallas": ["..."]}}, ...uno por CADA beat...]}}"""
+
+
+def eye(img: bytes, beats: list[dict]) -> list[tuple[int, str]]:
+    """Revision solo visual (otra llamada, sin el guion): devuelve [(beat, problema)]."""
+    from google.genai import types
+    texts = "\n".join(f"BEAT {i}: «{b['params'].get('text', '')}»" for i, b in enumerate(beats))
+    r = parse_json_loose(gemini_generate([types.Part.from_bytes(data=img, mime_type="image/jpeg"), EYE.format(texts=texts)],
+                                         temperature=0.1))
+    out = []
+    for row in r.get("beats") or []:
+        try:
+            i = int(row.get("i"))
+        except Exception:
+            continue
+        if not 0 <= i < len(beats):
+            continue
+        if _plain(row.get("muestra", "")).startswith("no"):
+            out.append((i, "no se ve lo que dice el texto: " + str(row.get("falta", ""))[:120]))
+        for f in row.get("fallas") or []:
+            if isinstance(f, str) and f.strip():
+                out.append((i, "falla visual: " + f[:120]))
+    return out
+
+
 FIELDS = ("texto", "lugar", "objetos", "continuidad", "ritmo")
 _ENG: list = []
 
@@ -829,11 +865,25 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
             log(STAGE, f"  [visual] beat {v}")
         g["alerts"] = [f"[{k}] {i}: {m}" for i, k, m in alerts][:20]
         g["rounds"] = rnd + 1
+        seen_by_eye = []
+        if img:
+            try:
+                seen_by_eye = eye(img, beats)
+            except Exception as e:
+                log(STAGE, f"ojo sin respuesta: {str(e)[:120]}")
+        if seen_by_eye:   # lo que el ojo ve baja la nota y entra como alerta para que la siguiente ronda lo arregle
+            miss = sum(1 for _, m in seen_by_eye if m.startswith("no se ve"))
+            fails = len(seen_by_eye) - miss
+            g["score"] = round(max(0.0, min(g["score"], 9.2 - 0.6 * miss - 0.35 * fails)), 1)
+            g["visual"] = (g.get("visual", []) + [f"{i}: {m}" for i, m in seen_by_eye])[:16]
+            for i, m in seen_by_eye[:6]:
+                log(STAGE, f"  [ojo] beat {i}: {m}")
+            log(STAGE, f"  nota con el ojo: {g['score']}")
         if best is None or g["score"] > best[0]["score"]:
             best = (g, copy.deepcopy(beats))
         if (g["score"] >= 8.5 and not g["hard"]) or rnd == rounds:
             break
-        fixed, lost = 0, []
+        fixed, lost = 0, [(i, "DURA", m) for i, m in seen_by_eye]
         for f in r.get("fixed") or []:
             try:
                 i = int(f.get("i"))
