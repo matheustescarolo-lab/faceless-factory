@@ -18,3 +18,4 @@ __pycache__/
 renderer/public/work/
 renderer/out/
 .remotion/
+render/

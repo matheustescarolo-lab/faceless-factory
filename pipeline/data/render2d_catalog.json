@@ -209,16 +209,32 @@
     "color": "orange|red|green|blue"
    }
   },
-  "monito": {
-   "desc": "ESCENA ANIMADA con monitos (stickman) que ACTUAN lo que dice la frase, en un lugar. Es la plantilla principal: personas que compran, ahorran, se endeudan, trabajan, esperan, ganan, pierden, piensan, corren, suben. 1-3 monitos con etiqueta corta (quien es: 'TU', 'EL BANCO', 'INVERSOR', 'TOMAS'). Sin texto en pantalla (los subtitulos ya estan).",
+  "V_sim": {
+   "desc": "RECREACION ANIMADA (la mas atractiva): vehiculos, barcos, aviones o personas (iconos) que recorren rutas sobre una calle de noche vista desde arriba, el mar, el cielo o un radar, con eventos (explota, ondas, desaparece, etiqueta, destello, se detiene) y reloj opcional. Para todo lo que se MUEVE, viaja, llega, persigue, choca, se hunde o desaparece.",
    "params": {
-    "scene": "track|gym|city|rain|bedroom|office|stairs|mountain|void|podium|bank|custom",
-    "set": "solo si scene=custom: {look: day|dusk|night|indoor_warm|indoor_cool|dark|beach|snow, skyline: city|hills|trees|none, light: sun|moon|lamp|window|none, objects: [2-3 iconos DISTINTOS del catalogo que digan donde estamos: {icon, x 0-1, layer back|front}]}",
-    "mood": "calm|low|build|tense|high",
-    "camera": "static|push|pull|follow|pan",
-    "fx": "none|rain|dust|sparks|confetti|snow",
-    "actors": "[{id, label (1-2 palabras), color white|red|orange|green|blue|gold|gray|purple, x 0.15-0.85, hold: phone|box|money|coins|bag|can|book|card|cart (opcional), chain: 'PALABRA' (bola con cadena al tobillo: deuda, vicio; opcional), bubble: 'icono' (globo de pensamiento: lo que desea o imagina; opcional), timeline: [{at 0-1, act: idle|walk|run|sprint|tired|climb|push|carry|sit|type|phone|sleep|kneel|crouch|lift|celebrate|jump|fall|point|wave|think|look_up|sad|give|count|shrug|stress|dance|water|read, to: 0.15-0.85 opcional (camina hasta ahi)}]}]",
-    "props": "opcional, max 3: [{kind: coins|bills|chart|boulder|wall|money_rain|plant|piggy|house|car|hourglass|scale, x 0.1-0.9, at 0-1, count 0.3-1.5, dir: up|down (left|right en balanza), labels: ['a','b'] solo balanza, money: true (planta con monedas)}]"
+    "bg": "street|sea|sky|radar",
+    "actors": "[{id, icon: car-side|truck|bus|taxi|motorcycle|bicycle|person-walking|person-running|ship|sailboat|plane|helicopter|rocket|train, label (1-2 palabras), color, path: [[x,y]...] 2-5 puntos de 0 a 1 (x izq-der, y arriba-abajo), start 0-1, end 0-1}] max 3",
+    "events": "[{at 0-1, type: explode|ping|vanish|label|flash|stop, actor: id o where: [x,y], text corto opcional}] max 3",
+    "places": "[{at: [x,y], icon, label}] max 3, opcional",
+    "clock": "['HH:MM','HH:MM'] opcional, SOLO si la hora sale en el guion"
+   }
+  },
+  "V_flow": {
+   "desc": "PROCESO ANIMADO de arriba hacia abajo: 2 a 4 pasos con icono que aparecen en orden, unidos por flechas que se dibujan; el ultimo se enciende. Para explicar COMO funciona algo o la cadena de causas.",
+   "params": {
+    "title": "titulo corto opcional",
+    "steps": "[{icon, text (max 6 palabras), sub opcional}] 2 a 4",
+    "color": "orange|red|blue|green"
+   }
+  },
+  "V_icons": {
+   "desc": "Cuadricula de iconos que se llena contando y al final una parte se pinta de rojo. Para cantidades de gente o cosas y proporciones ('1 de cada 10', '239 pasajeros').",
+   "params": {
+    "icon": "person|ship|house|car-side|plane|tree|building...",
+    "total": "cifra textual de la narracion",
+    "highlight": "cifra textual a resaltar (opcional)",
+    "label": "que son",
+    "highlight_label": "que significa lo resaltado (opcional)"
    }
   }
  },
