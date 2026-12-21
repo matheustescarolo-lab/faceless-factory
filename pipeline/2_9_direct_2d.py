@@ -42,7 +42,7 @@ Reglas:
 10. illustration: ilustracion low poly generada de un objeto, vehiculo, animal, edificio, herramienta o lugar CONCRETO de la
    frase; si la frase es abstracta, elige el objeto concreto que la representa (precio que cae -> "old leather books stacked
    on a wooden table"; conocimiento -> "medieval printing press with paper sheets"). "subject" en ingles y muy visual, "icon" de
-   respaldo y "motion" (drive vehiculos, drop si cae, spin, zoom, float). Entre 7 y 10 por video, objetos distintos; nunca
+   respaldo y "motion" (drive vehiculos, drop si cae, spin, zoom, float). Entre 7 y 12 por video, objetos distintos; nunca
    personas especificas, caras, texto ni logos/marcas.
 11. La primera escena es el gancho: el visual mas impactante y con mas movimiento de la historia (V_sim, illustration o phone)."""
 
@@ -150,8 +150,8 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
         errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por V_sim, V_flow o illustration")
     if flat and flat.count("illustration") < min(7, len(flat) // 3):
         errs.append(f"solo {flat.count('illustration')} illustration; pide entre 7 y 10 (objetos concretos distintos de las frases)")
-    if flat.count("illustration") > 10:
-        errs.append(f"{flat.count('illustration')} illustration; maximo 10 (solo se generan 10). Cambia las de menos peso por phone_*, map_*, house_night, street_car o V_sim")
+    if flat.count("illustration") > 12:
+        errs.append(f"{flat.count('illustration')} illustration; maximo 12 (solo se generan 12). Cambia las de menos peso por phone_*, map_*, house_night, street_car o V_sim")
     for tp, mx in (("V_flow", 1), ("V_icons", 1), ("big_number", 2)):
         if flat.count(tp) > mx:
             errs.append(f"usaste {tp} {flat.count(tp)} veces; maximo {mx}. Cambia las de menos peso por V_sim, phone_*, map_* o illustration")
@@ -208,6 +208,13 @@ def main() -> int:
         except Exception as e:
             log(STAGE, f"intento {attempt + 1} fallo: {str(e)[:150]}")
     best = best[1] if best else None
+    if best:   # tope duro: solo se generan 12 imagenes; las que sobran (repartidas) se vuelven la plantilla animada mas cercana
+        ill = [(i, k) for i, g in enumerate(best) for k, v in enumerate(g) if v["template"] == "illustration"]
+        for i, k in ill[12:]:
+            v = best[i][k]
+            best[i][k] = {"template": "icon_card", "params": {"icons": [v.get("params", {}).get("icon") or "lightbulb"]}}
+        if len(ill) > 12:
+            log(STAGE, f"{len(ill)} ilustraciones pedidas: se quedan 12")
     if not best or not any(best):
         log(STAGE, "sin shots 2D, build_job usara iconos automaticos")
         return 0

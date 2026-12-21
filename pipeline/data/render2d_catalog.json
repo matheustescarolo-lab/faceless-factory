@@ -200,7 +200,7 @@
    }
   },
   "illustration": {
-   "desc": "Ilustracion low poly GENERADA A PEDIDO de un objeto, vehiculo, animal, edificio o lugar CONCRETO que la frase menciona y que no es un icono generico (coche de Formula 1, tulipan, barco portacontenedores, piramide de Egipto, lingote de oro, Torre Eiffel). Entre 7 y 10 por video (es lo mas visual). Un solo objeto, sin texto.",
+   "desc": "Ilustracion low poly GENERADA A PEDIDO de un objeto, vehiculo, animal, edificio o lugar CONCRETO que la frase menciona y que no es un icono generico (coche de Formula 1, tulipan, barco portacontenedores, piramide de Egipto, lingote de oro, Torre Eiffel). Entre 7 y 12 por video (es lo mas visual). Un solo objeto, sin texto.",
    "params": {
     "subject": "descripcion visual EN INGLES del objeto (ej. 'red Formula 1 race car, side view')",
     "icon": "icono de respaldo del catalogo",
