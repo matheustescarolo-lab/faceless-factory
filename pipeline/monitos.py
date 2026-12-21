@@ -16,83 +16,113 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import WORK, gemini_generate, load_json, log, parse_json_loose, save_json  # noqa: E402
+from common import ROOT, WORK, gemini_generate, load_json, log, parse_json_loose, save_json  # noqa: E402
 
 STAGE = "monitos"
 QF = WORK / "monitos_queue.json"
 JOB = WORK / "monitos_job"
 SCENES = ["track", "gym", "city", "rain", "bedroom", "office", "stairs", "mountain", "void", "podium", "bank", "custom"]
 ICONS = set("""store shop cart-shopping basket-shopping house house-chimney building city hospital school graduation-cap building-columns landmark church industry warehouse tree tree-city mountain umbrella-beach sun moon cloud cloud-rain snowflake car car-side bus taxi truck motorcycle bicycle plane ship sailboat train-subway anchor fish dog cat horse cow piggy-bank money-bill-wave coins sack-dollar wallet credit-card receipt chart-line chart-column arrow-trend-up arrow-trend-down briefcase laptop computer desktop mobile-screen tv gamepad couch bed bath chair table lightbulb clock hourglass calendar book book-open newspaper envelope phone gift cake-candles mug-hot utensils burger pizza-slice wine-glass champagne-glasses gem crown trophy medal flag rocket fire bolt skull ghost heart heart-crack star hammer wrench screwdriver-wrench toolbox seedling leaf apple-whole lock key shield door-open door-closed stairs road signs-post traffic-light gas-pump bag-shopping shirt glasses dumbbell person-running stethoscope pills syringe brain scale-balanced handcuffs gavel ticket film music guitar camera microphone""".split())
+ICONS |= set("""atom flask dna microscope satellite satellite-dish earth-americas globe oil-well tractor train robot microchip virus tooth wheat-awn building-wheat hand-holding-dollar handshake magnifying-glass bitcoin-sign dice bomb scroll ranking-star money-bill-trend-up jar droplet eye face-smile face-sad-tear face-angry face-surprise thumbs-up thumbs-down triangle-exclamation question location-dot volcano water wind tornado bridge tower-observation monument landmark-dome dragon user users person person-dress baby people-roof percent chart-pie file-invoice-dollar file-signature lock-open shield-halved hourglass-half box server""".split())   # escenarios de ciencia, historia y tecnologia (Shorts con voz)
 LOOKS = ["day", "dusk", "night", "indoor_warm", "indoor_cool", "dark", "beach", "snow"]
 ACTS = ["idle", "walk", "run", "sprint", "tired", "climb", "push", "carry", "sit", "type", "phone", "sleep", "kneel", "crouch",
-        "lift", "celebrate", "jump", "fall", "point", "wave", "think", "look_up", "sad"]
-PROPS = ["coins", "chart", "boulder", "wall", "finish", "money_rain"]
-HOLDS = ["phone", "box", "money", "coins", "bag"]
+        "lift", "celebrate", "jump", "fall", "point", "wave", "think", "look_up", "sad",
+        "give", "count", "shrug", "stress", "dance", "water", "read"]
+PROPS = ["coins", "bills", "chart", "boulder", "wall", "finish", "money_rain", "plant", "piggy", "house", "car", "hourglass", "scale"]
+HOLDS = ["phone", "box", "money", "coins", "bag", "can", "book", "card", "cart"]
+TEMAS = ["dinero", "inversion", "habitos", "productividad", "mentalidad", "trabajo y carrera", "negocios", "consumo y deudas",
+         "tiempo", "decisiones"]
+FORMAS = ["dos vidas comparadas", "viaje del heroe (cae y se levanta)", "una regla en 3 pasos", "antes y despues",
+          "mito vs realidad", "un error comun y su solucion", "la trampa (parece buena idea y no lo es)", "cuenta regresiva / el tiempo"]
+VOCAB = """LO UNICO QUE EL MOTOR SABE DIBUJAR (todo lo demas NO existe):
+- monitos (stickman) con etiqueta de color que: caminan, corren, suben escaleras o montaña, empujan una roca o un carrito de super,
+  cargan una caja, se sientan y teclean en una oficina, duermen en una cama, miran el celular, se caen, se arrodillan, celebran,
+  bailan, saltan, piensan, se estresan (manos a la cabeza), se encogen de hombros, dan algo a otro, cuentan dinero, riegan,
+  leen un libro, levantan pesas (solo gym), señalan, saludan.
+- en la mano: celular, caja, billetes, monedas, bolsa de compras, regadera, libro, tarjeta, carrito de super.
+- una BOLA CON CADENA amarrada al tobillo con una palabra (DEUDA, VICIO, CREDITO...): la carga que lo frena.
+- un GLOBO DE PENSAMIENTO con un icono (lo que desea, teme o imagina: un coche, una casa, un avion, un trofeo...).
+- objetos animados: pila de monedas que crece, fajos de billetes que se apilan, grafica que sube o baja, roca, muro, meta,
+  lluvia de billetes, PLANTA que crece hasta arbol (con monedas si es de dinero), ALCANCIA que se llena (o se rompe),
+  CASA que se construye, COCHE que llega o se va, RELOJ DE ARENA que se vacia, BALANZA que se inclina con 2 etiquetas.
+- lugares: pista de carreras, gym, ciudad, lluvia, cuarto, oficina, escaleras, montaña, podio, banco, fondo negro con foco,
+  o un lugar armado con 2-4 iconos (tienda, casa, hospital, escuela, playa, super, fabrica, restaurante...).
+NO existen: sombras o monstruos que crecen, bolas de nieve, redes, cuerdas, mariposas, globos de aire, bloques, maquinas,
+construir cosas (salvo la casa), transformaciones, animales que actuan, mas de 3 personajes."""
 FX = ["none", "rain", "dust", "sparks", "confetti", "snow"]
 MOODS = ["calm", "low", "build", "tense", "high"]
 CAMS = ["static", "push", "pull", "follow", "pan"]
 COLORS = ["white", "red", "orange", "green", "blue", "gold", "gray", "purple"]
 
 IDEAS = """Eres creador de un canal de Shorts de animacion con monitos (stickman) SIN VOZ, solo musica y textos cortos
-(60-70 segundos). Los formatos que mas retienen en este estilo son: METAFORAS con personajes-concepto con etiqueta
-("INTERES COMPUESTO" vs "AHORRO EN EL COLCHON", "DEUDA" que jala al heroe, "PACIENCIA" vs "PRISA"), COMPARACIONES de dos
-vidas ("el que invierte su salario" vs "el que lo gasta", "TU YO DE 20" vs "TU YO DE 60"), REGLAS explicadas con una historia
-(regla del 50/30/20, pagate primero, fondo de emergencia, la regla del 72), MOTIVACION (disciplina vs talento, empezar de
-cero, levantarse despues de caer) e INFORMATIVOS simples (como funciona la bolsa, que es la inflacion, por que suben las
-acciones, que es un ETF). {trends}
-Mezcla los 5 tipos. Historias originales, contadas a nuestra manera (no copies escenas de otros canales).
-IMPORTANTE: el motor SOLO sabe dibujar monitos con etiqueta que caminan, corren, suben escaleras o montaña, empujan una
-roca, cargan una caja, se sientan en una oficina, duermen, se caen, celebran; props: monedas, grafica que sube, roca, muro,
-meta, lluvia de billetes; y escenarios (pista, gym, ciudad, lluvia, cuarto, oficina, escalera, montaña, podio, banco) o
-un lugar armado con iconos (tienda, casa, hospital, escuela, playa...). Cada idea se tiene que poder contar SOLO con eso:
-nada de construir cosas, bloques, maquinas, transformaciones ni objetos especiales.
-Ya hechos: {done}
-Propon {n} ideas NUEVAS y variadas. Devuelve SOLO JSON: {{"ideas": [{{"id": "slug-corto", "idea": "la historia en 2 frases",
-"arc": "inicio / desarrollo / final", "type": "metafora|comparacion|regla|motivacion|informativo", "hero": true|false}}]}}"""
+(60-70 segundos). Funcionan las historias CONCRETAS de la vida diaria que cualquiera reconoce (el que compra a meses sin
+intereses, el que pospone la alarma, el que pide prestado para presumir, el que ahorra poquito cada semana) contadas con
+personajes-concepto con etiqueta (AHORRO, DEUDA, PACIENCIA, PRISA...). {trends}
+
+{vocab}
+
+Cada idea se tiene que poder contar SOLO con eso. La accion principal tiene que ser algo que el motor dibuja (ver arriba);
+si tu idea necesita algo de la lista de "NO existen", descartala tu mismo.
+VARIEDAD (obligatoria): temas posibles {temas}; formas posibles {formas}.
+Los ultimos videos fueron: {done}
+No repitas el tema ni la forma de los ultimos 3, ni la idea de ninguno. Mezcla temas: no todo es "ahorrador vs gastador".
+Propon {n} ideas NUEVAS. Devuelve SOLO JSON: {{"ideas": [{{"id": "slug-corto", "idea": "la historia en 2 frases",
+"arc": "inicio / desarrollo / final", "tema": "uno de los temas", "forma": "una de las formas",
+"type": "metafora|comparacion|regla|motivacion|informativo", "hero": true|false,
+"lugares": ["2-4 lugares concretos de la lista"], "objetos": ["los objetos animados o acciones clave que la cuentan"]}}]}}"""
 
 STORY = """Escribe el guion visual de un Short vertical de MONITOS animados, SIN VOZ (solo musica y texto en pantalla).
 IDEA: {idea}
 ARCO: {arc}
 
+{vocab}
+
 Reglas de historia:
 - 13 a 17 beats; cada beat dura 3 a 5.5 s; total 58 a 72 s (el video debe sentirse COMPLETO, sin prisa).
 - Beat 1 = GANCHO: el texto mas intrigante ("Dos personas ganan lo mismo...") y ya hay accion.
 - INICIO (2-3 beats): presenta a los personajes-concepto con su etiqueta. DESARROLLO (3-5): conflicto, prueba, caida o
-  tentacion; el esfuerzo se nota (lluvia, cansancio, empujar, levantar, subir). FINAL (2-3): giro y resultado claro.
+  tentacion; el esfuerzo se nota (lluvia, cansancio, empujar, cargar, subir, bola con cadena). FINAL (2-3): giro y resultado claro.
   {hero}
-- INFORMATIVO/REGLA/COMPARACION: explica con la historia (un beat por idea) y usa props "chart" (crece), "coins" o
-  "money_rain" para mostrar dinero. Si usas cifras, que sean ejemplos redondos y marcados ("ejemplo: 10% al año") o datos muy
-  conocidos; nada inventado como si fuera dato real.
+- LUGARES: maximo 4 lugares distintos en todo el video y cada lugar dura AL MENOS 2 beats seguidos (la historia avanza
+  dentro del lugar: alguien llega, pasa algo, reacciona). Nada de saltar de lugar en cada beat.
+- MOVIMIENTO: en cada beat alguien hace algo que se mueve (camina hasta un sitio con "to", corre, empuja, cae, riega,
+  celebra...) o algo crece/llega (planta, monedas, casa, coche, grafica). Nadie se queda parado sin razon.
+- CADA beat muestra LITERALMENTE su texto con el vocabulario de arriba: comprar = bolsa o carrito en una tienda; ahorrar =
+  alcancia, monedas o banco; deuda/credito/vicio = BOLA CON CADENA ("chain") o roca; crecer/interes = planta que crece,
+  grafica o monedas; tiempo = reloj de arena; desear/soñar = globo de pensamiento ("bubble"); comparar = balanza;
+  trabajar = oficina; ganar = celebra, baila, podio o confetti; perder = cae, se estresa o se arrodilla.
+- INFORMATIVO/REGLA/COMPARACION: un beat por idea. Si usas cifras, que sean ejemplos redondos y marcados ("ejemplo: 10% al
+  año") o datos muy conocidos; nada inventado como si fuera dato real.
 - Ultimo beat: template "S_title" con la moraleja (max 8 palabras) y "sub" opcional (2a linea corta).
 - "text" de cada beat: max 9 palabras y max 3 renglones de 17 caracteres, español neutro, *palabra* clave entre
   asteriscos (1 por texto). Que se entienda sin voz. Nombra a cada personaje con la palabra de su etiqueta, en
   minusculas y con articulo ("el gastador", nunca "GASTADOR" ni un sinonimo como "el derrochador").
-- Lo que dice el texto se tiene que VER: comprar/gastar = "hold": "bag" o una tienda "custom"; ahorrar = "coins",
-  alcancia o banco; deuda = carga una caja, empuja una roca o cae; crecer = "chart"; trabajar = office; ganar = celebrate,
-  podium o confetti. Si un beat solo tiene a alguien caminando sin objeto, el espectador no entiende nada.
 - Continuidad: el mismo personaje conserva id, etiqueta y color en todos los beats. Max 3 personajes por beat.
-- Cada beat MUESTRA literalmente lo que dice su texto (si dice "colapsa", algo cae; si dice "sube", alguien sube).
-  Los objetos tienen sentido con la escena (nada de pesas en una montaña). Sin años ni fechas en textos ni titulo.
+  Sin años ni fechas en textos ni titulo.
 - Mood guia la musica y la luz: empieza calm/low, sube a build/tense, climax "high" en el resultado, cierra calm.
 
 Formato de cada beat S_beat ("params"):
   scene: {scenes}
   mood: {moods}   camera: {cams}   scroll: 0 (quieto) a 1.4 (el mundo pasa mientras corren en su lugar)
   text: "..."   fx: {fx}
-  actors: [{{"id": "a", "label": "ETIQUETA (1-2 palabras)", "color": {colors}, "x": 0.1-0.9, "face": "left|right" (opcional),
+  actors: [{{"id": "a", "label": "ETIQUETA (1-2 palabras)", "color": {colors}, "x": 0.15-0.85, "face": "left|right" (opcional),
             "size": 0.8-1.2, "speed": 0.6-1.4, "place": 1|2|3 (solo podium), "hold": {holds} (opcional),
-            "timeline": [{{"at": 0-1, "act": {acts}, "to": 0.1-0.9 (opcional, se mueve hasta ahi)}}]}}]
-  props (opcional): [{{"kind": {props}, "x": 0-1, "size": 0.6-1.4, "at": 0-1, "count": 0.3-1.5}}]
+            "chain": "PALABRA de max 8 letras" (opcional, bola con cadena), "bubble": "icono" (opcional, globo de pensamiento),
+            "timeline": [{{"at": 0-1, "act": {acts}, "to": 0.15-0.85 (opcional: camina hasta ahi y luego hace la accion)}}]}}]
+  props (opcional, max 3): [{{"kind": {props}, "x": 0.1-0.9, "size": 0.6-1.3, "at": 0-1, "count": 0.3-1.5,
+            "dir": "up|down" (grafica/alcancia: down = baja/se rompe; coche: down = se va; balanza: "left|right" = lado que pesa),
+            "labels": ["2 palabras cortas"] (solo balanza), "money": true (planta con monedas), "color": color (coche)}}]
 Movimiento natural: casi siempre "walk"; "run"/"sprint" solo en carreras o persecuciones (pista o calle). Para que alguien
-llegue a un lugar usa "to" (camina hasta ahi). En track/city/rain el que va primero en "actors" es el protagonista: la camara
-lo sigue y el fondo avanza a su paso. "sit"/"type" van en office (se sienta en su silla frente a la computadora).
-ESCENARIO NUEVO ("custom"): si ningun escenario fijo encaja (supermercado, hospital, escuela, playa, casa, banco de
-la calle, fabrica, parque...), usa scene "custom" con "set": {{"look": {looks}, "skyline": "city|hills|trees|none",
-"light": "sun|moon|lamp|window|none", "objects": [{{"icon": uno de [{icons}], "x": 0-1, "size": 0.5-2,
-"color": opcional, "layer": "back|front"}}] (2-6 objetos que digan claramente DONDE estamos)}}.
-Ideas de puesta: pista = competencia; gym = esfuerzo en soledad; rain = momento duro; bedroom = despertar temprano o flojera;
-office = trabajo/estudio de noche; stairs = progreso paso a paso; mountain = meta lejana; bank = dinero; podium = resultado;
-void = reflexion. Con scroll>0 los que corren se quedan en su lugar y el mundo pasa.
+llegue a un lugar usa "to". En track/city/rain el que va primero en "actors" es el protagonista: la camara lo sigue y el fondo
+avanza a su paso. "sit"/"type" van en office; "sleep" en bedroom; "lift" en gym; "water" junto a una planta (hold "can").
+Deja espacio: monitos y objetos separados (diferencia de x >= 0.25); los objetos grandes (casa, coche, planta, balanza) a un
+lado, no encima de un monito.
+ESCENARIO NUEVO ("custom"): si ningun escenario fijo encaja usa scene "custom" con "set": {{"look": {looks},
+"skyline": "city|hills|trees|none", "light": "sun|moon|lamp|window|none", "objects": [{{"icon": uno de [{icons}], "x": 0-1,
+"size": 0.6-1.3, "color": opcional, "layer": "back|front"}}] (2-3 iconos DISTINTOS que digan donde estamos, en los lados;
+no pongas iconos de dinero de adorno: el dinero se muestra con objetos animados)}}.
+Ideas de puesta: pista = competencia; gym = esfuerzo; rain = momento duro; bedroom = despertar o flojera; office = trabajo;
+stairs = progreso paso a paso; mountain = meta lejana; bank = dinero; podium = resultado; void = reflexion.
 
 Devuelve SOLO JSON:
 {{"title": "titulo para YouTube (max 70 caracteres, con gancho)", "caption": "1-2 frases + pregunta al publico",
@@ -105,7 +135,7 @@ def ensure_queue() -> dict:
     q = load_json(QF, {"items": []})
     if sum(1 for i in q["items"] if i.get("status") == "pending") >= 3:
         return q
-    done = ", ".join(i["idea"][:60] for i in q["items"][-25:])
+    done = "\n".join(f"- [{i.get('tema', '?')} / {i.get('forma', '?')}] {i['idea'][:70]}" for i in q["items"][-25:])
     trends = ""
     try:   # que Gemini vea que metaforas y comparaciones animadas funcionan hoy (si hay cuota de busqueda)
         sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -120,13 +150,18 @@ def ensure_queue() -> dict:
         log(STAGE, f"sin tendencias: {str(e)[:100]}")
     for k in range(3):
         try:
-            r = parse_json_loose(gemini_generate(IDEAS.format(n=10, done=done or "ninguno", trends=trends), temperature=0.95))
+            r = parse_json_loose(gemini_generate(IDEAS.format(n=10, done=done or "ninguno", trends=trends, vocab=VOCAB,
+                                                              temas=", ".join(TEMAS), formas="; ".join(FORMAS)), temperature=0.95))
             have = {i["id"] for i in q["items"]}
             for it in r.get("ideas", []):
                 sid = re.sub(r"[^a-z0-9-]", "", str(it.get("id", "")).lower())[:40]
+                bad = re.findall(BANNED, _plain(it.get("idea", "") + " " + it.get("arc", "")))
+                if bad:
+                    log(STAGE, f"idea descartada (no se puede dibujar: {', '.join(sorted(set(bad)))}): {it.get('idea', '')[:80]}")
+                    continue
                 if sid and sid not in have and it.get("idea"):
                     q["items"].append({"id": sid, "idea": it["idea"], "arc": it.get("arc", ""), "hero": bool(it.get("hero")),
-                                       "type": it.get("type", ""),
+                                       "type": it.get("type", ""), "tema": it.get("tema", ""), "forma": it.get("forma", ""),
                                        "status": "pending", "added": dt.date.today().isoformat()})
             save_json(QF, q)
             log(STAGE, f"cola: {sum(1 for i in q['items'] if i.get('status') == 'pending')} ideas pendientes")
@@ -134,6 +169,12 @@ def ensure_queue() -> dict:
         except Exception as e:
             log(STAGE, f"ideas intento {k + 1}: {str(e)[:150]}")
     return q
+
+
+# cosas que el motor NO dibuja: una idea que las necesita se descarta antes de escribir la historia
+BANNED = (r"\b(sombra|monstruo|bola de nieve|red de seguridad|cuerda floja|mariposa|globo aerostatico|globos?\b(?! de pens)|bloques?\b|"
+          r"maquina|robot|engranaje|transforma|se convierte en|dragon|fantasma|iman|puente|barco|cohete|"
+          r"semaforo|ladrillo|rompecabezas|domino|laberinto|espejo|vela|llave magica|tunel)\w*")
 
 
 def _num(v, lo, hi, d):
@@ -172,25 +213,43 @@ def clean_beat(b: dict) -> dict | None:
             aa["face"] = a["face"]
         if a.get("hold") in HOLDS:
             aa["hold"] = a["hold"]
+        if a.get("chain"):
+            aa["chain"] = re.sub(r"[^A-ZÁÉÍÓÚÑ ]", "", str(a["chain"]).upper())[:8].strip() or "DEUDA"
+        if a.get("bubble") in ICONS:
+            aa["bubble"] = a["bubble"]
         if out["scene"] == "podium":
             aa["place"] = int(a["place"]) if a.get("place") in (1, 2, 3, "1", "2", "3") else len(out["actors"]) + 1
         out["actors"].append(aa)
     if out["scene"] == "custom":
         S = P.get("set") if isinstance(P.get("set"), dict) else {}
-        objs = [{"icon": o["icon"], "x": _num(o.get("x", 0.5), 0, 1, 0.5), "size": _num(o.get("size", 1), 0.4, 2.2, 1),
-                 **({"color": o["color"]} if o.get("color") in COLORS else {}),
-                 "layer": "back" if o.get("layer") == "back" else "front"}
-                for o in (S.get("objects") or [])[:6] if isinstance(o, dict) and o.get("icon") in ICONS]
+        objs, seen_ic = [], set()
+        for o in (S.get("objects") or [])[:6]:   # max 3 iconos distintos: el fondo no se amontona
+            if isinstance(o, dict) and o.get("icon") in ICONS and o["icon"] not in seen_ic and len(objs) < 3:
+                seen_ic.add(o["icon"])
+                objs.append({"icon": o["icon"], "x": _num(o.get("x", 0.5), 0, 1, 0.5), "size": _num(o.get("size", 1), 0.6, 1.3, 1),
+                             **({"color": o["color"]} if o.get("color") in COLORS else {}),
+                             "layer": "back" if o.get("layer") == "back" else "front"})
         if not objs:
             out["scene"] = "void"
         else:
             out["set"] = {"look": S.get("look") if S.get("look") in LOOKS else "dusk", "objects": objs,
                           "skyline": S.get("skyline") if S.get("skyline") in ("city", "hills", "trees", "none") else "none",
                           "light": S.get("light") if S.get("light") in ("sun", "moon", "lamp", "window", "none") else "none"}
-    for pr in (P.get("props") or [])[:4]:
-        if isinstance(pr, dict) and pr.get("kind") in PROPS:
-            out["props"].append({"kind": pr["kind"], "x": _num(pr.get("x", 0.5), 0, 1, 0.5), "size": _num(pr.get("size", 1), 0.5, 1.5, 1),
-                                 "at": _num(pr.get("at", 0), 0, 0.9, 0), "count": _num(pr.get("count", 1), 0.2, 1.6, 1)})
+    kinds = set()
+    for pr in (P.get("props") or [])[:5]:
+        if isinstance(pr, dict) and pr.get("kind") in PROPS and pr["kind"] not in kinds and len(out["props"]) < 3:
+            kinds.add(pr["kind"])
+            o = {"kind": pr["kind"], "x": _num(pr.get("x", 0.5), 0.05, 0.95, 0.5), "size": _num(pr.get("size", 1), 0.5, 1.3, 1),
+                 "at": _num(pr.get("at", 0), 0, 0.9, 0), "count": _num(pr.get("count", 1), 0.2, 1.6, 1)}
+            if pr.get("dir") in ("up", "down", "left", "right"):
+                o["dir"] = pr["dir"]
+            if pr["kind"] == "scale" and isinstance(pr.get("labels"), list) and len(pr["labels"]) == 2:
+                o["labels"] = [str(x)[:10] for x in pr["labels"]]
+            if pr.get("money"):
+                o["money"] = True
+            if pr.get("color") in COLORS:
+                o["color"] = pr["color"]
+            out["props"].append(o)
     return {"template": "S_beat", "duration": du, "params": out}
 
 
@@ -230,9 +289,37 @@ def rules(beat: dict) -> list[str]:
                 e["act"] = new
             pushes |= e["act"] == "push"
             if e["act"] in ("sit", "type") and sc == "office":
+                if seated is None and abs(a["x"] - 0.36) > 0.05 and e.get("to") is None:   # camina a su silla (sin teletransporte)
+                    e["to"] = 0.36; fixed.append(f"{a['label'] or a['id']}: camina a la silla antes de sentarse")
                 seated = a["id"]
             if e["act"] == "sleep":
+                if sleeper is None and sc == "bedroom" and abs(a["x"] - 0.8) > 0.05 and e.get("to") is None:
+                    e["to"] = 0.8
                 sleeper = a["id"]
+            if e["act"] == "water":
+                a["hold"] = "can"
+                if not any(p["kind"] == "plant" for p in P["props"]):
+                    side = 0.28 if a["x"] < 0.6 else -0.28
+                    P["props"].append({"kind": "plant", "x": round(min(0.85, max(0.15, a["x"] + side)), 2), "size": 1.0, "at": 0, "count": 1.0})
+                    fixed.append("riega sin planta: se agrega la planta")
+    for a in P["actors"]:   # carrito solo donde tiene sentido; empujar el carrito si cuenta como empujar
+        if a.get("hold") == "cart" and sc not in ("custom", "city", "void"):
+            a.pop("hold"); fixed.append(f"{a['label'] or a['id']}: carrito fuera de lugar en {sc}")
+        if a.get("hold") == "cart":
+            pushes = True
+    statics = {a["id"]: a["x"] for a in P["actors"] if not any(e.get("to") is not None for e in a["timeline"])}
+    for a in P["actors"]:   # nadie atraviesa a otro: se detiene antes
+        x0 = a["x"]
+        for e in a["timeline"]:
+            if e.get("to") is None:
+                continue
+            for oid, ox in statics.items():
+                if oid != a["id"] and min(x0, e["to"]) - 0.1 < ox < max(x0, e["to"]) + 0.1:
+                    stop = round(ox - 0.24 if e["to"] > x0 else ox + 0.24, 2)
+                    if (e["to"] > x0 and stop < e["to"]) or (e["to"] < x0 and stop > e["to"]):
+                        fixed.append(f"{a['label'] or a['id']}: se detiene antes de {oid} (lo atravesaba)")
+                        e["to"] = min(0.85, max(0.15, stop))
+            x0 = e["to"]
     xs = [a["x"] for a in P["actors"]] + [e["to"] for a in P["actors"] for e in a["timeline"] if e.get("to") is not None]
     for pr in P["props"]:   # la grafica (52% del ancho) no tapa a nadie y cabe completa en el cuadro
         if pr["kind"] != "chart":
@@ -259,6 +346,8 @@ def rules(beat: dict) -> list[str]:
             pr["x"], pr["size"] = round(ok, 2), size
     keep = []
     for pr in P["props"]:
+        if pr["kind"] in ("chart", "house", "car", "scale", "piggy") and sc in ("stairs", "mountain"):
+            fixed.append(f"{pr['kind']} en {sc}: fuera (el monito sube y lo taparia)"); continue
         if pr["kind"] == "boulder" and not pushes:
             fixed.append("roca sin nadie que la empuje: fuera"); continue
         if pr["kind"] == "finish" and sc != "track":
@@ -284,10 +373,14 @@ ACT_ES = {"idle": "esta parado", "walk": "camina", "run": "corre", "sprint": "co
           "climb": "sube", "push": "empuja", "carry": "carga algo", "sit": "se sienta", "type": "teclea en la compu",
           "phone": "mira el celular", "sleep": "duerme", "kneel": "cae de rodillas", "crouch": "se agacha",
           "lift": "levanta pesas", "celebrate": "celebra", "jump": "salta", "fall": "se cae", "point": "señala",
-          "wave": "saluda", "think": "piensa", "look_up": "mira hacia arriba", "sad": "esta triste"}
-PROP_ES = {"coins": "pila de monedas", "chart": "grafica que sube", "boulder": "roca", "wall": "muro",
-           "finish": "meta", "money_rain": "lluvia de billetes"}
-HOLD_ES = {"phone": "un celular", "box": "una caja", "money": "billetes", "coins": "monedas", "bag": "una bolsa de compras"}
+          "wave": "saluda", "think": "piensa", "look_up": "mira hacia arriba", "sad": "esta triste", "give": "da algo",
+          "count": "cuenta dinero", "shrug": "se encoge de hombros", "stress": "se agarra la cabeza", "dance": "baila",
+          "water": "riega", "read": "lee"}
+PROP_ES = {"coins": "pila de monedas", "chart": "grafica", "boulder": "roca", "wall": "muro", "bills": "fajos de billetes",
+           "finish": "meta", "money_rain": "lluvia de billetes", "plant": "planta que crece", "piggy": "alcancia",
+           "house": "casa que se construye", "car": "coche", "hourglass": "reloj de arena", "scale": "balanza"}
+HOLD_ES = {"phone": "un celular", "box": "una caja", "money": "billetes", "coins": "monedas", "bag": "una bolsa de compras",
+           "can": "una regadera", "book": "un libro", "card": "una tarjeta", "cart": "un carrito de super"}
 COLOR_ES = {"white": "blanco", "red": "rojo", "orange": "naranja", "green": "verde", "blue": "azul", "gold": "dorado",
             "gray": "gris", "purple": "morado"}
 MONEY_IC = {"piggy-bank", "money-bill-wave", "coins", "sack-dollar", "wallet", "building-columns", "landmark", "credit-card"}
@@ -322,6 +415,8 @@ class _Seen:
         self.holds = {a.get("hold") for a in P["actors"]} - {None}
         self.props = {p["kind"] for p in P["props"]}
         self.icons = {o["icon"] for o in (P.get("set") or {}).get("objects", [])}
+        self.chains = {a.get("chain") for a in P["actors"]} - {None}
+        self.bubbles = {a.get("bubble") for a in P["actors"]} - {None}
 
 
 # palabra del texto -> que se tiene que VER para que el beat cuente lo mismo sin voz
@@ -330,10 +425,11 @@ EVIDENCE = [
     ("caer", r"\bca(e|id|ig|y)|derrumb|colaps|tropiez|\bhund|quiebr|bancarrot",
      lambda v: v.acts & {"fall", "kneel", "sad", "tired"}),
     ("subir", r"\bsub[eio]|escal|\bcima\b|cumbre|ascien", lambda v: "climb" in v.acts or v.scene in ("stairs", "mountain") or "chart" in v.props),
-    ("crecer", r"\bcrec|multiplic|dispar|exponenc|duplic", lambda v: v.props & {"chart", "coins", "money_rain"}
+    ("crecer", r"\bcrec|multiplic|dispar|exponenc|duplic", lambda v: v.props & {"chart", "coins", "money_rain", "plant", "bills", "piggy"}
      or v.icons & {"chart-line", "chart-column", "arrow-trend-up", "seedling", "tree", "sack-dollar", "coins"}),
-    ("ahorrar", r"ahorr|\bguard", lambda v: "coins" in v.props or v.holds & {"money", "coins"} or v.icons & MONEY_IC or v.scene == "bank"),
-    ("gastar/comprar", r"\bgast[aeoó]|\bcompr|\blujo|presum|derroch|caprich", lambda v: v.holds & {"bag", "money", "box"}
+    ("ahorrar", r"ahorr|\bguard", lambda v: v.props & {"coins", "piggy", "bills"} or v.holds & {"money", "coins"} or v.icons & MONEY_IC or v.scene == "bank"),
+    ("gastar/comprar", r"\bgast[aeoó]|\bcompr|\blujo|presum|derroch|caprich", lambda v: v.holds & {"bag", "money", "box", "cart", "card"}
+     or v.props & {"car", "house"} or v.acts & {"give"}
      or v.icons & SHOP_IC or "money_rain" in v.props),
     ("dormir/madrugar", r"duerm|dormi|despertador|madrug|alarma|\bcama\b", lambda v: v.scene == "bedroom" or "sleep" in v.acts),
     ("trabajar/estudiar", r"trabaj|estudi|oficina|computador|\bchamba", lambda v: v.scene == "office" or v.acts & {"type", "sit"}
@@ -344,10 +440,16 @@ EVIDENCE = [
     ("lluvia", r"lluvi|tormenta", lambda v: v.scene == "rain" or v.fx == "rain"),
     ("empujar", r"empuj", lambda v: "push" in v.acts),
     ("entrenar", r"entren|pesas|gimnas|\bgym\b", lambda v: v.scene == "gym" or "lift" in v.acts),
-    ("deuda", r"\bdeud|prestam|tarjeta", lambda v: v.acts & {"carry", "push", "fall", "kneel", "sad", "tired"} or "boulder" in v.props
+    ("deuda", r"\bdeud|prestam|tarjeta|credito|\bcuota", lambda v: v.chains or "boulder" in v.props or v.holds & {"card"}
      or v.icons & {"credit-card", "receipt", "handcuffs"} or "box" in v.holds),
-    ("esperar", r"\besper|pacien", lambda v: v.acts & {"idle", "think", "sit", "look_up"}
+    ("esperar", r"\besper|pacien", lambda v: v.props & {"hourglass", "plant"} or v.acts & {"think", "sit", "look_up", "water"}
      or v.icons & {"hourglass", "clock", "calendar", "seedling"}),
+    ("tiempo", r"\btiempo\b|\breloj|\bhoras?\b|\btarde\b", lambda v: v.props & {"hourglass"} or v.icons & {"clock", "hourglass", "calendar"}
+     or v.scene == "bedroom"),
+    ("desear/soñar", r"\bsuen|\bdese|\bimagin|\bquiere\b|antoj", lambda v: v.bubbles or v.acts & {"think", "look_up"}),
+    ("casa", r"\bcasa\b|\bhogar|depa", lambda v: "house" in v.props or v.icons & {"house", "house-chimney"}),
+    ("coche", r"\bauto\b|\bcoche|\bcarro\b", lambda v: "car" in v.props or v.icons & {"car", "car-side"} or "car" in v.bubbles),
+    ("comparar/pesar", r"\bpes[ao]\b|balanz|\bvale mas", lambda v: "scale" in v.props or v.chains or "boulder" in v.props),
     ("invertir", r"invier|inversi|invirti", lambda v: v.props & {"chart", "coins", "money_rain"} or v.scene in ("bank", "office")
      or v.icons & (MONEY_IC | {"chart-line", "chart-column", "arrow-trend-up", "laptop", "computer"}) or v.acts & {"type", "phone"}),
 ]
@@ -372,11 +474,14 @@ def describe(i: int, b: dict) -> str:
                 st += f" hasta x{e['to']:.2f}"
             steps.append(st)
         h = f", sostiene {HOLD_ES[a['hold']]}" if a.get("hold") else ""
+        h += f", arrastra una bola con cadena «{a['chain']}»" if a.get("chain") else ""
+        h += f", globo de pensamiento con icono {a['bubble']}" if a.get("bubble") else ""
         pl = f", lugar {a['place']}" if a.get("place") else ""
         who.append(f"{a['label'] or a['id']} ({COLOR_ES.get(a['color'], a['color'])}, x{a['x']:.2f}{h}{pl}): " + " → ".join(steps))
     extra = []
     if P["props"]:
-        extra.append("props: " + ", ".join(PROP_ES[p["kind"]] for p in P["props"]))
+        extra.append("props: " + ", ".join(PROP_ES[p["kind"]] + (f" ({'/'.join(p['labels'])})" if p.get("labels") else "")
+                                           + (" que baja/se rompe/se va" if p.get("dir") == "down" else "") for p in P["props"]))
     if P["fx"] != "none":
         extra.append(f"efecto: {P['fx']}")
     return (f"beat {i} ({b['duration']:.1f}s) · {place} · mood {P['mood']} · texto: «{P['text']}» · "
@@ -405,6 +510,13 @@ def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
     total = sum(b["duration"] for b in beats)
     if not (12 <= len(beats) <= 18 and 56 <= total <= 74):
         out.append((-1, "DURA", f"{len(beats)} beats / {total:.0f}s: debe ser 13-17 beats y 58-72 s"))
+    places = [(b["params"]["scene"], tuple(sorted(o["icon"] for o in b["params"].get("set", {}).get("objects", []))))
+              for b in beats if b["template"] == "S_beat"]
+    changes = sum(1 for x, y in zip(places, places[1:]) if x != y)
+    if len(set(places)) > 5:
+        out.append((-1, "DURA", f"{len(set(places))} lugares distintos: maximo 4-5, cada uno de 2+ beats seguidos"))
+    if places and changes > len(places) * 0.6:
+        out.append((-1, "DURA", f"cambia de lugar {changes} veces en {len(places)} beats: se siente random; quedate 2+ beats en cada lugar"))
     prev, run = None, 0
     for i, b in enumerate(beats):
         P = b["params"]
@@ -426,18 +538,21 @@ def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
             out.append((i, "DURA", "el texto tiene un año"))
         if not P["actors"]:
             out.append((i, "DURA", "nadie en pantalla"))
-        elif all(e["act"] == "idle" for a in P["actors"] for e in a["timeline"]):
-            out.append((i, "revisar", "todos estan parados sin hacer nada"))
+        elif all(e["act"] in ("idle", "think", "sad", "point") and e.get("to") is None for a in P["actors"] for e in a["timeline"]) \
+                and not P["props"] and P["fx"] == "none":
+            out.append((i, "DURA", "nada se mueve: nadie camina ni actua y no aparece ningun objeto"))
         if P["scene"] == "custom" and len(P["set"]["objects"]) < 2:
             out.append((i, "DURA", "escenario custom con menos de 2 objetos: no se entiende donde estamos"))
         roles = {w for w in re.findall(r"[a-z]+", _plain(txt)) if re.search(r"(dor|dora|ista)s?$", w) and len(w) > 5}
         if any(re.search(r"(dor|dora|ista)$", n) for n in names) and roles - names:
             out.append((i, "revisar", f"el texto llama «{', '.join(sorted(roles - names))}» a alguien: usa su etiqueta"))
         v = _Seen(P)
-        if "push" in v.acts and not v.props & {"boulder", "wall"}:
+        if "push" in v.acts and not v.props & {"boulder", "wall"} and "cart" not in v.holds:
             out.append((i, "DURA", "alguien empuja pero no hay roca ni muro: empuja la nada"))
         for a in P["actors"]:
             odd = {e["act"] for e in a["timeline"]} & {"push", "climb", "lift", "type", "sleep", "fall"}
+            if a.get("hold") == "cart":
+                odd -= {"push"}
             if a.get("hold") and odd:
                 out.append((i, "revisar", f"{a['label'] or a['id']} sostiene {HOLD_ES[a['hold']]} mientras {ACT_ES[min(odd)]}"))
         if P["scene"] == "void" and any(re.search(rx, _plain(txt)) for _, rx, _ in EVIDENCE):
@@ -451,8 +566,8 @@ def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
         if look == prev:
             out.append((i, "DURA", "se ve igual que el beat anterior (misma escena, acciones y props)"))
         run = run + 1 if prev and prev[0] == P["scene"] else 1
-        if run == 4:
-            out.append((i, "revisar", f"4 beats seguidos en {P['scene']}: se siente monotono"))
+        if run == 5:
+            out.append((i, "revisar", f"5 beats seguidos en {P['scene']}: se siente monotono"))
         prev = look
     return out
 
@@ -465,7 +580,7 @@ IDEA: {idea}
 
 LO QUE SE VE EN CADA BEAT (lo describe el codigo a partir de lo que el motor dibuja; es la verdad, juzga ESTO):
 {seen}
-
+{vision}
 LO QUE EL MOTOR PUEDE DIBUJAR (no pidas otra cosa): escenas {scenes}; acciones {acts}; en la mano {holds};
 props {props}; efectos {fx}; "custom" = escenario armado con 2-6 iconos de esta lista: {icons}.
 
@@ -481,28 +596,96 @@ Checklist OBLIGATORIO para CADA beat (todos, sin saltarte ninguno, incluido el c
   etiqueta es GASTADOR, el texto dice "el gastador", no "derrochador" ni "GASTADOR" en mayusculas); sigue logicamente
   del beat anterior.
 - ritmo: ¿aporta algo nuevo o repite lo anterior?
-Cada campo vale "ok", "debil" (se entiende a medias o es generico) o "mal" (no se entiende o contradice).
+{vfield}Cada campo vale "ok", "debil" (se entiende a medias o es generico) o "mal" (no se entiende o contradice).
 Nota de cada beat 0-10: 9-10 solo si es claro, especifico y memorable; generico = 6-7; con un "debil" max 7; con un
 "mal" max 4. Nota global: un Short promedio es 6-7; mas de 8 SOLO si todos los campos de todos los beats son "ok".
 Si dudas, baja la nota. "porque" debe citar lo que se ve (accion, escena u objeto), no frases genericas.
 
-Para CADA beat con algun "debil" o "mal", o con alerta real, reescribelo COMPLETO (mismo formato JSON del beat, mismos
+Para CADA beat con algun "debil" o "mal", con alerta real o con fallas visuales, reescribelo COMPLETO (mismo formato JSON del beat, mismos
 id/etiquetas/colores; texto max 9 palabras y max 3 renglones de 17 caracteres, una *palabra* clave; usa el objeto, la
 accion o el escenario "custom" que haga obvia la idea).
 HISTORIA (JSON, "i" = numero de beat): {story}
 
 Devuelve SOLO JSON:
 {{"beats": [{{"i": 0, "texto": "ok|debil|mal", "lugar": "ok|debil|mal", "objetos": "ok|debil|mal",
-  "continuidad": "ok|debil|mal", "ritmo": "ok|debil|mal", "nota": 0-10, "porque": "..."}}, ...uno por CADA beat...],
+  "continuidad": "ok|debil|mal", "ritmo": "ok|debil|mal",{vjson} "nota": 0-10, "porque": "..."}}, ...uno por CADA beat...],
  "arco": {{"inicio": "ok|debil|mal", "conflicto": "ok|debil|mal", "final": "ok|debil|mal", "porque": "..."}},
  "score": 0-10,
  "fixed": [{{"i": N, "beat": {{"template": "S_beat", "duration": 4.0, "params": {{...}}}}}}]}}"""
 
+
+VISION = """
+TE ADJUNTO LA IMAGEN con 2 cuadros REALES de cada beat (rotulados BEAT 0, BEAT 1...), tal como los vera el espectador.
+Juzga la IMAGEN, no la intencion del guion. Busca fallas concretas: algo cortado o fuera del cuadro, monitos o etiquetas
+encimados, iconos amontonados en el fondo, objetos tapando a un monito o al texto, algo flotando o en un lugar absurdo,
+un monito que no hace lo que dice el texto, una escena vacia o que no se entiende sin voz."""
+VFIELD = """- imagen: mirando los 2 cuadros de ese beat, ¿se entiende lo que dice el texto y se ve limpio? Lista en "fallas" cada
+  problema visual concreto que veas (vacio si no hay).
+"""
 FIELDS = ("texto", "lugar", "objetos", "continuidad", "ritmo")
+_ENG: list = []
 
 
-def grade(r: dict, beats: list[dict], alerts: list[tuple]) -> dict | None:
-    """La nota la pone el codigo. None si el editor no reviso todos los beats (revision invalida)."""
+def _engine():
+    """El motor 2D (faceless-render/engine2d) en este mismo proceso, para dibujar cuadros sueltos. None si no esta."""
+    if _ENG:
+        return _ENG[0]
+    import importlib.util
+    import os
+    R = None
+    for d in [os.environ.get("RENDER_DIR", ""), ROOT / "render" / "engine2d", ROOT.parent / "faceless-render" / "engine2d"]:
+        d = Path(d) if d else None
+        if d and (d / "stickman.py").exists():
+            try:
+                sys.path.insert(0, str(d))
+                spec = importlib.util.spec_from_file_location("render2d", d / "render2d.py")
+                R = importlib.util.module_from_spec(spec); sys.modules["render2d"] = R; spec.loader.exec_module(R)
+                import stickman
+                stickman.register()
+            except Exception as e:
+                log(STAGE, f"motor no disponible para la hoja de cuadros: {str(e)[:120]}")
+                R = None
+            break
+    _ENG.append(R)
+    return R
+
+
+def contact_sheet(beats: list[dict], fracs=(0.3, 0.85)) -> bytes | None:
+    """Cuadros reales de cada beat (lo que vera el espectador) en una sola imagen JPEG: 4 beats por renglon."""
+    R = _engine()
+    if R is None:
+        return None
+    import skia
+    tw_, th_ = 216, 384
+    per = 4
+    rows = (len(beats) + per - 1) // per
+    big = skia.Surface(tw_ * len(fracs) * per + (per - 1) * 12, rows * (th_ + 46))
+    surf = skia.Surface.MakeRaster(skia.ImageInfo.Make(R.W, R.H, skia.kRGBA_8888_ColorType, skia.kPremul_AlphaType))
+    with big as cb:
+        cb.clear(skia.ColorBLACK)
+        for i, b in enumerate(beats):
+            T = float(b["duration"])
+            fn = R.T2D[b["template"]][0]
+            ox, oy = (i % per) * (tw_ * len(fracs) + 12), (i // per) * (th_ + 46)
+            R.text(cb, f"BEAT {i}", ox + tw_ * len(fracs) / 2, oy + 24, 30, (255, 220, 80), 255, "black")
+            for k, f in enumerate(fracs):
+                R.EV.clear(); R._PREV[0] = -1.0
+                with surf as c:
+                    c.clear(R.C((20, 16, 14)))
+                    try:
+                        fn(c, f * T + 0.18, T, b["params"])
+                    except Exception as e:
+                        R.text(c, f"ERROR {str(e)[:40]}", R.W / 2, R.H / 2, 40, (255, 80, 80))
+                cb.drawImageRect(surf.makeImageSnapshot(), skia.Rect.MakeXYWH(ox + k * tw_, oy + 40, tw_ - 3, th_),
+                                 skia.SamplingOptions(skia.FilterMode.kLinear))
+    return bytes(big.makeImageSnapshot().encodeToData(skia.kJPEG, 82))
+
+
+
+def grade(r: dict, beats: list[dict], alerts: list[tuple], vision: bool = False) -> dict | None:
+    """La nota la pone el codigo. None si el editor no reviso todos los beats (revision invalida).
+    Con vision, el campo "imagen" y cada falla visual reportada tambien bajan la nota."""
+    fields = FIELDS + (("imagen",) if vision else ())
     rows = {}
     for x in r.get("beats") or []:
         try:
@@ -514,7 +697,7 @@ def grade(r: dict, beats: list[dict], alerts: list[tuple]) -> dict | None:
         return None
     marks, weak = [], []
     for i in range(n):
-        m = [_plain(rows[i].get(f, "")) for f in FIELDS]
+        m = [_plain(rows[i].get(f, "debil" if f == "imagen" else "")) for f in fields]
         marks += m
         if any(x.strip().startswith(("mal", "debil")) for x in m):
             weak.append(i)
@@ -529,7 +712,11 @@ def grade(r: dict, beats: list[dict], alerts: list[tuple]) -> dict | None:
     hard = sum(1 for a in alerts if a[1] == "DURA")
     soft = len(alerts) - hard
     s -= min(3.0, 0.7 * hard) + min(1.5, 0.3 * soft)
+    visual = [f"{i}: {f}" for i in range(n) for f in (rows[i].get("fallas") or []) if isinstance(f, str) and f.strip()] if vision else []
+    s -= min(2.5, 0.35 * len(visual))
+    s = min(s, 9.2)   # nadie es perfecto: un 10 en todo es un editor que no reviso
     return {"score": round(max(0.0, s), 1), "gemini": r.get("score"), "weak": weak, "hard": hard, "soft": soft,
+            "vision": vision, "visual": visual[:12],
             "beats": [f"{i}: {rows[i].get('nota')} {rows[i].get('porque', '')}"[:160] for i in range(n)],
             "arco": arco.get("porque", "")}
 
@@ -548,13 +735,28 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
         seen = "\n".join(describe(i, b) for i, b in enumerate(beats))
         al = "\n".join(f"- [{k}] beat {i}: {m}" if i >= 0 else f"- [{k}] historia: {m}" for i, k, m in alerts) or "- ninguna"
         g, r = None, {}
+        img = None
+        try:
+            img = contact_sheet(beats)
+        except Exception as e:
+            log(STAGE, f"hoja de cuadros fallo: {str(e)[:120]}")
+        if img:
+            (JOB.parent / "monitos_sheet.jpg").write_bytes(img)
         for _ in range(2):   # si no revisa todos los beats, se le vuelve a pedir
             try:
-                r = parse_json_loose(gemini_generate(CRITIC.format(
+                prompt = CRITIC.format(
                     idea=item["idea"], seen=seen, alerts=al, scenes="|".join(SCENES), acts="|".join(ACTS),
                     holds="|".join(HOLDS), props="|".join(PROPS), fx="|".join(FX), icons=" ".join(sorted(ICONS)),
-                    story=json.dumps([{"i": i, **b} for i, b in enumerate(beats)], ensure_ascii=False)), temperature=0.2))
-                g = grade(r, beats, alerts)
+                    vision=VISION if img else "", vfield=VFIELD if img else "",
+                    vjson=' "imagen": "ok|debil|mal", "fallas": ["..."],' if img else "",
+                    story=json.dumps([{"i": i, **b} for i, b in enumerate(beats)], ensure_ascii=False))
+                if img:
+                    from google.genai import types
+                    contents = [types.Part.from_bytes(data=img, mime_type="image/jpeg"), prompt]
+                else:
+                    contents = prompt
+                r = parse_json_loose(gemini_generate(contents, temperature=0.2))
+                g = grade(r, beats, alerts, vision=bool(img))
             except Exception as e:
                 log(STAGE, f"cordura sin respuesta: {str(e)[:120]}")
             if g:
@@ -566,6 +768,8 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
                    f"alertas {g['hard']} duras + {g['soft']} a revisar")
         for i, k, m in alerts[:8]:
             log(STAGE, f"  [{k}] beat {i}: {m}")
+        for v in g.get("visual", [])[:8]:
+            log(STAGE, f"  [visual] beat {v}")
         g["alerts"] = [f"[{k}] {i}: {m}" for i, k, m in alerts][:20]
         g["rounds"] = rnd + 1
         if best is None or g["score"] > best[0]["score"]:
@@ -608,7 +812,7 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
         if b["template"] == "S_beat" and not {p["kind"] for p in b["params"]["props"]} & {"boulder", "wall"}:
             for a in b["params"]["actors"]:
                 for e in a["timeline"]:
-                    if e["act"] == "push":
+                    if e["act"] == "push" and a.get("hold") != "cart":
                         e["act"] = "walk"; log(STAGE, f"reglas: {a['label']} empujaba la nada -> walk")
     for b in story["beats"]:   # separa a los que arrancan encimados
         acts = b["params"].get("actors") or [] if b["template"] == "S_beat" else []
@@ -619,7 +823,7 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
     return story
 
 
-ACCEPT, FLOOR = 7.5, 6.0
+ACCEPT, FLOOR = 7.5, 6.5
 
 
 class LowSanity(RuntimeError):
@@ -655,7 +859,7 @@ def write_story(item: dict) -> dict:
             r = parse_json_loose(gemini_generate(STORY.format(
                 idea=item["idea"], arc=item.get("arc", ""), hero=hero, scenes="|".join(SCENES), moods="|".join(MOODS),
                 cams="|".join(CAMS), fx="|".join(FX), colors="|".join(COLORS), holds="|".join(HOLDS), acts="|".join(ACTS),
-                props="|".join(PROPS), looks="|".join(LOOKS), icons=" ".join(sorted(ICONS))) + note, temperature=0.8))
+                props="|".join(PROPS), looks="|".join(LOOKS), icons=" ".join(sorted(ICONS)), vocab=VOCAB) + note, temperature=0.8))
             beats = [b for b in (clean_beat(x) for x in r.get("beats", []) if isinstance(x, dict)) if b]
             total = sum(b["duration"] for b in beats)
             if 12 <= len(beats) <= 18 and total < 60:   # bien contada pero apurada: estira los beats (max 5.5 s)
@@ -685,7 +889,22 @@ def write_story(item: dict) -> dict:
 def main() -> int:
     q = ensure_queue()
     want = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else None
-    item = next((i for i in q["items"] if (i["id"] == want if want else i.get("status") == "pending")), None)
+    if want:
+        item = next((i for i in q["items"] if i["id"] == want), None)
+    else:   # variedad: no repetir el tema ni la forma del ultimo publicado
+        done = [i for i in q["items"] if i.get("status") in ("done", "rendering")]
+        last = done[-1] if done else {}
+        pend = [i for i in q["items"] if i.get("status") == "pending" and not re.findall(BANNED, _plain(i.get("idea", "") + " " + i.get("arc", "")))]
+        for i in q["items"]:
+            if i.get("status") == "pending" and i not in pend:
+                i["status"] = "rejected"; i["reason"] = "necesita cosas que el motor no dibuja"
+        pend.sort(key=lambda i: (bool(i.get("tema")) and i.get("tema") == last.get("tema"),
+                                 bool(i.get("forma")) and i.get("forma") == last.get("forma")))
+        item = pend[0] if pend else None
+        if not item:
+            save_json(QF, q)
+            q = ensure_queue()
+            item = next((i for i in q["items"] if i.get("status") == "pending"), None)
     if not item:
         raise SystemExit("sin ideas pendientes")
     tried = set()
@@ -710,7 +929,9 @@ def main() -> int:
         scenes.append({"template": b["template"], "params": b["params"], "start": round(t, 3), "duration": b["duration"]})
         t += b["duration"]
     shutil.rmtree(JOB, ignore_errors=True); JOB.mkdir(parents=True)
-    save_json(JOB / "job.json", {"id": item["id"], "fps": 30, "style": "monitos", "watermark": "@facelessfactorytv", "scenes": scenes})
+    job = {"id": item["id"], "fps": 30, "style": "monitos", "watermark": "@facelessfactorytv", "scenes": scenes}
+    save_json(JOB / "job.json", job)
+    save_json(WORK / "monitos" / f"{item['id']}.job.json", job)   # para revisar despues lo que se publico
     title = re.sub(r"\s*(en|de|para)?\s*20\d\d\b", "", str(story.get("title") or item["idea"])).strip()
     meta = {"id": item["id"], "title": title[:95], "caption": story.get("caption", ""),
             "hashtags": [h if str(h).startswith("#") else f"#{h}" for h in (story.get("hashtags") or [])][:6] + ["#shorts"],
