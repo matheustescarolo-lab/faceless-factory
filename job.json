@@ -1,0 +1,548 @@
+{
+  "id": "trampa-pago-chiquito",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Ganan lo mismo, pero uno *compra* feliz.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.6
+              },
+              {
+                "at": 0.8,
+                "act": "give"
+              }
+            ],
+            "face": "right",
+            "hold": "coins"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "indoor_warm",
+          "objects": [
+            {
+              "icon": "shop",
+              "x": 0.2,
+              "size": 1.0,
+              "layer": "back"
+            },
+            {
+              "icon": "mobile-screen",
+              "x": 0.8,
+              "size": 0.9,
+              "layer": "back"
+            },
+            {
+              "icon": "building",
+              "x": 0.5,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        }
+      },
+      "start": 0.0,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Paga su gran celular con una *moneda*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "phone"
+              },
+              {
+                "at": 0.5,
+                "act": "celebrate"
+              }
+            ],
+            "face": "right",
+            "hold": "phone"
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.5,
+            "size": 0.8,
+            "at": 0.2,
+            "count": 0.3,
+            "dir": "down"
+          }
+        ],
+        "set": {
+          "look": "indoor_warm",
+          "objects": [
+            {
+              "icon": "mobile-screen",
+              "x": 0.7,
+              "size": 1.0,
+              "layer": "back"
+            },
+            {
+              "icon": "shop",
+              "x": 0.2,
+              "size": 1.0,
+              "layer": "back"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        }
+      },
+      "start": 4.98,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "build",
+        "camera": "follow",
+        "scroll": 1.0,
+        "text": "Empieza la carrera con su nuevo *celular*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.4,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run"
+              }
+            ],
+            "face": "right",
+            "hold": "phone"
+          }
+        ],
+        "props": []
+      },
+      "start": 9.41,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pero la gran *deuda* llega pronto.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              }
+            ],
+            "face": "right",
+            "chain": "DEUDA"
+          }
+        ],
+        "props": []
+      },
+      "start": 14.39,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "tense",
+        "camera": "follow",
+        "scroll": 0.5,
+        "text": "Cada mes el *peso* es mucho mayor.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.4,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 0.7,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              }
+            ],
+            "face": "right",
+            "chain": "INTERES"
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.76,
+            "size": 0.9,
+            "at": 0.2,
+            "count": 1.2,
+            "dir": "up"
+          }
+        ]
+      },
+      "start": 19.37,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0.2,
+        "text": "Intenta avanzar pero el *esfuerzo* no basta.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 0.6,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb"
+              },
+              {
+                "at": 0.6,
+                "act": "stress"
+              }
+            ],
+            "face": "right",
+            "chain": "MESES"
+          }
+        ],
+        "props": []
+      },
+      "start": 24.35,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "gym",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Siente el *cansancio* de pagar sin parar.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "lift"
+              },
+              {
+                "at": 0.7,
+                "act": "fall"
+              }
+            ],
+            "face": "right",
+            "chain": "CUOTA"
+          }
+        ],
+        "props": [
+          {
+            "kind": "hourglass",
+            "x": 0.8,
+            "size": 0.8,
+            "at": 0.2,
+            "count": 0.8,
+            "dir": "down"
+          }
+        ]
+      },
+      "start": 29.33,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "gym",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Se *estresa* al ver que no puede avanzar.",
+        "fx": "dust",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el comprador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "stress"
+              },
+              {
+                "at": 0.5,
+                "act": "kneel"
+              }
+            ],
+            "face": "right",
+            "chain": "TARJETA"
+          }
+        ],
+        "props": []
+      },
+      "start": 33.76,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El *ahorrador* trabaja muy tranquilo.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el ahorrador",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              },
+              {
+                "at": 0.5,
+                "act": "type"
+              }
+            ],
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "piggy",
+            "x": 0.8,
+            "size": 0.9,
+            "at": 0.2,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 38.19,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Decide *guardar* usando una buena alcancía.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el ahorrador",
+            "x": 0.4,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0.6,
+                "act": "point"
+              }
+            ],
+            "face": "right",
+            "hold": "coins"
+          }
+        ],
+        "props": [
+          {
+            "kind": "piggy",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0.1,
+            "count": 1.2
+          },
+          {
+            "kind": "coins",
+            "x": 0.7,
+            "size": 0.7,
+            "at": 0.3,
+            "count": 1.0,
+            "dir": "up"
+          }
+        ]
+      },
+      "start": 43.17,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Su dinero *crece* paso a paso cada día.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el ahorrador",
+            "x": 0.3,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "water"
+              },
+              {
+                "at": 0.5,
+                "act": "celebrate"
+              }
+            ],
+            "face": "right",
+            "hold": "can"
+          }
+        ],
+        "props": [
+          {
+            "kind": "plant",
+            "x": 0.7,
+            "size": 1.2,
+            "at": 0.1,
+            "count": 1.5,
+            "money": true
+          }
+        ]
+      },
+      "start": 47.6,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "podium",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Al *comparar*, la balanza da una lección.",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el ahorrador",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "face": "left",
+            "place": 1
+          }
+        ],
+        "props": [
+          {
+            "kind": "scale",
+            "x": 0.3,
+            "size": 1.0,
+            "at": 0.1,
+            "count": 1.0,
+            "dir": "right",
+            "labels": [
+              "Deuda",
+              "Ahorro"
+            ]
+          }
+        ]
+      },
+      "start": 52.58,
+      "duration": 4.98
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Paga al contado, vive sin *deudas*.",
+        "sub": "Elige ahorrar hoy",
+        "act": "celebrate"
+      },
+      "start": 57.56,
+      "duration": 4.43
+    }
+  ]
+}
