@@ -150,6 +150,8 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
         errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por V_sim, V_flow o illustration")
     if flat and flat.count("illustration") < min(7, len(flat) // 3):
         errs.append(f"solo {flat.count('illustration')} illustration; pide entre 7 y 10 (objetos concretos distintos de las frases)")
+    if flat.count("illustration") > 10:
+        errs.append(f"{flat.count('illustration')} illustration; maximo 10 (solo se generan 10). Cambia las de menos peso por phone_*, map_*, house_night, street_car o V_sim")
     for tp, mx in (("V_flow", 1), ("V_icons", 1), ("big_number", 2)):
         if flat.count(tp) > mx:
             errs.append(f"usaste {tp} {flat.count(tp)} veces; maximo {mx}. Cambia las de menos peso por V_sim, phone_*, map_* o illustration")
