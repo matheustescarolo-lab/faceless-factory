@@ -7,6 +7,8 @@ on:
     inputs:
       dry: {description: "1 = generar y renderizar sin publicar", default: "0"}
       id: {description: "id de tema (vacio = siguiente)", default: ""}
+      render_ref: {description: "rama de faceless-render para el render (pruebas)", default: "main"}
+      max_images: {description: "tope de imagenes de IA (pruebas: pocas para no gastar cuota)", default: "30"}
 permissions:
   contents: write
 concurrency: {group: long-video, cancel-in-progress: false}
@@ -18,6 +20,8 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      LONG_MAX_IMAGES: ${{ inputs.max_images || '30' }}
       PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
@@ -39,7 +43,7 @@ jobs:
           PUB=${{ inputs.dry == '1' && '0' || '1' }}
           curl -sf -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" \
             "https://api.github.com/repos/matheustescarolo-lab/faceless-render/actions/workflows/render_long.yml/dispatches" \
-            -d "{\"ref\":\"main\",\"inputs\":{\"job_branch\":\"$B\",\"queue_id\":\"${{ steps.gen.outputs.id }}\",\"publish\":\"$PUB\"}}"
+            -d "{\"ref\":\"${{ inputs.render_ref || 'main' }}\",\"inputs\":{\"job_branch\":\"$B\",\"queue_id\":\"${{ steps.gen.outputs.id }}\",\"publish\":\"$PUB\"}}"
           echo "render pedido: $B (publicar=$PUB)"
       - name: Guardar guion y cola
         run: |
