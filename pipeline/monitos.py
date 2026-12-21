@@ -910,7 +910,7 @@ def best_story(item: dict, stories: int = 2) -> dict:
 def write_story(item: dict) -> dict:
     hero = ("VIAJE DEL HEROE: mundo normal -> llamado -> prueba y caida (momento mas oscuro, mood low/rain) -> "
             "se levanta -> victoria (high).") if item.get("hero") else ""
-    best, note = None, ""
+    best, note, fallback = None, "", None
     for k in range(3):
         try:
             r = parse_json_loose(gemini_generate(STORY.format(
@@ -932,6 +932,7 @@ def write_story(item: dict) -> dict:
             nchg = sum(1 for x, y in zip(places, places[1:]) if x != y)
             if ok and (len(set(places)) > 5 or nchg > len(places) * 0.55):   # brinca de lugar: se reescribe completa
                 ok = False
+                r["beats"] = beats; r["ok"] = True; fallback = r
                 note += (f"\nY usaste {len(set(places))} lugares cambiando {nchg} veces: maximo 4 lugares y cada uno 2-4 beats "
                          "SEGUIDOS (la historia avanza dentro del lugar).")
             log(STAGE, f"historia intento {k + 1}: {len(beats)} beats, {total:.0f}s, ok={ok}")
@@ -942,6 +943,8 @@ def write_story(item: dict) -> dict:
                 r["beats"] = beats; best = r
         except Exception as e:
             log(STAGE, f"historia intento {k + 1} fallo: {str(e)[:150]}")
+    if fallback:   # bien contada salvo los lugares: sigue (el editor la castiga y quiza la arregla)
+        return fallback
     if not best:
         raise RuntimeError("sin historia")
     if best["beats"][-1]["template"] != "S_title":
