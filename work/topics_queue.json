@@ -787,11 +787,16 @@
       "category": "motos",
       "angle_hint": "A 64° soportan 2.05G laterales sobre slicks a 100 °C con un parche del tamaño de una tarjeta",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-21T00:11:41+00:00",
-      "render_job": "job-cr11-50698692764"
+      "render_job": "job-cr11-50698692764",
+      "finished_at": "2026-12-21T00:21:20+00:00",
+      "error": null,
+      "title": "Cómo una MotoGP se inclina 64 grados sin resbalar",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf22",
