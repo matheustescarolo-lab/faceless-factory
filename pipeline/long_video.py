@@ -568,6 +568,8 @@ def direct_hook(scenes: list[dict], title: str) -> None:
                 if any(n not in allowed and len(n) > 1 for n in nums):
                     P.pop("counter", None); P.pop("tag", None)
                 _clean_numbers(P)
+                if tp == "L_studio" and not P.get("counter"):   # en el gancho el estudio solo vale con una cifra enorme
+                    tp, P = "L_stock", {"query": P.get("subject") or P.get("query") or TOPIC_EN[0], "label": P.get("label")}
                 scenes[i]["visual"] = {"template": tp, "params": P}
                 got += 1
             log(STAGE, f"gancho: {got}/{len(idx)} tomas")
@@ -751,10 +753,9 @@ def assets(scenes: list[dict], topic: str = "", topic_en: str = "") -> None:
                     s["visual"] = {"template": "L_studio", "params": {"icon": "image", "label": P.get("label")}}
                     st["fallback"] += 1
         elif tp == "L_studio" and P.get("subject"):
-            if st["cutout"] >= MAX_CUTOUTS:
-                P.pop("subject", None); P.setdefault("icon", "circle-info")
-                continue
             try:
+                if st["cutout"] >= MAX_CUTOUTS:
+                    raise RuntimeError("tope de recortes")
                 cut = None
                 for k in range(2):
                     cut = ill.cutout(ill.render_any(ACTOR_STYLE.format(s=P["subject"]), 8000 + i + k))
@@ -768,6 +769,14 @@ def assets(scenes: list[dict], topic: str = "", topic_en: str = "") -> None:
             except Exception as e:
                 log(STAGE, f"objeto estudio {i} ({P.get('subject')}): {str(e)[:100]}")
                 P.setdefault("icon", "circle-info")
+        if s["visual"]["template"] == "L_studio" and not P.get("image"):
+            data = any(P.get(k) for k in ("counter", "steps", "hub", "tag"))
+            if not data:   # sin objeto ni dato animado no hay nada que ver: mejor el video real del objeto
+                q = P.get("subject") or TOPIC_EN[0]
+                s["visual"] = {"template": "L_stock", "params": {"query": q, "label": P.get("label")}}
+                cands[i] = pixabay_video(q, float(s.get("duration", 5)))
+                if not cands[i]:
+                    stock_fail(i, s, s["visual"]["params"]); st["fallback"] += 1
     # el ojo: cada clip se revisa contra su frase; si no sirve, el siguiente candidato; si ninguno, respaldo
     for rnd in range(3):
         todo = [(i, c[0]) for i, c in cands.items() if c]
