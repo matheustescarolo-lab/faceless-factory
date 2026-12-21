@@ -1,0 +1,393 @@
+{
+  "id": "regla-dos-minutos",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Dos personas tienen el mismo *tiempo*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pero uno acumula *cajas* sin parar.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type",
+                "to": 0.36
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 4.77,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Cada tarea pospuesta es un *vicio*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.4,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "stress"
+              }
+            ],
+            "chain": "VICIO"
+          }
+        ],
+        "props": []
+      },
+      "start": 9.54,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El muro de tareas parece *infinito*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sad"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 14.31,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Aplica la regla: hazlo de *inmediato*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 19.08,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Si toma menos de dos minutos, *actúa*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.7
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 23.85,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Despeja la carga *rápidamente*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "carry"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 28.62,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El camino queda *libre* al fin.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 33.39,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "La productividad *crece* exponencial.",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "dance"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0,
+            "dir": "up"
+          }
+        ]
+      },
+      "start": 38.16,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Sin *bola* que te frene la vida.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "jump"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 42.93,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Tu *meta* está más cerca ahora.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              }
+            ],
+            "bubble": "trophy"
+          }
+        ],
+        "props": []
+      },
+      "start": 47.7,
+      "duration": 4.77
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Hazlo ya y *vence* al caos.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el trabajador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "wave"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 52.47,
+      "duration": 4.77
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "No pospongas, *ejecuta*.",
+        "sub": "Regla de los dos minutos.",
+        "act": "idle"
+      },
+      "start": 57.24,
+      "duration": 4.77
+    }
+  ]
+}
