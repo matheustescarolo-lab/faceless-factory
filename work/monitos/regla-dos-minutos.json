@@ -1,0 +1,67 @@
+{
+  "id": "regla-dos-minutos",
+  "title": "La Regla de los 2 Minutos para Eliminar el Estrés",
+  "caption": "¿Sueles posponer pequeñas tareas hasta juntar un muro imponente? Prueba esta técnica hoy mismo. ¿Qué tarea harás ahora?",
+  "hashtags": [
+    "#productividad",
+    "#habitos",
+    "#desarrollopersonal",
+    "#gestiondeltiempo",
+    "#exito",
+    "#shorts"
+  ],
+  "seconds": 63.5,
+  "beats": 15,
+  "sanity": {
+    "score": 6.5,
+    "gemini": 8,
+    "weak": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "hard": 0,
+    "soft": 5,
+    "vision": true,
+    "visual": [],
+    "beats": [
+      "0: 7 La acción básica de trabajar en la computadora es clara, pero sostener una caja mientras teclea se ve poco natural.",
+      "1: 9 La escena muestra claramente al personaje con tareas pequeñas e inofensivas.",
+      "2: 9 El uso del teléfono y el gesto de encogerse de hombros representan bien el acto de posponer.",
+      "3: 9 El muro de pendientes acumulados se ve claramente junto al personaje estresado.",
+      "4: 7 El fondo vacío (void) hace que pierda un poco de conexión con la oficina anterior, aunque refleja el peso emocional.",
+      "5: 7 El reloj de arena acompaña bien el concepto del tiempo, pero el escenario void resta inmersión.",
+      "6: 9 El personaje señalando transmite perfectamente la introducción de la regla.",
+      "7: 9 La acción de cargar y actuar con rapidez representa bien la regla de los dos minutos.",
+      "8: 9 Muestra claramente al personaje respondiendo correos en la computadora.",
+      "9: 9 El libro en la mano y la acción de guardarlo cumplen perfectamente con el texto.",
+      "10: 7 La escena es correcta en su dibujo, pero se acumula mucha monotonía visual de oficina.",
+      "11: 9 El salto y la celebración transmiten perfectamente la libertad mental.",
+      "12: 9 El podio y el confeti comunican con claridad el éxito alcanzado.",
+      "13: 9 Cierra de forma consistente el arco de control y éxito en el podio.",
+      "14: 10 Cierre limpio y directo con el llamado a la acción."
+    ],
+    "arco": "La transformación del personaje agobiado por tareas acumuladas hasta alcanzar el control y el éxito está bien estructurada y es fácil de seguir.",
+    "alerts": [
+      "[revisar] 0: EL OCUPADO sostiene una caja mientras teclea en la compu",
+      "[revisar] 5: escena void (fondo vacio) para una accion concreta: no se sabe donde estamos",
+      "[revisar] 8: el texto habla de «correr» pero el dibujo no lo muestra",
+      "[revisar] 9: el texto habla de «ahorrar» pero el dibujo no lo muestra",
+      "[revisar] 10: 5 beats seguidos en office: se siente monotono"
+    ],
+    "rounds": 2,
+    "attempts": 2
+  }
+}

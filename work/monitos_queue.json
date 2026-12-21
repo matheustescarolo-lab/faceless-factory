@@ -153,6 +153,116 @@
       "hero": false,
       "status": "pending",
       "added": "2026-12-15"
+    },
+    {
+      "id": "regla-dos-minutos",
+      "idea": "Un monito acumula cajas diminutas que pospone hasta crear un muro intransitable. Al aplicar la regla de hacer de inmediato lo que tome dos minutos, su camino queda despejado.",
+      "arc": "Se sienta abrumado frente a cajas de tareas / Despeja cada caja de menos de dos minutos al instante / Su oficina queda libre y celebra con espacio despejado",
+      "hero": false,
+      "type": "regla",
+      "tema": "productividad",
+      "forma": "una regla en 3 pasos",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "trampa-pago-chiquito",
+      "idea": "Un monito compra un celular moderno pagando apenas una monedita que parece insignificante. Pronto descubre que cada cuota añade peso a una bola con cadena llamada MESES SIN INTERESES.",
+      "arc": "Compra feliz su celular entregando solo una moneda / Comienza a correr en la pista pero una bola con cadena lo frena / Se estresa al ver que no avanza mientras otros lo rebasan",
+      "hero": false,
+      "type": "metafora",
+      "tema": "consumo y deudas",
+      "forma": "la trampa (parece buena idea y no lo es)",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "accion-mata-miedo",
+      "idea": "Un monito espera en su cama sentirse listo para emprender, imaginando trofeos en su mente sin moverse. Otro monito con miedo empieza a subir las escaleras y gana confianza a mitad del camino.",
+      "arc": "Uno sueña en cama esperando el momento perfecto / El otro monito sube escaleras temblando pero sin detenerse / El que subió llega al podio mientras el primero sigue acostado pensando",
+      "hero": true,
+      "type": "comparacion",
+      "tema": "trabajo y carrera",
+      "forma": "mito vs realidad",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "pantalla-vs-lectura",
+      "idea": "El monito antes terminaba su día exhausto en la cama mirando el celular hasta que su gráfica de energía caía al suelo. Tras cambiar el teléfono por diez páginas de un libro, su enfoque y calma se disparan.",
+      "arc": "Mirar el celular de noche lo deja arrodillado de cansancio y con gráfica en picada / Decide guardar el celular en una caja y tomar un libro / Su gráfica sube y despierta saltando de energía",
+      "hero": false,
+      "type": "informativo",
+      "tema": "habitos",
+      "forma": "antes y despues",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "aprender-a-delegar",
+      "idea": "Un monito dueño de negocio intenta cargar cinco cajas pesadas al mismo tiempo y se desploma en el piso. La solución llega cuando entrega una caja a cada miembro de su equipo y juntos terminan la obra.",
+      "arc": "Carga todas las cajas solo hasta caer arrodillado con las manos a la cabeza / Da una caja a cada compañero en lugar de acapararlas / Entre los tres construyen la casa del negocio y celebran",
+      "hero": false,
+      "type": "regla",
+      "tema": "negocios",
+      "forma": "un error comun y su solucion",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "el-reloj-no-perdona",
+      "idea": "Dos monitos reciben la misma cantidad de tiempo en un reloj de arena al iniciar la jornada. Mientras uno mira el celular viendo caer la arena, el otro riega con disciplina su pequeña planta.",
+      "arc": "Ambos observan el reloj de arena empezar a vaciarse / Uno se distrae con la pantalla; el otro entrena y riega con su regadera / El reloj queda vacío: uno no tiene nada y el otro tiene un árbol con monedas",
+      "hero": false,
+      "type": "metafora",
+      "tema": "tiempo",
+      "forma": "cuenta regresiva / el tiempo",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "mas-ingreso-mismo-agujero",
+      "idea": "Muchos creen que ganar el doble resuelve mágicamente sus problemas de dinero. La realidad es que al recibir más billetes, el monito compra un auto costoso y agranda su propia bola de deuda.",
+      "arc": "Recibe una lluvia de billetes en la oficina y festeja creyendo que ya es libre / Llega un coche lujoso a su puerta y llena su carrito de compras / Termina arrastrando una bola de deuda el doble de pesada",
+      "hero": false,
+      "type": "metafora",
+      "tema": "dinero",
+      "forma": "mito vs realidad",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "caer-empujando-la-roca",
+      "idea": "Un monito empuja una roca montaña arriba para alcanzar su meta, pero resbala y la roca cae hasta la base. Tras lamentarse arrodillado, respira hondo, vuelve a empujar con mejor técnica y corona la cima.",
+      "arc": "Empuja la roca con esfuerzo pero tropieza y cae al fondo derrotado / Se arrodilla con las manos a la cabeza pero decide ponerse de pie / Retoma el empuje paso a paso hasta colocar la roca en la cima y bailar",
+      "hero": true,
+      "type": "motivacion",
+      "tema": "mentalidad",
+      "forma": "viaje del heroe (cae y se levanta)",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "bloque-de-enfoque-profundo",
+      "idea": "Trabajar interrumpiéndose cada cinco minutos destruye cualquier proyecto. La regla de enfoque en tres pasos permite avanzar el triple en la mitad del tiempo.",
+      "arc": "Paso 1: Guardar el celular lejos dentro de una caja cerrada / Paso 2: Girar el reloj de arena y teclear concentrado sin voltear a ver nada más / Paso 3: La gráfica de resultados escala alto mientras el monito descansa libre",
+      "hero": false,
+      "type": "regla",
+      "tema": "productividad",
+      "forma": "una regla en 3 pasos",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "fondo-de-paz-financiera",
+      "idea": "Invertir cada moneda sin tener respaldo provoca pánico al primer imprevisto de la vida. Construir primero una alcancía de protección evita tener que malvender activos durante una tormenta.",
+      "arc": "Comienza una lluvia torrencial y un monito sin ahorros debe romper su alcancía vacía y cae arrodillado / Otro monito llena con monedas su alcancía FONDO DE PAZ paso a paso / Cuando llega la lluvia, camina tranquilo hacia el banco sin perder nada",
+      "hero": false,
+      "type": "informativo",
+      "tema": "inversion",
+      "forma": "un error comun y su solucion",
+      "status": "pending",
+      "added": "2026-12-21"
     }
   ]
 }
