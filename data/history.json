@@ -961,6 +961,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-21T16:28:48+00:00",
+      "topic": "La imprenta de Gutenberg: cómo derrumbó 80% el precio de los libros",
+      "title": "Cómo Gutenberg hundió un 80% el precio del conocimiento",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "qJ-HTcMNZ_8",
+          "facebook": "3104545843218854",
+          "instagram": "18126380434738579"
+        },
+        "errors": {}
+      }
     }
   ]
 }
