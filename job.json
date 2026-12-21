@@ -1,0 +1,752 @@
+{
+  "id": "deuda-de-consumo-monstruo",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "low",
+        "camera": "push",
+        "scroll": 0,
+        "text": "Un *auto* de lujo promete cambiar tu vida.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "face": "right"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "car-side",
+              "x": 0.7,
+              "size": 1.5,
+              "color": "blue",
+              "layer": "back"
+            },
+            {
+              "icon": "credit-card",
+              "x": 0.3,
+              "size": 1.0,
+              "color": "gold",
+              "layer": "front"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 0.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pero al firmar, nace *la deuda*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.45,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.15,
+            "color": "red",
+            "size": 0.6,
+            "speed": 0.8,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.25
+              }
+            ],
+            "face": "right"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "indoor_cool",
+          "objects": [
+            {
+              "icon": "building-columns",
+              "x": 0.8,
+              "size": 1.4,
+              "layer": "back"
+            },
+            {
+              "icon": "receipt",
+              "x": 0.45,
+              "size": 1.0,
+              "layer": "front"
+            }
+          ],
+          "skyline": "none",
+          "light": "window"
+        }
+      },
+      "start": 4.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "calm",
+        "camera": "follow",
+        "scroll": 0.3,
+        "text": "Al inicio, *la deuda* parece inofensiva.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.45,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.55
+              }
+            ],
+            "face": "right",
+            "hold": "bag"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.2,
+            "color": "red",
+            "size": 0.7,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.35
+              }
+            ],
+            "face": "right"
+          }
+        ],
+        "props": []
+      },
+      "start": 8.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "build",
+        "camera": "push",
+        "scroll": 0,
+        "text": "Cada compra a crédito agranda a *la deuda*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.35,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.45
+              }
+            ],
+            "face": "right",
+            "hold": "bag"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.1,
+            "color": "red",
+            "size": 0.9,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.25
+              }
+            ],
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.8,
+            "size": 0.75,
+            "at": 0,
+            "count": 1.0
+          }
+        ],
+        "set": {
+          "look": "indoor_warm",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.7,
+              "size": 1.5,
+              "layer": "back"
+            },
+            {
+              "icon": "bag-shopping",
+              "x": 0.3,
+              "size": 0.9,
+              "layer": "front"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        }
+      },
+      "start": 12.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pronto *la deuda* exige todo su dinero.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.4
+              }
+            ],
+            "face": "right",
+            "hold": "money"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.65,
+            "color": "red",
+            "size": 1.1,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.5,
+            "size": 1.0,
+            "at": 0.2,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 17.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El sueldo de *el monito* se agota.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type"
+              },
+              {
+                "at": 0.5,
+                "act": "sad"
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.75,
+            "color": "red",
+            "size": 1.3,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.3,
+            "size": 0.6,
+            "at": 0,
+            "count": 0.2
+          }
+        ]
+      },
+      "start": 21.5,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "tense",
+        "camera": "follow",
+        "scroll": 0,
+        "text": "Para pagar, *el monito* duplica esfuerzo.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.35,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.4,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.5
+              }
+            ],
+            "face": "right",
+            "hold": "box"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.1,
+            "color": "red",
+            "size": 1.3,
+            "speed": 0.8,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.3
+              }
+            ],
+            "face": "right"
+          }
+        ],
+        "props": []
+      },
+      "start": 25.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Bajo la lluvia, *el monito* empuja solo.",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.45,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 0.7,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "push",
+                "to": 0.55
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.15,
+            "color": "red",
+            "size": 1.3,
+            "speed": 0.7,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              }
+            ],
+            "face": "right"
+          }
+        ],
+        "props": [
+          {
+            "kind": "boulder",
+            "x": 0.65,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 30.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "tense",
+        "camera": "push",
+        "scroll": 0,
+        "text": "El peso de *la deuda* aplasta.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.4,
+            "color": "blue",
+            "size": 0.9,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "kneel"
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.65,
+            "color": "red",
+            "size": 1.3,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": []
+      },
+      "start": 34.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "tense",
+        "camera": "push",
+        "scroll": 0,
+        "text": "El monstruo de *la deuda* domina todo.",
+        "fx": "dust",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.35,
+            "color": "blue",
+            "size": 0.8,
+            "speed": 0.6,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "crouch"
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.65,
+            "color": "red",
+            "size": 1.3,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "night",
+          "objects": [
+            {
+              "icon": "building",
+              "x": 0.2,
+              "size": 1.6,
+              "layer": "back"
+            },
+            {
+              "icon": "arrow-trend-down",
+              "x": 0.8,
+              "size": 1.2,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "lamp"
+        }
+      },
+      "start": 38.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "high",
+        "camera": "follow",
+        "scroll": 1.2,
+        "text": "La *rutina* diaria atrapa a el monito.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.4,
+            "color": "blue",
+            "size": 0.9,
+            "speed": 1.2,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run"
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.7,
+            "color": "red",
+            "size": 1.3,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "wall",
+            "x": 0.85,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 43.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "high",
+        "camera": "follow",
+        "scroll": 1.4,
+        "text": "*el monito* corre sin avanzar un solo paso.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.4,
+            "color": "blue",
+            "size": 0.9,
+            "speed": 1.4,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sprint"
+              },
+              {
+                "at": 0.6,
+                "act": "tired"
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.75,
+            "color": "red",
+            "size": 1.3,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": [
+          {
+            "kind": "wall",
+            "x": 0.85,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 47.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "high",
+        "camera": "pull",
+        "scroll": 0.8,
+        "text": "Todo su esfuerzo solo alimenta a *la deuda*.",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "monito",
+            "label": "EL MONITO",
+            "x": 0.3,
+            "color": "blue",
+            "size": 0.8,
+            "speed": 0.8,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              },
+              {
+                "at": 0.5,
+                "act": "fall"
+              }
+            ],
+            "face": "right"
+          },
+          {
+            "id": "deuda",
+            "label": "LA DEUDA",
+            "x": 0.6,
+            "color": "red",
+            "size": 1.3,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": []
+      },
+      "start": 52.0,
+      "duration": 4.0
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "No compres *estatus* sacrificando tu libertad.",
+        "sub": "El crédito fácil sale caro.",
+        "act": "idle"
+      },
+      "start": 56.0,
+      "duration": 4.0
+    }
+  ]
+}

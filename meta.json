@@ -1,0 +1,51 @@
+{
+  "id": "deuda-de-consumo-monstruo",
+  "title": "¿El auto de tus sueños o tu peor pesadilla? 🚗💀",
+  "caption": "El crédito fácil parece una solución, pero puede convertirse en una trampa de por vida. ¿Vale la pena comprar estatus a costa de tu libertad?",
+  "hashtags": [
+    "#EducacionFinanciera",
+    "#Deudas",
+    "#LibertadFinanciera",
+    "#FinanzasPersonales",
+    "#Reflexion",
+    "#shorts"
+  ],
+  "seconds": 60.0,
+  "beats": 14,
+  "sanity": {
+    "score": 6.1,
+    "gemini": 6.7,
+    "weak": [
+      3,
+      6,
+      8,
+      10,
+      11
+    ],
+    "hard": 0,
+    "soft": 2,
+    "beats": [
+      "0: 8 El monito celebra junto al auto y la tarjeta de crédito, estableciendo bien el deseo inicial.",
+      "1: 8 El recibo y las columnas financieras justifican el nacimiento de la sombra pequeña.",
+      "2: 8 La caminata con bolsa de compras ilustra el inicio inofensivo de la deuda.",
+      "3: 6 El crecimiento de la deuda de tamaño 0.7 a 0.9 es casi imperceptible y repite la acción del beat 2.",
+      "4: 8 El monito llevando dinero a la deuda en el banco comunica la exigencia del pago.",
+      "5: 8 El trabajo en oficina con pocas monedas refleja el sueldo agotado.",
+      "6: 6 Llevar una caja al subir escaleras resulta confuso para representar duplicar esfuerzo de pago.",
+      "7: 8 Empujar la roca bajo la lluvia con la deuda encima transmite la carga del esfuerzo.",
+      "8: 6 El texto dice que la deuda aplasta pero la deuda está parada al lado señalando mientras él solo se arrodilla.",
+      "9: 8 El contraste visual entre la deuda gigante y el monito encogido muestra el dominio total.",
+      "10: 6 Usar una pista con muro no transmite la idea de caminadora o rutina laboral atrapante.",
+      "11: 5 Correr en una pista exterior contradice la frase de no avanzar un solo paso.",
+      "12: 8 La caída del monito cansado bajo la lluvia con la deuda festejando cierra bien la secuencia de agotamiento.",
+      "13: 8 El mensaje final refuerza de forma directa la moraleja del video."
+    ],
+    "arco": "El inicio presenta bien el deseo y el origen de la deuda, pero la escalada de esfuerzo y la metáfora de la caminadora pierden fuerza por malas elecciones de escenario y props.",
+    "alerts": [
+      "[revisar] 6: EL MONITO sostiene una caja mientras sube",
+      "[revisar] 6: el texto habla de «crecer» pero el dibujo no lo muestra"
+    ],
+    "rounds": 4,
+    "attempts": 2
+  }
+}
