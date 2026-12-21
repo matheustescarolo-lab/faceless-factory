@@ -85,6 +85,9 @@ Reglas de historia:
   {hero}
 - LUGARES: maximo 4 lugares distintos en todo el video y cada lugar dura AL MENOS 2 beats seguidos (la historia avanza
   dentro del lugar: alguien llega, pasa algo, reacciona). Nada de saltar de lugar en cada beat.
+- RECURSOS: usa en el video al menos 5 recursos animados distintos que cuenten la idea (bola con cadena, globo de
+  pensamiento, planta, alcancia, monedas, billetes, coche, casa, reloj de arena, balanza, carrito, grafica, caer, correr,
+  bailar, dar, contar dinero, regar...). Un video con un monito sentado frente a la compu 10 beats es un fracaso.
 - MOVIMIENTO: en cada beat alguien hace algo que se mueve (camina hasta un sitio con "to", corre, empuja, cae, riega,
   celebra...) o algo crece/llega (planta, monedas, casa, coche, grafica). Nadie se queda parado sin razon.
 - CADA beat muestra LITERALMENTE su texto con el vocabulario de arriba: comprar = bolsa o carrito en una tienda; ahorrar =
@@ -348,6 +351,8 @@ def rules(beat: dict) -> list[str]:
     for pr in P["props"]:
         if pr["kind"] in ("chart", "house", "car", "scale", "piggy") and sc in ("stairs", "mountain"):
             fixed.append(f"{pr['kind']} en {sc}: fuera (el monito sube y lo taparia)"); continue
+        if pr["kind"] == "wall" and sc in ("office", "bedroom", "bank", "gym", "podium", "stairs"):
+            fixed.append(f"muro dentro de {sc}: fuera (atraviesa los muebles)"); continue
         if pr["kind"] == "boulder" and not pushes:
             fixed.append("roca sin nadie que la empuje: fuera"); continue
         if pr["kind"] == "finish" and sc != "track":
@@ -515,6 +520,22 @@ def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
     changes = sum(1 for x, y in zip(places, places[1:]) if x != y)
     if len(set(places)) > 5:
         out.append((-1, "DURA", f"{len(set(places))} lugares distintos: maximo 4-5, cada uno de 2+ beats seguidos"))
+    if places:
+        top = max(places.count(x) for x in set(places))
+        if top > len(places) * 0.5:
+            out.append((-1, "DURA", f"{top} de {len(places)} beats en el mismo lugar: usa 3-4 lugares, la historia tiene que moverse"))
+        if len(set(places)) < 3:
+            out.append((-1, "DURA", "menos de 3 lugares: se siente monotono"))
+        res = set()
+        for _, b in sb:
+            P = b["params"]
+            res |= {p["kind"] for p in P["props"]} | {"chain" for a in P["actors"] if a.get("chain")} \
+                | {"bubble" for a in P["actors"] if a.get("bubble")} | {a.get("hold") for a in P["actors"] if a.get("hold")}
+            res |= {e["act"] for a in P["actors"] for e in a["timeline"]} & {"run", "sprint", "push", "climb", "fall", "jump", "dance",
+                                                                                "give", "count", "water", "stress", "celebrate", "carry"}
+        if len(res) < 5:
+            out.append((-1, "DURA", f"poca animacion en todo el video ({', '.join(sorted(res)) or 'nada'}): usa mas acciones y "
+                                    "objetos animados (cadena, globo, planta, alcancia, coche, casa, reloj de arena, balanza...)"))
     if places and changes > len(places) * 0.6:
         out.append((-1, "DURA", f"cambia de lugar {changes} veces en {len(places)} beats: se siente random; quedate 2+ beats en cada lugar"))
     prev, run = None, 0
@@ -566,8 +587,8 @@ def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
         if look == prev:
             out.append((i, "DURA", "se ve igual que el beat anterior (misma escena, acciones y props)"))
         run = run + 1 if prev and prev[0] == P["scene"] else 1
-        if run == 5:
-            out.append((i, "revisar", f"5 beats seguidos en {P['scene']}: se siente monotono"))
+        if run == 4:
+            out.append((i, "DURA", f"4 beats seguidos en {P['scene']}: se siente monotono, cambia de lugar"))
         prev = look
     return out
 
@@ -823,7 +844,7 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
     return story
 
 
-ACCEPT, FLOOR = 7.5, 6.5
+ACCEPT, FLOOR = 7.8, 7.0
 
 
 class LowSanity(RuntimeError):
@@ -911,7 +932,7 @@ def main() -> int:
     for tries in range(3):   # idea 1: hasta 2 historias; si no se puede contar bien, ideas 2 y 3 con 1 historia
         log(STAGE, f"idea: {item['idea']}")
         try:
-            story = best_story(item, 2 if tries == 0 else 1)
+            story = best_story(item, 3 if tries == 0 else 2)
             break
         except LowSanity as e:
             log(STAGE, f"idea descartada: {e}")
