@@ -349,7 +349,7 @@ def rules(beat: dict) -> list[str]:
             pr["x"], pr["size"] = round(ok, 2), size
     keep = []
     for pr in P["props"]:
-        if pr["kind"] in ("chart", "house", "car", "scale", "piggy") and sc in ("stairs", "mountain"):
+        if pr["kind"] in ("chart", "house", "car", "scale", "piggy", "plant") and sc in ("stairs", "mountain", "podium"):
             fixed.append(f"{pr['kind']} en {sc}: fuera (el monito sube y lo taparia)"); continue
         if pr["kind"] == "wall" and sc in ("office", "bedroom", "bank", "gym", "podium", "stairs"):
             fixed.append(f"muro dentro de {sc}: fuera (atraviesa los muebles)"); continue
@@ -495,13 +495,15 @@ def describe(i: int, b: dict) -> str:
 
 def lint(beats: list[dict]) -> list[tuple[int, str, str]]:
     """Revision del codigo. Devuelve [(beat, 'DURA'|'revisar', motivo)] y unifica etiqueta/color por personaje."""
-    out, first, label_of = [], {}, {}
+    out, first, label_of, chains = [], {}, {}, {}
     for b in beats:   # continuidad: cada id conserva la etiqueta y el color con que aparecio
         for a in b["params"].get("actors") or [] if b["template"] == "S_beat" else []:
             if a["id"] in first:
                 a["label"], a["color"] = first[a["id"]]
             else:
                 first[a["id"]] = (a["label"], a["color"])
+            if a.get("chain"):   # la bola con cadena dice lo mismo todo el video
+                a["chain"] = chains.setdefault(a["id"], a["chain"])
     for aid, (lab, _) in first.items():
         if lab and _plain(lab) in label_of and label_of[_plain(lab)] != aid:
             out.append((-1, "DURA", f"dos personajes distintos con la misma etiqueta «{lab}»"))
@@ -733,6 +735,8 @@ def grade(r: dict, beats: list[dict], alerts: list[tuple], vision: bool = False)
     hard = sum(1 for a in alerts if a[1] == "DURA")
     soft = len(alerts) - hard
     s -= min(3.0, 0.7 * hard) + min(1.5, 0.3 * soft)
+    if hard:   # con una falla dura sin arreglar no puede ser un video de 9
+        s = min(s, 8.0)
     visual = [f"{i}: {f}" for i in range(n) for f in (rows[i].get("fallas") or []) if isinstance(f, str) and f.strip()] if vision else []
     s -= min(2.5, 0.35 * len(visual))
     s = min(s, 9.2)   # nadie es perfecto: un 10 en todo es un editor que no reviso
