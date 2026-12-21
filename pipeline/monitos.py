@@ -884,7 +884,9 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
             log(STAGE, f"  nota con el ojo: {g['score']}")
         if best is None or g["score"] > best[0]["score"]:
             best = (g, copy.deepcopy(beats))
-        if (g["score"] >= 8.5 and not g["hard"]) or rnd == rounds:
+        if (g["score"] >= 8.5 and not g["hard"]) or rnd == rounds or late():
+            if late():
+                log(STAGE, "cordura: se acabo el tiempo, me quedo con la mejor version")
             break
         fixed, lost = 0, [(i, "revisar", m) for i, m in seen_by_eye]
         for f in r.get("fixed") or []:
@@ -934,6 +936,12 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
 
 
 ACCEPT, FLOOR = 7.5, 6.5
+T0 = __import__("time").time()
+BUDGET = 35 * 60   # el workflow muere a los 75 min: la historia tiene 35 como maximo y se queda con lo mejor que haya
+
+
+def late() -> bool:
+    return __import__("time").time() - T0 > BUDGET
 
 
 class LowSanity(RuntimeError):
@@ -945,7 +953,7 @@ def best_story(item: dict, stories: int = 2) -> dict:
     Si ninguna llega a FLOOR, falla (auto_retry lo vuelve a intentar) antes que publicar algo sin sentido."""
     best = None
     for k in range(stories):
-        st = sanity(write_story(item), item, rounds=3 if k == 0 else 2)
+        st = sanity(write_story(item), item, rounds=2 if k == 0 else 1)
         sc = (st.get("sanity") or {}).get("score")
         log(STAGE, f"historia {k + 1}: nota final {sc}")
         if sc is None:   # sin editor (cuota): solo sale si el codigo no le encuentra fallas duras
@@ -959,8 +967,10 @@ def best_story(item: dict, stories: int = 2) -> dict:
             continue
         if best is None or (bool(st.get("ok")), sc) > (bool(best[1].get("ok")), best[0]):   # primero que dure lo correcto
             best = (sc, st)
-        if sc >= ACCEPT:
+        if sc >= ACCEPT or late():
             break
+    if best is None:
+        raise LowSanity("sin historia evaluable a tiempo")
     if best[0] < FLOOR or not best[1].get("ok"):
         raise LowSanity(f"la mejor historia saco {best[0]}/10 en cordura (duracion ok={bool(best[1].get('ok'))})")
     best[1]["sanity"]["attempts"] = k + 1
@@ -1041,7 +1051,7 @@ def main() -> int:
             break
         except LowSanity as e:
             log(STAGE, f"idea descartada: {e}")
-            if want or tries == 2:
+            if want or tries == 2 or late():
                 raise
             if "--dry" not in sys.argv:   # no se puede contar bien con el motor: fuera de la cola
                 item["status"] = "rejected"; item["reason"] = str(e)[:120]
