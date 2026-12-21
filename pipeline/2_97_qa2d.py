@@ -124,8 +124,10 @@ def main() -> int:
             continue
         if not (0 <= i < len(job["scenes"])) or not str(row.get("estado", "")).startswith("mal"):
             continue
-        bad += 1
         sc = job["scenes"][i]
+        if (sc.get("params") or {}).get("_illus") and os.environ.get("ILLUS_MAX") == "0":
+            continue   # prueba en seco: es el lugar de una ilustracion que en produccion si se genera
+        bad += 1
         log(STAGE, f"escena {i} ({sc['template']}) mal: {str(row.get('motivo', ''))[:140]}")
         report.append(f"{i} {sc['template']}: {str(row.get('motivo', ''))[:140]}")
         rep = row.get("reemplazo") or {}
@@ -133,6 +135,10 @@ def main() -> int:
             continue
         cnt = __import__("collections").Counter(s["template"] for s in job["scenes"])
         cap = {"V_flow": 1, "icon_card": 1, "big_number": 2, "V_icons": 1}
+        if rep.get("template") in D.DATA_T and sc["template"] not in D.DATA_T and \
+                sum(cnt[k] for k in D.DATA_T) >= max(1, len(job["scenes"]) // 5):
+            log(STAGE, f"  reemplazo rechazado: ya hay demasiadas tarjetas de datos ({rep['template']})")
+            continue
         if rep.get("template") in cap and cnt[rep["template"]] - (sc["template"] == rep["template"]) >= cap[rep["template"]]:
             log(STAGE, f"  reemplazo rechazado: ya hay {cnt[rep['template']]} {rep['template']}")
             continue
