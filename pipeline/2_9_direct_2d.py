@@ -41,6 +41,9 @@ Reglas:
    celebra...). Objetos grandes (casa, coche, planta, balanza) a un lado, no encima de un monito. Mantén los mismos monitos
    (mismo id, etiqueta y color) cuando la historia sigue con ellos, y quedate 2+ visuales seguidos en el mismo lugar.
    "sit"/"type" solo en office, "sleep" en bedroom, "lift" en gym, "water" con una planta.
+   La etiqueta dice QUIEN es (una persona o un rol: "MONJE", "GUTENBERG", "TU", "EL BANCO", "INVERSOR"), nunca una idea
+   abstracta ("IDEAS", "MUNDO", "CIENCIA"). El lugar tiene que ser el de la frase: podium solo para competencias o rankings,
+   track solo para carreras; un taller, un monasterio o un laboratorio se arman con "custom" y 2-3 iconos que lo digan.
 9. Variedad: no repitas la misma plantilla de datos en visuales consecutivos. Continuidad de nombres en todo el video.
 10. illustration: cuando la frase nombra un objeto, vehiculo, animal, edificio o lugar CONCRETO, pide una ilustracion low poly
    generada: "subject" en ingles y muy visual ("red Formula 1 race car, side view"), "icon" de respaldo y "motion" (drive para
