@@ -453,6 +453,11 @@ TOPIC = [""]
 _second = [False]
 
 
+def _nn(x: str) -> str:
+    """Cifra normalizada: solo digitos ('6.700' = '6,700' = '6700')."""
+    return re.sub(r"\D", "", x)
+
+
 def _clean_numbers(P: dict) -> None:
     """Contadores con valor sin digitos (ej. 'GLOBAL') se quitan."""
     for k in ("counter",):
@@ -465,9 +470,9 @@ def _clean_numbers(P: dict) -> None:
 
 def direct(scenes: list[dict]) -> None:
     cat = json.dumps(CAT.get("templates", {}), ensure_ascii=False)
-    allowed = set(re.findall(r"\d[\d,.]*", " ".join(s["narration"] for s in scenes)))
-    allowed = {a.replace(",", "").rstrip(".") for a in allowed}
+    allowed = {_nn(x) for x in re.findall(r"\d[\d,.]*", " ".join(s["narration"] for s in scenes))}
     B = 10
+    why: dict = {}
     for a in range(0, len(scenes), B):
         chunk = [{"i": i, "narration": scenes[i]["narration"], "chapter": scenes[i].get("chapter")} for i in range(a, min(len(scenes), a + B))
                  if "visual" not in scenes[i]]
@@ -481,20 +486,31 @@ def direct(scenes: list[dict]) -> None:
                     i = int(v.get("i", -1))
                     if not a <= i < a + B or v.get("template") not in CAT.get("templates", {}):
                         continue
-                    nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", _num_text(v.get("params", {})))}
-                    if v["template"] == "L_sim" and not _ok_sim(v.get("params") or {}):
+                    P = v.get("params") if isinstance(v.get("params"), dict) else {}
+                    if v["template"] == "L_sim" and not _ok_sim(P):
+                        why["sim"] = why.get("sim", 0) + 1
                         continue
-                    if v["template"] == "L_number" and not re.search(r"\d", str((v.get("params") or {}).get("value", ""))):
+                    if v["template"] == "L_number" and not re.search(r"\d", str(P.get("value", ""))):
+                        why["num_sin_digitos"] = why.get("num_sin_digitos", 0) + 1
                         continue
-                    if v["template"] != "L_illustration" and any(n not in allowed and len(n) > 1 for n in nums):
-                        continue   # cifra inventada -> se queda con ilustracion
+                    bad = lambda Q: any(n not in allowed and len(n) > 1 for n in {_nn(x) for x in re.findall(r"\d[\d,.]*", _num_text(Q))})
+                    if v["template"] != "L_illustration" and bad(P):
+                        if v["template"] in ("L_stock", "L_studio", "L_photo", "L_map", "L_globe", "L_illustration"):
+                            for f in ("label", "sub", "counter", "tag", "date", "steps"):   # se quitan solo los rotulos con cifra
+                                if f in P and bad({f: P[f]}):
+                                    P.pop(f)
+                        if bad(P):
+                            why["cifra_inventada"] = why.get("cifra_inventada", 0) + 1
+                            continue   # cifra inventada -> se queda con ilustracion
                     if "visual" not in scenes[i]:
-                        _clean_numbers(v.get("params") or {})
-                        scenes[i]["visual"] = {"template": v["template"], "params": v.get("params") or {}}
+                        _clean_numbers(P)
+                        scenes[i]["visual"] = {"template": v["template"], "params": P}
                 break
             except Exception as e:
                 log(STAGE, f"director bloque {a}: {str(e)[:150]}")
     miss = [i for i, s in enumerate(scenes) if "visual" not in s]
+    if why or miss:
+        log(STAGE, f"director: sin visual {len(miss)}, descartes {why}")
     if miss and not _second[0]:   # una segunda pasada solo con las que faltaron (JSON roto, indices saltados)
         _second[0] = True
         log(STAGE, f"director: {len(miss)} escenas sin visual, segunda pasada")
@@ -530,7 +546,7 @@ def direct_hook(scenes: list[dict], title: str) -> None:
     idx = [i for i, s in enumerate(scenes) if s.get("cold")]
     if not idx:
         return
-    allowed = {a.replace(",", "").rstrip(".") for a in re.findall(r"\d[\d,.]*", " ".join(scenes[i]["narration"] for i in idx))}
+    allowed = {_nn(a) for a in re.findall(r"\d[\d,.]*", " ".join(scenes[i]["narration"] for i in idx))}
     frases = json.dumps([{"i": i, "frase": scenes[i]["narration"]} for i in idx], ensure_ascii=False)
     for k in range(3):
         try:
@@ -544,7 +560,7 @@ def direct_hook(scenes: list[dict], title: str) -> None:
                     continue
                 if tp == "L_stock" and not str(P.get("query", "")).strip():
                     continue
-                nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", _num_text(P))}
+                nums = {_nn(x) for x in re.findall(r"\d[\d,.]*", _num_text(P))}
                 if any(n not in allowed and len(n) > 1 for n in nums):
                     P.pop("counter", None); P.pop("tag", None)
                 _clean_numbers(P)
