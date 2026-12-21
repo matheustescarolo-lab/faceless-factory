@@ -29,25 +29,27 @@ Reglas:
    la primera mitad de la frase y el segundo la segunda mitad. Un visual: {{"template": ..., "params": {{...}}, "pill": "TEXTO"}}.
 3. Usa SOLO plantillas e iconos del catalogo. Textos dentro de params en español, cortos y sacados de la narracion.
 4. Cifras: SOLO numeros que aparecen textuales en la narracion o en facts. Prohibido inventar cifras, porcentajes, fechas u horas.
-5. ANIMACION PRIMERO: al menos 6 de cada 10 visuales tienen movimiento real: V_sim, V_flow, illustration, map_route,
-   street_car, house_night, phone_chat, phone_call, phone_app, map_pin, car_rear.
-6. DATOS AL MINIMO: big_number, bars, line_chart, versus2d, coin_stacks, receipt, timeline2d, calendar, choice_ab, V_icons e
-   icon_card juntas son maximo 1 de cada 5 visuales, y solo para la cifra o el dato MAS importante del video. icon_card
-   maximo 1 en todo el video (es el ultimo recurso). Años (1637, 1990) en timeline2d, calendar o newspaper, nunca big_number.
+5. IMAGENES Y ANIMACION PRIMERO: al menos 6 de cada 10 visuales son cosas que se VEN y se mueven: illustration (lo mas
+   visual: pide muchas), V_sim, map_route, street_car, house_night, phone_chat, phone_call, phone_app, map_pin, car_rear.
+6. TEXTO Y DATOS AL MINIMO: big_number, bars, line_chart, versus2d, coin_stacks, receipt, timeline2d, calendar, choice_ab,
+   V_icons, V_flow e icon_card (tarjetas con texto e iconos) juntas son maximo 1 de cada 5 visuales, y solo para la cifra o el
+   dato MAS importante del video. icon_card y V_flow maximo 1 cada una. Años en timeline2d, calendar o newspaper.
 7. "pill" = 1 a 3 palabras en MAYUSCULAS solo cuando ayude (una cifra clave o un nombre); maximo 1 de cada 3 visuales y nunca
    en plantillas que ya traen su propio texto.
 8. Textos cortos: ningun texto dentro de params pasa de 6 palabras (salvo mensajes de chat y quote, max 14). Pantallas limpias.
 9. Variedad: no repitas la misma plantilla en visuales consecutivos salvo que la historia siga en el mismo lugar (el mismo chat
    recibiendo otro mensaje, el mismo V_sim con el siguiente tramo). Continuidad: mismos nombres de personas en todo el video.
-10. illustration: cuando la frase nombra un objeto, vehiculo, animal, edificio o lugar CONCRETO, pide una ilustracion low poly
-   generada: "subject" en ingles y muy visual ("red Formula 1 race car, side view"), "icon" de respaldo y "motion" (drive para
-   vehiculos, drop si cae, float si no). Entre 2 y 5 por video; nunca para ideas abstractas, personas especificas ni logos/marcas.
+10. illustration: ilustracion low poly generada de un objeto, vehiculo, animal, edificio, herramienta o lugar CONCRETO de la
+   frase; si la frase es abstracta, elige el objeto concreto que la representa (precio que cae -> "old leather books stacked
+   on a wooden table"; conocimiento -> "medieval printing press with paper sheets"). "subject" en ingles y muy visual, "icon" de
+   respaldo y "motion" (drive vehiculos, drop si cae, spin, zoom, float). Entre 7 y 10 por video, objetos distintos; nunca
+   personas especificas, caras, texto ni logos/marcas.
 11. La primera escena es el gancho: el visual mas impactante y con mas movimiento de la historia (V_sim, illustration o phone)."""
 
 
 DATA_T = {"big_number", "bars", "line_chart", "versus2d", "coin_stacks", "receipt", "timeline2d", "calendar", "icon_card",
-          "choice_ab", "V_icons"}
-ANIM_T = {"V_sim", "V_flow", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "phone_app",
+          "choice_ab", "V_icons", "V_flow"}
+ANIM_T = {"V_sim", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "phone_app",
           "map_pin", "car_rear"}
 
 
@@ -146,14 +148,16 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
     flat = [v["template"] for g in out for v in g]
     if flat and flat.count("icon_card") > 1:
         errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por V_sim, V_flow o illustration")
-    for tp, mx in (("V_flow", 2), ("V_icons", 1), ("big_number", 2)):
+    if flat and flat.count("illustration") < min(7, len(flat) // 3):
+        errs.append(f"solo {flat.count('illustration')} illustration; pide entre 7 y 10 (objetos concretos distintos de las frases)")
+    for tp, mx in (("V_flow", 1), ("V_icons", 1), ("big_number", 2)):
         if flat.count(tp) > mx:
             errs.append(f"usaste {tp} {flat.count(tp)} veces; maximo {mx}. Cambia las de menos peso por V_sim, phone_*, map_* o illustration")
     nd, na = sum(t in DATA_T for t in flat), sum(t in ANIM_T for t in flat)
     if flat and nd > max(1, len(flat) // 5):
         errs.append(f"{nd} visuales de datos/iconos de {len(flat)}; maximo {max(1, len(flat) // 5)}. Cambia los menos importantes por visuales con movimiento")
     if flat and na < len(flat) * 0.6:
-        errs.append(f"solo {na} visuales animados de {len(flat)}; necesito al menos {int(len(flat) * 0.6 + 0.99)} (V_sim, V_flow, illustration, phone_*, map_route...)")
+        errs.append(f"solo {na} visuales animados de {len(flat)}; necesito al menos {int(len(flat) * 0.6 + 0.99)} (illustration, V_sim, phone_*, map_route...)")
     pills = [k for k, g in enumerate(out) for v in g if v.get("pill")]
     for k in pills[max(1, len(flat) // 3):]:   # pocas pastillas de texto: se quitan las que sobran
         for v in out[k]:
