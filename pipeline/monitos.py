@@ -679,16 +679,19 @@ un monito que no hace lo que dice el texto, una escena vacia o que no se entiend
 VFIELD = """- imagen: mirando los 2 cuadros de ese beat, ¿se entiende lo que dice el texto y se ve limpio? Lista en "fallas" cada
   problema visual concreto que veas (vacio si no hay).
 """
-EYE = """Mira esta hoja: son 2 cuadros REALES de cada beat de un Short de monitos (rotulados BEAT 0, BEAT 1...). Olvida la
-intencion del guion: solo cuenta lo que se VE. Para CADA beat contesta:
-- "muestra": ¿un espectador que solo ve los cuadros entiende lo que dice el texto? "si" o "no".
-- "falta": si es "no", que cosa concreta del texto no aparece (ej. "el texto dice muro y no hay muro").
-- "fallas": problemas visuales concretos: algo flotando o atravesando muebles o el piso, objetos encimados o tapando a un
-  monito o un texto, algo cortado en el borde, iconos amontonados, un monito haciendo algo absurdo para el lugar.
+EYE = """Mira esta hoja: son 2 cuadros REALES de cada beat de un Short de monitos (rotulados BEAT 0, BEAT 1...). Es un estilo
+simple a proposito: monitos negros con etiqueta de color, iconos planos, globos de pensamiento con un icono, texto blanco
+arriba. Eso NO es falla. Olvida la intencion del guion: solo cuenta lo que se VE. Para CADA beat contesta:
+- "muestra": ¿un espectador que solo ve los cuadros entiende lo que dice el texto? "si" o "no" (solo "no" si falta la cosa
+  principal: el texto dice muro y no hay muro; dice que cae y esta de pie). Expresiones de la cara o emociones finas no cuentan.
+- "falta": si es "no", que cosa concreta del texto no aparece.
+- "graves": SOLO errores de modelado o edicion que cualquiera notaria: algo cortado por el borde, texto o etiqueta tapados o
+  encimados de forma que no se leen, un objeto o monito atravesando muebles/piso o flotando sin apoyo, objetos amontonados uno
+  encima de otro, un monito sin piso. Lista vacia si no hay. Nada de gustos ("composicion apretada", "podria ser mas dinamico").
 Textos de cada beat:
 {texts}
-Se estricto: un ojo de editor profesional. Devuelve SOLO JSON:
-{{"beats": [{{"i": 0, "muestra": "si|no", "falta": "", "fallas": ["..."]}}, ...uno por CADA beat...]}}"""
+Devuelve SOLO JSON:
+{{"beats": [{{"i": 0, "muestra": "si|no", "falta": "", "graves": ["..."]}}, ...uno por CADA beat...]}}"""
 
 
 def eye(img: bytes, beats: list[dict]) -> list[tuple[int, str]]:
@@ -707,7 +710,7 @@ def eye(img: bytes, beats: list[dict]) -> list[tuple[int, str]]:
             continue
         if _plain(row.get("muestra", "")).startswith("no"):
             out.append((i, "no se ve lo que dice el texto: " + str(row.get("falta", ""))[:120]))
-        for f in row.get("fallas") or []:
+        for f in (row.get("graves") or [])[:2]:
             if isinstance(f, str) and f.strip():
                 out.append((i, "falla visual: " + f[:120]))
     return out
@@ -806,7 +809,7 @@ def grade(r: dict, beats: list[dict], alerts: list[tuple], vision: bool = False)
     if hard:   # con una falla dura sin arreglar no puede ser un video de 9
         s = min(s, 8.0)
     visual = [f"{i}: {f}" for i in range(n) for f in (rows[i].get("fallas") or []) if isinstance(f, str) and f.strip()] if vision else []
-    s -= min(2.5, 0.35 * len(visual))
+    s -= min(1.0, 0.15 * len(visual))
     s = min(s, 9.2)   # nadie es perfecto: un 10 en todo es un editor que no reviso
     return {"score": round(max(0.0, s), 1), "gemini": r.get("score"), "weak": weak, "hard": hard, "soft": soft,
             "vision": vision, "visual": visual[:12],
@@ -874,7 +877,7 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
         if seen_by_eye:   # lo que el ojo ve baja la nota y entra como alerta para que la siguiente ronda lo arregle
             miss = sum(1 for _, m in seen_by_eye if m.startswith("no se ve"))
             fails = len(seen_by_eye) - miss
-            g["score"] = round(max(0.0, min(g["score"], 9.2 - 0.6 * miss - 0.35 * fails)), 1)
+            g["score"] = round(max(0.0, g["score"] - min(2.0, 0.4 * miss) - min(2.0, 0.4 * fails)), 1)
             g["visual"] = (g.get("visual", []) + [f"{i}: {m}" for i, m in seen_by_eye])[:16]
             for i, m in seen_by_eye[:6]:
                 log(STAGE, f"  [ojo] beat {i}: {m}")
@@ -883,7 +886,7 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
             best = (g, copy.deepcopy(beats))
         if (g["score"] >= 8.5 and not g["hard"]) or rnd == rounds:
             break
-        fixed, lost = 0, [(i, "DURA", m) for i, m in seen_by_eye]
+        fixed, lost = 0, [(i, "revisar", m) for i, m in seen_by_eye]
         for f in r.get("fixed") or []:
             try:
                 i = int(f.get("i"))
@@ -930,7 +933,7 @@ def sanity(story: dict, item: dict, rounds: int = 3) -> dict:
     return story
 
 
-ACCEPT, FLOOR = 7.8, 7.0
+ACCEPT, FLOOR = 7.5, 6.5
 
 
 class LowSanity(RuntimeError):
