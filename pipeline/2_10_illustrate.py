@@ -18,7 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import WORK, load_json, log, save_json  # noqa: E402
 
 STAGE = "illustrate"
-MAX_IMG = int(os.environ.get("ILLUS_MAX", "6") or 6)   # las pruebas en seco usan 0: no gastan cuota de imagenes (§0.18)
+MAX_IMG = int(os.environ.get("ILLUS_MAX", "10") or 10)   # las pruebas en seco usan 0: no gastan cuota de imagenes (§0.18)
 STYLE = ("low poly 3D illustration of {s}, faceted polygons, flat shading, vibrant warm colors, soft studio light, "
          "three-quarter view, single object centered and fully visible with margin, isolated on a plain pure white background, "
          "no ground, no shadow, no text, no watermark")

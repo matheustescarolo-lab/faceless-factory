@@ -32,9 +32,9 @@ Revisa CADA toma mirando la imagen y marca "mal" si tiene cualquiera de estas fa
 Si esta bien, "ok". Se estricto pero concreto: el "motivo" cita lo que ves.
 
 Para cada toma "mal" propon un REEMPLAZO del catalogo que ilustre literalmente la frase, con mas movimiento y textos de max
-6 palabras (prefiere V_sim, V_flow, phone_chat, phone_call, map_route, street_car, house_night). Cifras SOLO las que dice la voz.
+6 palabras y SIN tarjetas de texto (prefiere phone_chat, phone_call, map_route, map_pin, street_car, house_night, V_sim). Cifras SOLO las que dice la voz.
 NO uses "illustration" en el reemplazo. Usa V_sim solo si la frase cuenta un movimiento fisico real (vehiculo, barco, avion,
-persona que viaja); nunca para ideas abstractas. Ya se usan estas plantillas: {used}. Maximo 2 V_flow, 1 icon_card y 2 big_number
+persona que viaja); nunca para ideas abstractas. Ya se usan estas plantillas: {used}. Maximo 1 V_flow, 1 icon_card y 2 big_number
 en todo el video: no los rebases.
 CATALOGO: {catalog}
 
@@ -132,7 +132,7 @@ def main() -> int:
         if sc["template"] == "question_card" or not isinstance(rep, dict) or rep.get("template") in (None, "illustration"):
             continue
         cnt = __import__("collections").Counter(s["template"] for s in job["scenes"])
-        cap = {"V_flow": 2, "icon_card": 1, "big_number": 2, "V_icons": 1}
+        cap = {"V_flow": 1, "icon_card": 1, "big_number": 2, "V_icons": 1}
         if rep.get("template") in cap and cnt[rep["template"]] - (sc["template"] == rep["template"]) >= cap[rep["template"]]:
             log(STAGE, f"  reemplazo rechazado: ya hay {cnt[rep['template']]} {rep['template']}")
             continue

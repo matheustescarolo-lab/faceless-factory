@@ -135,7 +135,7 @@ jobs:
           FORCE_ID: ${{ github.event.inputs.force_id }}
           NO3D: ${{ github.event.inputs.no3d }}
           RENDER_REF: ${{ github.event.inputs.render_ref }}
-          ILLUS_MAX: ${{ github.event.inputs.dry_run == '1' && '0' || '6' }}
+          ILLUS_MAX: ${{ github.event.inputs.dry_run == '1' && '0' || '10' }}
           GITHUB_TOKEN: ${{ github.token }}
         run: python pipeline/route_3d.py
 
