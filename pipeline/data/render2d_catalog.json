@@ -210,7 +210,7 @@
    }
   },
   "V_sim": {
-   "desc": "RECREACION ANIMADA (la mas atractiva): vehiculos, barcos, aviones o personas (iconos) que recorren rutas sobre una calle de noche vista desde arriba, el mar, el cielo o un radar, con eventos (explota, ondas, desaparece, etiqueta, destello, se detiene) y reloj opcional. Para todo lo que se MUEVE, viaja, llega, persigue, choca, se hunde o desaparece.",
+   "desc": "RECREACION ANIMADA de un MOVIMIENTO FISICO REAL que cuenta la frase: un coche, camion, barco, avion o persona que viaja, llega, persigue, choca, se hunde o desaparece, visto desde arriba (calle de noche), en el mar, en el cielo o en un radar (solo aviones o barcos rastreados). NUNCA para ideas abstractas (precios, conocimiento, cambios historicos): ahi usa otra plantilla. Vehiculos de la epoca correcta (nada de camiones en el siglo XV).",
    "params": {
     "bg": "street|sea|sky|radar",
     "actors": "[{id, icon: car-side|truck|bus|taxi|motorcycle|bicycle|person-walking|person-running|ship|sailboat|plane|helicopter|rocket|train, label (1-2 palabras), color, path: [[x,y]...] 2-5 puntos de 0 a 1 (x izq-der, y arriba-abajo), start 0-1, end 0-1}] max 3",
