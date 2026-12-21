@@ -131,7 +131,7 @@ def main() -> int:
                 log(STAGE, f"escena {i}: fallo '{subj}': {str(e)[:150]}")
         if img is None:
             sc["template"] = "icon_card"
-            sc["params"] = {"icons": [P.get("icon", "lightbulb")], "label": P.get("label"), "color": P.get("color")}
+            sc["params"] = {"icons": [P.get("icon", "lightbulb")], "label": P.get("label"), "color": P.get("color"), "_illus": True}
             continue
         img.thumbnail((1024, 1024))
         rel = f"img/s{i:02d}.png"
