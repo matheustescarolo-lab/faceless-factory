@@ -1,0 +1,420 @@
+{
+  "id": "accion-mata-miedo",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Dos monitos y *dos* formas de ver la vida",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el soñador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sleep",
+                "to": 0.46
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "el activo",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El soñador se queda en la *cama* esperando",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el soñador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sleep",
+                "to": 0.8
+              },
+              {
+                "at": 0.5,
+                "act": "think"
+              }
+            ],
+            "bubble": "trophy"
+          }
+        ],
+        "props": []
+      },
+      "start": 4.98,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Imagina *trofeos* sin mover un solo dedo",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el soñador",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think",
+                "to": 0.8
+              }
+            ],
+            "bubble": "trophy"
+          }
+        ],
+        "props": []
+      },
+      "start": 9.96,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El tiempo pasa y el reloj *avanza* sin pausa",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el soñador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 14.94,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "build",
+        "camera": "push",
+        "scroll": 0,
+        "text": "Mientras tanto, el activo llega a las *escaleras*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el activo",
+            "x": 0.2,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.5
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 19.92,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Empieza a subir sintiendo *miedo* y duda",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el activo",
+            "x": 0.4,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb"
+              },
+              {
+                "at": 0.5,
+                "act": "stress"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 24.35,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Cada paso cuesta, el *esfuerzo* es muy real",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el activo",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb"
+              },
+              {
+                "at": 0.6,
+                "act": "tired"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 28.78,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "A mitad del camino gana *confianza*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el activo",
+            "x": 0.6,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "jump"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 33.76,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Sin detenerse, sigue *subiendo* sin parar",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el activo",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.85
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 38.74,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "podium",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Llega a la cima y gana el *podio*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "b",
+            "label": "el activo",
+            "x": 0.5,
+            "color": "green",
+            "size": 1.1,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "place": 1
+          }
+        ],
+        "props": []
+      },
+      "start": 43.17,
+      "duration": 4.98
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Mientras tanto, el soñador sigue *acostado*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el soñador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sleep",
+                "to": 0.8
+              }
+            ],
+            "bubble": "trophy"
+          }
+        ],
+        "props": []
+      },
+      "start": 48.15,
+      "duration": 4.43
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pensando en *metas* que nunca alcanzó",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el soñador",
+            "x": 0.5,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sad"
+              },
+              {
+                "at": 0.5,
+                "act": "shrug"
+              }
+            ],
+            "bubble": "trophy"
+          }
+        ],
+        "props": []
+      },
+      "start": 52.58,
+      "duration": 4.98
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "La acción vence a la *intención*",
+        "sub": "Empieza hoy",
+        "act": "idle"
+      },
+      "start": 57.56,
+      "duration": 4.43
+    }
+  ]
+}
