@@ -109,6 +109,35 @@
     "steps": "[{icon, text, sub opcional}] 2 a 5 pasos",
     "color": "orange|red|blue|green"
    }
+  },
+  "L_stock": {
+   "desc": "VIDEO REAL de banco gratuito (Pixabay): toma documental de lo que dice la frase (lugares, maquinas, naturaleza, ciudades, gente de lejos, procesos). Lo mas parecido a un documental de verdad.",
+   "params": {
+    "query": "2 a 4 palabras EN INGLES de algo filmable y concreto (ej. 'airplane landing runway', 'storm ocean waves', 'gold bars vault')",
+    "label": "rotulo corto opcional (lugar o nombre)",
+    "sub": "subrotulo opcional (pais, fecha)",
+    "counter": "{value, unit, label} opcional: cifra TEXTUAL de la frase que sube encima del video"
+   }
+  },
+  "L_studio": {
+   "desc": "ESTUDIO: fondo oscuro con reflector y UN objeto al centro (recorte realista) + un dato animado: contador con medidor, pasos numerados, diagrama de iconos conectados o etiqueta colgando. Para explicar COMO funciona algo, piezas, cantidades de un objeto.",
+   "params": {
+    "subject": "objeto concreto EN INGLES para recortar (ej. 'aircraft tire', 'gold bar', 'vintage telephone') o vacio si va icono",
+    "icon": "icono Font Awesome si no hay subject",
+    "counter": "{value, unit, label} cifra TEXTUAL",
+    "steps": "[2 a 4 pasos cortos de max 5 palabras]",
+    "hub": "[{icon, label}] 3 a 6 factores conectados",
+    "tag": "texto corto que cuelga del objeto (ej. '30 t')",
+    "label": "titulo corto opcional"
+   }
+  },
+  "L_photo": {
+   "desc": "FOTO REAL DE ARCHIVO (Wikimedia Commons) de algo con nombre propio: persona historica, lugar, barco, avion, edificio o evento real. Se ve como impresion con fecha grande y credito.",
+   "params": {
+    "query": "busqueda para Wikimedia EN INGLES con el nombre propio (ej. 'Titanic 1912', 'Airbus A380 first flight')",
+    "date": "fecha tal como la dice la narracion (opcional)",
+    "label": "rotulo corto opcional"
+   }
   }
  }
 }
