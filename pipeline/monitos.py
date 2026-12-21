@@ -948,8 +948,15 @@ def best_story(item: dict, stories: int = 2) -> dict:
         st = sanity(write_story(item), item, rounds=3 if k == 0 else 2)
         sc = (st.get("sanity") or {}).get("score")
         log(STAGE, f"historia {k + 1}: nota final {sc}")
-        if sc is None:   # sin editor (cuota): no se puede juzgar, sale con las reglas fisicas
-            return best[1] if best else st
+        if sc is None:   # sin editor (cuota): solo sale si el codigo no le encuentra fallas duras
+            hard = [m for i, k_, m in lint(st["beats"]) if k_ == "DURA"]
+            log(STAGE, f"historia {k + 1}: sin editor; el codigo encuentra {len(hard)} fallas duras")
+            if not hard and st.get("ok"):
+                st["sanity"] = {"score": None, "note": "sin editor por cuota; paso el revisor del codigo sin fallas duras"}
+                return st
+            if k == stories - 1 and best is None:
+                raise LowSanity(f"sin editor y con fallas duras: {'; '.join(hard[:3])}")
+            continue
         if best is None or (bool(st.get("ok")), sc) > (bool(best[1].get("ok")), best[0]):   # primero que dure lo correcto
             best = (sc, st)
         if sc >= ACCEPT:
