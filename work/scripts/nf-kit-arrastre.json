@@ -1,0 +1,218 @@
+{
+ "id": "nf-kit-arrastre",
+ "category": "tecnologia",
+ "script_type": "factual_verified",
+ "topic": "Cómo funciona el kit de arrastre de una moto y qué pasa si cambias los dientes",
+ "angle_hint": "piñón, cadena y corona; relación corona/piñón; 1 diente adelante = 3 atrás",
+ "title": "Lo que pasa si le cambias los dientes a tu moto",
+ "caption": "Piñón, cadena y corona: así se mueve tu moto 🏍️⚙️",
+ "hashtags": [
+  "#motos",
+  "#mecanica",
+  "#kitdearrastre",
+  "#moto",
+  "#datos"
+ ],
+ "facts": [
+  {
+   "claim": "La relacion final es la division entre los dientes de la corona trasera y los del piñon del motor",
+   "value": "corona / piñon",
+   "source_url": "https://www.tvsmotor.com/Media/Blog/How-Sprocketing-Affects-The-Performance-Of-Your-Motorcycle"
+  },
+  {
+   "claim": "Con piñon de 15 dientes y corona de 45, la relacion es 3: el piñon da 3 vueltas por cada vuelta de la corona",
+   "value": "15 y 45 = 3",
+   "source_url": "https://www.tvsmotor.com/Media/Blog/How-Sprocketing-Affects-The-Performance-Of-Your-Motorcycle"
+  },
+  {
+   "claim": "Piñon mas chico o corona mas grande dan mas aceleracion y menos velocidad punta",
+   "value": "",
+   "source_url": "https://www.tvsmotor.com/Media/Blog/How-Sprocketing-Affects-The-Performance-Of-Your-Motorcycle"
+  },
+  {
+   "claim": "Quitar 1 diente al piñon equivale mas o menos a poner 3 dientes mas a la corona",
+   "value": "1 adelante = 3 atras",
+   "source_url": "https://www.motoamerica.com/?p=85445"
+  },
+  {
+   "claim": "El piñon suele tener de 14 a 17 dientes y la corona de 38 a 52, por eso un diente adelante pesa mas en porcentaje",
+   "value": "14-17 y 38-52",
+   "source_url": "https://miniwebtool.com/de/motorrad-ritzel-und-kettenrad-uebersetzungsrechner/"
+  },
+  {
+   "claim": "Piñon y corona se desgastan casi al mismo ritmo: cuando uno se gasta, el otro lo sigue",
+   "value": "",
+   "source_url": "https://www.partzilla.com/blog/motorcycle-sprockets-guide-to-choosing"
+  }
+ ],
+ "scenes": [
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "Tu moto mueve la rueda con solo tres piezas: piñón, cadena y corona.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Tu moto mueve la rueda con solo tres piezas: piñón, cadena y corona."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "El piñón va pegado al motor y es el chico.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "El piñón va pegado al motor y es el chico."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "La corona va en la rueda trasera y es la grande.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "La corona va en la rueda trasera y es la grande."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "La cadena las une: cada eslabón que avanza mueve un diente en las dos.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "La cadena las une: cada eslabón que avanza mueve un diente en las dos."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "Si el piñón tiene 15 dientes y la corona 45, el piñón da 3 vueltas por cada vuelta de la rueda.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Si el piñón tiene 15 dientes y la corona 45, el piñón da 3 vueltas por cada vuelta de la rueda."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "Por eso la rueda gira más lento, pero con más fuerza.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Por eso la rueda gira más lento, pero con más fuerza."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "Si le pones una corona más grande, la moto acelera más fuerte, pero pierde velocidad punta.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Si le pones una corona más grande, la moto acelera más fuerte, pero pierde velocidad punta."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "Y si el piñón es más chico, pasa lo mismo, pero mucho más fuerte.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Y si el piñón es más chico, pasa lo mismo, pero mucho más fuerte."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "Quitar 1 diente al piñón es casi como poner 3 dientes más a la corona.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Quitar 1 diente al piñón es casi como poner 3 dientes más a la corona."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "El piñón tiene de 14 a 17 dientes, así que un diente ahí cambia mucho más.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "El piñón tiene de 14 a 17 dientes, así que un diente ahí cambia mucho más."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "Ojo: piñón y corona se gastan casi al mismo ritmo, por eso se cambian juntos con la cadena.",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "Ojo: piñón y corona se gastan casi al mismo ritmo, por eso se cambian juntos con la cadena."
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "",
+   "narration": "¿Tú le pondrías más aceleración o más velocidad punta a tu moto?",
+   "image_prompt": "",
+   "visual_tags": [
+    "moto"
+   ],
+   "sfx": null,
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {},
+   "_raw": "¿Tú le pondrías más aceleración o más velocidad punta a tu moto?"
+  }
+ ]
+}
