@@ -153,6 +153,96 @@
       "hero": false,
       "status": "pending",
       "added": "2026-12-15"
+    },
+    {
+      "id": "pagate-primero",
+      "idea": "Un monito cobra su sueldo y varios monitos con etiquetas de gastos le quitan todo antes de que pueda guardar una sola moneda. Al siguiente mes, decide guardar una moneda en su caja antes de dejar pasar a los demás.",
+      "arc": "Cobra y se forma una fila con 'RENTA' y 'DEUDAS' que lo vacían / El siguiente mes toma una moneda primero y la guarda en su caja / Paga lo que resta a los demás y celebra con su ahorro a salvo",
+      "hero": true,
+      "type": "regla",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "el-ladron-inflacion",
+      "idea": "Un monito duerme plácidamente sobre un montón de monedas en su cuarto creyendo que están seguras. Un monito silencioso con la etiqueta 'INFLACIÓN' entra y se lleva monedas una por una sin hacer ruido.",
+      "arc": "Monito duerme feliz sobre su pila de monedas bajo el colchón / 'INFLACIÓN' entra de puntitas y va retirando monedas periódicamente / El monito despierta, ve solo dos monedas y corre asustado hacia el banco",
+      "hero": false,
+      "type": "informativo",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "constancia-vs-impulso",
+      "idea": "Dos monitos inician una carrera hacia la cima de la montaña. Uno corre a máxima velocidad gastando toda su energía al inicio, mientras el otro camina a paso firme sin detenerse jamás.",
+      "arc": "Monito 'IMPULSO' sale disparado dejando atrás a 'DISCIPLINA' / A mitad de camino 'IMPULSO' colapsa agotado en el suelo, mientras 'DISCIPLINA' sigue subiendo / 'DISCIPLINA' llega a la cima y celebra mientras el otro sigue tirado abajo",
+      "hero": true,
+      "type": "motivacion",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "diversificacion-etf",
+      "idea": "Un monito sube una escalera cargando una sola moneda gigante, mientras otro sube cargando una caja con muchas monedas pequeñas etiquetada 'ETF'. El primero tropieza y lo pierde todo; el segundo sigue adelante.",
+      "arc": "Ambos monitos suben escaleras paralelas con sus respectivas cargas / El monito con la moneda única tropieza, la moneda rueda al abismo y él cae / Al monito del 'ETF' se le cae una moneda pequeña, pero la caja sigue llena y llega a la meta",
+      "hero": false,
+      "type": "informativo",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "regla-del-72",
+      "idea": "Dos monitos en una pista de escaleras suben con una moneda para intentar duplicarla. Uno sube por la escalera lenta del 3% y tarda una eternidad, mientras el otro sube por la del 9% y duplica sus monedas mucho más rápido.",
+      "arc": "Monito A y Monito B inician en escaleras con etiquetas de tasa de interés / Monito B a paso constante llega al escalón 8 y su moneda se convierte en dos / Monito A sigue a mitad de camino en el escalón 8 de 24 suspirando cansado",
+      "hero": false,
+      "type": "regla",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "levantarse-de-la-caida",
+      "idea": "Un monito empuja una roca hacia la cima de una colina, pero casi al final resbala y la roca cae hasta el fondo. En lugar de quedarse en el suelo llorando bajo la lluvia, se pone de pie y vuelve a empujar.",
+      "arc": "Monito empuja su roca con esfuerzo pero tropieza y cae mientras la roca rueda abajo / Se sienta en el suelo bajo la lluvia derrotado por unos segundos / Se levanta decidido, vuelve a empujar con más fuerza y finalmente corona la cima celebrando",
+      "hero": true,
+      "type": "motivacion",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "el-escudo-del-fondo",
+      "idea": "Dos monitos caminan por la pista de la vida cuando de repente cae una roca enorme llamada 'IMPREVISTO'. Uno no tiene protección y queda aplastado; el otro saca una caja llamada 'FONDO DE EMERGENCIA' que detiene el golpe.",
+      "arc": "Caminan tranquilamente hasta que el cielo se nubla y caen rocas de imprevistos / El primer monito es aplastado y sus monedas vuelan por el aire / El segundo coloca su caja de reserva como barrera, amortigua el impacto y sigue caminando",
+      "hero": true,
+      "type": "metafora",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "apariencias-vs-libertad",
+      "idea": "Bajo una lluvia de dinero, un monito corre a una tienda y se carga de cajas pesadas llamadas 'LUJOS', mientras el otro recoge monedas y las lleva a una gráfica que sube. El primero apenas puede moverse mientras el segundo vuela a la meta.",
+      "arc": "Reciben billetes: uno compra cajas pesadas de estatus y el otro sube monedas a una gráfica / El monito cargado de cajas camina encorvado, lento y exhausto / El monito libre corre ligero, sube al podio y celebra su libertad financiera",
+      "hero": true,
+      "type": "comparacion",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "el-ejercito-del-interes",
+      "idea": "Un monito camina empujando una caja pesada de ahorro él solo en un camino plano. Cada vez que llega a un poste de inversión, un mini monito etiquetado 'RENDIMIENTO' aparece para ayudarlo a empujar.",
+      "arc": "Monito empuja solo su caja sudando en el camino / Llega al primer año y aparece un mini monito que empuja a su lado; luego aparecen tres más / Al final un ejército de mini monitos empuja la caja a toda velocidad mientras él solo sonríe",
+      "hero": false,
+      "type": "metafora",
+      "status": "pending",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "trampa-inmediata",
+      "idea": "Frente a una bifurcación, un monito toma el camino plano con una moneda visible en el suelo que choca contra un muro cerrado. El otro monito elige el camino empinado de montaña que termina en un podio lleno de abundancia.",
+      "arc": "Monito 'AHORA' toma la moneda inmediata pero queda atrapado frente a un muro sin salida / Monito 'FUTURO' sube la montaña paso a paso ignorando el camino fácil / Monito 'FUTURO' llega a la cima y celebra frente a una gráfica alcista infinita",
+      "hero": true,
+      "type": "comparacion",
+      "status": "pending",
+      "added": "2026-12-21"
     }
   ]
 }
