@@ -114,7 +114,7 @@ def main() -> int:
     except Exception as e:
         log(STAGE, f"sin revision: {str(e)[:150]}")
         return 0
-    bad, fixed = 0, 0
+    bad, fixed, report = 0, 0, []
     for row in r.get("scenes") or []:
         try:
             i = int(row.get("i"))
@@ -125,6 +125,7 @@ def main() -> int:
         bad += 1
         sc = job["scenes"][i]
         log(STAGE, f"escena {i} ({sc['template']}) mal: {str(row.get('motivo', ''))[:140]}")
+        report.append(f"{i} {sc['template']}: {str(row.get('motivo', ''))[:140]}")
         rep = row.get("reemplazo") or {}
         if sc["template"] == "question_card" or not isinstance(rep, dict) or rep.get("template") in (None, "illustration"):
             continue
@@ -134,8 +135,10 @@ def main() -> int:
             sc["template"], sc["params"], sc["overlay"] = v["template"], v.get("params") or {}, []
             fixed += 1
             log(STAGE, f"  -> reemplazada por {v['template']}")
+            report[-1] += f" -> {v['template']}"
         else:
             log(STAGE, f"  reemplazo rechazado: {'; '.join(errs[:2])}")
+    job["qa2d"] = {"bad": bad, "fixed": fixed, "notes": report[:20]}   # queda en la rama del job para revisarlo despues
     save_json(jp, job)
     log(STAGE, f"{len(job['scenes'])} tomas revisadas con ojos: {bad} con fallas, {fixed} reemplazadas")
     return 0
