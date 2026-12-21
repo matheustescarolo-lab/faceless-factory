@@ -113,6 +113,17 @@ jobs:
         continue-on-error: true
         run: python -c "import sys; sys.path.insert(0, 'pipeline'); from publishers import ig_publish_pending; ig_publish_pending()"
 
+      - name: Motor 2D (para el control de calidad con ojos)
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with: {repository: matheustescarolo-lab/faceless-render, path: render, sparse-checkout: engine2d, ref: "${{ github.event.inputs.render_ref || 'main' }}"}
+
+      - name: Dependencias del motor 2D
+        continue-on-error: true
+        run: |
+          pip install -q skia-python imageio-ffmpeg==0.6.0
+          python -c "import skia" || (sudo apt-get install -y -q libegl1 libgl1)
+
       - name: Ruta 3D (guion local -> voz + job -> repo publico faceless-render)
         id: route
         continue-on-error: true

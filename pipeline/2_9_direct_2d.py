@@ -14,71 +14,52 @@ STAGE = "director2d"
 CAT = load_json(Path(__file__).resolve().parent / "data" / "render2d_catalog.json", {})
 FREE_KEYS = {"time", "clock", "date", "day", "weekday", "plate", "month", "values", "lit", "options", "correct"}
 
-RULES = """Eres el director de arte de Shorts verticales ANIMADOS en 2D. El espectador quiere ver COSAS PASAR: personas que
-actuan, objetos que se mueven, lugares. NO quiere tarjetas con texto, iconos sueltos ni tablas de datos.
-La regla de oro: CADA VISUAL ILUSTRA LITERALMENTE LA FRASE QUE SE ESTA DICIENDO EN ESE MOMENTO, como si fuera una caricatura.
-Ejemplos: "la gente pide prestado para un coche" -> monito con chain "DEUDA" mirando un coche (prop car) en una ciudad.
-"el ahorro crece solo" -> monito que riega una planta con monedas (prop plant money:true). "le llego un mensaje" -> phone_chat.
-"Estaba a cuarenta minutos" -> map_route con "40 min". "un Formula 1" -> illustration del coche con motion drive.
-"los astronautas miraban la Luna" -> monito en custom (night, icono moon/rocket) con look_up.
+RULES = """Eres el director de arte de Shorts verticales en estilo MOTION GRAPHICS 2D de historias (como los videos virales
+de "La pijamada"): fondo oscuro calido, celulares con chats y llamadas, mapas desde arriba, casas de noche, coches con faros,
+recreaciones animadas, procesos, cifras. El espectador quiere ver COSAS MOVERSE Y PASAR, no tarjetas con texto ni iconos
+sueltos. La regla de oro: CADA VISUAL ILUSTRA LITERALMENTE LA FRASE QUE SE ESTA DICIENDO EN ESE MOMENTO.
+Si la frase dice "le llego un mensaje" -> phone_chat. "La llamo once veces" -> phone_call count 11. "Estaba a cuarenta
+minutos" -> map_route "40 min". "El barco choco con el iceberg" -> V_sim (sea) con el barco, el iceberg y explode/vanish.
+"El taxi la siguio por la ciudad" -> V_sim (street) con dos actores. "Asi se fabrica" -> V_flow. "1 de cada 10" -> V_icons.
+"Un Formula 1" -> illustration con motion drive.
 
 Reglas:
 1. Devuelve SOLO JSON: {{"id": "{id}", "scenes": [ [visual, visual?], ... ]}} con EXACTAMENTE {n} elementos (uno por escena, en orden).
 2. Cada elemento es una lista de 1 o 2 visuales. Usa 2 visuales cuando la escena tenga mas de 10 palabras: el primero ilustra
    la primera mitad de la frase y el segundo la segunda mitad. Un visual: {{"template": ..., "params": {{...}}, "pill": "TEXTO"}}.
 3. Usa SOLO plantillas e iconos del catalogo. Textos dentro de params en español, cortos y sacados de la narracion.
-4. Cifras: SOLO numeros que aparecen textuales en la narracion o en facts. Prohibido inventar cifras, porcentajes o fechas.
-5. ANIMACION PRIMERO: al menos la MITAD de los visuales son "monito" (cualquier frase sobre personas, dinero, decisiones,
-   trabajo, habitos, consumo, riesgo, tiempo...) o escenas con movimiento (illustration, map_route, street_car, house_night,
-   phone_chat, phone_call). En temas de ciencia, historia o tecnologia: monito (alguien que observa, construye, viaja, descubre,
-   en un lugar "custom" con iconos que digan donde: laboratorio, espacio, mar, fabrica...) + illustration de los objetos.
-6. DATOS AL MINIMO: big_number, bars, line_chart, versus2d, coin_stacks, receipt, timeline2d, calendar e icon_card juntas son
-   maximo 1 de cada 5 visuales, y solo cuando la frase trae la cifra o el dato MAS importante del video. icon_card maximo 1 en
-   todo el video. Si una frase trae cifra pero lo importante es lo que le pasa a alguien, usa monito.
-7. "pill" = 1 a 3 palabras en MAYUSCULAS solo cuando ayude (una cifra clave o un nombre); maximo 1 de cada 3 visuales. En
-   "monito" no uses pill: las etiquetas de los monitos ya dicen quien es quien.
-8. Monito: 1-3 monitos separados (x distinta >= 0.25), cada uno HACE algo (camina con "to", corre, empuja, da, cuenta, cae,
-   celebra...). Objetos grandes (casa, coche, planta, balanza) a un lado, no encima de un monito. Mantén los mismos monitos
-   (mismo id, etiqueta y color) cuando la historia sigue con ellos, y quedate 2+ visuales seguidos en el mismo lugar.
-   "sit"/"type" solo en office, "sleep" en bedroom, "lift" en gym, "water" con una planta.
-   La etiqueta dice QUIEN es (una persona o un rol: "MONJE", "GUTENBERG", "TU", "EL BANCO", "INVERSOR"), nunca una idea
-   abstracta ("IDEAS", "MUNDO", "CIENCIA"). El lugar tiene que ser el de la frase: podium solo para competencias o rankings,
-   track solo para carreras; un taller, un monasterio o un laboratorio se arman con "custom" y 2-3 iconos que lo digan.
-9. Variedad: no repitas la misma plantilla de datos en visuales consecutivos. Continuidad de nombres en todo el video.
+4. Cifras: SOLO numeros que aparecen textuales en la narracion o en facts. Prohibido inventar cifras, porcentajes, fechas u horas.
+5. ANIMACION PRIMERO: al menos 6 de cada 10 visuales tienen movimiento real: V_sim, V_flow, illustration, map_route,
+   street_car, house_night, phone_chat, phone_call, phone_app, map_pin, car_rear.
+6. DATOS AL MINIMO: big_number, bars, line_chart, versus2d, coin_stacks, receipt, timeline2d, calendar, choice_ab, V_icons e
+   icon_card juntas son maximo 1 de cada 5 visuales, y solo para la cifra o el dato MAS importante del video. icon_card
+   maximo 1 en todo el video (es el ultimo recurso). Años (1637, 1990) en timeline2d, calendar o newspaper, nunca big_number.
+7. "pill" = 1 a 3 palabras en MAYUSCULAS solo cuando ayude (una cifra clave o un nombre); maximo 1 de cada 3 visuales y nunca
+   en plantillas que ya traen su propio texto.
+8. Textos cortos: ningun texto dentro de params pasa de 6 palabras (salvo mensajes de chat y quote, max 14). Pantallas limpias.
+9. Variedad: no repitas la misma plantilla en visuales consecutivos salvo que la historia siga en el mismo lugar (el mismo chat
+   recibiendo otro mensaje, el mismo V_sim con el siguiente tramo). Continuidad: mismos nombres de personas en todo el video.
 10. illustration: cuando la frase nombra un objeto, vehiculo, animal, edificio o lugar CONCRETO, pide una ilustracion low poly
    generada: "subject" en ingles y muy visual ("red Formula 1 race car, side view"), "icon" de respaldo y "motion" (drive para
    vehiculos, drop si cae, float si no). Entre 2 y 5 por video; nunca para ideas abstractas, personas especificas ni logos/marcas.
-11. La primera escena es el gancho: el visual mas impactante y con mas accion de la historia (casi siempre un monito o una
-   illustration)."""
+11. La primera escena es el gancho: el visual mas impactante y con mas movimiento de la historia (V_sim, illustration o phone)."""
 
 
-DATA_T = {"big_number", "bars", "line_chart", "versus2d", "coin_stacks", "receipt", "timeline2d", "calendar", "icon_card", "choice_ab"}
-ANIM_T = {"monito", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "map_pin", "car_rear"}
-_MON = []
+DATA_T = {"big_number", "bars", "line_chart", "versus2d", "coin_stacks", "receipt", "timeline2d", "calendar", "icon_card",
+          "choice_ab", "V_icons"}
+ANIM_T = {"V_sim", "V_flow", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "phone_app",
+          "map_pin", "car_rear"}
 
 
-def _monitos():
-    """Reusa la limpieza y las reglas fisicas de los Shorts de monitos (mismo motor)."""
-    if not _MON:
-        import importlib
-        _MON.append(importlib.import_module("monitos"))
-    return _MON[0]
-
-
-def clean_monito(p: dict) -> tuple[dict | None, str]:
-    M = _monitos()
-    b = M.clean_beat({"template": "S_beat", "duration": 4.0, "params": dict(p, text="x")})
-    if not b or not b["params"]["actors"]:
-        return None, "monito sin personajes"
-    M.rules(b)
-    P = b["params"]
-    P["text"] = ""
-    acts = {e["act"] for a in P["actors"] for e in a["timeline"]}
-    if acts <= {"idle"} and not P["props"] and not any(e.get("to") is not None for a in P["actors"] for e in a["timeline"]):
-        return None, "monito donde nadie hace nada (pon una accion, un 'to' o un objeto que aparezca)"
-    if P["scene"] == "custom" and len(P["set"]["objects"]) < 2:
-        return None, "monito custom con menos de 2 iconos"
-    return P, ""
+def long_texts(p, key=""):
+    """textos de mas de 6 palabras dentro de params (los chats y citas pueden ser mas largos)."""
+    if key in ("messages", "quote", "subject", "question"):
+        return []
+    if isinstance(p, dict):
+        return [x for k, v in p.items() for x in long_texts(v, k)]
+    if isinstance(p, list):
+        return [x for v in p for x in long_texts(v, key)]
+    return [p] if isinstance(p, str) and len(p.split()) > 6 else []
 
 
 def norm(x: str) -> str:
@@ -146,31 +127,30 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
             if re.search(r"\{d\d+\.", json.dumps(v, ensure_ascii=False)):
                 errs.append(f"escena {i}: no uses marcadores con llaves {{...}}; escribe la cifra textual de la narracion")
                 continue
-            if v["template"] == "monito":   # coordenadas y tiempos no son cifras: solo se revisan los textos
-                txt = [a.get(k, "") for a in (p.get("actors") or []) if isinstance(a, dict) for k in ("label", "chain")]
-                txt += [str(x) for pr in (p.get("props") or []) if isinstance(pr, dict) for x in (pr.get("labels") or [])]
-                b = bad_numbers(txt, allowed)
+            if v["template"] == "V_sim":   # coordenadas y tiempos no son cifras: solo se revisan los textos
+                txt = [a.get("label", "") for a in (p.get("actors") or []) if isinstance(a, dict)]
+                txt += [e.get("text", "") for e in (p.get("events") or []) if isinstance(e, dict)]
+                txt += [q.get("label", "") for q in (p.get("places") or []) if isinstance(q, dict)] + [p.get("clock") or ""]
+                b = bad_numbers(txt, allowed) + bad_numbers(v.get("pill", ""), allowed)
             else:
                 b = bad_numbers(p, allowed) + bad_numbers(v.get("pill", ""), allowed)
             if b:
                 errs.append(f"escena {i}: cifras inventadas {sorted(set(b))} (no estan en el guion)")
                 continue
-            if v["template"] == "monito":
-                cp, why = clean_monito(p)
-                if not cp:
-                    errs.append(f"escena {i}: {why}")
-                    continue
-                v = {"template": "monito", "params": cp}
+            lt = long_texts(p)
+            if lt:
+                errs.append(f"escena {i}: textos demasiado largos en pantalla ({'; '.join(map(str, lt[:2]))}); max 6 palabras")
+                continue
             good.append(v)
         out.append(good)
     flat = [v["template"] for g in out for v in g]
     if flat and flat.count("icon_card") > 1:
-        errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por monito o illustration")
+        errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por V_sim, V_flow o illustration")
     nd, na = sum(t in DATA_T for t in flat), sum(t in ANIM_T for t in flat)
     if flat and nd > max(1, len(flat) // 5):
-        errs.append(f"{nd} visuales de datos/iconos de {len(flat)}; maximo {max(1, len(flat) // 5)}. Cambia los menos importantes por monito")
+        errs.append(f"{nd} visuales de datos/iconos de {len(flat)}; maximo {max(1, len(flat) // 5)}. Cambia los menos importantes por visuales con movimiento")
     if flat and na < len(flat) * 0.6:
-        errs.append(f"solo {na} visuales animados de {len(flat)}; necesito al menos {int(len(flat) * 0.6 + 0.99)} (monito, illustration, map_route...)")
+        errs.append(f"solo {na} visuales animados de {len(flat)}; necesito al menos {int(len(flat) * 0.6 + 0.99)} (V_sim, V_flow, illustration, phone_*, map_route...)")
     pills = [k for k, g in enumerate(out) for v in g if v.get("pill")]
     for k in pills[max(1, len(flat) // 3):]:   # pocas pastillas de texto: se quitan las que sobran
         for v in out[k]:
