@@ -120,7 +120,7 @@ def main() -> int:
         publish = "0" if env("DRY_RUN", "1") == "1" else "1"
         r = requests.post(f"https://api.github.com/repos/{render_repo}/actions/workflows/render.yml/dispatches",
                           headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
-                          json={"ref": "main", "inputs": {"job_branch": job_branch, "voice_branch": voice_branch, "queue_id": qid,
+                          json={"ref": env("RENDER_REF", "main") or "main", "inputs": {"job_branch": job_branch, "voice_branch": voice_branch, "queue_id": qid,
                                                           "publish": publish}}, timeout=30)
         if r.status_code >= 300:
             raise RuntimeError(f"dispatch render {r.status_code}: {r.text[:200]}")

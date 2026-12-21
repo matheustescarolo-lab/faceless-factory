@@ -283,6 +283,12 @@ def build2d(scenes: list, sb: dict, subs: dict, qid: str, allowed: set, fps: int
         cuts.append(st + du)
         for k, v in enumerate(items):
             a, b = cuts[k], cuts[k + 1]
+            if v["template"] == "monito":   # escena animada de monitos (motor stickman): sin texto propio ni pastilla
+                pm = dict(v.get("params") or {}, text="", voice=True)
+                pm.setdefault("mood", "calm")
+                out.append({"template": "S_beat", "params": pm, "overlay": [], "start": a, "duration": b - a,
+                            "frames": max(12, int(round((b - a) * fps)) + 1), "sfx": sc.get("sfx") if k == 0 else None})
+                continue
             pill = str(v.get("pill") or "").strip()
             own = ("label", "title", "note", "final", "person_label", "end_label", "sub", "tag", "minutes", "stamp", "headline", "name", "quote")
             if any((v.get("params") or {}).get(x) for x in own):

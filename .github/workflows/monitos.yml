@@ -7,6 +7,7 @@ on:
     inputs:
       dry: {description: "1 = no publicar (deja vista previa en rama preview-monitos-<run>)", required: false, default: "0"}
       id: {description: "id de una idea especifica (opcional)", required: false, default: ""}
+      render_ref: {description: "rama de faceless-render para probar cambios del motor (vacio = main)", required: false, default: ""}
       from_preview: {description: "run id de una vista previa aprobada: se publica ESE video (mismo job.json, render completo)", required: false, default: ""}
 permissions:
   contents: write
@@ -28,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
-        with: {repository: matheustescarolo-lab/faceless-render, path: render}
+        with: {repository: matheustescarolo-lab/faceless-render, path: render, ref: "${{ github.event.inputs.render_ref || 'main' }}"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
       - name: Dependencias
@@ -71,6 +72,7 @@ jobs:
           FF=$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")
           mkdir -p /tmp/pv && $FF -v error -y -i /tmp/final.mp4 -vf scale=720:-2 -c:v libx264 -crf 24 -preset veryfast -c:a copy /tmp/pv/p.mp4
           cp work/monitos/${{ steps.gen.outputs.id }}.json /tmp/pv/meta.json && cp work/monitos_job/job.json /tmp/pv/job.json
+          cp work/monitos_sheet.jpg /tmp/pv/sheet.jpg 2>/dev/null || true
           cd /tmp/pv && git init -q && git checkout -q -b preview-monitos-${{ github.run_id }} && git add . \
             && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm preview \
             && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD

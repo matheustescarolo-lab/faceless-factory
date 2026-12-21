@@ -208,6 +208,18 @@
     "motion": "float|drive (vehiculos)|drop (cae)|spin|zoom",
     "color": "orange|red|green|blue"
    }
+  },
+  "monito": {
+   "desc": "ESCENA ANIMADA con monitos (stickman) que ACTUAN lo que dice la frase, en un lugar. Es la plantilla principal: personas que compran, ahorran, se endeudan, trabajan, esperan, ganan, pierden, piensan, corren, suben. 1-3 monitos con etiqueta corta (quien es: 'TU', 'EL BANCO', 'INVERSOR', 'TOMAS'). Sin texto en pantalla (los subtitulos ya estan).",
+   "params": {
+    "scene": "track|gym|city|rain|bedroom|office|stairs|mountain|void|podium|bank|custom",
+    "set": "solo si scene=custom: {look: day|dusk|night|indoor_warm|indoor_cool|dark|beach|snow, skyline: city|hills|trees|none, light: sun|moon|lamp|window|none, objects: [2-3 iconos DISTINTOS del catalogo que digan donde estamos: {icon, x 0-1, layer back|front}]}",
+    "mood": "calm|low|build|tense|high",
+    "camera": "static|push|pull|follow|pan",
+    "fx": "none|rain|dust|sparks|confetti|snow",
+    "actors": "[{id, label (1-2 palabras), color white|red|orange|green|blue|gold|gray|purple, x 0.15-0.85, hold: phone|box|money|coins|bag|can|book|card|cart (opcional), chain: 'PALABRA' (bola con cadena al tobillo: deuda, vicio; opcional), bubble: 'icono' (globo de pensamiento: lo que desea o imagina; opcional), timeline: [{at 0-1, act: idle|walk|run|sprint|tired|climb|push|carry|sit|type|phone|sleep|kneel|crouch|lift|celebrate|jump|fall|point|wave|think|look_up|sad|give|count|shrug|stress|dance|water|read, to: 0.15-0.85 opcional (camina hasta ahi)}]}]",
+    "props": "opcional, max 3: [{kind: coins|bills|chart|boulder|wall|money_rain|plant|piggy|house|car|hourglass|scale, x 0.1-0.9, at 0-1, count 0.3-1.5, dir: up|down (left|right en balanza), labels: ['a','b'] solo balanza, money: true (planta con monedas)}]"
+   }
   }
  },
  "icons": [
