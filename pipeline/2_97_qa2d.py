@@ -33,7 +33,9 @@ Si esta bien, "ok". Se estricto pero concreto: el "motivo" cita lo que ves.
 
 Para cada toma "mal" propon un REEMPLAZO del catalogo que ilustre literalmente la frase, con mas movimiento y textos de max
 6 palabras (prefiere V_sim, V_flow, phone_chat, phone_call, map_route, street_car, house_night). Cifras SOLO las que dice la voz.
-NO uses "illustration" en el reemplazo.
+NO uses "illustration" en el reemplazo. Usa V_sim solo si la frase cuenta un movimiento fisico real (vehiculo, barco, avion,
+persona que viaja); nunca para ideas abstractas. Ya se usan estas plantillas: {used}. Maximo 2 V_flow, 1 icon_card y 2 big_number
+en todo el video: no los rebases.
 CATALOGO: {catalog}
 
 Devuelve SOLO JSON: {{"scenes": [{{"i": 0, "estado": "ok|mal", "motivo": "...",
@@ -109,7 +111,7 @@ def main() -> int:
     from google.genai import types
     try:
         r = parse_json_loose(gemini_generate([types.Part.from_bytes(data=img, mime_type="image/jpeg"),
-                                              PROMPT.format(lines="\n".join(lines), catalog=json.dumps({"templates": cat, "icons": D.CAT.get("icons", [])},
+                                              PROMPT.format(lines="\n".join(lines), used=json.dumps(__import__("collections").Counter(s["template"] for s in job["scenes"])), catalog=json.dumps({"templates": cat, "icons": D.CAT.get("icons", [])},
                                                                                                        ensure_ascii=False))], temperature=0.2))
     except Exception as e:
         log(STAGE, f"sin revision: {str(e)[:150]}")
@@ -128,6 +130,11 @@ def main() -> int:
         report.append(f"{i} {sc['template']}: {str(row.get('motivo', ''))[:140]}")
         rep = row.get("reemplazo") or {}
         if sc["template"] == "question_card" or not isinstance(rep, dict) or rep.get("template") in (None, "illustration"):
+            continue
+        cnt = __import__("collections").Counter(s["template"] for s in job["scenes"])
+        cap = {"V_flow": 2, "icon_card": 1, "big_number": 2, "V_icons": 1}
+        if rep.get("template") in cap and cnt[rep["template"]] - (sc["template"] == rep["template"]) >= cap[rep["template"]]:
+            log(STAGE, f"  reemplazo rechazado: ya hay {cnt[rep['template']]} {rep['template']}")
             continue
         good, errs = D.check({"scenes": [[rep]]}, 1, allowed)
         if good and good[0] and not any("cifras" in e or "invalida" in e or "largos" in e or "no existe" in e for e in errs):
