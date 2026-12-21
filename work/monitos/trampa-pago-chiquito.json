@@ -1,0 +1,45 @@
+{
+  "id": "trampa-pago-chiquito",
+  "title": "El engaño de los Meses sin Intereses en un Short",
+  "caption": "¿Comprarás tu próximo celular a pagos chiquitos? Piénsalo bien antes de empezar.",
+  "hashtags": [
+    "#finanzas",
+    "#dinero",
+    "#deudas",
+    "#ahorro",
+    "#educacionfinanciera",
+    "#shorts"
+  ],
+  "seconds": 62.0,
+  "beats": 13,
+  "sanity": {
+    "score": 9.2,
+    "gemini": 10,
+    "weak": [],
+    "hard": 1,
+    "soft": 0,
+    "vision": true,
+    "visual": [],
+    "beats": [
+      "0: 10 El beat establece claramente la comparacion inicial y la accion de compra.",
+      "1: 10 Muestra perfectamente la adquisicion del celular y la sensacion de facilidad con la moneda.",
+      "2: 10 El inicio de la carrera se visualiza de forma agil y dinamica.",
+      "3: 10 Introduce la cadena con la palabra DEUDA de manera muy clara y visual.",
+      "4: 10 La grafica y el incremento de la carga reflejan bien el paso del tiempo y los intereses.",
+      "5: 10 Las escaleras y la cadena reflejan perfectamente la dificultad financiera.",
+      "6: 10 El escenario de gimnasio con la pesadez de la cuota transmite cansancio fisico y mental.",
+      "7: 10 El efecto de polvo y la postura de rodillas comunican estres absoluto.",
+      "8: 10 Cambia con fluidez al personaje ahorrador mostrando tranquilidad en la oficina.",
+      "9: 10 La alcancia y la acumulacion de monedas ilustran la decision de guardar dinero.",
+      "10: 10 La planta que crece con dinero representa el crecimiento financiero sostenible.",
+      "11: 10 El podio y la balanza contrastan de forma magistral los resultados de ambos estilos.",
+      "12: 10 El cierre con llamado a la accion es directo, claro y memorable."
+    ],
+    "arco": "La narrativa visual fluye perfectamente entre la trampa de los meses sin intereses y la alternativa saludable del ahorro, manteniendo atencion y claridad sin requerir voz.",
+    "alerts": [
+      "[DURA] -1: 8 lugares distintos: maximo 4-5, cada uno de 2+ beats seguidos"
+    ],
+    "rounds": 4,
+    "attempts": 1
+  }
+}
