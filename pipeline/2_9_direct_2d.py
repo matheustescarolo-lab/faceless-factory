@@ -146,6 +146,9 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
     flat = [v["template"] for g in out for v in g]
     if flat and flat.count("icon_card") > 1:
         errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por V_sim, V_flow o illustration")
+    for tp, mx in (("V_flow", 2), ("V_icons", 1), ("big_number", 2)):
+        if flat.count(tp) > mx:
+            errs.append(f"usaste {tp} {flat.count(tp)} veces; maximo {mx}. Cambia las de menos peso por V_sim, phone_*, map_* o illustration")
     nd, na = sum(t in DATA_T for t in flat), sum(t in ANIM_T for t in flat)
     if flat and nd > max(1, len(flat) // 5):
         errs.append(f"{nd} visuales de datos/iconos de {len(flat)}; maximo {max(1, len(flat) // 5)}. Cambia los menos importantes por visuales con movimiento")
