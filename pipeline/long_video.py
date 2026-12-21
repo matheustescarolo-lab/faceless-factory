@@ -176,6 +176,7 @@ al inicio. Si es hipotetico, dilo claramente ("probablemente", "segun historiado
 Devuelve SOLO JSON:
 {{"title": "titulo de YouTube (max 70 caracteres, curiosidad, sin clickbait falso)",
 "thumbnail_text": "2 a 4 palabras para la miniatura", "thumbnail_prompt": "escena visual EN INGLES para la miniatura",
+"topic_en": "tema y lugar principal EN INGLES en 3-6 palabras (ej. 'Iceland 2008 banking collapse')",
 "description": "2 parrafos para la descripcion", "tags": ["10 etiquetas"],
 "cold_open": ["frase", "frase", "frase"],
 "chapters": [{{"title": "Introducción", "scenes": ["frase", "frase"]}}, {{"title": "...", "scenes": [...]}}],
@@ -326,12 +327,14 @@ async def _tts_rate(text: str, out: Path, rate: str) -> list[dict]:
 DIRECTOR = """Eres director de un documental de YouTube 16:9 de alta calidad, estilo canales de ciencia y documental que
 mezclan VIDEO REAL de archivo, animacion explicativa e imagenes editadas, con un corte de imagen cada ~5 segundos. Para CADA
 escena elige UN visual que muestre LITERALMENTE lo que dice la frase.
+TEMA DEL VIDEO: {topic}
 Plantillas y parametros (usa solo estas):
 {cat}
 MEZCLA OBLIGATORIA en cada bloque de 10 escenas (aprox.):
 - 3 a 4 L_stock: video real de lo que se nombra (lugares, maquinas, naturaleza, ciudades, procesos, gente de lejos). La
   "query" EN INGLES debe ser algo que de verdad existe filmado en un banco de videos gratis: concreto y visual
-  ("cargo ship storm", "airplane landing runway", "gold mine tunnel"), nunca nombres propios raros ni conceptos abstractos.
+  ("cargo ship storm", "airplane landing runway", "gold mine tunnel"), nunca conceptos abstractos ni metaforas (nada de
+  "fuego" para una crisis o "mar" para una economia). Si la frase ocurre en un lugar, ponlo ("reykjavik city", "london bank").
 - 3 a 4 de ANIMACION: L_sim (lo que se mueve, viaja, choca, desaparece; recreaciones), L_flow (como funciona / causas),
   L_icons (cantidades), L_map/L_globe (geografia), L_timeline, L_number, L_bars, L_versus, L_document, L_quote.
 - 1 a 2 L_studio: explicar UN objeto o mecanismo con un dato animado (contador, pasos, diagrama de factores o etiqueta).
@@ -347,6 +350,9 @@ Reglas:
 - Geografia -> L_map (region: world|europe|americas|north_america|latin_america|south_america|asia|middle_east|africa|
   east_asia|oceania|mexico) o L_globe. Documentos/planes/listas -> L_document. Lo que alguien dijo -> L_quote.
 - CIFRAS SOLO TEXTUALES DE LA NARRACION (contadores, etiquetas, fechas). Rotulos (label) cortos: max 5 palabras.
+- TODO texto que se ve en pantalla (label, title, steps, notes, quote, nombres de pasos) en ESPAÑOL, aunque la fuente este
+  en ingles (traduce las citas). En ingles SOLO query, subject y prompt.
+- "counter" y L_number solo con un numero de verdad (con digitos); nada de palabras como valor.
 Devuelve SOLO JSON: {{"scenes": [{{"i": <indice>, "template": "...", "params": {{...}}}}]}}
 ESCENAS:
 {scenes}"""
@@ -443,6 +449,19 @@ def _num_text(P) -> str:
     return " ".join(out)
 
 
+TOPIC = [""]
+
+
+def _clean_numbers(P: dict) -> None:
+    """Contadores con valor sin digitos (ej. 'GLOBAL') se quitan."""
+    for k in ("counter",):
+        if isinstance(P.get(k), dict) and not re.search(r"\d", str(P[k].get("value", ""))):
+            P.pop(k, None)
+    for k in ("steps", "hub"):
+        if k in P and not isinstance(P[k], list):
+            P.pop(k, None)
+
+
 def direct(scenes: list[dict]) -> None:
     cat = json.dumps(CAT.get("templates", {}), ensure_ascii=False)
     allowed = set(re.findall(r"\d[\d,.]*", " ".join(s["narration"] for s in scenes)))
@@ -455,7 +474,8 @@ def direct(scenes: list[dict]) -> None:
             continue
         for k in range(3):
             try:
-                r = parse_json_loose(gemini_generate(DIRECTOR.format(cat=cat, scenes=json.dumps(chunk, ensure_ascii=False)), temperature=0.6))
+                r = parse_json_loose(gemini_generate(DIRECTOR.format(cat=cat, topic=TOPIC[0], scenes=json.dumps(chunk, ensure_ascii=False)),
+                                                     temperature=0.6))
                 for v in (r.get("scenes", []) if isinstance(r, dict) else []):
                     i = int(v.get("i", -1))
                     if not a <= i < a + B or v.get("template") not in CAT.get("templates", {}):
@@ -463,9 +483,12 @@ def direct(scenes: list[dict]) -> None:
                     nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", _num_text(v.get("params", {})))}
                     if v["template"] == "L_sim" and not _ok_sim(v.get("params") or {}):
                         continue
+                    if v["template"] == "L_number" and not re.search(r"\d", str((v.get("params") or {}).get("value", ""))):
+                        continue
                     if v["template"] != "L_illustration" and any(n not in allowed and len(n) > 1 for n in nums):
                         continue   # cifra inventada -> se queda con ilustracion
                     if "visual" not in scenes[i]:
+                        _clean_numbers(v.get("params") or {})
                         scenes[i]["visual"] = {"template": v["template"], "params": v.get("params") or {}}
                 break
             except Exception as e:
@@ -516,6 +539,7 @@ def direct_hook(scenes: list[dict], title: str) -> None:
                 nums = {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,.]*", _num_text(P))}
                 if any(n not in allowed and len(n) > 1 for n in nums):
                     P.pop("counter", None); P.pop("tag", None)
+                _clean_numbers(P)
                 scenes[i]["visual"] = {"template": tp, "params": P}
                 got += 1
             log(STAGE, f"gancho: {got}/{len(idx)} tomas")
@@ -548,42 +572,91 @@ def balance(scenes: list[dict]) -> None:
 PIX_USED: set = set()
 
 
-def pixabay_video(query: str, need: float) -> dict | None:
-    """Mejor clip de Pixabay para la query (no repetido, horizontal, ojala >= duracion de la toma). Licencia Pixabay:
-    uso comercial libre, sin atribucion obligatoria."""
+GENERIC = {"the", "a", "of", "and", "in", "on", "at", "with", "for", "to", "view", "shot", "close", "up", "closeup", "aerial",
+           "slow", "motion", "background", "footage", "video", "night", "day", "city", "people", "old"}
+
+
+def _stem(w: str) -> str:
+    w = w.lower().strip(".,")
+    return w[:-1] if len(w) > 4 and w.endswith("s") else w
+
+
+def pixabay_video(query: str, need: float, n: int = 3) -> list[dict]:
+    """Hasta n clips de Pixabay para la query (no repetidos, horizontales). Solo pasan los que comparten alguna palabra
+    clave con la query en sus etiquetas (evita tomas bonitas pero sin relacion). Licencia Pixabay: uso comercial libre."""
     key = os.environ.get("PIXABAY_API_KEY", "").strip()
     if not key or not query.strip():
-        return None
+        return []
     words = query.split()
-    for q in dict.fromkeys([" ".join(words[:4]), " ".join(words[:2]), words[0] if words else ""]):
-        if not q:
+    need_kw = {_stem(w) for w in words if _stem(w) not in GENERIC and len(w) > 2}
+    out = []
+    for q in dict.fromkeys([" ".join(words[:4]), " ".join(words[:2])]):
+        if not q or len(out) >= n:
             continue
         try:
             r = requests.get("https://pixabay.com/api/videos/", timeout=30, params={
-                "key": key, "q": q[:100], "per_page": 30, "safesearch": "true", "video_type": "film"})
+                "key": key, "q": q[:100], "per_page": 40, "safesearch": "true", "video_type": "film"})
             hits = r.json().get("hits", []) if r.ok else []
         except Exception as e:
             log(STAGE, f"pixabay '{q}': {str(e)[:100]}")
             continue
-        best = None
+        ranked = []
         for h in hits:
-            if h.get("id") in PIX_USED:
+            if h.get("id") in PIX_USED or any(h.get("id") == o["pid"] for o in out):
+                continue
+            tags = {_stem(t) for t in re.split(r"[,\s]+", str(h.get("tags", ""))) if t}
+            if need_kw and not (need_kw & tags):
                 continue
             v = h.get("videos", {})
             pick = next((v[k] for k in ("large", "medium") if v.get(k, {}).get("url") and v[k].get("width", 0) >= 1280
                          and v[k].get("width", 0) >= 1.5 * max(1, v[k].get("height", 1))), None)
             if not pick:
                 continue
-            score = (h.get("duration", 0) >= need + 0.6, pick.get("width", 0) >= 1920, h.get("downloads", 0))
-            if best is None or score > best[0]:
-                best = (score, h, pick)
-        if best:
-            _, h, pick = best
-            PIX_USED.add(h["id"])
+            thumb = next((v[k].get("thumbnail") for k in ("medium", "small", "large", "tiny") if v.get(k, {}).get("thumbnail")), None)
+            score = (len(need_kw & tags), h.get("duration", 0) >= need + 0.6, pick.get("width", 0) >= 1920, h.get("downloads", 0))
+            ranked.append((score, h, pick, thumb))
+        ranked.sort(key=lambda x: x[0], reverse=True)
+        for _, h, pick, thumb in ranked[:n - len(out)]:
             dur = float(h.get("duration", 0))
             ss = round(min(1.0, max(0.0, dur - need - 0.2)) if dur > need + 0.5 else 0.0, 2)
-            return {"video_url": pick["url"], "ss": ss, "pid": h["id"]}
-    return None
+            out.append({"video_url": pick["url"], "ss": ss, "pid": h["id"], "thumb": thumb, "tags": h.get("tags", "")})
+    return out
+
+
+EYE = """Eres el editor de un documental de YouTube sobre: {topic}
+Cada imagen es el primer cuadro de un VIDEO DE STOCK que va a salir mientras la voz dice la frase indicada. Decide si la
+toma muestra de verdad lo que dice la frase en el contexto del tema (o una ilustracion directa y creible: si la frase habla de
+un banco islandes, sirve un edificio de banco, billetes, una pantalla de bolsa o Reykjavik; NO sirve una fogata, un campo de
+flores, un mar al atardecer, otra ciudad con letreros de otro pais, una guitarra). Se estricto: si dudas, "ok": false.
+TOMAS:
+{shots}
+Devuelve SOLO JSON: {{"shots": [{{"n": 0, "ok": true, "why": "max 8 palabras"}}]}}"""
+
+
+def eye_check(items: list[tuple[int, str, str]], topic: str) -> dict[int, bool]:
+    """items = [(n, frase, url_miniatura)] -> {n: ok}. Una llamada de Gemini con vision por cada 12 tomas."""
+    from google.genai import types
+    res = {}
+    for a in range(0, len(items), 12):
+        chunk, parts, desc = items[a:a + 12], [], []
+        for n, frase, thumb in chunk:
+            try:
+                b = requests.get(thumb, timeout=30).content
+                parts += [types.Part.from_text(text=f"Toma {n}:"), types.Part.from_bytes(data=b, mime_type="image/jpeg")]
+                desc.append(f"Toma {n}: «{frase}»")
+            except Exception:
+                res[n] = True   # sin miniatura: no se puede juzgar, se deja
+        if not desc:
+            continue
+        try:
+            r = parse_json_loose(gemini_generate([EYE.format(topic=topic, shots="\n".join(desc))] + parts, temperature=0.1))
+            for x in r.get("shots", []):
+                res[int(x.get("n", -1))] = bool(x.get("ok"))
+        except Exception as e:
+            log(STAGE, f"ojo de stock: {str(e)[:120]}")
+            for n, _, _ in chunk:
+                res.setdefault(n, True)
+    return res
 
 
 def pixabay_photo(query: str, name: str) -> str | None:
@@ -606,29 +679,26 @@ def pixabay_photo(query: str, name: str) -> str | None:
     return None
 
 
-def assets(scenes: list[dict]) -> None:
+def assets(scenes: list[dict], topic: str = "", topic_en: str = "") -> None:
     """Consigue lo que piden L_stock (clip de Pixabay), L_photo (Wikimedia, con credito) y L_studio (objeto recortado)."""
     (JOB / "img").mkdir(parents=True, exist_ok=True)
     import importlib.util
     spec = importlib.util.spec_from_file_location("ill", Path(__file__).resolve().parent / "2_10_illustrate.py")
     ill = importlib.util.module_from_spec(spec); spec.loader.exec_module(ill)
-    st = {"stock": 0, "stock_photo": 0, "photo": 0, "cutout": 0, "fallback": 0}
+    st = {"stock": 0, "stock_photo": 0, "photo": 0, "cutout": 0, "fallback": 0, "eye_no": 0}
+    cands: dict[int, list] = {}
+
+    def stock_fail(i, s, P):   # sin clip que sirva: ilustracion de lo mismo (o la imagen se rota despues)
+        s["visual"] = {"template": "L_illustration", "params": {"prompt": f"{P.get('query') or ''}, {topic_en}".strip(", "),
+                                                                "motion": "zoom_in", "label": P.get("label")}}
     for i, s in enumerate(scenes):
         v = s.get("visual") or {}
         P = v.get("params") or {}
         tp = v.get("template")
         if tp == "L_stock":
-            got = pixabay_video(str(P.get("query", "")), float(s.get("duration", 5)))
-            if got:
-                P.update(got); st["stock"] += 1
-                continue
-            img = pixabay_photo(str(P.get("query", "")), f"k{i:03d}")
-            if img:   # sin clip: foto real a pantalla completa con movimiento
-                s["visual"] = {"template": "L_photo", "params": {"image": img, "full": True, "label": P.get("label")}}
-                st["stock_photo"] += 1
-            else:
-                s["visual"] = {"template": "L_illustration", "params": {"prompt": P.get("query") or s["narration"], "motion": "zoom_in"}}
-                st["fallback"] += 1
+            cands[i] = pixabay_video(str(P.get("query", "")), float(s.get("duration", 5)))
+            if not cands[i]:
+                stock_fail(i, s, P); st["fallback"] += 1
         elif tp == "L_photo":
             pool = stock_pool([str(P.get("query", ""))], 1) if P.get("query") else []
             ok = False
@@ -647,10 +717,8 @@ def assets(scenes: list[dict]) -> None:
             if not ok:   # sin foto de archivo: video real de lo mismo
                 s["visual"] = {"template": "L_stock", "params": {"query": " ".join(str(P.get("query", s["narration"])).split()[:3]),
                                                                   "label": P.get("label")}}
-                got = pixabay_video(s["visual"]["params"]["query"], float(s.get("duration", 5)))
-                if got:
-                    s["visual"]["params"].update(got); st["stock"] += 1
-                else:
+                cands[i] = pixabay_video(s["visual"]["params"]["query"], float(s.get("duration", 5)))
+                if not cands[i]:
                     s["visual"] = {"template": "L_studio", "params": {"icon": "image", "label": P.get("label")}}
                     st["fallback"] += 1
         elif tp == "L_studio" and P.get("subject"):
@@ -671,6 +739,23 @@ def assets(scenes: list[dict]) -> None:
             except Exception as e:
                 log(STAGE, f"objeto estudio {i} ({P.get('subject')}): {str(e)[:100]}")
                 P.setdefault("icon", "circle-info")
+    # el ojo: cada clip se revisa contra su frase; si no sirve, el siguiente candidato; si ninguno, respaldo
+    for rnd in range(3):
+        todo = [(i, c[0]) for i, c in cands.items() if c]
+        if not todo:
+            break
+        ok = eye_check([(i, scenes[i]["narration"], c["thumb"]) for i, c in todo if c.get("thumb")], topic) if rnd < 2 else {}
+        for i, c in todo:
+            if ok.get(i, rnd < 2 and not c.get("thumb")):
+                P = scenes[i]["visual"]["params"]
+                P.update({k: c[k] for k in ("video_url", "ss")})
+                PIX_USED.add(c["pid"]); st["stock"] += 1
+                cands[i] = []
+            else:
+                st["eye_no"] += 1
+                cands[i] = cands[i][1:] if rnd < 2 else []
+                if not cands[i]:
+                    stock_fail(i, scenes[i], scenes[i]["visual"]["params"]); st["fallback"] += 1
     log(STAGE, "recursos: " + json.dumps(st))
 
 
@@ -977,14 +1062,15 @@ def main() -> int:
     if total < MIN_SECONDS:
         log(STAGE, f"{total:.0f}s < {MIN_SECONDS}s: narrando mas pausado")
         total = voice(scenes, "-4%")
-    direct_hook(scenes, script.get("title", ""))
+    TOPIC[0] = f"{item['idea']} ({script.get('topic_en', '')})"
+    direct_hook(scenes, TOPIC[0])
     direct(scenes)
     balance(scenes)
     for s in scenes:
         if s.get("cta"):
             s["visual"] = {"template": "L_quote", "params": {"name": "¿Y tú qué opinas?", "quote": script["question"],
                                                              "icon": "comments"}}
-    assets(scenes)
+    assets(scenes, f"{item['idea']} ({script.get('title', '')})", str(script.get("topic_en", "")))
     illustrate(scenes, script, item)
     job = build_job(item, script, scenes, total)
     save_json(JOB / "job.json", job)
