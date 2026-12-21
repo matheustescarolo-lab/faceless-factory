@@ -22,6 +22,11 @@ Si la frase dice "le llego un mensaje" -> phone_chat. "La llamo once veces" -> p
 minutos" -> map_route "40 min". "El barco choco con el iceberg" -> V_sim (sea) con el barco, el iceberg y explode/vanish.
 "El taxi la siguio por la ciudad" -> V_sim (street) con dos actores. "Asi se fabrica" -> V_flow. "1 de cada 10" -> V_icons.
 "Un Formula 1" -> illustration con motion drive.
+MECANISMOS: cuando la frase explica COMO FUNCIONA algo mecanico, usa la animacion con fisica real en vez de una imagen quieta:
+cadena, piñon, corona, kit de arrastre, relacion -> V_chain; engranes, caja de cambios, reduccion -> V_gears; motor, pistones,
+cilindros, explosion en el motor -> V_engine. Si la frase dice que pasa al cambiar los dientes, usa 2 drives/trains para que se
+VEA la diferencia (ej. corona 42 vs 46: la rueda gira mas lento con 46). Combina: illustration de la moto completa -> V_chain
+del kit funcionando -> illustration de la pieza gastada.
 Las ilustraciones SIGUEN la explicacion paso a paso, una pieza distinta por frase. Ejemplo "como funciona el kit de arrastre
 de una moto": "sport motorcycle side view" -> "motorcycle front sprocket gear" -> "motorcycle rear sprocket with teeth" ->
 "metal roller chain links close-up" -> "worn chain and sprocket set". Nunca la misma imagen (ni casi la misma) dos veces.
@@ -52,7 +57,7 @@ Reglas:
 
 DATA_T = {"big_number", "bars", "line_chart", "versus2d", "coin_stacks", "receipt", "timeline2d", "calendar", "icon_card",
           "choice_ab", "V_icons", "V_flow"}
-ANIM_T = {"V_sim", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "phone_app",
+ANIM_T = {"V_sim", "V_chain", "V_gears", "V_engine", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "phone_app",
           "map_pin", "car_rear"}
 
 
@@ -132,7 +137,14 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
             if re.search(r"\{d\d+\.", json.dumps(v, ensure_ascii=False)):
                 errs.append(f"escena {i}: no uses marcadores con llaves {{...}}; escribe la cifra textual de la narracion")
                 continue
-            if v["template"] == "V_sim":   # coordenadas y tiempos no son cifras: solo se revisan los textos
+            if v["template"] in ("V_chain", "V_gears", "V_engine"):   # dientes: solo se revisan si se muestran en pantalla
+                txt = [p.get("title", "")] + [d.get(k, "") for d in (p.get("drives") or p.get("trains") or []) if isinstance(d, dict)
+                                              for k in ("label", "note")]
+                if p.get("show_numbers"):
+                    txt += [str(x) for d in (p.get("drives") or []) if isinstance(d, dict) for x in (d.get("front"), d.get("rear"))]
+                    txt += [str(x) for d in (p.get("trains") or []) if isinstance(d, dict) for x in (d.get("teeth") or [])]
+                b = bad_numbers(txt, allowed) + bad_numbers(v.get("pill", ""), allowed)
+            elif v["template"] == "V_sim":   # coordenadas y tiempos no son cifras: solo se revisan los textos
                 txt = [a.get("label", "") for a in (p.get("actors") or []) if isinstance(a, dict)]
                 txt += [e.get("text", "") for e in (p.get("events") or []) if isinstance(e, dict)]
                 txt += [q.get("label", "") for q in (p.get("places") or []) if isinstance(q, dict)] + [p.get("clock") or ""]

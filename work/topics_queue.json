@@ -2577,6 +2577,16 @@
       "priority": true,
       "added_at": "2026-12-22",
       "attempts": 0
+    },
+    {
+      "id": "nf-kit-arrastre",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "topic": "Cómo funciona el kit de arrastre de una moto y qué pasa si cambias los dientes",
+      "angle_hint": "piñón, cadena y corona; relación corona/piñón; 1 diente adelante = 3 atrás",
+      "status": "pending",
+      "attempts": 0,
+      "created_at": "2026-12-21T12:30:00+00:00"
     }
   ]
 }

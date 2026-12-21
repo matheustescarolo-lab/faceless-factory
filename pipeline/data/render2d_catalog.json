@@ -237,6 +237,32 @@
     "label": "que son",
     "highlight_label": "que significa lo resaltado (opcional)"
    }
+  },
+  "V_chain": {
+   "desc": "MECANISMO REAL ANIMADO: transmision por cadena (piñon del motor, cadena y corona con la rueda trasera) con fisica exacta: la cadena avanza lo que giran los dientes y la rueda gira mas lento segun los dientes. Para motos, bicis, kit de arrastre, relacion de transmision, cambiar dientes. Con 2 'drives' compara dos kits uno arriba del otro.",
+   "params": {
+    "drives": "[{front: dientes del piñon 10-24, rear: dientes de la corona 28-56, label: '1-3 palabras' opcional, note: 'max 6 palabras' opcional}] 1 o 2",
+    "wheel": "true (muestra la rueda) | false",
+    "speed": "0.4-1.6 vueltas/s del piñon (mas rapido = motor acelerando)",
+    "show_numbers": "true SOLO si los dientes salen textuales en la narracion; si no, false y los dientes solo dan la forma (usa valores tipicos: piñon 14-16, corona 40-46)",
+    "title": "opcional"
+   }
+  },
+  "V_gears": {
+   "desc": "MECANISMO REAL ANIMADO: 2-3 engranes que engranan de verdad (el chico gira mas rapido, el grande con mas fuerza, cada uno en sentido contrario). Para cajas de cambios, relojes, reducciones, bicis, maquinas, 'por que un engrane grande da mas fuerza'. Con 2 'trains' compara dos combinaciones.",
+   "params": {
+    "trains": "[{teeth: [n1, n2, n3?] de 8 a 60, label opcional}] 1 o 2",
+    "speed": "0.3-1.5 vueltas/s del primero",
+    "show_numbers": "true SOLO si los dientes salen textuales en la narracion",
+    "title": "opcional"
+   }
+  },
+  "V_engine": {
+   "desc": "MECANISMO REAL ANIMADO: motor de combustion de 4 tiempos (admision, compresion, explosion, escape) con piston, biela, ciguenal, valvulas y chispa en el momento correcto. Para cualquier frase sobre como funciona un motor de gasolina, pistones, cilindros, cilindrada o explosiones dentro del motor.",
+   "params": {
+    "speed": "0.25-1.2 vueltas/s del ciguenal",
+    "title": "opcional"
+   }
   }
  },
  "icons": [
