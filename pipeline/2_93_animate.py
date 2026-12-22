@@ -32,10 +32,10 @@ STAGE = "animate"
 D = importlib.import_module("2_9_direct_2d")
 Q = importlib.import_module("2_97_qa2d")
 PREP = os.environ.get("ANIM_PREP") == "1"
-LITE = os.environ.get("ANIM_LITE") == "1"      # solo para medir que tan bueno es el modelo ligero
+LITE = os.environ.get("ANIM_LITE", "0")   # "1" solo ligeros (para medir) | "respaldo": si no hay modelo bueno (ultima noche de un tema)
 ROUNDS, MAX_CALLS, BUDGET = 3, 12 if PREP else 6, (30 if PREP else 6) * 60
 WAITS = (0, 60, 150, 300) if PREP else (0, 25, 45)
-T0, CALLS, DEAD = time.time(), [0], set()
+T0, CALLS, DEAD, USED = time.time(), [0], set(), [""]
 
 MANUAL = """Una receta es un objeto JSON: {"bg": "plano|noche|agua|cielo|espacio|cuerpo|calido", "title": "" (opcional, max 5 palabras),
 "vars": {"nombre": "expresion"}, "parts": [piezas en orden: las de atras primero], "checks": ["expresion que siempre debe ser cierta"]}
@@ -43,7 +43,7 @@ Para COMPARAR dos casos: {"bg":..., "vars": {compartidas}, "panels": [{"label": 
 Mundo: usa un area de unos 1000 x 900 (x a la derecha, y hacia ABAJO). El motor encuadra solo. Angulos en grados; positivo = horario.
 
 EXPRESIONES (en cualquier numero, entre comillas): t (segundos), T (duracion), k (0 a 1), pi, tus vars, y los datos de piezas ANTERIORES
-como pieza.x pieza.y pieza.a (angulo). Funciones: sin cos (radianes) sind cosd (grados) sqrt abs min max floor pow(a,b) exp
+como pieza.x pieza.y pieza.a (angulo). OJO: el angulo es .a, no .angle; spin no es un dato. Funciones: sin cos (radianes) sind cosd (grados) sqrt abs min max floor pow(a,b) exp
 clamp(x,a,b) lerp(a,b,k) smooth(x) (0 a 1 suave) ramp(x,a,b) (0 antes de a, 1 despues de b) step(x,a) frac(x) tri(x) pulse(x,d) rnd(i) hypot atan2.
 Condicional: "A if t > 2 else B".
 
@@ -84,6 +84,8 @@ REGLAS
    (organo, maquina, fenomeno), respeta su orden y estructura reales, simplificados.
 4. El movimiento dura TODA la toma (ciclos o avance continuo). Velocidades que el ojo pueda seguir: spin 0.1 a 0.5; flow 80 a 250.
 5. Dibujo sencillo y claro, piezas GRANDES que llenen el area en ancho Y alto (nada de tiras de circulos chicos), 4 a 14 piezas. Que se reconozca el objeto (usa formas o iconos).
+   Moleculas o particulas en grid: size = 0.8 del gap mas chico, para que se vean separadas; para que se acomoden distinto cambia gap y shake.
+   Si el cambio real es pequeño (9 %), deja fijo un contorno del tamaño de antes (shape edge, color none) y una flecha, para que se note.
 6. Textos: solo label/title/gauge en español, max 4 etiquetas de 1 a 5 palabras, que nombren piezas o digan que pasa. Cifras SOLO si la voz las dice.
 7. En "checks" escribe 1 a 3 comprobaciones fisicas que comparen datos de piezas (conservacion, limites, "no atraviesa"), no "t >= 0".
 ICONOS disponibles: {icons}
@@ -124,6 +126,7 @@ def think(contents, temp: float) -> str:
     if not key:
         raise RuntimeError("GEMINI_API_KEY no definido")
     last = None
+    pick = lambda ms, lite: [x for x in ms if ("lite" in x) == lite][:4]
     for wait in WAITS:
         left = BUDGET - (time.time() - T0) - wait
         if left < 30:
@@ -132,7 +135,8 @@ def think(contents, temp: float) -> str:
             log(STAGE, f"modelos ocupados; reintento en {wait}s")
             time.sleep(wait)
         cl = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=int(min(150, left) * 1000)))
-        ms = [x for x in K.discover_flash_models(cl) if ("lite" in x) == LITE][:4]
+        every = K.discover_flash_models(cl)
+        ms = pick(every, True) if LITE == "1" else pick(every, False) + (pick(every, True) if LITE == "respaldo" else [])
         if ms and all(m in DEAD for m in ms):
             break
         for m in ms:
@@ -144,6 +148,7 @@ def think(contents, temp: float) -> str:
                 r = cl.models.generate_content(model=m, contents=contents, config=types.GenerateContentConfig(temperature=temp, response_mime_type="application/json"))
                 if r.text:
                     log(STAGE, f"modelo {m}")
+                    USED[0] = m
                     return r.text
             except Exception as e:
                 last = e
@@ -282,7 +287,7 @@ def solve(R, L, jobs: list[dict], allowed) -> list[dict]:
                 nota = float(str(v.get("claridad", 0)).split("/")[0])
             except ValueError:
                 nota = 0.0
-            if si("muestra") and si("correcto") and not gr and nota >= 7:
+            if si("muestra") and si("correcto") and not gr and nota >= (9 if "lite" in USED[0] else 7):   # el ligero regala puntos
                 j["receta"], j["rondas"] = j["last"], rnd + 1
                 log(STAGE, f"ANIM {j['n']} APROBADA en la ronda {rnd + 1} ({nota:.0f}/10): {str(v.get('veo', ''))[:160]}")
             else:

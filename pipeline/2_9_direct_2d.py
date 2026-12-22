@@ -23,7 +23,7 @@ minutos" -> map_route "40 min". "El barco choco con el iceberg" -> V_sim (sea) c
 "El taxi la siguio por la ciudad" -> V_sim (street) con dos actores. "Asi se fabrica" -> V_flow. "1 de cada 10" -> V_icons.
 "Un Formula 1" -> illustration con motion drive.
 EXPLICAR = ANIMAR: cuando una frase dice COMO FUNCIONA algo, POR QUE pasa o QUE CAMBIA, no pongas una imagen quieta: pide "V_anim" y
-describe en "idea" que se ve, que mueve a que y que provoca. Sirve para CUALQUIER tema. Ejemplos de idea: "tres rotores con letras: cada
+describe en "idea", en ESPAÑOL, que se ve, que mueve a que y que provoca. Sirve para CUALQUIER tema. Ejemplos de idea: "tres rotores con letras: cada
 tecla gira el primero una letra; al dar la vuelta empuja al segundo"; "la camara de la esclusa se llena con agua del lago y el barco sube
 flotando hasta su nivel"; "la cafeina se mete en el receptor y la adenosina llega, choca y se va". Entre 2 y 4 por video si el tema
 explica algo (si es pura historia o biografia, 0 o 1). Una V_anim va SOLA en su escena, para que dure toda la frase; si la explicacion

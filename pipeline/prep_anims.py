@@ -47,8 +47,10 @@ def prep(t: dict) -> None:
                                     "created_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")})
     for f in ("storyboard.json", "props.json", "subs.json"):
         (WORK / f).unlink(missing_ok=True)
+    tries = load_json(WORK / "anims" / f"{qid}.json", {}).get("tries", 0)
+    lite = os.environ.get("ANIM_LITE") or ("respaldo" if tries >= TRIES - 1 else "0")   # ultima noche: mejor el ligero que nada
     for stage in ("2_ideate_script.py", "2_9_direct_2d.py", "3_tts_subs.py", "build_job.py", "2_93_animate.py"):
-        subprocess.run([sys.executable, f"pipeline/{stage}"], cwd=ROOT, check=True, env={**os.environ, "ANIM_PREP": "1"})
+        subprocess.run([sys.executable, f"pipeline/{stage}"], cwd=ROOT, check=True, env={**os.environ, "ANIM_PREP": "1", "ANIM_LITE": lite})
 
 
 def main() -> int:
