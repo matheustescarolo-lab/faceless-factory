@@ -1,0 +1,358 @@
+{
+  "topic": "Quién descifró primero la máquina Enigma antes de Bletchley Park",
+  "topic_id": "nf30",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "El matemático polaco que rompió Enigma antes que Turing",
+  "caption": "¿Habrías compartido el secreto con los aliados?\n\n¿Quién merece el verdadero crédito por descifrar Enigma? 🕵️‍♂️\n\nEn 1932 Marian Rejewski venció las 158 trillones de combinaciones de Enigma 🔐📜",
+  "hashtags": [
+    "#historia",
+    "#enigma",
+    "#criptografia",
+    "#matematicas",
+    "#guerra"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "obsidian_gold",
+    "name": "Obsidian Gold",
+    "bgTop": "#161210",
+    "bgBottom": "#3b2612",
+    "surface": "#231a14",
+    "gridColor": "rgba(255,196,77,0.28)",
+    "glowColor": "rgba(255,180,50,0.22)",
+    "cubeColors": [
+      "#FFCA3A",
+      "#5CE1E6",
+      "#FF6B4A",
+      "#F4A261"
+    ],
+    "accent": "#FFCA3A",
+    "win": "#FFCA3A",
+    "lose": "#FF6B4A",
+    "neutral": "#5CE1E6",
+    "crash": "#FF4D4D",
+    "white": "#FFFFFF",
+    "muted": "#A1A1AA",
+    "ink": "#140e08",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FFCA3A",
+    "subtitleBg": "rgba(20,14,8,0.58)",
+    "subtitleStyle": "sharp",
+    "transition": "zoom"
+  },
+  "facts": [
+    {
+      "claim": "La máquina Enigma militar tenía alrededor de 158 trillones (158 quintillion en escala corta, 1.58×10^20) de configuraciones posibles",
+      "value": "158 trillones de combinaciones",
+      "source_url": "https://www.nsa.gov/History/Cryptologic-History/Historical-Figures/Historical-Figures-View/Article/1621599/marian-rejewski/"
+    },
+    {
+      "claim": "En diciembre de 1932 el matemático polaco Marian Rejewski y su equipo dedujeron el cableado interno de Enigma",
+      "value": "1932",
+      "source_url": "https://www.nsa.gov/History/Cryptologic-History/Historical-Figures/Historical-Figures-View/Article/1621599/marian-rejewski/"
+    },
+    {
+      "claim": "En julio de 1939 Polonia compartió sus réplicas y planos con Reino Unido y Francia, base del trabajo de Alan Turing en Bletchley Park",
+      "value": "1939",
+      "source_url": "https://www.britannica.com/topic/Enigma-German-code-device"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "HISTORIA INCOMPLETA",
+      "narration": "Las películas dan todo el crédito de Enigma a Inglaterra, pero empezó antes.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for historia incompleta",
+      "visual_tags": [
+        "codigo",
+        "historia",
+        "guerra"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ANTES DE TURING"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 3.973,
+      "start": 0.0,
+      "duration": 4.353
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁQUINA ENIGMA",
+      "narration": "Alemania confiaba sus mensajes militares a Enigma, cambiando sus ajustes cada día.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for máquina enigma",
+      "visual_tags": [
+        "codigo",
+        "engranajes",
+        "guerra"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 4.503,
+      "audio_dur": 4.538,
+      "start": 4.353,
+      "duration": 4.818
+    },
+    {
+      "id": "s3",
+      "visual_mode": "full_chart",
+      "headline": "CIFRA ASTRONÓMICA",
+      "narration": "Sus rotores y cables ofrecían unos 158 trillones de combinaciones posibles.",
+      "sfx": "pop",
+      "type": "stat",
+      "data": {
+        "value": 158.0,
+        "prefix": "",
+        "suffix": "",
+        "decimals": 0,
+        "label": "trillones de claves",
+        "raw": false
+      },
+      "audio_start": 9.321,
+      "audio_dur": 4.921,
+      "start": 9.171,
+      "duration": 5.201
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CREÍAN IMPOSIBLE",
+      "narration": "El alto mando asumía que ningún humano podría romper ese cifrado a tiempo.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for creían imposible",
+      "visual_tags": [
+        "candado",
+        "seguridad",
+        "historia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 14.522,
+      "audio_dur": 3.644,
+      "start": 14.372,
+      "duration": 3.924
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "POLONIA 1932",
+      "narration": "Pero en diciembre de 1932 un joven matemático polaco llamado Marian Rejewski lo logró.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for polonia 1932",
+      "visual_tags": [
+        "historia",
+        "matematicas",
+        "codigo"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1932"
+      },
+      "data": {},
+      "audio_start": 18.446,
+      "audio_dur": 5.427,
+      "start": 18.296,
+      "duration": 5.708
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MATEMÁTICA PURA",
+      "narration": "Con teoría de grupos y colegas polacos, reconstruyó el cableado interno de la máquina.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for matemática pura",
+      "visual_tags": [
+        "logica",
+        "codigo",
+        "engranajes"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 24.154,
+      "audio_dur": 4.381,
+      "start": 24.004,
+      "duration": 4.661
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA BOMBA POLACA",
+      "narration": "Incluso construyeron un dispositivo mecánico precursor para encontrar claves diarias rápido.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la bomba polaca",
+      "visual_tags": [
+        "engranajes",
+        "historia",
+        "tecnologia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 28.815,
+      "audio_dur": 4.564,
+      "start": 28.665,
+      "duration": 4.844
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "JULIO DE 1939",
+      "narration": "Al hacerse inminente la invasión en 1939, Polonia entregó sus réplicas a los aliados.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for julio de 1939",
+      "visual_tags": [
+        "historia",
+        "guerra",
+        "europa"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1939"
+      },
+      "data": {},
+      "audio_start": 33.659,
+      "audio_dur": 5.507,
+      "start": 33.509,
+      "duration": 5.786
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BLETCHLEY PARK",
+      "narration": "Con esa base vital, Alan Turing y su equipo escalaron la máquina Bombe británica.",
+      "sfx": "riser",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for bletchley park",
+      "visual_tags": [
+        "codigo",
+        "tecnologia",
+        "historia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 39.445,
+      "audio_dur": 4.247,
+      "start": 39.295,
+      "duration": 4.697
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "INTELIGENCIA ULTRA",
+      "narration": "Así lograron leer miles de mensajes enemigos y acortaron significativamente la guerra.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for inteligencia ultra",
+      "visual_tags": [
+        "escudo",
+        "victoria",
+        "historia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 44.142,
+      "audio_dur": 4.384,
+      "start": 43.992,
+      "duration": 4.664
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRABAJO EN RELEVO",
+      "narration": "El avance no fue obra de un genio solitario, sino un relevo histórico decisivo.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for trabajo en relevo",
+      "visual_tags": [
+        "equipo",
+        "historia",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 48.806,
+      "audio_dur": 4.094,
+      "start": 48.656,
+      "duration": 4.544
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Detrás de cada hito famoso suele haber pioneros olvidados. Guárdalo y comenta.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "codigo",
+        "historia",
+        "brujula"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "data": {},
+      "audio_start": 53.35,
+      "audio_dur": 4.918,
+      "start": 53.2,
+      "duration": 5.199
+    },
+    {
+      "narration": "¿Tú habrías compartido el secreto con los aliados o te lo habrías guardado? Déjame tu opinión",
+      "headline": "¿Habrías compartido el secreto con los aliados?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 58.549,
+      "audio_dur": 5.27,
+      "start": 58.399,
+      "duration": 6.62
+    }
+  ],
+  "cta_question": "¿Habrías compartido el secreto con los aliados?",
+  "tts_engine": "edge-tts",
+  "duration": 65.02
+}
