@@ -1,0 +1,47 @@
+{
+  "id": "pagate-primero",
+  "title": "A dónde va tu dinero cada mes",
+  "caption": "¿El dinero se va volando apenas lo cobras? Así es como rompes el ciclo.",
+  "hashtags": [
+    "#ahorro",
+    "#finanzas",
+    "#dinero",
+    "#metas",
+    "#shorts",
+    "#shorts"
+  ],
+  "seconds": 62.0,
+  "beats": 12,
+  "sanity": {
+    "score": 7.6,
+    "gemini": 10,
+    "weak": [],
+    "hard": 3,
+    "soft": 1,
+    "vision": true,
+    "visual": [],
+    "beats": [
+      "0: 10 Establece claramente al monito cobrando su sueldo en la oficina con fajos de billetes visibles.",
+      "1: 10 La aparición del monito rojo etiquetado como 'la renta' comunica perfectamente el cobro.",
+      "2: 10 El uso de la cadena con la etiqueta 'DEUDA' visualiza de manera contundente la carga financiera.",
+      "3: 10 El cambio al escenario de lluvia y la alcancía vacía reflejan con exactitud el estado de 'Vacío'.",
+      "4: 10 El bocadillo de pensamiento con el icono de la alcancía transmite claramente la planificación.",
+      "5: 10 Muestra nuevamente el ingreso del sueldo de forma consistente con el beat 0.",
+      "6: 10 El monito aparta monedas antes de la llegada de los gastos, cumpliendo el cambio de estrategia.",
+      "7: 10 Se observa al monito señalando el crecimiento de su ahorro.",
+      "8: 10 Atiende a la renta de manera controlada con la casa en el escenario void.",
+      "9: 10 Paga lo restante a las deudas en el banco de forma clara.",
+      "10: 10 El podio y el confeti celebran la victoria del ahorro protegido.",
+      "11: 10 Cierre claro y directo con el mensaje principal de la animación."
+    ],
+    "arco": "La progresión narrativa es impecable: problema, punto de quiebre, nueva estrategia y resolución exitosa.",
+    "alerts": [
+      "[DURA] -1: 6 de 11 beats en el mismo lugar: usa 3-4 lugares, la historia tiene que moverse",
+      "[revisar] 9: el texto habla de «deuda» pero el dibujo no lo muestra",
+      "[DURA] 8: tu arreglo anterior uso cosas que el motor no tiene y se borraron: stand, store",
+      "[DURA] 9: tu arreglo anterior uso cosas que el motor no tiene y se borraron: stand"
+    ],
+    "rounds": 2,
+    "attempts": 1
+  }
+}

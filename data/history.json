@@ -993,6 +993,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-22T02:13:43+00:00",
+      "topic": "Un monito cobra su sueldo y varios monitos con etiquetas de gastos le quitan todo antes de que pueda guardar una sola moneda. Al siguiente mes, decide guardar una moneda en su caja antes de dejar pasar a los demás.",
+      "title": "A dónde va tu dinero cada mes",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "NjJzeq0aYPE",
+          "facebook": "1896635561752633",
+          "instagram": "18122011979010251"
+        },
+        "errors": {}
+      }
     }
   ]
 }

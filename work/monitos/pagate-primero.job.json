@@ -1,0 +1,491 @@
+{
+  "id": "pagate-primero",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "*Cuestas* del mes: el dinero llega y...",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.3,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              },
+              {
+                "at": 0.5,
+                "act": "count"
+              }
+            ],
+            "hold": "money"
+          }
+        ],
+        "props": [
+          {
+            "kind": "bills",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0,
+            "count": 0.8
+          }
+        ]
+      },
+      "start": 0.0,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Llega la *renta* y se lo lleva.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.3,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              },
+              {
+                "at": 0.5,
+                "act": "stress"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "la renta",
+            "x": 0.8,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.6
+              },
+              {
+                "at": 0.8,
+                "act": "give"
+              }
+            ],
+            "hold": "money"
+          }
+        ],
+        "props": []
+      },
+      "start": 5.22,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Luego la *deuda* cobra su parte.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.3,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              },
+              {
+                "at": 0.5,
+                "act": "sad"
+              }
+            ],
+            "chain": "DEUDA"
+          },
+          {
+            "id": "c",
+            "label": "las deudas",
+            "x": 0.8,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.6
+              },
+              {
+                "at": 0.8,
+                "act": "point"
+              }
+            ],
+            "hold": "card"
+          }
+        ],
+        "props": []
+      },
+      "start": 10.44,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "*Vacío*: sin nada para guardar hoy.",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.5,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "fall"
+              },
+              {
+                "at": 0.7,
+                "act": "kneel"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "piggy",
+            "x": 0.8,
+            "size": 0.8,
+            "at": 0,
+            "count": 1.0,
+            "dir": "down"
+          }
+        ]
+      },
+      "start": 15.66,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Toca *pensar* en un nuevo plan.",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.5,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0.5,
+                "act": "think"
+              }
+            ],
+            "bubble": "piggy-bank"
+          }
+        ],
+        "props": []
+      },
+      "start": 20.88,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Al siguiente mes, llega el *sueldo*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.5,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              },
+              {
+                "at": 0.5,
+                "act": "count"
+              }
+            ],
+            "hold": "money"
+          }
+        ],
+        "props": [
+          {
+            "kind": "bills",
+            "x": 0.65,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 26.1,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Primero, *ahorrar* una moneda propia.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.5,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit",
+                "to": 0.36
+              },
+              {
+                "at": 0.6,
+                "act": "give"
+              }
+            ],
+            "hold": "coins"
+          }
+        ],
+        "props": []
+      },
+      "start": 31.32,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "La *alcancía* comienza a llenarse.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.4,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sit"
+              },
+              {
+                "at": 0.5,
+                "act": "point"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 36.54,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "void",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Ahora sí, atiende a la *renta*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.41,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0.5,
+                "act": "give"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "la renta",
+            "x": 0.8,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.6
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "house",
+            "x": 0.22,
+            "size": 0.75,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 41.76,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Paga lo que resta a la *deuda*.",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.3,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0.5,
+                "act": "give"
+              }
+            ]
+          },
+          {
+            "id": "c",
+            "label": "las deudas",
+            "x": 0.8,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.6
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 46.98,
+      "duration": 5.22
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "podium",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "*Victoria*: el ahorro está a salvo.",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "el monito",
+            "x": 0.5,
+            "color": "white",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              }
+            ],
+            "hold": "coins",
+            "place": 1
+          }
+        ],
+        "props": []
+      },
+      "start": 52.2,
+      "duration": 5.22
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Págate a ti primero",
+        "sub": "¿Ya hiciste tu ahorro este mes?",
+        "act": "idle"
+      },
+      "start": 57.42,
+      "duration": 4.57
+    }
+  ]
+}

@@ -143,16 +143,18 @@
       "idea": "Un monito está atado a cuatro monitos pesados etiquetados QUEJAS, FIESTA, DUDAS y CHISMES que lo arrastran cerro abajo. Con una tijera llamada DISCIPLINA corta las cuerdas y se ata a tres monitos cohete etiquetados AMBICIÓN, APRENDIZAJE y SALUD.",
       "arc": "El entorno frena el crecimiento del protagonista / Toma la difícil decisión de cortar lazos tóxicos / Se conecta con personas elevadas y despega hacia sus metas.",
       "hero": true,
-      "status": "pending",
-      "added": "2026-12-15"
+      "status": "rejected",
+      "added": "2026-12-15",
+      "reason": "necesita cosas que el motor no dibuja"
     },
     {
       "id": "tu-yo-de-20-vs-tu-yo-de-60",
       "idea": "El monito TU YO DE 20 AÑOS gasta todo en fiestas y ropa, tirando los recibos al suelo sin mirar. Con esos recibos, el tiempo construye una jaula de ladrillos sin puerta alrededor del monito TU YO DE 60 AÑOS, dejándolo atrapado sin poder retirarse.",
       "arc": "La juventud malgasta recursos buscando aprobación inmediata / Cada gasto innecesario se transforma en una barrera física futura / El viejo despierta encerrado por las decisiones de su juventud.",
       "hero": false,
-      "status": "pending",
-      "added": "2026-12-15"
+      "status": "rejected",
+      "added": "2026-12-15",
+      "reason": "necesita cosas que el motor no dibuja"
     },
     {
       "id": "pagate-primero",
@@ -160,8 +162,17 @@
       "arc": "Cobra y se forma una fila con 'RENTA' y 'DEUDAS' que lo vacían / El siguiente mes toma una moneda primero y la guarda en su caja / Paga lo que resta a los demás y celebra con su ahorro a salvo",
       "hero": true,
       "type": "regla",
-      "status": "pending",
-      "added": "2026-12-21"
+      "status": "done",
+      "added": "2026-12-21",
+      "published_at": "2026-12-22T02:13:43+00:00",
+      "upload": {
+        "published": {
+          "youtube": "NjJzeq0aYPE",
+          "facebook": "1896635561752633",
+          "instagram": "18122011979010251"
+        },
+        "errors": {}
+      }
     },
     {
       "id": "el-ladron-inflacion",
@@ -196,8 +207,9 @@
       "arc": "Monito A y Monito B inician en escaleras con etiquetas de tasa de interés / Monito B a paso constante llega al escalón 8 y su moneda se convierte en dos / Monito A sigue a mitad de camino en el escalón 8 de 24 suspirando cansado",
       "hero": false,
       "type": "regla",
-      "status": "pending",
-      "added": "2026-12-21"
+      "status": "rejected",
+      "added": "2026-12-21",
+      "reason": "necesita cosas que el motor no dibuja"
     },
     {
       "id": "levantarse-de-la-caida",
