@@ -821,11 +821,16 @@
       "category": "autos",
       "angle_hint": "Es un prisma de vidrio en cuña: de día refleja ~90% y de noche apenas ~4% por física óptica",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-22T00:12:11+00:00",
-      "render_job": "job-cr04-50931795139"
+      "render_job": "job-cr04-50931795139",
+      "finished_at": "2026-12-22T00:24:13+00:00",
+      "error": null,
+      "title": "El truco óptico escondido en la palanca de tu retrovisor",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf23",
