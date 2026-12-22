@@ -1,0 +1,183 @@
+{
+  "id": "nf37",
+  "scenes": [
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "large iceberg floating in deep blue ocean",
+          "icon": "ship",
+          "motion": "float"
+        },
+        "pill": "VIDA MARINA"
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "Vemos una barra de metal fundido enfriándose; se contrae visiblemente y cae al fondo de un recipiente lleno de líquido.",
+          "subject": "molten metal bar solidifying",
+          "icon": "industry"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "Gráfica animada de densidad vs temperatura: una línea sube hasta los 4 grados donde alcanza su punto más alto.",
+          "subject": "density temperature graph",
+          "icon": "chart-line"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "El agua en el termómetro baja de 4 a 0 grados y vemos cómo las moléculas empiezan a expandirse en lugar de contraerse.",
+          "subject": "water molecule expansion",
+          "icon": "snowflake"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "water molecule hexagonal crystal structure",
+          "icon": "atom",
+          "motion": "spin"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "Un bloque de agua líquida se transforma en hielo y se expande un 9% rompiendo un recipiente de vidrio.",
+          "subject": "ice block expanding",
+          "icon": "box"
+        }
+      }
+    ],
+    [
+      {
+        "template": "versus2d",
+        "params": {
+          "left": {
+            "icon": "snowflake",
+            "label": "Hielo",
+            "value": "0.92",
+            "color": "blue"
+          },
+          "right": {
+            "icon": "droplet",
+            "label": "Agua",
+            "value": "1.00",
+            "color": "blue"
+          },
+          "winner": "right"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_sim",
+        "params": {
+          "bg": "sea",
+          "actors": [
+            {
+              "id": "ice",
+              "icon": "snowflake",
+              "label": "Hielo",
+              "color": "white",
+              "path": [
+                [
+                  0.5,
+                  0.2
+                ],
+                [
+                  0.5,
+                  0.2
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "Corte transversal de un lago: la capa superior de hielo aísla el calor y el agua debajo se mantiene a 4 grados.",
+          "subject": "lake cross section",
+          "icon": "house"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_sim",
+        "params": {
+          "bg": "sea",
+          "events": [
+            {
+              "at": 0.5,
+              "type": "vanish",
+              "text": "Ecosistema destruido"
+            }
+          ],
+          "actors": [
+            {
+              "id": "ice_sink",
+              "icon": "snowflake",
+              "label": "Hielo hunde",
+              "color": "white",
+              "path": [
+                [
+                  0.5,
+                  0.2
+                ],
+                [
+                  0.5,
+                  0.8
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "water molecule angle",
+          "icon": "dna",
+          "motion": "zoom"
+        }
+      }
+    ],
+    [
+      {
+        "template": "phone_chat",
+        "params": {
+          "contact": "Ciencia",
+          "messages": [
+            {
+              "side": "in",
+              "text": "Excepción microscópica"
+            },
+            {
+              "side": "in",
+              "text": "Salvó al planeta"
+            }
+          ]
+        }
+      }
+    ]
+  ]
+}
