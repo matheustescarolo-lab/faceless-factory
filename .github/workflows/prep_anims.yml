@@ -1,0 +1,63 @@
+name: prep-anims
+# Prepara de madrugada las animaciones de los siguientes Shorts (la cuota buena de Gemini se renueva a las 08:00 UTC = 02:00 CDMX).
+# No publica ni renderiza nada.
+on:
+  schedule:
+    - cron: "9 8 * * *"
+    - cron: "39 9 * * *"     # segunda pasada: si a la primera los modelos estaban saturados
+  workflow_dispatch:
+    inputs:
+      n: {description: "cuantos temas", required: false, default: "2"}
+      ids: {description: "ids separados por espacio (vacio = los siguientes de la cola)", required: false, default: ""}
+      render_ref: {description: "rama de faceless-render", required: false, default: "main"}
+  push:
+    branches: ["anim-auto"]
+    paths: ["work/prep_test.txt"]
+permissions: {contents: write}
+concurrency: {group: prep-anims, cancel-in-progress: false}
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      EDGE_TTS_VOICE: ${{ vars.EDGE_TTS_VOICE || 'es-ES-AlvaroNeural' }}
+      EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+4%' }}
+      EDGE_TTS_PITCH: ${{ vars.EDGE_TTS_PITCH || '-4Hz' }}
+      WHISPER_MODEL: ${{ vars.WHISPER_MODEL || 'base' }}
+      RENDER_STYLE: 2d
+      DRY_RUN: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: Dependencias
+        run: |
+          sudo apt-get update -q -y && sudo apt-get install -y -q --no-install-recommends ffmpeg libegl1 libgl1
+          pip install -q -r requirements.txt skia-python imageio-ffmpeg==0.6.0 opencv-python-headless
+      - name: Motor 2D
+        uses: actions/checkout@v4
+        with: {repository: matheustescarolo-lab/faceless-render, path: render, sparse-checkout: engine2d, ref: "${{ inputs.render_ref || (github.event_name == 'push' && 'anim-auto') || 'main' }}"}
+      - name: Preparar
+        env:
+          N: ${{ inputs.n || '2' }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          if [ "${{ github.event_name }}" = push ]; then . work/prep_test.txt; fi
+          export ANIM_LITE
+          python pipeline/prep_anims.py "${N:-2}" $IDS
+      - name: Hojas para revisar
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: {name: anims, path: "work/anim_sheet_*.jpg", if-no-files-found: ignore, retention-days: 14}
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name faceless-bot && git config user.email faceless-bot@users.noreply.github.com
+          mkdir -p work/anims && git add work/anims work/shots
+          git diff --cached --quiet && exit 0
+          git commit -qm "chore: animaciones preparadas $(date -u +%F) [skip ci]"
+          git stash --include-untracked -q || true
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"

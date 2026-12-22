@@ -7,10 +7,15 @@ RECETA de piezas conectadas y el motor V_lab (faceless-render/engine2d/lab.py) c
   3. Un JUEZ ve 5 cuadros reales de cada una mas la tabla de movimiento medido, y decide si muestra lo que dice la voz y si es correcto.
   4. Lo que no pasa se convierte en ilustracion normal. Nunca se publica una animacion sin revisar.
 
+  Los modelos buenos de Gemini dan ~20 llamadas al dia cada uno y se renuevan a las 08:00 UTC: a la hora de publicar ya no quedan. Por eso
+  pipeline/prep_anims.py corre de madrugada con los siguientes temas (ANIM_PREP=1) y deja las recetas aprobadas en work/anims/<id>.json;
+  aqui, al producir, solo se vuelven a medir y se usan.
+
   --rescue: despues de 2_10_illustrate; las imagenes que no salieron (cuota) se intentan como animacion en vez de quedar en icono.
 Nunca rompe el pipeline. Reporte en job.json -> "anim"."""
 from __future__ import annotations
 
+import hashlib
 import importlib
 import json
 import os
@@ -26,8 +31,11 @@ from common import ROOT, WORK, load_json, log, parse_json_loose, save_json  # no
 STAGE = "animate"
 D = importlib.import_module("2_9_direct_2d")
 Q = importlib.import_module("2_97_qa2d")
-ROUNDS, MAX_CALLS, BUDGET = 3, 9, 14 * 60
-T0, CALLS = time.time(), [0]
+PREP = os.environ.get("ANIM_PREP") == "1"
+LITE = os.environ.get("ANIM_LITE") == "1"      # solo para medir que tan bueno es el modelo ligero
+ROUNDS, MAX_CALLS, BUDGET = 3, 12 if PREP else 6, (30 if PREP else 6) * 60
+WAITS = (0, 60, 150, 300) if PREP else (0, 25, 45)
+T0, CALLS, DEAD = time.time(), [0], set()
 
 MANUAL = """Una receta es un objeto JSON: {"bg": "plano|noche|agua|cielo|espacio|cuerpo|calido", "title": "" (opcional, max 5 palabras),
 "vars": {"nombre": "expresion"}, "parts": [piezas en orden: las de atras primero], "checks": ["expresion que siempre debe ser cierta"]}
@@ -116,13 +124,20 @@ def think(contents, temp: float) -> str:
     if not key:
         raise RuntimeError("GEMINI_API_KEY no definido")
     last = None
-    for wait in (0, 20, 40, 60, 60):
+    for wait in WAITS:
         left = BUDGET - (time.time() - T0) - wait
         if left < 30:
             break
-        time.sleep(wait)
+        if last is not None and wait:
+            log(STAGE, f"modelos ocupados; reintento en {wait}s")
+            time.sleep(wait)
         cl = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=int(min(150, left) * 1000)))
-        for m in [x for x in K.discover_flash_models(cl) if "lite" not in x][:4]:
+        ms = [x for x in K.discover_flash_models(cl) if ("lite" in x) == LITE][:4]
+        if ms and all(m in DEAD for m in ms):
+            break
+        for m in ms:
+            if m in DEAD:
+                continue
             if time.time() - T0 > BUDGET:
                 break
             try:
@@ -132,7 +147,10 @@ def think(contents, temp: float) -> str:
                     return r.text
             except Exception as e:
                 last = e
-                log(STAGE, f"{m}: {str(e)[:70]}")
+                day = "PerDay" in str(e)   # sin cuota hasta las 08:00 UTC: insistir solo gasta tiempo
+                if day:
+                    DEAD.add(m)
+                log(STAGE, f"{m}: {str(e)[:60]}" + (" (cuota del DIA agotada)" if day else ""))
     raise RuntimeError(f"sin modelo bueno disponible: {str(last)[:120]}")
 
 
@@ -152,7 +170,8 @@ def examples(jobs: list[dict], n: int = 4) -> str:
     """los ejemplos mas parecidos: los de fabrica y los que ya se aprobaron en otros videos."""
     pool = dict(load_json(ROOT / "pipeline" / "data" / "anim_examples.json", {}))
     for f in sorted((WORK / "anims").glob("*.json"))[-60:]:
-        pool[f.stem] = load_json(f, {})
+        for k, v in (load_json(f, {}).get("anims") or {}).items():
+            pool[f.stem + k] = v
     want = words_of(" ".join(j["idea"] + " " + j["voz"] for j in jobs))
     rank = sorted(pool.items(), key=lambda kv: -len(want & words_of(kv[1].get("frase", "") + " " + json.dumps(kv[1].get("receta", {}), ensure_ascii=False))))
     return "\n".join(f"- «{v.get('frase')}» ({v.get('T')} s): {json.dumps(v.get('receta'), ensure_ascii=False)}" for _, v in rank[:n] if v.get("receta"))
@@ -305,6 +324,10 @@ def groups(job: dict, rescue: bool) -> list[dict]:
     return out
 
 
+def key(g: dict) -> str:
+    return hashlib.md5(re.sub(r"\W+", " ", g["idea"].lower()).encode()).hexdigest()[:10]
+
+
 def main() -> int:
     rescue = "--rescue" in sys.argv
     jp = WORK / "job" / "job.json"
@@ -314,14 +337,24 @@ def main() -> int:
     if rescue and os.environ.get("ILLUS_MAX") == "0":
         return 0   # prueba en seco: las ilustraciones faltan a proposito
     gs = groups(job, rescue)[:4 if rescue else 5]
+    rp = WORK / "anims" / f"{job.get('id', 'x')}.json"
+    rec = load_json(rp, None) or {"id": job.get("id"), "anims": {}}
     try:
         R = Q.engine() if gs else None
         if gs and R is not None and "V_lab" in R.T2D:
             import lab as L
             sb = load_json(WORK / "storyboard.json", {})
             allowed = D.widen(D.nums(" ".join(str(w.get("text", "")) for w in job.get("words") or []) + " " + json.dumps(sb, ensure_ascii=False)))
-            for k in range(0, len(gs), 3):   # hasta 3 por llamada
-                solve(R, L, gs[k:k + 3], allowed)
+            for g in gs:   # preparadas de madrugada: se miden otra vez con la duracion real de la voz
+                s = (rec.get("anims") or {}).get(key(g))
+                if s:
+                    bad, _ = review(L, s["receta"], g, allowed)
+                    if not bad:
+                        g["receta"], g["rondas"] = s["receta"], s.get("rondas")
+                    log(STAGE, f"escena {g['idx'][0]}: animacion preparada " + (f"ya no pasa: {bad[0]}" if bad else "lista"))
+            left = [g for g in gs if not g.get("receta")]
+            for k in range(0, len(left), 3):   # hasta 3 por llamada
+                solve(R, L, left[k:k + 3], allowed)
         elif gs:
             log(STAGE, "sin motor V_lab a la mano")
     except Exception as e:
@@ -335,9 +368,13 @@ def main() -> int:
                 s["template"], s["overlay"] = "V_lab", []
                 s["params"] = {**g["receta"], "_t0": round(off, 3), "_T": round(g["T"], 3), "_idea": g["idea"][:300]}
                 off += float(s["duration"])
-            save_json(WORK / "anims" / f"{job.get('id', 'x')}-{g['idx'][0]:02d}.json", {"frase": re.sub(r"\[[\d.]+s\] ", "", g["voz"]), "T": round(g["T"], 1), "receta": g["receta"]})
+            rec["anims"][key(g)] = {"frase": re.sub(r"\[[\d.]+s\] ", "", g["voz"]), "idea": g["idea"][:400], "T": round(g["T"], 1), "rondas": g.get("rondas"), "receta": g["receta"]}
         rep.append({"escenas": g["idx"], "idea": g["idea"][:200], "ok": bool(g.get("receta")), "rondas": g.get("rondas"), "motivo": [] if g.get("receta") else (g.get("bad") or [])[:4],
                     **({} if g.get("receta") else {"last": g.get("last")})})
+    if PREP:
+        rec.update(tries=int(rec.get("tries", 0)) + 1, pedidas=len(gs), listas=sum(r["ok"] for r in rep), cuota=not DEAD)
+    if gs or PREP:
+        save_json(rp, rec)
     if not rescue:   # las que no salieron vuelven a ser ilustraciones
         for i, s in enumerate(job["scenes"]):
             if s.get("template") == "V_anim":

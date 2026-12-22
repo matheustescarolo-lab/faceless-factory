@@ -1,0 +1,3 @@
+ANIM_LITE=1
+N=2
+IDS="nf30 nf37"
