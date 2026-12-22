@@ -90,7 +90,8 @@ REGLAS
 7. En "checks" escribe 1 a 3 comprobaciones fisicas que comparen datos de piezas (conservacion, limites, "no atraviesa"), no "t >= 0".
 ICONOS disponibles: {icons}
 
-EJEMPLOS APROBADOS (mira como conectan las piezas; no copies el tema):
+EJEMPLOS APROBADOS (mira como conectan las piezas). Si uno YA muestra justo lo que explica la voz, no lo reinventes: devuelve
+{{"n": numero, "usar": "nombre entre corchetes"}} en vez de "receta". Si se parece, parte de el y cambia lo necesario:
 {examples}
 
 ANIMACIONES QUE NECESITO:
@@ -171,15 +172,21 @@ def words_of(s: str) -> set[str]:
     return {w[:6] for w in re.findall(r"[a-záéíóúñ]{4,}", str(s).lower())}
 
 
-def examples(jobs: list[dict], n: int = 4) -> str:
-    """los ejemplos mas parecidos: los de fabrica y los que ya se aprobaron en otros videos."""
+def library() -> dict:
+    """recetas ya aprobadas: las de fabrica y las de otros videos."""
     pool = dict(load_json(ROOT / "pipeline" / "data" / "anim_examples.json", {}))
     for f in sorted((WORK / "anims").glob("*.json"))[-60:]:
         for k, v in (load_json(f, {}).get("anims") or {}).items():
-            pool[f.stem + k] = v
+            pool[f"{f.stem}_{k}"] = v
+    return pool
+
+
+def examples(jobs: list[dict], n: int = 4) -> str:
+    """las mas parecidas a lo que se pide."""
+    pool = library()
     want = words_of(" ".join(j["idea"] + " " + j["voz"] for j in jobs))
     rank = sorted(pool.items(), key=lambda kv: -len(want & words_of(kv[1].get("frase", "") + " " + json.dumps(kv[1].get("receta", {}), ensure_ascii=False))))
-    return "\n".join(f"- «{v.get('frase')}» ({v.get('T')} s): {json.dumps(v.get('receta'), ensure_ascii=False)}" for _, v in rank[:n] if v.get("receta"))
+    return "\n".join(f"- [{k}] «{v.get('frase')}» ({v.get('T')} s): {json.dumps(v.get('receta'), ensure_ascii=False)}" for k, v in rank[:n] if v.get("receta"))
 
 
 def texts(rc: dict) -> list[str]:
@@ -243,6 +250,9 @@ def solve(R, L, jobs: list[dict], allowed) -> list[dict]:
                       for j in pend if j.get("bad"))
         try:
             rows = ask(WRITE.format(manual=MANUAL, icons=icons, examples=examples(pend), jobs=desc, fix="\nCORRIGE:" + fix if fix else ""), 0.4 if fix else 0.7)
+        except ValueError as e:   # JSON roto: otra ronda
+            log(STAGE, f"ronda {rnd + 1}: JSON invalido: {str(e)[:90]}")
+            continue
         except Exception as e:
             log(STAGE, f"ronda {rnd + 1}: sin receta: {str(e)[:140]}")
             for j in pend:
@@ -251,7 +261,8 @@ def solve(R, L, jobs: list[dict], allowed) -> list[dict]:
         got = {}
         for r in rows if isinstance(rows, list) else []:
             if isinstance(r, dict) and str(r.get("n", "")).strip().isdigit():
-                got[int(r["n"])] = r.get("receta") or r.get("recipe")
+                u = library().get(str(r.get("usar") or "").strip("[] "))
+                got[int(r["n"])] = r.get("receta") or r.get("recipe") or (u or {}).get("receta")
         ok = []
         for j in pend:
             rc = got.get(j["n"])
@@ -377,7 +388,8 @@ def main() -> int:
         rep.append({"escenas": g["idx"], "idea": g["idea"][:200], "ok": bool(g.get("receta")), "rondas": g.get("rondas"), "motivo": [] if g.get("receta") else (g.get("bad") or [])[:4],
                     **({} if g.get("receta") else {"last": g.get("last")})})
     if PREP:
-        rec.update(tries=int(rec.get("tries", 0)) + 1, pedidas=len(gs), listas=sum(r["ok"] for r in rep), cuota=not DEAD)
+        rec.update(tries=int(rec.get("tries", 0)) + (0 if DEAD else 1),   # una noche sin cuota no cuenta como intento
+                    pedidas=len(gs), listas=sum(r["ok"] for r in rep), cuota=not DEAD)
     if gs or PREP:
         save_json(rp, rec)
     if not rescue:   # las que no salieron vuelven a ser ilustraciones
