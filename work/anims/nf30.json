@@ -1,0 +1,114 @@
+{
+  "id": "nf30",
+  "anims": {
+    "2c81ec0824": {
+      "frase": "Incluso construyeron un dispositivo mecánico precursor para encontrar claves diarias rápido.",
+      "idea": "seis motores hacen girar cilindros con contactos electricos que buscan coincidencias hasta detenerse en la clave del dia",
+      "T": 4.8,
+      "rondas": 2,
+      "receta": {
+        "bg": "plano",
+        "title": "Dispositivo mecánico precursor",
+        "vars": {
+          "s": "0.3 * (1 - ramp(t, 3.5, 4.5))"
+        },
+        "parts": [
+          {
+            "type": "shape",
+            "kind": "rect",
+            "x": 500,
+            "y": 450,
+            "w": 850,
+            "h": 550,
+            "color": "stone",
+            "round": 20
+          },
+          {
+            "type": "wheel",
+            "id": "w1",
+            "x": 250,
+            "y": 300,
+            "r": 110,
+            "spin": "s",
+            "color": "brass",
+            "style": "disc",
+            "letters": "ABCD"
+          },
+          {
+            "type": "wheel",
+            "id": "w2",
+            "x": 500,
+            "y": 300,
+            "r": 110,
+            "spin": "s",
+            "color": "copper",
+            "style": "disc",
+            "letters": "EFGH"
+          },
+          {
+            "type": "wheel",
+            "id": "w3",
+            "x": 750,
+            "y": 300,
+            "r": 110,
+            "spin": "s",
+            "color": "steel",
+            "style": "disc",
+            "letters": "IJKL"
+          },
+          {
+            "type": "wheel",
+            "id": "w4",
+            "x": 250,
+            "y": 600,
+            "r": 110,
+            "spin": "s",
+            "color": "steel",
+            "style": "disc",
+            "letters": "MNOP"
+          },
+          {
+            "type": "wheel",
+            "id": "w5",
+            "x": 500,
+            "y": 600,
+            "r": 110,
+            "spin": "s",
+            "color": "brass",
+            "style": "disc",
+            "letters": "QRST"
+          },
+          {
+            "type": "wheel",
+            "id": "w6",
+            "x": 750,
+            "y": 600,
+            "r": 110,
+            "spin": "s",
+            "color": "copper",
+            "style": "disc",
+            "letters": "UVWX"
+          },
+          {
+            "type": "label",
+            "of": "w1",
+            "text": "cilindros con contactos"
+          },
+          {
+            "type": "label",
+            "of": "w6",
+            "text": "claves diarias"
+          }
+        ],
+        "checks": [
+          "w1.r == 110",
+          "w6.r == 110"
+        ]
+      }
+    }
+  },
+  "tries": 1,
+  "pedidas": 2,
+  "listas": 1,
+  "cuota": true
+}

@@ -1,0 +1,285 @@
+{
+  "id": "nf30",
+  "scenes": [
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "vintage film projector reel with light beam",
+          "icon": "camera",
+          "label": "El mito",
+          "motion": "spin",
+          "color": "orange",
+          "fx": "dust"
+        },
+        "pill": "EL CREDITO"
+      },
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "mechanical Enigma cipher machine box",
+          "icon": "lock",
+          "label": "La realidad",
+          "motion": "zoom",
+          "color": "blue"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "military radio transmitter box with dials",
+          "icon": "phone",
+          "label": "Mensajes militares",
+          "motion": "float",
+          "color": "red"
+        }
+      },
+      {
+        "template": "map_pin",
+        "params": {
+          "label": "Cuartel en Berlín",
+          "icon": "building",
+          "crossed": false,
+          "note": "Ajustes diarios"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_gears",
+        "params": {
+          "trains": [
+            {
+              "teeth": [
+                12,
+                26,
+                40
+              ],
+              "label": "Rotores Enigma"
+            }
+          ],
+          "speed": 0.8,
+          "show_numbers": false,
+          "title": "Configuración interna"
+        }
+      },
+      {
+        "template": "big_number",
+        "params": {
+          "value": "158 trillones",
+          "label": "combinaciones posibles",
+          "sub": "Escala de cifrado",
+          "icon": "lock",
+          "color": "orange"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "military officer hat on wooden desk with documents",
+          "icon": "user-shield",
+          "label": "Alto mando",
+          "motion": "float",
+          "color": "blue"
+        }
+      },
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "unbreakable steel padlock on heavy iron door",
+          "icon": "lock",
+          "label": "Cifrado indeferrable",
+          "motion": "zoom",
+          "color": "red"
+        }
+      }
+    ],
+    [
+      {
+        "template": "newspaper",
+        "params": {
+          "paper": "DZIENNIK PORANNY",
+          "date": "Diciembre 1932",
+          "headline": "Rejewski descifra el código",
+          "icon": "brain",
+          "stamp": "LOGRO"
+        }
+      },
+      {
+        "template": "person_card",
+        "params": {
+          "name": "Marian Rejewski",
+          "tag": "Matemático polaco",
+          "icon": "user",
+          "status": "Criptoanalista"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "tres rotores con letras: cada tecla gira el primero una letra; al dar la vuelta empuja al segundo rotor provocando el avance del tercero",
+          "subject": "rotor wiring permutation",
+          "icon": "atom"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "seis motores hacen girar cilindros con contactos electricos que buscan coincidencias hasta detenerse en la clave del dia",
+          "subject": "mechanical decryption apparatus",
+          "icon": "microchip"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "vintage military truck carrying wooden crates",
+          "icon": "truck",
+          "label": "Evacuación de réplicas",
+          "motion": "drive",
+          "color": "red"
+        },
+        "pill": "1939"
+      },
+      {
+        "template": "map_route",
+        "params": {
+          "from": "Varsovia",
+          "to": "Londres",
+          "minutes": "1939",
+          "from_icon": "flag",
+          "to_icon": "flag"
+        }
+      }
+    ],
+    [
+      {
+        "template": "person_card",
+        "params": {
+          "name": "Alan Turing",
+          "tag": "Bletchley Park",
+          "icon": "user",
+          "status": "Equipo británico"
+        }
+      },
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "giant Bletchley Park Turing bombe machine with spinning drums",
+          "icon": "computer",
+          "label": "Bombe británica",
+          "motion": "spin",
+          "color": "blue"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "intercepted telegram paper document with confidential stamp",
+          "icon": "file-signature",
+          "label": "Mensajes descifrados",
+          "motion": "drop",
+          "color": "red"
+        },
+        "pill": "INTERCEPTADO"
+      },
+      {
+        "template": "V_sim",
+        "params": {
+          "bg": "sea",
+          "actors": [
+            {
+              "id": "ship1",
+              "icon": "ship",
+              "label": "Navío Aliado",
+              "color": "blue",
+              "path": [
+                [
+                  0.1,
+                  0.5
+                ],
+                [
+                  0.9,
+                  0.5
+                ]
+              ],
+              "start": 0,
+              "end": 1
+            }
+          ],
+          "events": [
+            {
+              "at": 0.5,
+              "type": "ping",
+              "actor": "ship1",
+              "text": "Ruta segura"
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "template": "versus2d",
+        "params": {
+          "left": {
+            "icon": "user",
+            "label": "Genio solitario",
+            "color": "red"
+          },
+          "right": {
+            "icon": "users",
+            "label": "Relevo colectivo",
+            "color": "green"
+          },
+          "winner": "right"
+        }
+      },
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "glowing golden relay baton being passed",
+          "icon": "trophy",
+          "label": "Relevo histórico",
+          "motion": "float",
+          "color": "orange"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "old dusty bronze statue of a mathematician",
+          "icon": "landmark",
+          "label": "Pioneros olvidados",
+          "motion": "zoom",
+          "color": "orange"
+        }
+      },
+      {
+        "template": "icon_card",
+        "params": {
+          "icons": [
+            "bookmark",
+            "comments"
+          ],
+          "label": "Guárdalo y comenta",
+          "color": "blue"
+        }
+      }
+    ]
+  ]
+}

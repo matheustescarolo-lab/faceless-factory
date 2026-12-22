@@ -1,0 +1,220 @@
+{
+  "id": "nf37",
+  "scenes": [
+    [
+      {
+        "template": "V_sim",
+        "params": {
+          "bg": "sea",
+          "actors": [
+            {
+              "id": "ice",
+              "icon": "snowflake",
+              "label": "Hielo",
+              "color": "blue",
+              "path": [
+                [
+                  0.5,
+                  0.2
+                ],
+                [
+                  0.5,
+                  0.3
+                ]
+              ]
+            }
+          ]
+        },
+        "pill": "VIDA MARINA"
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "molten iron cooling into solid block",
+          "icon": "industry",
+          "motion": "drop",
+          "color": "orange"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "Water molecules drawing closer together as temperature drops towards 4 degrees, becoming more compact.",
+          "subject": "water molecules",
+          "icon": "droplet"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "Water molecules at 4 degrees suddenly stop shrinking and start pushing away from each other as they approach 0 degrees.",
+          "subject": "water molecules",
+          "icon": "snowflake"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "hexagonal ice crystal structure",
+          "icon": "snowflake",
+          "motion": "zoom",
+          "color": "blue"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_anim",
+        "params": {
+          "idea": "Water volume expanding by 9 percent, pushing outwards as it turns into ice.",
+          "subject": "ice cube",
+          "icon": "box"
+        }
+      }
+    ],
+    [
+      {
+        "template": "versus2d",
+        "params": {
+          "left": {
+            "icon": "snowflake",
+            "label": "Hielo",
+            "value": "0.92"
+          },
+          "right": {
+            "icon": "droplet",
+            "label": "Agua",
+            "value": "1.00"
+          },
+          "winner": "right"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_sim",
+        "params": {
+          "bg": "sea",
+          "actors": [
+            {
+              "id": "iceberg",
+              "icon": "snowflake",
+              "label": "Hielo",
+              "color": "blue",
+              "path": [
+                [
+                  0.5,
+                  0.1
+                ],
+                [
+                  0.5,
+                  0.2
+                ]
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "template": "house_night",
+        "params": {
+          "highlight": "none",
+          "lit": "[0, 1, 2]",
+          "car": false
+        }
+      },
+      {
+        "template": "big_number",
+        "params": {
+          "value": "4 °C",
+          "label": "Temp. fondo",
+          "icon": "thermometer",
+          "color": "blue"
+        }
+      }
+    ],
+    [
+      {
+        "template": "V_sim",
+        "params": {
+          "bg": "sea",
+          "actors": [
+            {
+              "id": "ice",
+              "icon": "snowflake",
+              "label": "Hielo",
+              "color": "blue",
+              "path": [
+                [
+                  0.5,
+                  0.1
+                ],
+                [
+                  0.5,
+                  0.8
+                ]
+              ]
+            }
+          ]
+        },
+        "pill": "CONGELACION TOTAL"
+      },
+      {
+        "template": "icon_card",
+        "params": {
+          "icons": [
+            "fish",
+            "skull"
+          ],
+          "label": "Ecosistema muerto",
+          "color": "red",
+          "crossed": true
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "water molecule H2O structure",
+          "icon": "atom",
+          "motion": "spin",
+          "color": "blue"
+        }
+      }
+    ],
+    [
+      {
+        "template": "illustration",
+        "params": {
+          "subject": "glowing earth globe",
+          "icon": "earth-americas",
+          "motion": "float",
+          "color": "green"
+        }
+      },
+      {
+        "template": "phone_chat",
+        "params": {
+          "contact": "Ciencia",
+          "messages": [
+            {
+              "side": "in",
+              "text": "Guárdalo y comenta"
+            }
+          ]
+        }
+      }
+    ]
+  ]
+}
