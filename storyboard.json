@@ -1,0 +1,367 @@
+{
+  "topic": "Por qué el hielo flota: la anomalía del 9% que salvó la vida marina",
+  "topic_id": "nf37",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "La rareza física del hielo sin la cual morirían los océanos",
+  "caption": "¿Suerte o diseño? Opiná abajo.\n\n¿Crees que fue coincidencia o perfección? Te leemos 🧊\n\nCasi todo se encoge al enfriarse, pero el agua se expande un 9% al congelarse 🧊🌊",
+  "hashtags": [
+    "#ciencia",
+    "#agua",
+    "#fisica",
+    "#naturaleza",
+    "#datos"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "deep_ocean",
+    "name": "Deep Ocean",
+    "bgTop": "#061a33",
+    "bgBottom": "#0c4160",
+    "surface": "#0b2747",
+    "gridColor": "rgba(72,219,251,0.30)",
+    "glowColor": "rgba(0,229,195,0.18)",
+    "cubeColors": [
+      "#48DBFB",
+      "#00F5D4",
+      "#FF758F",
+      "#FFE66D"
+    ],
+    "accent": "#FFE66D",
+    "win": "#00F5D4",
+    "lose": "#FF758F",
+    "neutral": "#48DBFB",
+    "crash": "#FF5964",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#051224",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#00F5D4",
+    "subtitleBg": "rgba(5,18,36,0.54)",
+    "subtitleStyle": "glow",
+    "transition": "rise"
+  },
+  "facts": [
+    {
+      "claim": "Al congelarse a 0 °C, el agua se expande aproximadamente 9% en volumen formando una red hexagonal abierta",
+      "value": "0 °C y 9% de expansión",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    },
+    {
+      "claim": "La densidad del hielo (~0.92 g/cm³) es menor que la del agua líquida (~1.00 g/cm³), por eso flota",
+      "value": "0.92 vs 1.00 g/cm³",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    },
+    {
+      "claim": "El agua alcanza su máxima densidad alrededor de 4 °C, manteniendo el fondo de los lagos líquido en invierno",
+      "value": "4 °C densidad máxima",
+      "source_url": "https://www.usgs.gov/special-topics/water-science-school/science/water-density"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ANOMALÍA VITAL",
+      "narration": "Que el hielo flote sostiene toda la vida marina del planeta.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for anomalía vital",
+      "visual_tags": [
+        "hielo",
+        "agua",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ANOMALÍA DEL AGUA"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 2.771,
+      "start": 0.0,
+      "duration": 3.151
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA REGLA NORMAL",
+      "narration": "Casi toda sustancia se encoge y se hunde al solidificarse.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la regla normal",
+      "visual_tags": [
+        "quimica",
+        "molecula",
+        "fisica"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 3.301,
+      "audio_dur": 3.032,
+      "start": 3.151,
+      "duration": 3.313
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "HASTA 4 GRADOS",
+      "narration": "El agua obedece esa regla al enfriarse hasta alcanzar su máxima densidad a 4 grados.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for hasta 4 grados",
+      "visual_tags": [
+        "agua",
+        "ciencia",
+        "fisica"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 4.0,
+        "prefix": "",
+        "suffix": " °C",
+        "decimals": 0,
+        "label": "densidad máxima",
+        "raw": false
+      },
+      "data": {},
+      "audio_start": 6.614,
+      "audio_dur": 4.86,
+      "start": 6.464,
+      "duration": 5.14
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GIRO",
+      "narration": "Pero al bajar de 4 grados hacia 0 grados, hace exactamente lo contrario.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el giro",
+      "visual_tags": [
+        "hielo",
+        "sorpresa",
+        "ciencia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 11.754,
+      "audio_dur": 4.236,
+      "start": 11.604,
+      "duration": 4.515
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "RED HEXAGONAL",
+      "narration": "Sus enlaces forman cristales hexagonales con espacios vacíos.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for red hexagonal",
+      "visual_tags": [
+        "molecula",
+        "hielo",
+        "simetria"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 16.269,
+      "audio_dur": 3.306,
+      "start": 16.119,
+      "duration": 3.587
+    },
+    {
+      "id": "s6",
+      "visual_mode": "full_chart",
+      "headline": "SE EXPANDE 9%",
+      "narration": "Al congelarse a 0 grados, el agua aumenta su volumen alrededor de un 9%.",
+      "sfx": "impact",
+      "type": "stat",
+      "data": {
+        "value": 9.0,
+        "prefix": "+",
+        "suffix": "%",
+        "decimals": 0,
+        "label": "% más volumen",
+        "raw": false
+      },
+      "audio_start": 19.856,
+      "audio_dur": 4.648,
+      "start": 19.706,
+      "duration": 4.927
+    },
+    {
+      "id": "s7",
+      "visual_mode": "full_chart",
+      "headline": "DENSIDAD",
+      "narration": "Con menos masa por volumen, el hielo pesa 0.92 frente a 1.00 del agua líquida.",
+      "sfx": "pop",
+      "type": "bar_chart",
+      "data": {
+        "prefix": "",
+        "suffix": "",
+        "bars": [
+          {
+            "label": "Hielo",
+            "value": 0.92,
+            "color": "#48DBFB"
+          },
+          {
+            "label": "Líquida",
+            "value": 1.0,
+            "color": "#00F5D4"
+          }
+        ]
+      },
+      "audio_start": 24.783,
+      "audio_dur": 4.888,
+      "start": 24.633,
+      "duration": 5.168
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "FLOTA ARRIBA",
+      "narration": "Por eso el hielo nace y flota en la superficie en vez de caer al fondo.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for flota arriba",
+      "visual_tags": [
+        "iceberg",
+        "oceano",
+        "hielo"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 29.951,
+      "audio_dur": 3.368,
+      "start": 29.801,
+      "duration": 3.648
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MANTA TÉRMICA",
+      "narration": "Esa capa aísla el frío y mantiene el fondo a 4 grados.",
+      "sfx": "riser",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for manta térmica",
+      "visual_tags": [
+        "escudo",
+        "oceano",
+        "naturaleza"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 33.599,
+      "audio_dur": 3.126,
+      "start": 33.449,
+      "duration": 3.576
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI SE HUNDIERA",
+      "narration": "Si el hielo se hundiera, lagos y mares se congelarían desde el fondo eliminando ecosistemas.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for si se hundiera",
+      "visual_tags": [
+        "crisis",
+        "oceano",
+        "biologia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 37.175,
+      "audio_dur": 4.71,
+      "start": 37.025,
+      "duration": 4.991
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "DISEÑO MOLECULAR",
+      "narration": "Un solo ángulo en la molécula de agua sostuvo miles de millones de años de evolución.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for diseño molecular",
+      "visual_tags": [
+        "agua",
+        "vida",
+        "ciencia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 42.166,
+      "audio_dur": 4.015,
+      "start": 42.016,
+      "duration": 4.465
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Una excepción microscópica salvó al planeta entero. Guárdalo y comenta si lo sabías.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "hielo",
+        "ciencia",
+        "agua"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "data": {},
+      "audio_start": 46.631,
+      "audio_dur": 5.326,
+      "start": 46.481,
+      "duration": 5.606
+    },
+    {
+      "narration": "¿Crees que el planeta sobrevivió por pura suerte o esto fue diseñado? Déjame tu opinión.",
+      "headline": "¿Suerte o diseño? Opiná abajo.",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 52.237,
+      "audio_dur": 5.329,
+      "start": 52.087,
+      "duration": 6.678
+    }
+  ],
+  "cta_question": "¿Suerte o diseño? Opiná abajo.",
+  "tts_engine": "edge-tts",
+  "duration": 58.77
+}
