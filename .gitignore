@@ -11,6 +11,7 @@ work/*
 !work/monitos_queue.json
 !work/monitos/
 !work/monitos_pin.json
+!work/anims/
 output/
 *.mp4
 __pycache__/

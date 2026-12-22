@@ -20,7 +20,8 @@ import time
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, WORK, gemini_generate, load_json, log, parse_json_loose, save_json  # noqa: E402
+import common as K  # noqa: E402
+from common import ROOT, WORK, load_json, log, parse_json_loose, save_json  # noqa: E402
 
 STAGE = "animate"
 D = importlib.import_module("2_9_direct_2d")
@@ -69,13 +70,14 @@ REGLAS
 1. Lo que se mueve tiene que ser LO QUE DICE LA VOZ, en el mismo orden y en el segundo en que lo dice (te doy los tiempos). Si la voz
    explica una causa y un efecto, se ven los dos: primero la causa, luego el efecto.
 2. CONECTA: si dos piezas se tocan o una empuja a la otra, usa mesh, belt, shaft, joint, piston, parent o una expresion con los datos de
-   la otra (barco.y = "camara.top-60"). Jamas dos movimientos inventados por separado que deberian ir juntos.
+   la otra (barco.y = "camara.top-60"). Un solo motor por mecanismo: SOLO una pieza lleva spin; las demas se mueven porque la primera
+   las mueve. Ejemplo rotores/contadores: b.angle = "36*floor(a.a/360)" (b avanza un paso por vuelta de a). Jamas dos movimientos inventados por separado que deberian ir juntos.
 3. Fisica y hechos correctos: sentidos de giro, que va mas rapido, que sube cuando otro baja, proporciones logicas. Si el tema es real
    (organo, maquina, fenomeno), respeta su orden y estructura reales, simplificados.
 4. El movimiento dura TODA la toma (ciclos o avance continuo). Velocidades que el ojo pueda seguir: spin 0.1 a 0.5; flow 80 a 250.
-5. Dibujo sencillo y claro, piezas GRANDES que llenen el area, 4 a 14 piezas. Que se reconozca el objeto (usa formas o iconos).
+5. Dibujo sencillo y claro, piezas GRANDES que llenen el area en ancho Y alto (nada de tiras de circulos chicos), 4 a 14 piezas. Que se reconozca el objeto (usa formas o iconos).
 6. Textos: solo label/title/gauge en español, max 4 etiquetas de 1 a 5 palabras, que nombren piezas o digan que pasa. Cifras SOLO si la voz las dice.
-7. En "checks" escribe 1 a 3 comprobaciones fisicas de tu propia escena (conservacion, limites, "no atraviesa"). El codigo las verifica.
+7. En "checks" escribe 1 a 3 comprobaciones fisicas que comparen datos de piezas (conservacion, limites, "no atraviesa"), no "t >= 0".
 ICONOS disponibles: {icons}
 
 EJEMPLOS APROBADOS (mira como conectan las piezas; no copies el tema):
@@ -92,20 +94,53 @@ Como los cuadros son fijos, te doy tambien el MOVIMIENTO MEDIDO por el codigo: c
 
 {jobs}
 
-Para CADA animacion contesta:
+Tu trabajo es ENCONTRAR lo que esta mal: aprobar una animacion falsa es peor que rechazar una buena. Para CADA animacion contesta, en orden:
+- "veo": que objeto se reconoce y que pasa del primer al ultimo cuadro, SOLO con lo que se ve (sin repetir la idea).
+- "real": como funciona esto en la realidad: que pieza mueve a cual, en que sentido y en que orden.
+- "diferencias": en que contradice la animacion a esa realidad (mira CONEXIONES y los giros medidos). Simplificar esta bien; contradecir no.
 - "muestra": ¿alguien que oye la frase y ve esto entiende mejor lo que se explica? "si" o "no".
 - "correcto": ¿lo que se mueve es fisica y factualmente correcto (sentido, orden, causa y efecto, quien mueve a quien, que va mas rapido)? "si" o "no".
 - "graves": errores que cualquiera notaria: piezas que deberian moverse juntas y no lo hacen, algo que atraviesa a otro, flotando sin sentido,
   texto tapado o cortado, objeto irreconocible, escena casi vacia. Lista vacia si no hay. Nada de gustos.
+- "claridad": del 1 al 10, que tan bien se entiende sin leer la idea (menos de 7 = no se publica).
 - "arreglo": si algo esta mal, que cambiar exactamente (pieza y como).
-Devuelve SOLO JSON: {{"anims": [{{"n": 0, "muestra": "si|no", "correcto": "si|no", "porque": "...", "graves": ["..."], "arreglo": "..."}}]}}"""
+Devuelve SOLO JSON: {{"anims": [{{"n": 0, "veo": "...", "real": "...", "diferencias": ["..."], "claridad": 0, "muestra": "si|no", "correcto": "si|no", "porque": "...", "graves": ["..."], "arreglo": "..."}}]}}"""
+
+
+def think(contents, temp: float) -> str:
+    """Gemini SIN los modelos 'lite': el 22/12 con todo saturado el lite escribio y aprobo mecanismos falsos. Si no hay modelo bueno
+    a tiempo, la toma se queda como ilustracion."""
+    from google import genai
+    from google.genai import types
+    key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY no definido")
+    last = None
+    for wait in (0, 20, 40, 60, 60):
+        left = BUDGET - (time.time() - T0) - wait
+        if left < 30:
+            break
+        time.sleep(wait)
+        cl = genai.Client(api_key=key, http_options=types.HttpOptions(timeout=int(min(150, left) * 1000)))
+        for m in [x for x in K.discover_flash_models(cl) if "lite" not in x][:4]:
+            if time.time() - T0 > BUDGET:
+                break
+            try:
+                r = cl.models.generate_content(model=m, contents=contents, config=types.GenerateContentConfig(temperature=temp, response_mime_type="application/json"))
+                if r.text:
+                    log(STAGE, f"modelo {m}")
+                    return r.text
+            except Exception as e:
+                last = e
+                log(STAGE, f"{m}: {str(e)[:70]}")
+    raise RuntimeError(f"sin modelo bueno disponible: {str(last)[:120]}")
 
 
 def ask(contents, temp):
     if CALLS[0] >= MAX_CALLS or time.time() - T0 > BUDGET:
         raise RuntimeError("se acabo el presupuesto de llamadas o de tiempo")
     CALLS[0] += 1
-    r = parse_json_loose(gemini_generate(contents, temperature=temp))
+    r = parse_json_loose(think(contents, temp))
     return r.get("anims") or [] if isinstance(r, dict) else r
 
 
@@ -224,11 +259,16 @@ def solve(R, L, jobs: list[dict], allowed) -> list[dict]:
                 continue
             gr = [str(x) for x in (v.get("graves") or []) if str(x).strip()]
             si = lambda k: str(v.get(k, "")).lower().strip().startswith("s")
-            if si("muestra") and si("correcto") and not gr:
+            try:
+                nota = float(str(v.get("claridad", 0)).split("/")[0])
+            except ValueError:
+                nota = 0.0
+            if si("muestra") and si("correcto") and not gr and nota >= 7:
                 j["receta"], j["rondas"] = j["last"], rnd + 1
-                log(STAGE, f"ANIM {j['n']} APROBADA en la ronda {rnd + 1}: {str(v.get('porque', ''))[:120]}")
+                log(STAGE, f"ANIM {j['n']} APROBADA en la ronda {rnd + 1} ({nota:.0f}/10): {str(v.get('veo', ''))[:160]}")
             else:
-                j["bad"] = [x for x in [("" if si("muestra") else "no se entiende: ") + ("" if si("correcto") else "INCORRECTO: ") + str(v.get("porque", ""))] + gr + [f"arreglo: {v.get('arreglo', '')}"] if x.strip()]
+                j["bad"] = [x for x in [("" if si("muestra") else "no se entiende: ") + ("" if si("correcto") else "INCORRECTO: ") + f"(claridad {nota:.0f}/10) " + str(v.get("porque", ""))]
+                                      + ([] if si("correcto") else [str(x) for x in (v.get("diferencias") or [])][:3]) + gr + [f"arreglo: {v.get('arreglo', '')}"] if x.strip()]
                 log(STAGE, f"ANIM {j['n']} rechazada: {' | '.join(j['bad'])[:260]}")
         pend = [j for j in pend if not j.get("receta")]
     return jobs
