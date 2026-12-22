@@ -1,0 +1,233 @@
+{
+  "id": "lt-colapso-bancario-islandia-2008",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "Cómo Islandia dejó quebrar a sus bancos en 2008 y encarceló a sus banqueros",
+  "angle_hint": "Avance del video largo: Cómo Islandia dejó quebrar a sus bancos y encarceló a sus banqueros",
+  "title": "Cuando un país entero decidió dejar quebrar a sus bancos",
+  "caption": "Islandia hizo lo impensable en 2008: dejar caer a su banca y rechazar deudas millonarias. 🇮🇸📉",
+  "hashtags": [
+    "#Islandia",
+    "#Economia",
+    "#Crisis2008",
+    "#Historia",
+    "#Finanzas"
+  ],
+  "facts": [
+    {
+      "claim": "El colapso bancario de Islandia es el mayor sufrido por cualquier país en la historia económica mundial en relación con su PIB",
+      "value": "2008-2011",
+      "source_url": "https://es.wikipedia.org/wiki/Crisis_financiera_en_Islandia"
+    },
+    {
+      "claim": "La deuda externa de Islandia alcanzaba los 9,5 billones de coronas, superando 8 veces su PIB",
+      "value": "9,5 billones de coronas",
+      "source_url": "https://es.wikipedia.org/wiki/Crisis_financiera_en_Islandia"
+    },
+    {
+      "claim": "El primer ministro Geir Haarde advirtió de una bancarrota nacional el 6 de octubre de 2008",
+      "value": "6 de octubre de 2008",
+      "source_url": "https://es.wikipedia.org/wiki/Crisis_financiera_en_Islandia"
+    },
+    {
+      "claim": "Los activos de los tres principales bancos sumaban 14,4 billones de coronas, once veces el PIB nacional",
+      "value": "14,4 billones de coronas",
+      "source_url": "https://en.wikipedia.org/wiki/2008%E2%80%932011_Icelandic_financial_crisis"
+    },
+    {
+      "claim": "El Reino Unido y los Países Bajos exigieron el pago de garantías por el colapso de Icesave",
+      "value": "2.700 y 1.300 millones de euros",
+      "source_url": "https://en.wikipedia.org/wiki/Icesave_dispute"
+    },
+    {
+      "claim": "El pueblo islandés rechazó en dos referéndums pagar la deuda de Icesave",
+      "value": "marzo de 2010 y abril de 2011",
+      "source_url": "https://en.wikipedia.org/wiki/Icesave_dispute"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MAYOR COLAPSO",
+      "narration": "El colapso bancario de Islandia es el mayor sufrido por cualquier país en la historia mundial.",
+      "_raw": "El colapso bancario de Islandia es el mayor sufrido por cualquier país en la historia mundial.",
+      "visual_tags": [
+        "grafico financiero",
+        "caida economica",
+        "mapa de islandia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL MAYOR COLAPSO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL MAYOR COLAPSO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DEUDA GIGANTE",
+      "narration": "A finales de 2008, la deuda externa superaba ocho veces el producto interno bruto de la nación.",
+      "_raw": "A finales de 2008, la deuda externa superaba ocho veces el producto interno bruto de la nación.",
+      "visual_tags": [
+        "numeros rojos",
+        "dinero cayendo",
+        "edificio bancario"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for DEUDA GIGANTE",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DEUDA GIGANTE"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BANCOS GIGANTES",
+      "narration": "Los activos de los tres principales bancos sumaban once veces el tamaño de toda la economía.",
+      "_raw": "Los activos de los tres principales bancos sumaban once veces el tamaño de toda la economía.",
+      "visual_tags": [
+        "banco moderno",
+        "torres de dinero",
+        "economia global"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for BANCOS GIGANTES",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BANCOS GIGANTES"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BANCARROTA NACIONAL",
+      "narration": "El seis de octubre de dos mil ocho, el primer ministro advirtió sobre una inminente bancarrota nacional.",
+      "_raw": "El seis de octubre de dos mil ocho, el primer ministro advirtió sobre una inminente bancarrota nacional.",
+      "visual_tags": [
+        "noticiero urgente",
+        "primer ministro",
+        "pantalla de television"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for BANCARROTA NACIONAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BANCARROTA NACIONAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MONEDA DESPLOMADA",
+      "narration": "En solo setenta y dos horas, la moneda nacional se desplomó y el sistema financiero se evaporó.",
+      "_raw": "En solo setenta y dos horas, la moneda nacional se desplomó y el sistema financiero se evaporó.",
+      "visual_tags": [
+        "billetes quemandose",
+        "mercado bursatil",
+        "grafica en picada"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MONEDA DESPLOMADA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MONEDA DESPLOMADA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "QUIEBRA TOTAL",
+      "narration": "En lugar de rescatarlos con dinero público, el gobierno permitió que los tres grandes bancos quebraran.",
+      "_raw": "En lugar de rescatarlos con dinero público, el gobierno permitió que los tres grandes bancos quebraran.",
+      "visual_tags": [
+        "sello de bancarrota",
+        "banco cerrado",
+        "protesta ciudadana"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for QUIEBRA TOTAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "QUIEBRA TOTAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRESIÓN EXTRANJERA",
+      "narration": "Reino Unido y Países Bajos exigieron miles de millones de euros por las cuentas de depositantes extranjeros.",
+      "_raw": "Reino Unido y Países Bajos exigieron miles de millones de euros por las cuentas de depositantes extranjeros.",
+      "visual_tags": [
+        "bandera britanica",
+        "bandera holandesa",
+        "reunion diplomatica"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for PRESIÓN EXTRANJERA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PRESIÓN EXTRANJERA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RECHAZO POPULAR",
+      "narration": "En dos referéndums históricos, el pueblo islandés rechazó rotundamente pagar las deudas de los bancos.",
+      "_raw": "En dos referéndums históricos, el pueblo islandés rechazó rotundamente pagar las deudas de los bancos.",
+      "visual_tags": [
+        "urna electoral",
+        "ciudadanos votando",
+        "multitud marchando"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for RECHAZO POPULAR",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RECHAZO POPULAR"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "JUICIO HISTÓRICO",
+      "narration": "El ex primer ministro fue encausado judicialmente, sentando un precedente inédito de rendición de cuentas.",
+      "_raw": "El ex primer ministro fue encausado judicialmente, sentando un precedente inédito de rendición de cuentas.",
+      "visual_tags": [
+        "tribunal de justicia",
+        "juez martillo",
+        "periodistas reunidos"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for JUICIO HISTÓRICO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "JUICIO HISTÓRICO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "Y LO QUE ENCONTRARON",
+      "narration": "Y lo que encontraron después en los documentos filtrados del sistema financiero lo cambió todo.",
+      "_raw": "Y lo que encontraron después en los documentos filtrados del sistema financiero lo cambió todo.",
+      "visual_tags": [
+        "documentos secretos",
+        "computadora hackeada",
+        "misterio revelado"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for Y LO QUE ENCONTRARON",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "Y LO QUE ENCONTRARON"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=TiCz9G8hjHA",
+  "channel_url": "",
+  "long_title": "Cómo Islandia dejó quebrar a sus bancos y encarceló a sus banqueros"
+}

@@ -2566,6 +2566,17 @@
       "title": "El pozo soviético que perforó el abismo terrestre",
       "published": true,
       "style": "3d"
+    },
+    {
+      "id": "lt-colapso-bancario-islandia-2008",
+      "topic": "Cómo Islandia dejó quebrar a sus bancos en 2008 y encarceló a sus banqueros",
+      "category": "economia",
+      "angle_hint": "Avance del video largo: Cómo Islandia dejó quebrar a sus bancos y encarceló a sus banqueros",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-22",
+      "attempts": 0
     }
   ]
 }
