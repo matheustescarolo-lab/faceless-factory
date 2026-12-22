@@ -2573,10 +2573,12 @@
       "category": "economia",
       "angle_hint": "Avance del video largo: Cómo Islandia dejó quebrar a sus bancos y encarceló a sus banqueros",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "priority": true,
       "added_at": "2026-12-22",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-22T16:16:23+00:00",
+      "render_job": "job-lt-colapso-bancario-islandia-2008-51104823412"
     },
     {
       "id": "nf-kit-arrastre",
