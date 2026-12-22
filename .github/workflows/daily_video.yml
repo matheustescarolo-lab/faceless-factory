@@ -172,6 +172,7 @@ jobs:
           git config user.name "faceless-bot"
           git config user.email "faceless-bot@users.noreply.github.com"
           git add data/history.json data/used_media.json work/topics_queue.json data/ig_pending.json
+          if [ -d work/anims ]; then git add work/anims; fi   # biblioteca de animaciones aprobadas (sirven de ejemplo a las siguientes)
           if git diff --cached --quiet; then
             echo "sin cambios"
           else

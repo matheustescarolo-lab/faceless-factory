@@ -22,7 +22,13 @@ Si la frase dice "le llego un mensaje" -> phone_chat. "La llamo once veces" -> p
 minutos" -> map_route "40 min". "El barco choco con el iceberg" -> V_sim (sea) con el barco, el iceberg y explode/vanish.
 "El taxi la siguio por la ciudad" -> V_sim (street) con dos actores. "Asi se fabrica" -> V_flow. "1 de cada 10" -> V_icons.
 "Un Formula 1" -> illustration con motion drive.
-MECANISMOS: cuando la frase explica COMO FUNCIONA algo mecanico, usa la animacion con fisica real en vez de una imagen quieta:
+EXPLICAR = ANIMAR: cuando una frase dice COMO FUNCIONA algo, POR QUE pasa o QUE CAMBIA, no pongas una imagen quieta: pide "V_anim" y
+describe en "idea" que se ve, que mueve a que y que provoca. Sirve para CUALQUIER tema. Ejemplos de idea: "tres rotores con letras: cada
+tecla gira el primero una letra; al dar la vuelta empuja al segundo"; "la camara de la esclusa se llena con agua del lago y el barco sube
+flotando hasta su nivel"; "la cafeina se mete en el receptor y la adenosina llega, choca y se va". Entre 2 y 4 por video si el tema
+explica algo (si es pura historia o biografia, 0 o 1). Una V_anim va SOLA en su escena, para que dure toda la frase; si la explicacion
+sigue en la frase siguiente, usa otra V_anim con "continue": true.
+Ya hay tres mecanismos listos, usalos cuando sean exactamente eso:
 cadena, piñon, corona, kit de arrastre, relacion -> V_chain; engranes, caja de cambios, reduccion -> V_gears; motor, pistones,
 cilindros, explosion en el motor -> V_engine. Si la frase dice que pasa al cambiar los dientes, usa 2 drives/trains para que se
 VEA la diferencia (ej. corona 42 vs 46: la rueda gira mas lento con 46). Combina: illustration de la moto completa -> V_chain
@@ -37,8 +43,8 @@ Reglas:
    la primera mitad de la frase y el segundo la segunda mitad. Un visual: {{"template": ..., "params": {{...}}, "pill": "TEXTO"}}.
 3. Usa SOLO plantillas e iconos del catalogo. Textos dentro de params en español, cortos y sacados de la narracion.
 4. Cifras: SOLO numeros que aparecen textuales en la narracion o en facts. Prohibido inventar cifras, porcentajes, fechas u horas.
-5. IMAGENES Y ANIMACION PRIMERO: al menos 6 de cada 10 visuales son cosas que se VEN y se mueven: illustration (lo mas
-   visual: pide muchas), V_sim, map_route, street_car, house_night, phone_chat, phone_call, phone_app, map_pin, car_rear.
+5. IMAGENES Y ANIMACION PRIMERO: al menos 6 de cada 10 visuales son cosas que se VEN y se mueven: V_anim (para
+   explicar), illustration (lo mas visual: pide muchas), V_sim, map_route, street_car, house_night, phone_chat, phone_call, phone_app, map_pin, car_rear.
 6. TEXTO Y DATOS AL MINIMO: big_number, bars, line_chart, versus2d, coin_stacks, receipt, timeline2d, calendar, choice_ab,
    V_icons, V_flow e icon_card (tarjetas con texto e iconos) juntas son maximo 1 de cada 5 visuales, y solo para la cifra o el
    dato MAS importante del video. icon_card y V_flow maximo 1 cada una. Años en timeline2d, calendar o newspaper.
@@ -57,19 +63,28 @@ Reglas:
 
 DATA_T = {"big_number", "bars", "line_chart", "versus2d", "coin_stacks", "receipt", "timeline2d", "calendar", "icon_card",
           "choice_ab", "V_icons", "V_flow"}
-ANIM_T = {"V_sim", "V_chain", "V_gears", "V_engine", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "phone_app",
+ANIM_T = {"V_anim", "V_lab", "V_sim", "V_chain", "V_gears", "V_engine", "illustration", "map_route", "street_car", "house_night", "phone_chat", "phone_call", "phone_app",
           "map_pin", "car_rear"}
 
 
 def long_texts(p, key=""):
     """textos de mas de 6 palabras dentro de params (los chats y citas pueden ser mas largos)."""
-    if key in ("messages", "quote", "subject", "question"):
+    if key in ("messages", "quote", "subject", "question", "idea"):
         return []
     if isinstance(p, dict):
         return [x for k, v in p.items() for x in long_texts(v, k)]
     if isinstance(p, list):
         return [x for v in p for x in long_texts(v, key)]
     return [p] if isinstance(p, str) and len(p.split()) > 6 else []
+
+
+def font_icons() -> set[str]:
+    """todos los iconos que el motor si puede dibujar (la fuente tiene muchos mas que el catalogo): evita reintentos en vano."""
+    for d in (Path(__file__).resolve().parent.parent / "render" / "engine2d", Path(__file__).resolve().parent.parent.parent / "faceless-render" / "engine2d"):
+        f = d / "fonts" / "fa_icons.json"
+        if f.exists():
+            return set(load_json(f, {}))
+    return set()
 
 
 def norm(x: str) -> str:
@@ -117,7 +132,7 @@ def bad_numbers(obj, allowed: set[str], key: str = "") -> list[str]:
 
 
 def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
-    tpls, icons = CAT.get("templates", {}), set(CAT.get("icons", []))
+    tpls, icons = CAT.get("templates", {}), set(CAT.get("icons", [])) | font_icons()
     out, errs = [], []
     sc = shots.get("scenes") or []
     if len(sc) != n:
@@ -137,7 +152,12 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
             if re.search(r"\{d\d+\.", json.dumps(v, ensure_ascii=False)):
                 errs.append(f"escena {i}: no uses marcadores con llaves {{...}}; escribe la cifra textual de la narracion")
                 continue
-            if v["template"] in ("V_chain", "V_gears", "V_engine"):   # dientes: solo se revisan si se muestran en pantalla
+            if v["template"] == "V_anim":   # la idea no sale en pantalla; las etiquetas de la receta se revisan en 2_93_animate
+                if len(str(p.get("idea", "")).split()) < 8 and not p.get("continue"):
+                    errs.append(f"escena {i}: V_anim necesita una 'idea' concreta (que piezas, que mueve a que, que provoca)")
+                    continue
+                b = []
+            elif v["template"] in ("V_chain", "V_gears", "V_engine"):   # dientes: solo se revisan si se muestran en pantalla
                 txt = [p.get("title", "")] + [d.get(k, "") for d in (p.get("drives") or p.get("trains") or []) if isinstance(d, dict)
                                               for k in ("label", "note")]
                 if p.get("show_numbers"):
@@ -159,6 +179,8 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
                 errs.append(f"escena {i}: textos demasiado largos en pantalla ({'; '.join(map(str, lt[:2]))}); max 6 palabras")
                 continue
             good.append(v)
+        if len(good) > 1 and any(v["template"] == "V_anim" for v in good):
+            good = [next(v for v in good if v["template"] == "V_anim")]   # sola: necesita toda la frase para entenderse
         out.append(good)
     subs = []   # ilustraciones repetidas: la misma pieza dos veces no cuenta nada nuevo
     STOP = {"a", "an", "the", "of", "with", "and", "on", "in", "view", "side", "front", "close", "up", "low", "poly", "3d", "isolated"}
@@ -175,7 +197,10 @@ def check(shots: dict, n: int, allowed: set[str]) -> tuple[list, list[str]]:
     flat = [v["template"] for g in out for v in g]
     if flat and flat.count("icon_card") > 1:
         errs.append(f"usaste icon_card {flat.count('icon_card')} veces; maximo 1. Cambialas por V_sim, V_flow o illustration")
-    if flat and flat.count("illustration") < min(7, len(flat) // 3):
+    na_ = flat.count("V_anim")
+    if na_ > 6:
+        errs.append(f"{na_} V_anim; maximo 6 contando las que continuan")
+    if flat and flat.count("illustration") < min(7 - min(3, na_), len(flat) // 3):
         errs.append(f"solo {flat.count('illustration')} illustration; pide entre 7 y 10 (objetos concretos distintos de las frases)")
     if flat.count("illustration") > 12:
         errs.append(f"{flat.count('illustration')} illustration; maximo 12 (solo se generan 12). Cambia las de menos peso por phone_*, map_*, house_night, street_car o V_sim")

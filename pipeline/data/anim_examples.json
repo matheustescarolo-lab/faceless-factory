@@ -1,0 +1,850 @@
+{
+ "enigma": {
+  "frase": "Cada letra que tecleas gira el primer rotor, y cuando da la vuelta completa empuja al siguiente",
+  "T": 5,
+  "receta": {
+   "title": "",
+   "vars": {
+    "pasos": "floor(t*4)+smooth(frac(t*4)*3)",
+    "a1": "pasos*45",
+    "a2": "45*(ramp(t,2,2.25)+ramp(t,4,4.25))"
+   },
+   "parts": [
+    {
+     "type": "wheel",
+     "id": "r1",
+     "x": 250,
+     "y": 500,
+     "r": 170,
+     "angle": "a1",
+     "letters": "ABCDEFGH",
+     "color": "brass"
+    },
+    {
+     "type": "wheel",
+     "id": "r2",
+     "x": 640,
+     "y": 500,
+     "r": 170,
+     "angle": "a2",
+     "letters": "ABCDEFGH",
+     "color": "steel",
+     "must_move": true
+    },
+    {
+     "type": "shape",
+     "kind": "poly",
+     "parent": "r1",
+     "pts": [
+      [
+       165,
+       -16
+      ],
+      [
+       212,
+       0
+      ],
+      [
+       165,
+       16
+      ]
+     ],
+     "color": "red"
+    },
+    {
+     "type": "label",
+     "of": "r1",
+     "text": "gira en cada letra"
+    },
+    {
+     "type": "label",
+     "of": "r2",
+     "text": "avanza una letra por vuelta",
+     "color": "steel"
+    }
+   ],
+   "checks": [
+    "abs(a2 - 45*floor(pasos/8)) < 46"
+   ]
+  }
+ },
+ "esclusa": {
+  "frase": "La esclusa se llena de agua y levanta el barco hasta el nivel del lago",
+  "T": 6,
+  "receta": {
+   "bg": "noche",
+   "vars": {
+    "n": "0.25+0.55*ramp(t,0.8,4.2)"
+   },
+   "parts": [
+    {
+     "type": "tank",
+     "id": "mar",
+     "x": 110,
+     "y": 500,
+     "w": 220,
+     "h": 500,
+     "level": 0.25,
+     "walls": false
+    },
+    {
+     "type": "tank",
+     "id": "camara",
+     "x": 500,
+     "y": 500,
+     "w": 520,
+     "h": 500,
+     "level": "n"
+    },
+    {
+     "type": "tank",
+     "id": "lago",
+     "x": 900,
+     "y": 500,
+     "w": 240,
+     "h": 500,
+     "level": 0.8,
+     "walls": false
+    },
+    {
+     "type": "pipe",
+     "id": "tubo",
+     "path": [
+      [
+       900,
+       720
+      ],
+      [
+       640,
+       720
+      ]
+     ],
+     "w": 40
+    },
+    {
+     "type": "flow",
+     "path": "tubo",
+     "speed": "140*ramp(t,0.5,1)*(1-ramp(t,3.8,4.4))",
+     "gap": 46,
+     "shape": "arrow",
+     "color": "ice",
+     "size": 12
+    },
+    {
+     "type": "shape",
+     "id": "barco",
+     "kind": "icon",
+     "icon": "ship",
+     "size": 230,
+     "x": 500,
+     "y": "camara.top-78",
+     "color": "cream"
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 240,
+     "y": 500,
+     "w": 26,
+     "h": 500,
+     "color": "stone"
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 770,
+     "y": 500,
+     "w": 26,
+     "h": 500,
+     "color": "stone"
+    },
+    {
+     "type": "label",
+     "of": "barco",
+     "text": "el barco sube"
+    },
+    {
+     "type": "label",
+     "of": "lago",
+     "text": "lago",
+     "color": "water"
+    },
+    {
+     "type": "label",
+     "of": "mar",
+     "text": "mar",
+     "color": "water"
+    }
+   ],
+   "checks": [
+    "camara.level <= lago.level + 0.01"
+   ]
+  }
+ },
+ "corazon": {
+  "frase": "Tu corazón se aprieta, empuja la sangre y las válvulas impiden que se regrese",
+  "T": 5,
+  "receta": {
+   "bg": "cuerpo",
+   "vars": {
+    "f": "t*1.2",
+    "s": "pow(max(0,sin(2*pi*f)),2)"
+   },
+   "parts": [
+    {
+     "type": "pipe",
+     "id": "entra",
+     "path": [
+      [
+       80,
+       300
+      ],
+      [
+       330,
+       300
+      ],
+      [
+       430,
+       470
+      ]
+     ],
+     "w": 90,
+     "color": "black"
+    },
+    {
+     "type": "pipe",
+     "id": "sale",
+     "path": [
+      [
+       570,
+       470
+      ],
+      [
+       670,
+       300
+      ],
+      [
+       920,
+       300
+      ]
+     ],
+     "w": 90,
+     "color": "black"
+    },
+    {
+     "type": "flow",
+     "path": "entra",
+     "speed": "190*(1-ramp(s,0,0.15))",
+     "gap": 52,
+     "color": "bluish",
+     "size": 15
+    },
+    {
+     "type": "flow",
+     "path": "sale",
+     "speed": "330*s",
+     "gap": 52,
+     "color": "blood",
+     "size": 15
+    },
+    {
+     "type": "shape",
+     "id": "vent",
+     "kind": "ellipse",
+     "x": 500,
+     "y": 610,
+     "w": "420-130*s",
+     "h": "470-110*s",
+     "color": "blood",
+     "edge": "pink",
+     "line": 16
+    },
+    {
+     "type": "shape",
+     "id": "v1",
+     "kind": "rect",
+     "x": 430,
+     "y": 455,
+     "w": 100,
+     "h": 16,
+     "rot": "60*ramp(s,0,0.15)*-1+80",
+     "color": "cream"
+    },
+    {
+     "type": "shape",
+     "id": "v2",
+     "kind": "rect",
+     "x": 570,
+     "y": 455,
+     "w": 100,
+     "h": 16,
+     "rot": "100-70*(1-ramp(s,0,0.15))",
+     "color": "cream"
+    },
+    {
+     "type": "label",
+     "of": "vent",
+     "text": "se aprieta"
+    },
+    {
+     "type": "label",
+     "of": "sale",
+     "text": "sangre sale",
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "prensa": {
+  "frase": "Empujas poquito en el pistón chico y el grande levanta un coche",
+  "T": 5,
+  "receta": {
+   "parts": [
+    {
+     "type": "hydraulic",
+     "id": "h",
+     "w1": 80,
+     "w2": 330,
+     "push": "200*smooth(t/4.5)",
+     "icon": "car-side"
+    },
+    {
+     "type": "label",
+     "of": "h",
+     "text": "mismo líquido, más fuerza"
+    }
+   ]
+  }
+ },
+ "polea": {
+  "frase": "Con más poleas jalas más cuerda, pero cargas mucho menos peso",
+  "T": 5,
+  "receta": {
+   "panels": [
+    {
+     "label": "1 tramo",
+     "parts": [
+      {
+       "type": "hoist",
+       "id": "a",
+       "strands": 1,
+       "pull": "260*smooth(t/4.6)",
+       "drop": 460
+      }
+     ]
+    },
+    {
+     "label": "4 tramos",
+     "parts": [
+      {
+       "type": "hoist",
+       "id": "a",
+       "strands": 4,
+       "pull": "260*smooth(t/4.6)",
+       "drop": 460
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "tsunami": {
+  "frase": "En mar abierto la ola casi no se nota; al llegar a la costa frena y crece",
+  "T": 6,
+  "receta": {
+   "bg": "noche",
+   "vars": {
+    "c": "-60+1000*(1-pow(1-k,2))"
+   },
+   "parts": [
+    {
+     "type": "curve",
+     "id": "mar",
+     "x": "1000*u",
+     "y": "470 - (18+150*ramp(c,350,900))*exp(-pow((1000*u-c)/(230-150*ramp(c,350,900)),2)) + 4*sin(u*40+t*3)",
+     "fill_to": 860,
+     "color": "water",
+     "w": 6,
+     "n": 120
+    },
+    {
+     "type": "shape",
+     "kind": "poly",
+     "x": 0,
+     "y": 0,
+     "pts": [
+      [
+       -10,
+       860
+      ],
+      [
+       -10,
+       830
+      ],
+      [
+       420,
+       800
+      ],
+      [
+       1000,
+       500
+      ],
+      [
+       1010,
+       500
+      ],
+      [
+       1010,
+       860
+      ]
+     ],
+     "color": "earth"
+    },
+    {
+     "type": "arrow",
+     "from": [
+      "c-70",
+      380
+     ],
+     "vec": [
+      "150*(1-k)+25",
+      0
+     ],
+     "color": "orange"
+    },
+    {
+     "type": "shape",
+     "id": "casa",
+     "kind": "icon",
+     "icon": "house",
+     "x": 965,
+     "y": 455,
+     "size": 80,
+     "color": "cream"
+    },
+    {
+     "type": "shape",
+     "id": "cresta",
+     "kind": "circle",
+     "r": 2,
+     "x": "c",
+     "y": "470-(18+150*ramp(c,350,900))",
+     "color": "none"
+    },
+    {
+     "type": "label",
+     "of": "cresta",
+     "text": "frena y crece"
+    }
+   ]
+  }
+ },
+ "gas": {
+  "frase": "Al bajar el pistón el gas se comprime, se calienta y choca más fuerte",
+  "T": 5,
+  "receta": {
+   "vars": {
+    "p": "0.5-0.5*cos(2*pi*t/2.5)"
+   },
+   "parts": [
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 500,
+     "y": 560,
+     "w": 460,
+     "h": 620,
+     "color": "dark"
+    },
+    {
+     "type": "shape",
+     "kind": "rect",
+     "x": 500,
+     "y": 550,
+     "w": 400,
+     "h": 600,
+     "color": "black"
+    },
+    {
+     "type": "gas",
+     "id": "g",
+     "box": [
+      300,
+      "300+330*p",
+      700,
+      850
+     ],
+     "speed": "1+1.6*p",
+     "n": 46,
+     "color": "yellow"
+    },
+    {
+     "type": "shape",
+     "id": "piston",
+     "kind": "rect",
+     "x": 500,
+     "y": "270+330*p",
+     "w": 396,
+     "h": 60,
+     "color": "steel"
+    },
+    {
+     "type": "link",
+     "a": {
+      "on": "piston",
+      "dy": -30
+     },
+     "b": {
+      "on": "piston",
+      "dy": -220
+     },
+     "w": 40,
+     "color": "steel"
+    },
+    {
+     "type": "gauge",
+     "at": [
+      500,
+      960
+     ],
+     "label": "temperatura",
+     "value": "0.25+0.7*p",
+     "color": "fire"
+    },
+    {
+     "type": "label",
+     "of": "g",
+     "text": "moléculas"
+    }
+   ]
+  }
+ },
+ "orbita": {
+  "frase": "Cerca del Sol el planeta corre más rápido; lejos, se frena",
+  "T": 6,
+  "receta": {
+   "bg": "espacio",
+   "parts": [
+    {
+     "type": "shape",
+     "id": "sol",
+     "kind": "circle",
+     "r": 60,
+     "x": 500,
+     "y": 500,
+     "color": "yellow",
+     "glow": true
+    },
+    {
+     "type": "orbit",
+     "id": "pl",
+     "center": "sol",
+     "a": 330,
+     "e": 0.55,
+     "period": 5.5,
+     "phase": 180,
+     "r": 28,
+     "color": "blue"
+    },
+    {
+     "type": "label",
+     "of": "pl",
+     "text": "planeta"
+    },
+    {
+     "type": "label",
+     "of": "sol",
+     "text": "Sol",
+     "color": "yellow"
+    }
+   ]
+  }
+ },
+ "reloj": {
+  "frase": "En un reloj los engranes bajan la velocidad paso a paso hasta mover la aguja",
+  "T": 5,
+  "receta": {
+   "parts": [
+    {
+     "type": "gear",
+     "id": "g1",
+     "teeth": 12,
+     "m": 16,
+     "x": 260,
+     "y": 560,
+     "spin": 0.4,
+     "color": "brass"
+    },
+    {
+     "type": "gear",
+     "id": "g2",
+     "teeth": 36,
+     "mesh": "g1",
+     "dir": -20,
+     "color": "steel"
+    },
+    {
+     "type": "gear",
+     "id": "g3",
+     "teeth": 10,
+     "m": 16,
+     "shaft": "g2",
+     "color": "brass"
+    },
+    {
+     "type": "gear",
+     "id": "g4",
+     "teeth": 24,
+     "mesh": "g3",
+     "dir": 75,
+     "color": "copper"
+    },
+    {
+     "type": "label",
+     "of": "g1",
+     "text": "rápido"
+    },
+    {
+     "type": "label",
+     "of": "g4",
+     "text": "lento",
+     "color": "copper"
+    }
+   ]
+  }
+ },
+ "palanca": {
+  "frase": "Con el brazo largo, un peso chico levanta uno enorme",
+  "T": 5,
+  "receta": {
+   "parts": [
+    {
+     "type": "lever",
+     "id": "p",
+     "x": 330,
+     "y": 600,
+     "left": 180,
+     "right": 620,
+     "loads": [
+      {
+       "x": -150,
+       "mass": 4,
+       "color": "stone"
+      },
+      {
+       "x": 580,
+       "mass": "0.15+1.5*ramp(t,0.4,4.8)",
+       "color": "orange"
+      }
+     ]
+    },
+    {
+     "type": "ground",
+     "y": 730
+    },
+    {
+     "type": "label",
+     "at": [
+      150,
+      430
+     ],
+     "text": "pesado"
+    },
+    {
+     "type": "label",
+     "at": [
+      900,
+      430
+     ],
+     "text": "ligero"
+    }
+   ]
+  }
+ },
+ "foton": {
+  "frase": "La luz rebota al azar dentro del Sol durante miles de años antes de escapar",
+  "T": 6,
+  "receta": {
+   "bg": "espacio",
+   "parts": [
+    {
+     "type": "shape",
+     "id": "sol",
+     "kind": "circle",
+     "r": 330,
+     "x": 500,
+     "y": 500,
+     "color": "fire",
+     "glow": true
+    },
+    {
+     "type": "shape",
+     "kind": "circle",
+     "r": 110,
+     "x": 500,
+     "y": 500,
+     "color": "yellow"
+    },
+    {
+     "type": "walk",
+     "id": "luz",
+     "x": 500,
+     "y": 500,
+     "r": 330,
+     "n": 260,
+     "draw": "t/(T-0.2)",
+     "exit": true,
+     "color": "cream"
+    },
+    {
+     "type": "label",
+     "of": "luz",
+     "text": "un fotón"
+    }
+   ]
+  }
+ },
+ "cafeina": {
+  "frase": "La cafeína ocupa el lugar de la adenosina y por eso no sientes el cansancio",
+  "T": 6,
+  "receta": {
+   "bg": "cuerpo",
+   "vars": {
+    "c": "smooth(t/1.8)",
+    "a": "smooth((t-2.2)/1.5)"
+   },
+   "parts": [
+    {
+     "type": "shape",
+     "id": "celula",
+     "kind": "rect",
+     "x": 500,
+     "y": 860,
+     "w": 900,
+     "h": 220,
+     "round": 60,
+     "color": "purple"
+    },
+    {
+     "type": "shape",
+     "id": "recep",
+     "kind": "poly",
+     "x": 500,
+     "y": 700,
+     "pts": [
+      [
+       -150,
+       60
+      ],
+      [
+       -150,
+       -70
+      ],
+      [
+       -70,
+       -70
+      ],
+      [
+       -70,
+       0
+      ],
+      [
+       70,
+       0
+      ],
+      [
+       70,
+       -70
+      ],
+      [
+       150,
+       -70
+      ],
+      [
+       150,
+       60
+      ]
+     ],
+     "color": "pink"
+    },
+    {
+     "type": "shape",
+     "id": "caf",
+     "kind": "rect",
+     "w": 132,
+     "h": 120,
+     "x": "lerp(150,500,c)",
+     "y": "lerp(200,638,c)",
+     "rot": "200*(1-c)",
+     "color": "brass"
+    },
+    {
+     "type": "shape",
+     "id": "ade",
+     "kind": "rect",
+     "w": 130,
+     "h": 118,
+     "x": "lerp(880,560,a)+ 240*smooth((t-3.9)/1.6)",
+     "y": "lerp(160,505,a) - 260*smooth((t-3.9)/1.6)",
+     "rot": "20*sin(t*3)",
+     "color": "bluish"
+    },
+    {
+     "type": "label",
+     "of": "caf",
+     "text": "cafeína"
+    },
+    {
+     "type": "label",
+     "of": "ade",
+     "text": "adenosina: no cabe",
+     "color": "bluish"
+    },
+    {
+     "type": "label",
+     "of": "recep",
+     "text": "receptor del sueño",
+     "color": "pink"
+    }
+   ]
+  }
+ },
+ "bandas": {
+  "frase": "La polea chica gira más rápido que la grande con la misma banda",
+  "T": 5,
+  "receta": {
+   "parts": [
+    {
+     "type": "wheel",
+     "id": "a",
+     "x": 230,
+     "y": 500,
+     "r": 190,
+     "spin": 0.35,
+     "color": "steel",
+     "style": "pulley"
+    },
+    {
+     "type": "wheel",
+     "id": "b",
+     "x": 760,
+     "y": 500,
+     "r": 80,
+     "belt": "a",
+     "color": "brass",
+     "style": "pulley"
+    },
+    {
+     "type": "label",
+     "of": "a",
+     "text": "lenta"
+    },
+    {
+     "type": "label",
+     "of": "b",
+     "text": "rápida"
+    }
+   ]
+  }
+ }
+}

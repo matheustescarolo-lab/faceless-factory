@@ -263,6 +263,15 @@
     "speed": "0.25-1.2 vueltas/s del ciguenal",
     "title": "opcional"
    }
+  },
+  "V_anim": {
+   "desc": "ANIMACION A LA MEDIDA (la mejor para EXPLICAR): otro ingeniero la construye con piezas y fisica real a partir de tu idea. Para cualquier frase que diga COMO funciona, POR QUE pasa o QUE CAMBIA: maquinas, inventos, organos, celulas, quimica, olas, planetas, electricidad, flujos, presion, calor, crecimiento que se duplica, mecanismos de seguridad, instrumentos...",
+   "params": {
+    "idea": "1 o 2 frases MUY concretas: que piezas se ven, como estan conectadas, que se mueve primero, que provoca y como termina (puede ser larga, no sale en pantalla)",
+    "subject": "objeto principal en ingles, por si hay que ilustrarlo",
+    "icon": "icono de respaldo",
+    "continue": "true si es la MISMA animacion de la escena anterior que sigue corriendo (la idea dice que pasa ahora)"
+   }
   }
  },
  "icons": [

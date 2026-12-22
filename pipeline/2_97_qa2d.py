@@ -107,7 +107,7 @@ def main() -> int:
     (WORK / "qa2d_sheet.jpg").write_bytes(img)
     sb = load_json(WORK / "storyboard.json", {})
     allowed = D.widen(D.nums(" ".join(said) + " " + json.dumps(sb, ensure_ascii=False)))
-    cat = {k: v for k, v in D.CAT.get("templates", {}).items() if k != "illustration"}
+    cat = {k: v for k, v in D.CAT.get("templates", {}).items() if k not in ("illustration", "V_anim")}
     from google.genai import types
     try:
         r = parse_json_loose(gemini_generate([types.Part.from_bytes(data=img, mime_type="image/jpeg"),
@@ -117,7 +117,10 @@ def main() -> int:
         log(STAGE, f"sin revision: {str(e)[:150]}")
         return 0
     bad, fixed, report = 0, 0, []
-    for row in r.get("scenes") or []:
+    rows = r if isinstance(r, list) else (r.get("scenes") or [])   # a veces Gemini manda la lista sola: el 22/12 eso tiro la revision
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
         try:
             i = int(row.get("i"))
         except Exception:
@@ -125,13 +128,15 @@ def main() -> int:
         if not (0 <= i < len(job["scenes"])) or not str(row.get("estado", "")).startswith("mal"):
             continue
         sc = job["scenes"][i]
+        if sc["template"] == "V_lab":
+            continue   # ya la aprobo el juez de 2_93_animate viendo 5 cuadros y el movimiento medido
         if (sc.get("params") or {}).get("_illus") and os.environ.get("ILLUS_MAX") == "0":
             continue   # prueba en seco: es el lugar de una ilustracion que en produccion si se genera
         bad += 1
         log(STAGE, f"escena {i} ({sc['template']}) mal: {str(row.get('motivo', ''))[:140]}")
         report.append(f"{i} {sc['template']}: {str(row.get('motivo', ''))[:140]}")
         rep = row.get("reemplazo") or {}
-        if sc["template"] == "question_card" or not isinstance(rep, dict) or rep.get("template") in (None, "illustration"):
+        if sc["template"] == "question_card" or not isinstance(rep, dict) or rep.get("template") in (None, "illustration", "V_anim"):
             continue
         cnt = __import__("collections").Counter(s["template"] for s in job["scenes"])
         cap = {"V_flow": 1, "icon_card": 1, "big_number": 2, "V_icons": 1}
