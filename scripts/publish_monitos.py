@@ -12,7 +12,12 @@ video, mid = Path(sys.argv[1]), sys.argv[2]
 meta = json.loads((ROOT / "work" / "monitos" / f"{mid}.json").read_text(encoding="utf-8"))
 qf = ROOT / "work" / "monitos_queue.json"
 q = json.loads(qf.read_text(encoding="utf-8"))
-item = next(i for i in q["items"] if i["id"] == mid)
+item = next((i for i in q["items"] if i["id"] == mid), None)
+if not item:   # historia del banco publicada desde una vista previa: aun no estaba en la cola
+    bank = ROOT / "work" / "monitos_bank" / f"{mid}.json"
+    b = json.loads(bank.read_text(encoding="utf-8")) if bank.exists() else {}
+    item = {"id": mid, "idea": b.get("idea") or meta["title"], "tema": b.get("tema"), "forma": b.get("forma"), "status": "rendering", "bank": True}
+    q["items"].append(item)
 if item.get("status") == "done":
     sys.exit(f"{mid} ya estaba publicado")
 sb = {"title": meta["title"], "caption": meta.get("caption", ""), "hashtags": meta.get("hashtags", []), "disclaimer": ""}
