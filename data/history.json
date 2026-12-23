@@ -1025,6 +1025,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-23T00:35:45+00:00",
+      "topic": "El mito de las 10 bacterias por célula humana: la proporción real",
+      "title": "No tienes 10 bacterias por célula: el conteo real",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "HnGj_0zNDNg",
+          "facebook": "1141075385412998",
+          "instagram": "18657549829021691"
+        },
+        "errors": {}
+      }
     }
   ]
 }
