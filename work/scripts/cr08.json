@@ -28,6 +28,11 @@
       "claim": "La ruta más corta sobre una esfera se llama círculo máximo (ortodrómica) y al dibujarla en mapa plano se ve curvada hacia el polo",
       "value": "círculo máximo",
       "source_url": "https://www.britannica.com/science/great-circle"
+    },
+    {
+      "claim": "Los Ángeles-París: 9,085 km por circulo maximo contra 10,113 km por la recta de Mercator (loxodromica), unos 1,000 km mas",
+      "value": "unos 1,000 km",
+      "source_url": "calculo propio con radio medio 6,371 km; https://www.britannica.com/science/great-circle"
     }
   ],
   "scenes": [
@@ -171,7 +176,7 @@
     {
       "visual_mode": "ai_3d_scene",
       "headline": "LÍNEA RECTA ENGAÑOSA",
-      "narration": "Seguir la línea recta del mapa plano obligaría a recorrer cientos de kilómetros extra.",
+      "narration": "Seguir la línea recta del mapa plano, de Los Ángeles a París, suma unos mil kilómetros.",
       "image_prompt": "Low poly 3D symbolic visual for línea recta engañosa",
       "visual_tags": [
         "combustible",
