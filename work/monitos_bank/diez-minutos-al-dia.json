@@ -1,0 +1,422 @@
+{
+ "id": "diez-minutos-al-dia",
+ "tema": "habitos",
+ "forma": "dos vidas comparadas",
+ "idea": "El motivado se mata un dia y abandona; el constante hace diez minutos diarios y gana.",
+ "title": "Entrenó 10 minutos al día y ganó",
+ "caption": "No gana el que arranca más fuerte. ¿Tú eres motivado o constante?",
+ "hashtags": [
+  "#habitos",
+  "#constancia",
+  "#disciplina",
+  "#motivacion",
+  "#monitos"
+ ],
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.4,
+   "params": {
+    "scene": "gym",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Los dos empezaron a entrenar el mismo *lunes*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.28,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "lift"
+       }
+      ],
+      "label": "MOTIVADO",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.72,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "lift"
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "gym",
+    "mood": "build",
+    "camera": "static",
+    "text": "Uno entrenó *dos horas* seguidas",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.35,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "lift"
+       },
+       {
+        "at": 0.7,
+        "act": "tired"
+       }
+      ],
+      "label": "MOTIVADO",
+      "color": "orange"
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.78
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.4,
+   "params": {
+    "scene": "gym",
+    "mood": "calm",
+    "camera": "static",
+    "text": "El otro, solo *diez* minutos",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.4,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "lift"
+       },
+       {
+        "at": 0.55,
+        "act": "wave"
+       },
+       {
+        "at": 0.7,
+        "act": "walk",
+        "to": 0.85
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.4,
+   "params": {
+    "scene": "bedroom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Al otro día uno no salió de la *cama*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.8,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "sleep"
+       }
+      ],
+      "label": "MOTIVADO",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.4,
+   "params": {
+    "scene": "bedroom",
+    "mood": "low",
+    "camera": "static",
+    "text": "«Mañana sí voy», *prometió*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.35,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "phone"
+       },
+       {
+        "at": 0.6,
+        "act": "shrug"
+       }
+      ],
+      "label": "MOTIVADO",
+      "color": "orange",
+      "hold": "phone",
+      "bubble": "dumbbell"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "rain",
+    "mood": "tense",
+    "camera": "follow",
+    "text": "Llovió, y el constante *corrió* igual",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run"
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green"
+     }
+    ],
+    "props": [],
+    "scroll": 1.0
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.4,
+   "params": {
+    "scene": "rain",
+    "mood": "low",
+    "camera": "follow",
+    "text": "Sin ganas, pero *salió*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.4,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired",
+        "to": 0.6
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "stairs",
+    "mood": "build",
+    "camera": "static",
+    "text": "Un escalón *cada día*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "climb"
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.4,
+   "params": {
+    "scene": "stairs",
+    "mood": "build",
+    "camera": "static",
+    "text": "Nadie lo notaba, pero *subía*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.35,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "climb"
+       },
+       {
+        "at": 0.8,
+        "act": "look_up"
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green",
+      "bubble": "trophy"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.8,
+   "params": {
+    "scene": "track",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Meses después, la misma *carrera*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.66,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run"
+       }
+      ],
+      "label": "MOTIVADO",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run"
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green"
+     }
+    ],
+    "props": [],
+    "scroll": 1.1
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "track",
+    "mood": "build",
+    "camera": "static",
+    "text": "Uno se quedó sin *aire*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired"
+       },
+       {
+        "at": 0.4,
+        "act": "kneel"
+       }
+      ],
+      "label": "MOTIVADO",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.05,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run"
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green",
+      "speed": 0.6
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 5.0,
+   "params": {
+    "scene": "track",
+    "mood": "high",
+    "camera": "static",
+    "text": "Ganó el que nunca *paró*",
+    "fx": "confetti",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run",
+        "to": 0.66
+       },
+       {
+        "at": 0.6,
+        "act": "celebrate"
+       }
+      ],
+      "label": "CONSTANTE",
+      "color": "green"
+     }
+    ],
+    "props": [
+     {
+      "kind": "finish",
+      "x": 0.85
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.0,
+   "params": {
+    "text": "La constancia le gana a la *motivación*",
+    "sub": "Hoy, aunque sean diez minutos",
+    "act": "idle"
+   }
+  }
+ ],
+ "order": 2
+}

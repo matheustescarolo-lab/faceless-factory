@@ -701,7 +701,7 @@ def eye(img: bytes, beats: list[dict]) -> list[tuple[int, str]]:
     r = parse_json_loose(gemini_generate([types.Part.from_bytes(data=img, mime_type="image/jpeg"), EYE.format(texts=texts)],
                                          temperature=0.1))
     out = []
-    for row in r.get("beats") or []:
+    for row in (r if isinstance(r, list) else r.get("beats") or []):   # a veces manda la lista sola
         try:
             i = int(row.get("i"))
         except Exception:
@@ -1022,10 +1022,40 @@ def write_story(item: dict) -> dict:
     return best
 
 
+BANK = WORK / "monitos_bank"
+
+
+def bank_story(q: dict, want: str | None = None) -> tuple[dict, dict] | None:
+    """Historias escritas y revisadas a mano (Claude). Van PRIMERO: a la hora de los monitos Gemini casi nunca tiene cuota y el
+    modelo ligero escribe historias que el editor rechaza (23/12: 1.5/10 y no salio video). Pasan igual por rules() y lint()."""
+    used = {i["id"] for i in q["items"] if i.get("status") in ("done", "rendering")}
+    for f in sorted(BANK.glob("*.json"), key=lambda p: (load_json(p, {}).get("order", 50), p.stem)):
+        s = load_json(f, {})
+        if (want and s.get("id") != want) or (not want and s.get("id") in used):
+            continue
+        beats = [b for b in (clean_beat(x) for x in s.get("beats", [])) if b]
+        for b in beats:
+            rules(b)
+        hard = [m for _, k, m in lint(beats) if k == "DURA"]
+        if hard:
+            log(STAGE, f"banco {s.get('id')}: no pasa ({'; '.join(hard[:3])})"); continue
+        item = next((i for i in q["items"] if i["id"] == s["id"]), None)
+        if not item:
+            item = {"id": s["id"], "idea": s.get("idea", ""), "tema": s.get("tema"), "forma": s.get("forma"), "added": dt.date.today().isoformat()}
+            q["items"].append(item)
+        item["status"] = "pending"; item["bank"] = True
+        log(STAGE, f"banco: {s['id']}")
+        return item, {**s, "beats": beats, "ok": True, "sanity": {"score": None, "note": "historia del banco, revisada a mano"}}
+    return None
+
+
 def main() -> int:
-    q = ensure_queue()
+    q = load_json(QF, None) or ensure_queue()
     want = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else None
-    if want:
+    ready = bank_story(q, want)
+    if ready:
+        item = ready[0]
+    elif want:
         item = next((i for i in q["items"] if i["id"] == want), None)
     else:   # variedad: no repetir el tema ni la forma del ultimo publicado
         done = [i for i in q["items"] if i.get("status") in ("done", "rendering")]
@@ -1044,7 +1074,10 @@ def main() -> int:
     if not item:
         raise SystemExit("sin ideas pendientes")
     tried = set()
-    for tries in range(3):   # idea 1: hasta 2 historias; si no se puede contar bien, ideas 2 y 3 con 1 historia
+    for tries in range(3):
+        if ready:
+            story = ready[1]
+            break   # idea 1: hasta 2 historias; si no se puede contar bien, ideas 2 y 3 con 1 historia
         log(STAGE, f"idea: {item['idea']}")
         try:
             story = best_story(item, 3 if tries == 0 else 2)

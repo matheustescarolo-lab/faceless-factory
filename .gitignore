@@ -19,3 +19,5 @@ renderer/public/work/
 renderer/out/
 .remotion/
 render/
+!work/monitos_bank/
+!work/shots3d/
