@@ -1,0 +1,49 @@
+{
+ "mod": "nf26",
+ "question": {
+  "question": "¿A qué hora te tomas el último café? Te leo en los comentarios.",
+  "screen": "¿A qué hora es tu último café?",
+  "caption_hook": "☕ Confiesa tu última taza"
+ },
+ "scenes": [
+  {
+   "scene": "e0"
+  },
+  {
+   "scene": "e1"
+  },
+  {
+   "scene": "e2"
+  },
+  {
+   "scene": "e3"
+  },
+  {
+   "scene": "e4"
+  },
+  {
+   "scene": "e5"
+  },
+  {
+   "scene": "e6"
+  },
+  {
+   "scene": "e7"
+  },
+  {
+   "scene": "e8"
+  },
+  {
+   "scene": "e9"
+  },
+  {
+   "scene": "e10"
+  },
+  {
+   "scene": "e11"
+  }
+ ],
+ "cta": {
+  "scene": "fin"
+ }
+}

@@ -1,248 +1,251 @@
 {
   "id": "seed14",
-  "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
   "category": "interes_compuesto",
-  "script_type": "finance_dataset",
-  "case_study": "Banco vs bolsa en una sola cuenta mental",
-  "angle": "Banco vs bolsa en una sola cuenta mental",
-  "datasets": [
-    {
-      "id": "d1",
-      "kind": "compound_compare",
-      "principal": 10000,
-      "currency": "$",
-      "start_year": 1990,
-      "end_year": 2025,
-      "a": {
-        "series": "sp500_tr",
-        "label": "S&P 500"
-      },
-      "b": {
-        "series": "tbill_3m",
-        "label": "Banco"
-      },
-      "contributions": [],
-      "event_markers": [
-        "gulf_war_1990",
-        "dotcom_2000",
-        "gfc_2008",
-        "covid_2020"
-      ]
-    }
-  ],
-  "title": "La regla del 72: cuánto tarda tu dinero en duplicarse",
-  "caption": "La regla del 72: cuánto tarda tu dinero en duplicarse 📊 ¿Qué opción habrías elegido tú?",
+  "script_type": "factual_verified",
+  "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
+  "angle_hint": "Una división de memoria que sirve para inversiones, inflación y deudas",
+  "title": "La regla del 72: en cuántos años se duplica tu dinero",
+  "caption": "72 entre tu tasa = años para duplicar. Sirve para tu inversión, y para tu deuda 💳⏳",
   "hashtags": [
     "#finanzas",
     "#inversion",
-    "#sp500",
+    "#interescompuesto",
     "#dinero",
-    "#datos"
+    "#ahorro"
+  ],
+  "facts": [
+    {
+      "claim": "Regla del 72: años para duplicar = 72 / tasa anual. 3% = 24 años, 6% = 12 años, 12% = 6 años (exacto por logaritmos: 23.4, 11.9 y 6.1); en 24 años el 12% da cuatro duplicaciones",
+      "value": "72, 3% = 24, 6% = 12, 12% = 6",
+      "source_url": "https://www.investopedia.com/terms/r/ruleof72.asp"
+    },
+    {
+      "claim": "De 1985 a 2025 el S&P 500 con dividendos rindió 11.8% anual compuesto (casi 12%) y los T-Bills a 3 meses 3.3% (cerca de 3%)",
+      "value": "1985 a 2025, 500, 12% y 3%, 3 meses",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+    },
+    {
+      "claim": "Con inflación de 6% anual, el poder de compra cae a la mitad en 12 años (1/1.06^12 = 0.497); una tarjeta al 36% anual (3% mensual) duplica la deuda en 23.4 meses, unos 2 años",
+      "value": "6%, 12 años, 36%, 2 años",
+      "source_url": "https://www.investopedia.com/terms/r/ruleof72.asp"
+    }
   ],
   "scenes": [
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "DATOS REALES",
+      "headline": "DIVIDE 72",
+      "narration": "Divide 72 entre tu tasa y sabrás en cuántos años se duplica tu dinero.",
+      "image_prompt": "Low poly 3D symbolic visual for divide 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
       "sfx": "impact",
       "camera_motion": "zoom_in",
-      "image_prompt": "Low poly 3D symbolic scene for La regla del 72: cuánto tarda tu dinero en duplicarse",
-      "visual_tags": [
-        "banco",
-        "boveda",
-        "bolsa",
-        "decision"
-      ],
       "overlay_type": "text",
       "overlay_data": {
-        "text": "SIN ADIVINAR"
+        "text": "DIVIDE 72"
       },
-      "narration": "Dejar tu dinero quieto desde 1990 da calma, pero sale carísimo.",
-      "_raw": "Dejar tu dinero quieto desde 1990 da calma, pero sale carísimo."
+      "_raw": "Divide 72 entre tu tasa y sabrás en cuántos años se duplica tu dinero."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "LAS REGLAS",
-      "sfx": "whoosh",
-      "camera_motion": "pan_right",
-      "image_prompt": "Low poly 3D geometric calendar and coins for year 1990",
+      "headline": "REGLA DEL 72",
+      "narration": "Se llama la regla del 72, y se hace de memoria.",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
       "visual_tags": [
-        "calendario",
+        "dinero",
         "tiempo",
-        "estrategia",
-        "inicio"
+        "interes"
       ],
-      "overlay_type": "year",
-      "overlay_data": {
-        "text": "1990"
-      },
-      "narration": "Comparamos S&P 500 con dividendos contra Banco desde 1990.",
-      "_raw": "Comparamos S&P 500 con dividendos contra Banco desde 1990."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "line_chart",
-      "dataset": "d1",
-      "focus_year": 2000,
       "sfx": "whoosh",
-      "headline": "DESDE 1990",
-      "narration": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden.",
-      "_raw": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden."
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REGLA DEL 72"
+      },
+      "_raw": "Se llama la regla del 72, y se hace de memoria."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "EL CAPITAL",
+      "headline": "AL 3%",
+      "narration": "Al 3% anual, 72 entre 3 son 24 años.",
+      "image_prompt": "Low poly 3D symbolic visual for al 3%",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
       "sfx": "pop",
-      "camera_motion": "zoom_out",
-      "image_prompt": "Low poly 3D clean stacks of coins and glowing shield on dark obsidian",
-      "visual_tags": [
-        "reloj_de_arena",
-        "tiempo",
-        "calendario",
-        "paciencia"
-      ],
-      "overlay_type": "stat",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
       "overlay_data": {
-        "metric": "d1.invested|screen",
-        "label": "capital total"
+        "text": "AL 3%"
       },
-      "narration": "Con {d1.invested} iniciales, la diferencia de tasa cambia el destino.",
-      "_raw": "Con {d1.invested} iniciales, la diferencia de tasa cambia el destino."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "line_chart",
-      "dataset": "d1",
-      "focus_year": 2012,
-      "sfx": "impact",
-      "headline": "PUNTO CLAVE",
-      "narration": "Otra caída de {d1.m2_drop_pct}, pero quien aguanta sigue acumulando.",
-      "_raw": "Otra caída de {d1.m2_drop_pct}, pero quien aguanta sigue acumulando."
+      "_raw": "Al 3% anual, 72 entre 3 son 24 años."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "LA DISCIPLINA",
+      "headline": "AL 6%",
+      "narration": "Al 6%, baja a 12 años.",
+      "image_prompt": "Low poly 3D symbolic visual for al 6%",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AL 6%"
+      },
+      "_raw": "Al 6%, baja a 12 años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL 12%",
+      "narration": "Y al 12%, solo 6 años.",
+      "image_prompt": "Low poly 3D symbolic visual for al 12%",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AL 12%"
+      },
+      "_raw": "Y al 12%, solo 6 años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "24 AÑOS DESPUÉS",
+      "narration": "En esos 24 años, al 3% tu dinero se duplica una sola vez.",
+      "image_prompt": "Low poly 3D symbolic visual for 24 años después",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
       "sfx": "none",
-      "camera_motion": "pan_left",
-      "image_prompt": "Low poly 3D lighthouse shining through dark geometric storm",
-      "visual_tags": [
-        "recuperacion",
-        "crecimiento",
-        "subida",
-        "paciencia"
-      ],
+      "camera_motion": "zoom_in",
       "overlay_type": "text",
       "overlay_data": {
-        "text": "SIN VENDER"
+        "text": "24 AÑOS DESPUÉS"
       },
-      "narration": "Sin tocar la cuenta ni perseguir modas, el tiempo hizo el trabajo.",
-      "_raw": "Sin tocar la cuenta ni perseguir modas, el tiempo hizo el trabajo."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "line_chart",
-      "dataset": "d1",
-      "sfx": "riser",
-      "headline": "HASTA 2026",
-      "narration": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}.",
-      "_raw": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}."
+      "_raw": "En esos 24 años, al 3% tu dinero se duplica una sola vez."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "MIENTRAS BANCO",
-      "sfx": "pop",
-      "camera_motion": "pan_up",
-      "image_prompt": "Minimalist low poly vault and piggy bank under cool slate light",
+      "headline": "CUATRO VECES",
+      "narration": "Al 12% se duplica cuatro veces, y cada vez sobre el doble.",
+      "image_prompt": "Low poly 3D symbolic visual for cuatro veces",
       "visual_tags": [
-        "banco",
-        "alcancia",
-        "boveda",
-        "ahorro"
+        "dinero",
+        "tiempo",
+        "interes"
       ],
-      "overlay_type": "stat",
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
       "overlay_data": {
-        "metric": "d1.final_b|screen",
-        "label": "en banco"
+        "text": "CUATRO VECES"
       },
-      "narration": "Mismas fechas y mismo capital: Banco quedó en {d1.final_b}.",
-      "_raw": "Mismas fechas y mismo capital: Banco quedó en {d1.final_b}."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "bar_chart",
-      "dataset": "d1",
-      "sfx": "pop",
-      "headline": "MISMO DINERO",
-      "narration": "Compara {d1.invested} en S&P 500 frente a Banco.",
-      "_raw": "Compara {d1.invested} en S&P 500 frente a Banco."
+      "_raw": "Al 12% se duplica cuatro veces, y cada vez sobre el doble."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "EL DATO CLAVE",
+      "headline": "BOLSA",
+      "narration": "De 1985 a 2025, el S&P 500 con dividendos rindió casi 12% al año.",
+      "image_prompt": "Low poly 3D symbolic visual for bolsa",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BOLSA"
+      },
+      "_raw": "De 1985 a 2025, el S&P 500 con dividendos rindió casi 12% al año."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BANCO",
+      "narration": "Los bonos del Tesoro a tres meses, cerca de 3%.",
+      "image_prompt": "Low poly 3D symbolic visual for banco",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BANCO"
+      },
+      "_raw": "Los bonos del Tesoro a tres meses, cerca de 3%."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN TU CONTRA",
+      "narration": "También juega en tu contra: con inflación del 6%, tu ahorro vale la mitad en 12 años.",
+      "image_prompt": "Low poly 3D symbolic visual for en tu contra",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
       "sfx": "impact",
       "camera_motion": "zoom_in",
-      "image_prompt": "Low poly glowing emerald trophy and brass scale under dramatic rim light",
-      "visual_tags": [
-        "ganador",
-        "balanza",
-        "sorpresa",
-        "bolsa"
-      ],
-      "overlay_type": "stat",
-      "overlay_data": {
-        "metric": "d1.diff_abs|screen",
-        "label": "de diferencia"
-      },
-      "narration": "Al cerrar 2026, la ventaja real de S&P 500 llegó a {d1.diff_abs}.",
-      "_raw": "Al cerrar 2026, la ventaja real de S&P 500 llegó a {d1.diff_abs}."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "stat",
-      "metric": "d1.a_vs_b_pct",
-      "label": "ventaja de s&p 500",
-      "sfx": "ding",
-      "headline": "LA BRECHA",
-      "narration": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos.",
-      "_raw": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "MULTIPLICADOR",
-      "sfx": "pop",
-      "camera_motion": "zoom_out",
-      "image_prompt": "Low poly emerald crystal tree growing out of gold coins under dramatic rim light",
-      "visual_tags": [
-        "arbol",
-        "interes_compuesto",
-        "exito",
-        "futuro"
-      ],
-      "overlay_type": "stat",
-      "overlay_data": {
-        "metric": "d1.multiple_a",
-        "label": "en s&p 500"
-      },
-      "narration": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada.",
-      "_raw": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "LA LECCIÓN",
-      "sfx": "ding",
-      "camera_motion": "pan_down",
-      "image_prompt": "Low poly golden compass glowing on dark obsidian pedestal",
-      "visual_tags": [
-        "brujula",
-        "estrategia",
-        "paciencia",
-        "futuro"
-      ],
       "overlay_type": "text",
       "overlay_data": {
-        "text": "GUARDA Y COMENTA"
+        "text": "EN TU CONTRA"
       },
-      "narration": "La paciencia cobra mejor que el pánico. Guárdalo y comenta tu opinión.",
-      "_raw": "La paciencia cobra mejor que el pánico. Guárdalo y comenta tu opinión."
+      "_raw": "También juega en tu contra: con inflación del 6%, tu ahorro vale la mitad en 12 años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DEUDA",
+      "narration": "Y una tarjeta que cobra 36% duplica tu deuda en unos 2 años.",
+      "image_prompt": "Low poly 3D symbolic visual for deuda",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DEUDA"
+      },
+      "_raw": "Y una tarjeta que cobra 36% duplica tu deuda en unos 2 años."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CUENTA",
+      "narration": "El futuro no está garantizado, pero la cuenta siempre es la misma. Guárdala.",
+      "image_prompt": "Low poly 3D symbolic visual for la cuenta",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LA CUENTA"
+      },
+      "_raw": "El futuro no está garantizado, pero la cuenta siempre es la misma. Guárdala."
     }
   ]
 }
