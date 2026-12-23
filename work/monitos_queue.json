@@ -180,8 +180,9 @@
       "arc": "Monito duerme feliz sobre su pila de monedas bajo el colchón / 'INFLACIÓN' entra de puntitas y va retirando monedas periódicamente / El monito despierta, ve solo dos monedas y corre asustado hacia el banco",
       "hero": false,
       "type": "informativo",
-      "status": "pending",
-      "added": "2026-12-21"
+      "status": "rejected",
+      "added": "2026-12-21",
+      "reason": "la mejor historia saco 4.4/10 en cordura (duracion ok=True)"
     },
     {
       "id": "constancia-vs-impulso",
@@ -189,8 +190,9 @@
       "arc": "Monito 'IMPULSO' sale disparado dejando atrás a 'DISCIPLINA' / A mitad de camino 'IMPULSO' colapsa agotado en el suelo, mientras 'DISCIPLINA' sigue subiendo / 'DISCIPLINA' llega a la cima y celebra mientras el otro sigue tirado abajo",
       "hero": true,
       "type": "motivacion",
-      "status": "pending",
-      "added": "2026-12-21"
+      "status": "rejected",
+      "added": "2026-12-21",
+      "reason": "la mejor historia saco 2.6/10 en cordura (duracion ok=True)"
     },
     {
       "id": "diversificacion-etf",
