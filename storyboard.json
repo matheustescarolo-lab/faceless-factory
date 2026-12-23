@@ -1,0 +1,376 @@
+{
+  "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
+  "topic_id": "seed14",
+  "category": "interes_compuesto",
+  "script_type": "factual_verified",
+  "disclaimer": "Contenido educativo, no es recomendación de inversión.",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "La regla del 72: en cuántos años se duplica tu dinero",
+  "caption": "¿A qué tasa crece tu dinero?\n\n🧮 Haz tu cuenta: 72 ÷ tasa\n\n72 entre tu tasa = años para duplicar. Sirve para tu inversión, y para tu deuda 💳⏳",
+  "hashtags": [
+    "#finanzas",
+    "#inversion",
+    "#interescompuesto",
+    "#dinero",
+    "#ahorro"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "forest_jade",
+    "name": "Forest Jade",
+    "bgTop": "#071f1b",
+    "bgBottom": "#114b3c",
+    "surface": "#0d2e27",
+    "gridColor": "rgba(74,242,161,0.28)",
+    "glowColor": "rgba(255,214,102,0.18)",
+    "cubeColors": [
+      "#FFD166",
+      "#4AF2A1",
+      "#EF476F",
+      "#80ED99"
+    ],
+    "accent": "#FFD166",
+    "win": "#4AF2A1",
+    "lose": "#EF476F",
+    "neutral": "#90E0EF",
+    "crash": "#FF5D73",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#061713",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#4AF2A1",
+    "subtitleBg": "rgba(6,23,19,0.54)",
+    "subtitleStyle": "outline",
+    "transition": "fade_scale"
+  },
+  "facts": [
+    {
+      "claim": "Regla del 72: años para duplicar = 72 / tasa anual. 3% = 24 años, 6% = 12 años, 12% = 6 años (exacto por logaritmos: 23.4, 11.9 y 6.1); en 24 años el 12% da cuatro duplicaciones",
+      "value": "72, 3% = 24, 6% = 12, 12% = 6",
+      "source_url": "https://www.investopedia.com/terms/r/ruleof72.asp"
+    },
+    {
+      "claim": "De 1985 a 2025 el S&P 500 con dividendos rindió 11.8% anual compuesto (casi 12%) y los T-Bills a 3 meses 3.3% (cerca de 3%)",
+      "value": "1985 a 2025, 500, 12% y 3%, 3 meses",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+    },
+    {
+      "claim": "Con inflación de 6% anual, el poder de compra cae a la mitad en 12 años (1/1.06^12 = 0.497); una tarjeta al 36% anual (3% mensual) duplica la deuda en 23.4 meses, unos 2 años",
+      "value": "6%, 12 años, 36%, 2 años",
+      "source_url": "https://www.investopedia.com/terms/r/ruleof72.asp"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "DIVIDE 72",
+      "narration": "Divide 72 entre tu tasa y sabrás en cuántos años se duplica tu dinero.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for divide 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DIVIDE 72"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 4.079,
+      "start": 0.0,
+      "duration": 4.459
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "REGLA DEL 72",
+      "narration": "Se llama la regla del 72, y se hace de memoria.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REGLA DEL 72"
+      },
+      "data": {},
+      "audio_start": 4.609,
+      "audio_dur": 3.06,
+      "start": 4.459,
+      "duration": 3.34
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL 3%",
+      "narration": "Al 3% anual, 72 entre 3 son 24 años.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for al 3%",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AL 3%"
+      },
+      "data": {},
+      "audio_start": 7.949,
+      "audio_dur": 4.004,
+      "start": 7.799,
+      "duration": 4.284
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL 6%",
+      "narration": "Al 6%, baja a 12 años.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for al 6%",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AL 6%"
+      },
+      "data": {},
+      "audio_start": 12.233,
+      "audio_dur": 2.295,
+      "start": 12.083,
+      "duration": 2.575
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL 12%",
+      "narration": "Y al 12%, solo 6 años.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for al 12%",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AL 12%"
+      },
+      "data": {},
+      "audio_start": 14.808,
+      "audio_dur": 2.484,
+      "start": 14.658,
+      "duration": 2.764
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "24 AÑOS DESPUÉS",
+      "narration": "En esos 24 años, al 3% tu dinero se duplica una sola vez.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for 24 años después",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "24 AÑOS DESPUÉS"
+      },
+      "data": {},
+      "audio_start": 17.572,
+      "audio_dur": 4.308,
+      "start": 17.422,
+      "duration": 4.588
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUATRO VECES",
+      "narration": "Al 12% se duplica cuatro veces, y cada vez sobre el doble.",
+      "sfx": "riser",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for cuatro veces",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CUATRO VECES"
+      },
+      "data": {},
+      "audio_start": 22.16,
+      "audio_dur": 3.653,
+      "start": 22.01,
+      "duration": 3.933
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BOLSA",
+      "narration": "De 1985 a 2025, el S&P 500 con dividendos rindió casi 12% al año.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for bolsa",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BOLSA"
+      },
+      "data": {},
+      "audio_start": 26.093,
+      "audio_dur": 6.671,
+      "start": 25.943,
+      "duration": 6.951
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BANCO",
+      "narration": "Los bonos del Tesoro a tres meses, cerca de 3%.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for banco",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "BANCO"
+      },
+      "data": {},
+      "audio_start": 33.044,
+      "audio_dur": 3.402,
+      "start": 32.894,
+      "duration": 3.852
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN TU CONTRA",
+      "narration": "También juega en tu contra: con inflación del 6%, tu ahorro vale la mitad en 12 años.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for en tu contra",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EN TU CONTRA"
+      },
+      "data": {},
+      "audio_start": 36.896,
+      "audio_dur": 5.291,
+      "start": 36.746,
+      "duration": 5.741
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "DEUDA",
+      "narration": "Y una tarjeta que cobra 36% duplica tu deuda en unos 2 años.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for deuda",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DEUDA"
+      },
+      "data": {},
+      "audio_start": 42.637,
+      "audio_dur": 4.28,
+      "start": 42.487,
+      "duration": 4.73
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CUENTA",
+      "narration": "El futuro no está garantizado, pero la cuenta siempre es la misma. Guárdala.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la cuenta",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LA CUENTA"
+      },
+      "data": {},
+      "audio_start": 47.367,
+      "audio_dur": 4.87,
+      "start": 47.217,
+      "duration": 5.15
+    },
+    {
+      "narration": "¿A qué tasa crece tu dinero hoy? Te leo en los comentarios.",
+      "headline": "¿A qué tasa crece tu dinero?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 52.517,
+      "audio_dur": 3.877,
+      "start": 52.367,
+      "duration": 5.227
+    }
+  ],
+  "cta_question": "¿A qué tasa crece tu dinero?",
+  "tts_engine": "edge-tts",
+  "duration": 57.59
+}

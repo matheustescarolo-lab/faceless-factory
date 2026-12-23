@@ -1,0 +1,926 @@
+{
+  "id": "seed14",
+  "title": "La regla del 72: en cuántos años se duplica tu dinero",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿A qué tasa crece tu dinero?",
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.459,
+      "overlay": [],
+      "frames": 108,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e1"
+      },
+      "start": 4.459,
+      "duration": 3.34,
+      "overlay": [],
+      "frames": 81,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e2"
+      },
+      "start": 7.799,
+      "duration": 4.284,
+      "overlay": [],
+      "frames": 104,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e3"
+      },
+      "start": 12.083,
+      "duration": 2.575,
+      "overlay": [],
+      "frames": 63,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e4"
+      },
+      "start": 14.658,
+      "duration": 2.764,
+      "overlay": [],
+      "frames": 67,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e5"
+      },
+      "start": 17.422,
+      "duration": 4.588,
+      "overlay": [],
+      "frames": 111,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e6"
+      },
+      "start": 22.01,
+      "duration": 3.933,
+      "overlay": [],
+      "frames": 95,
+      "sfx": "riser"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e7"
+      },
+      "start": 25.943,
+      "duration": 6.951,
+      "overlay": [],
+      "frames": 168,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e8"
+      },
+      "start": 32.894,
+      "duration": 3.852,
+      "overlay": [],
+      "frames": 93,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e9"
+      },
+      "start": 36.746,
+      "duration": 5.741,
+      "overlay": [],
+      "frames": 139,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e10"
+      },
+      "start": 42.487,
+      "duration": 4.73,
+      "overlay": [],
+      "frames": 115,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "e11"
+      },
+      "start": 47.217,
+      "duration": 5.15,
+      "overlay": [],
+      "frames": 125,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "seed14",
+        "scene": "fin"
+      },
+      "start": 52.367,
+      "duration": 5.227,
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA TU RESPUESTA",
+          "color": "gold",
+          "at": 2.0
+        }
+      ],
+      "frames": 126,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Divide",
+      "start": 0.25,
+      "end": 0.66
+    },
+    {
+      "text": "72",
+      "start": 0.66,
+      "end": 1.06
+    },
+    {
+      "text": "entre",
+      "start": 1.06,
+      "end": 1.48
+    },
+    {
+      "text": "tu",
+      "start": 1.48,
+      "end": 1.66
+    },
+    {
+      "text": "tasa",
+      "start": 1.66,
+      "end": 1.9
+    },
+    {
+      "text": "y",
+      "start": 1.9,
+      "end": 2.08
+    },
+    {
+      "text": "sabrás",
+      "start": 2.08,
+      "end": 2.32
+    },
+    {
+      "text": "en",
+      "start": 2.32,
+      "end": 2.54
+    },
+    {
+      "text": "cuántos",
+      "start": 2.54,
+      "end": 2.92
+    },
+    {
+      "text": "años",
+      "start": 2.92,
+      "end": 3.14
+    },
+    {
+      "text": "se",
+      "start": 3.14,
+      "end": 3.32
+    },
+    {
+      "text": "duplica",
+      "start": 3.32,
+      "end": 3.66
+    },
+    {
+      "text": "tu",
+      "start": 3.66,
+      "end": 3.84
+    },
+    {
+      "text": "dinero.",
+      "start": 3.84,
+      "end": 4.1
+    },
+    {
+      "text": "Se",
+      "start": 4.66,
+      "end": 4.78
+    },
+    {
+      "text": "llama",
+      "start": 4.78,
+      "end": 4.98
+    },
+    {
+      "text": "la",
+      "start": 4.98,
+      "end": 5.14
+    },
+    {
+      "text": "regla",
+      "start": 5.14,
+      "end": 5.4
+    },
+    {
+      "text": "del",
+      "start": 5.4,
+      "end": 5.56
+    },
+    {
+      "text": "72,",
+      "start": 5.56,
+      "end": 5.96
+    },
+    {
+      "text": "y",
+      "start": 6.54,
+      "end": 6.62
+    },
+    {
+      "text": "se",
+      "start": 6.62,
+      "end": 6.76
+    },
+    {
+      "text": "hace",
+      "start": 6.76,
+      "end": 6.96
+    },
+    {
+      "text": "de",
+      "start": 6.96,
+      "end": 7.08
+    },
+    {
+      "text": "memoria.",
+      "start": 7.08,
+      "end": 7.48
+    },
+    {
+      "text": "Al",
+      "start": 7.98,
+      "end": 8.08
+    },
+    {
+      "text": "3%",
+      "start": 8.08,
+      "end": 8.28
+    },
+    {
+      "text": "anual,",
+      "start": 8.72,
+      "end": 9.1
+    },
+    {
+      "text": "72",
+      "start": 9.4,
+      "end": 9.84
+    },
+    {
+      "text": "entre",
+      "start": 9.84,
+      "end": 10.34
+    },
+    {
+      "text": "3",
+      "start": 10.34,
+      "end": 10.6
+    },
+    {
+      "text": "son",
+      "start": 10.6,
+      "end": 10.82
+    },
+    {
+      "text": "24",
+      "start": 10.82,
+      "end": 11.34
+    },
+    {
+      "text": "años.",
+      "start": 11.34,
+      "end": 11.66
+    },
+    {
+      "text": "Al",
+      "start": 12.26,
+      "end": 12.34
+    },
+    {
+      "text": "6%,",
+      "start": 12.34,
+      "end": 12.54
+    },
+    {
+      "text": "baja",
+      "start": 13.12,
+      "end": 13.58
+    },
+    {
+      "text": "a",
+      "start": 13.58,
+      "end": 13.76
+    },
+    {
+      "text": "12",
+      "start": 13.76,
+      "end": 13.96
+    },
+    {
+      "text": "años.",
+      "start": 13.96,
+      "end": 14.24
+    },
+    {
+      "text": "Y",
+      "start": 14.808,
+      "end": 14.92
+    },
+    {
+      "text": "al",
+      "start": 14.92,
+      "end": 15.0
+    },
+    {
+      "text": "12%,",
+      "start": 15.0,
+      "end": 15.26
+    },
+    {
+      "text": "solo",
+      "start": 15.64,
+      "end": 16.36
+    },
+    {
+      "text": "6",
+      "start": 16.36,
+      "end": 16.66
+    },
+    {
+      "text": "años.",
+      "start": 16.66,
+      "end": 17.06
+    },
+    {
+      "text": "En",
+      "start": 17.572,
+      "end": 17.7
+    },
+    {
+      "text": "esos",
+      "start": 17.7,
+      "end": 17.88
+    },
+    {
+      "text": "24",
+      "start": 17.88,
+      "end": 18.4
+    },
+    {
+      "text": "años,",
+      "start": 18.4,
+      "end": 18.84
+    },
+    {
+      "text": "al",
+      "start": 19.12,
+      "end": 19.24
+    },
+    {
+      "text": "3%",
+      "start": 19.24,
+      "end": 19.46
+    },
+    {
+      "text": "tu",
+      "start": 19.98,
+      "end": 20.16
+    },
+    {
+      "text": "dinero",
+      "start": 20.16,
+      "end": 20.44
+    },
+    {
+      "text": "se",
+      "start": 20.44,
+      "end": 20.66
+    },
+    {
+      "text": "duplica",
+      "start": 20.66,
+      "end": 21.06
+    },
+    {
+      "text": "una",
+      "start": 21.06,
+      "end": 21.24
+    },
+    {
+      "text": "sola",
+      "start": 21.24,
+      "end": 21.46
+    },
+    {
+      "text": "vez.",
+      "start": 21.46,
+      "end": 21.76
+    },
+    {
+      "text": "Al",
+      "start": 22.16,
+      "end": 22.28
+    },
+    {
+      "text": "12%",
+      "start": 22.28,
+      "end": 22.54
+    },
+    {
+      "text": "se",
+      "start": 22.94,
+      "end": 23.24
+    },
+    {
+      "text": "duplica",
+      "start": 23.24,
+      "end": 23.6
+    },
+    {
+      "text": "cuatro",
+      "start": 23.6,
+      "end": 23.92
+    },
+    {
+      "text": "veces,",
+      "start": 23.92,
+      "end": 24.22
+    },
+    {
+      "text": "y",
+      "start": 24.54,
+      "end": 24.62
+    },
+    {
+      "text": "cada",
+      "start": 24.62,
+      "end": 24.8
+    },
+    {
+      "text": "vez",
+      "start": 24.8,
+      "end": 24.96
+    },
+    {
+      "text": "sobre",
+      "start": 24.96,
+      "end": 25.24
+    },
+    {
+      "text": "el",
+      "start": 25.24,
+      "end": 25.38
+    },
+    {
+      "text": "doble.",
+      "start": 25.38,
+      "end": 25.66
+    },
+    {
+      "text": "De",
+      "start": 26.14,
+      "end": 26.24
+    },
+    {
+      "text": "1985",
+      "start": 26.24,
+      "end": 26.88
+    },
+    {
+      "text": "a",
+      "start": 26.88,
+      "end": 27.74
+    },
+    {
+      "text": "2025,",
+      "start": 27.74,
+      "end": 28.44
+    },
+    {
+      "text": "el",
+      "start": 29.1,
+      "end": 29.2
+    },
+    {
+      "text": "S&P",
+      "start": 29.2,
+      "end": 29.66
+    },
+    {
+      "text": "500",
+      "start": 29.66,
+      "end": 29.98
+    },
+    {
+      "text": "con",
+      "start": 29.98,
+      "end": 30.28
+    },
+    {
+      "text": "dividendos",
+      "start": 30.28,
+      "end": 30.82
+    },
+    {
+      "text": "rindió",
+      "start": 30.82,
+      "end": 31.16
+    },
+    {
+      "text": "casi",
+      "start": 31.16,
+      "end": 31.42
+    },
+    {
+      "text": "12%",
+      "start": 31.42,
+      "end": 31.74
+    },
+    {
+      "text": "al",
+      "start": 32.14,
+      "end": 32.4
+    },
+    {
+      "text": "año.",
+      "start": 32.4,
+      "end": 32.6
+    },
+    {
+      "text": "Los",
+      "start": 33.12,
+      "end": 33.24
+    },
+    {
+      "text": "bonos",
+      "start": 33.24,
+      "end": 33.52
+    },
+    {
+      "text": "del",
+      "start": 33.52,
+      "end": 33.66
+    },
+    {
+      "text": "Tesoro",
+      "start": 33.66,
+      "end": 34.0
+    },
+    {
+      "text": "a",
+      "start": 34.0,
+      "end": 34.14
+    },
+    {
+      "text": "tres",
+      "start": 34.14,
+      "end": 34.34
+    },
+    {
+      "text": "meses,",
+      "start": 34.34,
+      "end": 34.66
+    },
+    {
+      "text": "cerca",
+      "start": 35.08,
+      "end": 35.32
+    },
+    {
+      "text": "de",
+      "start": 35.32,
+      "end": 35.48
+    },
+    {
+      "text": "3%.",
+      "start": 35.48,
+      "end": 36.26
+    },
+    {
+      "text": "También",
+      "start": 36.896,
+      "end": 37.16
+    },
+    {
+      "text": "juega",
+      "start": 37.16,
+      "end": 37.48
+    },
+    {
+      "text": "en",
+      "start": 37.48,
+      "end": 37.58
+    },
+    {
+      "text": "tu",
+      "start": 37.58,
+      "end": 37.7
+    },
+    {
+      "text": "contra:",
+      "start": 37.7,
+      "end": 37.98
+    },
+    {
+      "text": "con",
+      "start": 38.34,
+      "end": 38.48
+    },
+    {
+      "text": "inflación",
+      "start": 38.48,
+      "end": 38.9
+    },
+    {
+      "text": "del",
+      "start": 38.9,
+      "end": 39.08
+    },
+    {
+      "text": "6%,",
+      "start": 39.08,
+      "end": 39.26
+    },
+    {
+      "text": "tu",
+      "start": 40.2,
+      "end": 40.3
+    },
+    {
+      "text": "ahorro",
+      "start": 40.3,
+      "end": 40.6
+    },
+    {
+      "text": "vale",
+      "start": 40.6,
+      "end": 40.78
+    },
+    {
+      "text": "la",
+      "start": 40.78,
+      "end": 40.96
+    },
+    {
+      "text": "mitad",
+      "start": 40.96,
+      "end": 41.2
+    },
+    {
+      "text": "en",
+      "start": 41.2,
+      "end": 41.38
+    },
+    {
+      "text": "12",
+      "start": 41.38,
+      "end": 41.62
+    },
+    {
+      "text": "años.",
+      "start": 41.62,
+      "end": 41.9
+    },
+    {
+      "text": "Y",
+      "start": 42.637,
+      "end": 42.74
+    },
+    {
+      "text": "una",
+      "start": 42.74,
+      "end": 42.88
+    },
+    {
+      "text": "tarjeta",
+      "start": 42.88,
+      "end": 43.34
+    },
+    {
+      "text": "que",
+      "start": 43.34,
+      "end": 43.5
+    },
+    {
+      "text": "cobra",
+      "start": 43.5,
+      "end": 43.72
+    },
+    {
+      "text": "36%",
+      "start": 43.72,
+      "end": 44.32
+    },
+    {
+      "text": "duplica",
+      "start": 44.9,
+      "end": 45.36
+    },
+    {
+      "text": "tu",
+      "start": 45.36,
+      "end": 45.58
+    },
+    {
+      "text": "deuda",
+      "start": 45.58,
+      "end": 45.84
+    },
+    {
+      "text": "en",
+      "start": 45.84,
+      "end": 45.98
+    },
+    {
+      "text": "unos",
+      "start": 45.98,
+      "end": 46.12
+    },
+    {
+      "text": "2",
+      "start": 46.12,
+      "end": 46.36
+    },
+    {
+      "text": "años.",
+      "start": 46.36,
+      "end": 46.64
+    },
+    {
+      "text": "El",
+      "start": 47.367,
+      "end": 47.5
+    },
+    {
+      "text": "futuro",
+      "start": 47.5,
+      "end": 47.76
+    },
+    {
+      "text": "no",
+      "start": 47.76,
+      "end": 47.98
+    },
+    {
+      "text": "está",
+      "start": 47.98,
+      "end": 48.18
+    },
+    {
+      "text": "garantizado,",
+      "start": 48.18,
+      "end": 48.74
+    },
+    {
+      "text": "pero",
+      "start": 49.18,
+      "end": 49.28
+    },
+    {
+      "text": "la",
+      "start": 49.28,
+      "end": 49.42
+    },
+    {
+      "text": "cuenta",
+      "start": 49.42,
+      "end": 49.58
+    },
+    {
+      "text": "siempre",
+      "start": 49.58,
+      "end": 50.0
+    },
+    {
+      "text": "es",
+      "start": 50.0,
+      "end": 50.16
+    },
+    {
+      "text": "la",
+      "start": 50.16,
+      "end": 50.26
+    },
+    {
+      "text": "misma.",
+      "start": 50.26,
+      "end": 50.48
+    },
+    {
+      "text": "Guárdala.",
+      "start": 51.68,
+      "end": 52.1
+    },
+    {
+      "text": "¿A",
+      "start": 52.58,
+      "end": 52.64
+    },
+    {
+      "text": "qué",
+      "start": 52.64,
+      "end": 52.74
+    },
+    {
+      "text": "tasa",
+      "start": 52.74,
+      "end": 52.98
+    },
+    {
+      "text": "crece",
+      "start": 52.98,
+      "end": 53.28
+    },
+    {
+      "text": "tu",
+      "start": 53.28,
+      "end": 53.44
+    },
+    {
+      "text": "dinero",
+      "start": 53.44,
+      "end": 53.64
+    },
+    {
+      "text": "hoy?",
+      "start": 53.64,
+      "end": 53.98
+    },
+    {
+      "text": "Te",
+      "start": 54.96,
+      "end": 55.1
+    },
+    {
+      "text": "leo",
+      "start": 55.1,
+      "end": 55.32
+    },
+    {
+      "text": "en",
+      "start": 55.32,
+      "end": 55.4
+    },
+    {
+      "text": "los",
+      "start": 55.4,
+      "end": 55.52
+    },
+    {
+      "text": "comentarios.",
+      "start": 55.52,
+      "end": 56.08
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
