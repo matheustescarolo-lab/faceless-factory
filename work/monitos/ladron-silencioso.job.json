@@ -1,0 +1,619 @@
+{
+  "id": "ladron-silencioso",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Guardó todo su dinero y se sintió *seguro*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.2,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.42
+              },
+              {
+                "at": 0.6,
+                "act": "celebrate"
+              }
+            ],
+            "hold": "money"
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.78,
+            "size": 1.2,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 0.0,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Esa noche durmió *tranquilo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.45,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.8
+              },
+              {
+                "at": 0.45,
+                "act": "sleep",
+                "to": 0.8
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 4.4,
+      "duration": 4.2
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pero alguien entró sin hacer *ruido*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.8,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sleep"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "INFLACIÓN",
+            "x": 0.08,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.42
+              },
+              {
+                "at": 0.7,
+                "act": "look_up"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 8.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Cada noche se llevaba un *poquito*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.8,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sleep"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "INFLACIÓN",
+            "x": 0.42,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              },
+              {
+                "at": 0.25,
+                "act": "walk",
+                "to": 0.08
+              }
+            ],
+            "hold": "coins"
+          }
+        ],
+        "props": []
+      },
+      "start": 13.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Al año siguiente fue a *comprar*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.15,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.5
+              },
+              {
+                "at": 0.75,
+                "act": "idle"
+              }
+            ],
+            "hold": "cart"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.12,
+              "size": 1.1,
+              "layer": "back"
+            },
+            {
+              "icon": "cart-shopping",
+              "x": 0.9,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 17.8,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Mismo dinero, *menos* cosas",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              },
+              {
+                "at": 0.5,
+                "act": "stress"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "scale",
+            "x": 0.7,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0,
+            "dir": "right",
+            "labels": [
+              "DINERO",
+              "PRECIOS"
+            ]
+          }
+        ],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.12,
+              "size": 1.1,
+              "layer": "back"
+            },
+            {
+              "icon": "cart-shopping",
+              "x": 0.9,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 22.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "low",
+        "camera": "follow",
+        "scroll": 0,
+        "text": "Los *precios* pesaban cada vez más",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.4,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.55
+              }
+            ],
+            "chain": "PRECIOS"
+          }
+        ],
+        "props": []
+      },
+      "start": 26.8,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Se *cayó* y por fin entendió",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.45,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "fall"
+              },
+              {
+                "at": 0.65,
+                "act": "look_up"
+              }
+            ],
+            "bubble": "lightbulb"
+          }
+        ],
+        "props": []
+      },
+      "start": 31.4,
+      "duration": 4.2
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El dinero *quieto* pierde valor",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.25,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              },
+              {
+                "at": 0.55,
+                "act": "shrug"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.72,
+            "size": 0.9,
+            "at": 0,
+            "count": 1.0,
+            "dir": "down"
+          }
+        ]
+      },
+      "start": 35.6,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Así que lo puso a *invertir*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.1,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.25
+              },
+              {
+                "at": 0.5,
+                "act": "give"
+              }
+            ],
+            "hold": "money"
+          }
+        ],
+        "props": [
+          {
+            "kind": "chart",
+            "x": 0.72,
+            "size": 0.9,
+            "at": 0,
+            "count": 1.0,
+            "dir": "up"
+          }
+        ]
+      },
+      "start": 40.0,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Un poco cada mes, con *paciencia*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.32,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "water"
+              }
+            ],
+            "hold": "can"
+          }
+        ],
+        "props": [
+          {
+            "kind": "plant",
+            "x": 0.68,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.2,
+            "money": true
+          }
+        ]
+      },
+      "start": 44.4,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 1.0,
+        "text": "La inflación volvió a *perseguirlo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.66,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "INFLACIÓN",
+            "x": 0.3,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 49.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Esta vez no lo pudo *alcanzar*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "AHORRADOR",
+            "x": 0.6,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run",
+                "to": 0.72
+              },
+              {
+                "at": 0.5,
+                "act": "celebrate"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "INFLACIÓN",
+            "x": 0.15,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.3
+              },
+              {
+                "at": 0.6,
+                "act": "kneel"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "finish",
+            "x": 0.85,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 53.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Dinero quieto, dinero que se *encoge*",
+        "sub": "Que crezca más rápido que los precios",
+        "act": "idle"
+      },
+      "start": 58.2,
+      "duration": 4.0
+    }
+  ]
+}
