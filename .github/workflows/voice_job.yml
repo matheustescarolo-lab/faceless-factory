@@ -1,0 +1,44 @@
+name: voice-job
+# Voz y tiempos de un tema, sin renderizar ni publicar: deja job.json, voice.wav y storyboard.json en la rama vj-<id>.
+# Con eso se modela el Short en 3D (faceless-render/engine3d/videos/<id>.py), se renderiza y se revisa antes de su turno.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: {description: "ids separados por espacio", required: true}
+permissions: {contents: write}
+concurrency: {group: voice-job, cancel-in-progress: false}
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      EDGE_TTS_VOICE: ${{ vars.EDGE_TTS_VOICE || 'es-ES-AlvaroNeural' }}
+      EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+4%' }}
+      EDGE_TTS_PITCH: ${{ vars.EDGE_TTS_PITCH || '-4Hz' }}
+      WHISPER_MODEL: ${{ vars.WHISPER_MODEL || 'base' }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      RENDER_STYLE: 2d
+      DRY_RUN: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -q -y && sudo apt-get install -y -q --no-install-recommends ffmpeg && pip install -q -r requirements.txt
+      - run: python scripts/generate_assets.py
+      - name: Voz
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          for ID in $IDS; do
+            rm -rf work/storyboard.json work/props.json work/subs.json work/job
+            python - "$ID" <<'PY'
+          import json,sys,datetime as dt
+          t=next(t for t in json.load(open("work/topics_queue.json"))["topics"] if t["id"]==sys.argv[1])
+          json.dump({"topic":t["topic"],"angle_hint":t.get("angle_hint",""),"source":"queue","queue_id":t["id"],"category":t.get("category",""),"script_type":t.get("script_type",""),"language":"es","created_at":dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")},open("work/topic.json","w"))
+          PY
+            for S in 2_ideate_script 2_95_question 3_tts_subs build_job; do python pipeline/$S.py || exit 1; done
+            rm -rf /tmp/vj && mkdir /tmp/vj && cp work/job/job.json work/job/voice.wav work/storyboard.json /tmp/vj/
+            (cd /tmp/vj && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm "$ID" \
+              && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/vj-$ID-${{ github.run_id }}")
+          done

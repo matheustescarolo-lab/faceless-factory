@@ -117,7 +117,9 @@ def main() -> int:
         log(STAGE, f"sin revision: {str(e)[:150]}")
         return 0
     bad, fixed, report = 0, 0, []
-    for row in r.get("scenes") or []:
+    for row in (r if isinstance(r, list) else r.get("scenes") or []):   # a veces Gemini manda la lista sola (22/12)
+        if not isinstance(row, dict):
+            continue
         try:
             i = int(row.get("i"))
         except Exception:

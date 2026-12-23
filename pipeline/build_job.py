@@ -262,6 +262,16 @@ def build2d(scenes: list, sb: dict, subs: dict, qid: str, allowed: set, fps: int
     shots = (load_json(WORK / "shots" / f"{qid}.2d.json", {}) or {}).get("scenes", [])
     words = subs.get("words", [])
     out, used = [], 0
+    s3 = load_json(WORK / "shots3d" / f"{qid}.json", {}) or {}
+    if s3.get("scenes"):   # Short modelado en Blender (faceless-render/engine3d/videos/<id>.py): una escena 3D por frase
+        for i, sc in enumerate(scenes):
+            v = s3.get("cta") if sc.get("cta") else (s3["scenes"][i] if i < len(s3["scenes"]) else None)
+            v = v or s3["scenes"][-1]
+            out.append({"template": "V_3d", "params": {"mod": s3.get("mod", qid), **v}, "start": float(sc["start"]), "duration": float(sc["duration"]),
+                        "overlay": [{"type": "pill", "text": "COMENTA TU RESPUESTA", "color": "gold", "at": 2.0}] if sc.get("cta") else [],
+                        "frames": max(12, int(round(float(sc["duration"]) * fps)) + 1), "sfx": sc.get("sfx")})
+        log(STAGE, f"3D: {len(out)} escenas modeladas")
+        return out
     for i, sc in enumerate(scenes):
         st, du = float(sc["start"]), float(sc["duration"])
         items = [v for v in (shots[i] if i < len(shots) else []) if isinstance(v, dict) and v.get("template") in CAT2D.get("templates", {})

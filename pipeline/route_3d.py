@@ -71,6 +71,26 @@ def push_dir(src: Path, repo_url: str, branch: str) -> None:
     git("push", "-q", repo_url, f"HEAD:refs/heads/{branch}", cwd=src)
 
 
+def ready_item(q: dict) -> dict | None:
+    """Shorts 3D ya renderizados y revisados: work/ready/<id>.json = {video_branch, voice_branch}. Salen antes que cualquier otro."""
+    ids = {p.stem: p for p in (WORK / "ready").glob("*.json")}
+    ts = [t for t in q["topics"] if t["id"] in ids and t.get("status") == "pending"]
+    ts.sort(key=lambda t: load_json(ids[t["id"]], {}).get("order", 99))
+    return {**ts[0], "_ready": load_json(ids[ts[0]["id"]], {})} if ts else None
+
+
+def publish_ready(item: dict, token: str, render_repo: str) -> None:
+    rd = item.pop("_ready")
+    own = os.environ.get("GITHUB_REPOSITORY", "matheustescarolo-lab/faceless-factory")
+    r = requests.post(f"https://api.github.com/repos/{own}/actions/workflows/publish_external.yml/dispatches",
+                      headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
+                      json={"ref": "main", "inputs": {"video_repo": render_repo, "video_branch": rd["video_branch"], "voice_branch": rd["voice_branch"], "queue_id": item["id"]}}, timeout=30)
+    if r.status_code >= 300:
+        raise RuntimeError(f"dispatch publish {r.status_code}: {r.text[:200]}")
+    item.update(status="rendering", rendering_at=now(), attempts=item.get("attempts", 0) + 1, render_job=rd["video_branch"])
+    save_item(item)
+
+
 def main() -> int:
     token = env("RENDER_TOKEN")
     render_repo = env("RENDER_REPO", "matheustescarolo-lab/faceless-render")
@@ -84,6 +104,14 @@ def main() -> int:
     reset_stale(q)
     q = load_queue()
     fid = env("FORCE_ID", "")
+    rdy = ready_item(q) if not fid and env("DRY_RUN", "1") != "1" else None
+    if rdy:
+        try:
+            publish_ready(rdy, token, render_repo)
+            log(STAGE, f"\u2714 Short 3D ya revisado: {rdy['id']} -> publicar")
+            return out(1, rdy["id"])
+        except Exception as e:
+            log(STAGE, f"no se pudo publicar el Short listo {rdy['id']}: {str(e)[:160]}; sigo con la cola")
     item = next((t for t in q["topics"] if t["id"] == fid), None) if fid else pick_next_pending(q)
     if not item:
         log(STAGE, "no hay temas pendientes")

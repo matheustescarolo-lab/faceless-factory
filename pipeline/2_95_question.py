@@ -49,9 +49,9 @@ def main() -> int:
         log(STAGE, "avance: cierre con invitacion al video largo")
         return 0
     narr = "\n".join(str(s.get("narration", "")) for s in scenes)
-    q = None
+    q = (load_json(WORK / "shots3d" / f"{load_json(WORK / 'topic.json', {}).get('queue_id')}.json", {}) or {}).get("question")
     try:
-        r = parse_json_loose(gemini_generate(PROMPT.format(title=sb.get("title", ""), narr=narr), temperature=0.9))
+        r = q or parse_json_loose(gemini_generate(PROMPT.format(title=sb.get("title", ""), narr=narr), temperature=0.9))
         q = r if isinstance(r, dict) and r.get("question") and len(str(r["question"]).split()) <= 26 else None
     except Exception as e:
         log(STAGE, f"gemini fallo: {str(e)[:120]}")

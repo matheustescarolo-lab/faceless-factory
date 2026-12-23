@@ -1,0 +1,49 @@
+{
+ "mod": "nf24",
+ "question": {
+  "question": "¿Tú crees que los chips ya llegaron a su límite, o viene algo mejor? Te leo en los comentarios.",
+  "screen": "¿Los chips ya llegaron a su límite?",
+  "caption_hook": "💾 ¿Equipo límite o equipo futuro?"
+ },
+ "scenes": [
+  {
+   "scene": "e0"
+  },
+  {
+   "scene": "e1"
+  },
+  {
+   "scene": "e2"
+  },
+  {
+   "scene": "e3"
+  },
+  {
+   "scene": "e4"
+  },
+  {
+   "scene": "e5"
+  },
+  {
+   "scene": "e6"
+  },
+  {
+   "scene": "e7"
+  },
+  {
+   "scene": "e8"
+  },
+  {
+   "scene": "e9"
+  },
+  {
+   "scene": "e10"
+  },
+  {
+   "scene": "e11"
+  }
+ ],
+ "cta": {
+  "scene": "fin"
+ }
+}
