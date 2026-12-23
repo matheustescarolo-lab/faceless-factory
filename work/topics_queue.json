@@ -875,11 +875,16 @@
       "category": "aviacion",
       "angle_hint": "En una esfera la ruta más corta es un círculo máximo; el mapa Mercator de 1569 la distorsiona",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-11-27",
       "attempts": 1,
       "rendering_at": "2026-12-23T16:08:55+00:00",
-      "render_job": "final-cr08-140848-r51253397239-re51281212143"
+      "render_job": "final-cr08-140848-r51253397239-re51281212143",
+      "finished_at": "2026-12-23T16:19:14+00:00",
+      "error": null,
+      "title": "Por qué tu vuelo curva hacia el Polo Norte en el mapa",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf25",
