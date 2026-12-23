@@ -82,11 +82,19 @@ def ready_item(q: dict) -> dict | None:
 def publish_ready(item: dict, token: str, render_repo: str) -> None:
     rd = item.pop("_ready")
     own = os.environ.get("GITHUB_REPOSITORY", "matheustescarolo-lab/faceless-factory")
-    r = requests.post(f"https://api.github.com/repos/{own}/actions/workflows/publish_external.yml/dispatches",
-                      headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"},
-                      json={"ref": "main", "inputs": {"video_repo": render_repo, "video_branch": rd["video_branch"], "voice_branch": rd["voice_branch"], "queue_id": item["id"]}}, timeout=30)
-    if r.status_code >= 300:
-        raise RuntimeError(f"dispatch publish {r.status_code}: {r.text[:200]}")
+    err = ""
+    for tk in (token, os.environ.get("GITHUB_TOKEN", "")):      # el del repo de render y, si no alcanza, el de la propia corrida
+        if not tk:
+            continue
+        r = requests.post(f"https://api.github.com/repos/{own}/actions/workflows/publish_external.yml/dispatches",
+                          headers={"Authorization": f"Bearer {tk}", "Accept": "application/vnd.github+json"},
+                          json={"ref": "main", "inputs": {"video_repo": render_repo, "video_branch": rd["video_branch"], "voice_branch": rd["voice_branch"], "queue_id": item["id"]}}, timeout=30)
+        if r.status_code < 300:
+            err = ""
+            break
+        err = f"dispatch publish {r.status_code}: {r.text[:200]}"
+    if err:
+        raise RuntimeError(err)
     item.update(status="rendering", rendering_at=now(), attempts=item.get("attempts", 0) + 1, render_job=rd["video_branch"])
     save_item(item)
 

@@ -130,6 +130,27 @@ FINANCE = {"crisis_historicas", "oro_vs_mercado", "interes_compuesto", "bonos_vs
            "errores_inversionistas", "dividendos_reinvertidos", "tasas_e_inflacion_2022", "comparativas_decadas", "finanzas"}
 
 
+def spread_words(words: list[dict], scenes: list[dict]) -> list[dict]:
+    """el alineador a veces amontona palabras en el mismo instante: las reparte por largo dentro del hueco real de la escena."""
+    for sc in scenes:
+        a = float(sc["start"]); b = a + float(sc["duration"])
+        ids = [i for i, w in enumerate(words) if a - 0.05 <= float(w["start"]) < b - 0.05]; k = 0
+        while k < len(ids):
+            m = k
+            while m + 1 < len(ids) and words[ids[m + 1]]["start"] - words[ids[m]]["start"] < 0.06:
+                m += 1
+            if m - k >= 2:
+                t0 = words[ids[k - 1]]["end"] if k else a + 0.12
+                t1 = words[ids[m + 1]]["start"] if m + 1 < len(ids) else max(words[ids[m]]["end"], t0 + 0.3 * (m - k + 1))
+                if t1 - t0 < 0.08 * (m - k + 1) and m + 1 < len(ids):
+                    m = min(len(ids) - 1, m + 2); t1 = words[ids[m + 1]]["start"] if m + 1 < len(ids) else words[ids[m]]["end"]
+                ln = [len(words[ids[q]]["text"]) + 2 for q in range(k, m + 1)]; t = t0
+                for q, x in zip(range(k, m + 1), ln):
+                    d = (t1 - t0) * x / sum(ln); words[ids[q]]["start"], words[ids[q]]["end"] = round(t, 3), round(t + d, 3); t += d
+            k = m + 1
+    return words
+
+
 def words_of(sc: dict) -> list[str]:
     toks = [strip(t).replace(" ", "_") for t in sc.get("visual_tags", []) or []]
     toks += re.findall(r"[a-z_]+", strip(sc.get("headline", "")).replace(" ", " "))
@@ -357,7 +378,7 @@ def main() -> int:
         used.add(tpl + json.dumps(params, sort_keys=True))
     if STYLE == "2d":
         out = build2d(scenes, sb, subs, qid, allowed, fps)
-    job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "style": STYLE, "cta_question": sb.get("cta_question"), "scenes": out, "words": subs.get("words", props.get("words", [])),
+    job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "style": STYLE, "cta_question": sb.get("cta_question"), "scenes": out, "words": spread_words(subs.get("words", props.get("words", [])), out),
            "end": "like", "samples": 10}
     jd = WORK / "job"
     if jd.exists():
