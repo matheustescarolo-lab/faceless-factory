@@ -1,0 +1,1066 @@
+{
+  "id": "cr08",
+  "title": "Por qué tu vuelo curva hacia el Polo Norte en el mapa",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Tú también creías que era un rodeo?",
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 3.711,
+      "overlay": [],
+      "frames": 90,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e1"
+      },
+      "start": 3.711,
+      "duration": 4.298,
+      "overlay": [],
+      "frames": 104,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e2"
+      },
+      "start": 8.009,
+      "duration": 3.864,
+      "overlay": [],
+      "frames": 94,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e3"
+      },
+      "start": 11.873,
+      "duration": 5.257,
+      "overlay": [],
+      "frames": 127,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e4"
+      },
+      "start": 17.13,
+      "duration": 4.676,
+      "overlay": [],
+      "frames": 113,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e5"
+      },
+      "start": 21.806,
+      "duration": 4.428,
+      "overlay": [],
+      "frames": 107,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e6"
+      },
+      "start": 26.234,
+      "duration": 3.826,
+      "overlay": [],
+      "frames": 93,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e7"
+      },
+      "start": 30.06,
+      "duration": 4.226,
+      "overlay": [],
+      "frames": 102,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e8"
+      },
+      "start": 34.286,
+      "duration": 4.791,
+      "overlay": [],
+      "frames": 116,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e9"
+      },
+      "start": 39.077,
+      "duration": 5.095,
+      "overlay": [],
+      "frames": 123,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e10"
+      },
+      "start": 44.172,
+      "duration": 4.528,
+      "overlay": [],
+      "frames": 110,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "e11"
+      },
+      "start": 48.7,
+      "duration": 5.715,
+      "overlay": [],
+      "frames": 138,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr08",
+        "scene": "fin"
+      },
+      "start": 54.415,
+      "duration": 6.671,
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA TU RESPUESTA",
+          "color": "gold",
+          "at": 2.0
+        }
+      ],
+      "frames": 161,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Has",
+      "start": 0.25,
+      "end": 0.3
+    },
+    {
+      "text": "visto",
+      "start": 0.25,
+      "end": 0.3
+    },
+    {
+      "text": "en",
+      "start": 0.25,
+      "end": 0.312
+    },
+    {
+      "text": "la",
+      "start": 0.312,
+      "end": 0.384
+    },
+    {
+      "text": "pantalla",
+      "start": 0.384,
+      "end": 0.6
+    },
+    {
+      "text": "del",
+      "start": 0.6,
+      "end": 0.696
+    },
+    {
+      "text": "avión",
+      "start": 0.696,
+      "end": 0.84
+    },
+    {
+      "text": "que",
+      "start": 0.84,
+      "end": 0.936
+    },
+    {
+      "text": "tu",
+      "start": 0.936,
+      "end": 1.008
+    },
+    {
+      "text": "vuelo",
+      "start": 1.008,
+      "end": 1.152
+    },
+    {
+      "text": "curva",
+      "start": 1.152,
+      "end": 1.296
+    },
+    {
+      "text": "hacia",
+      "start": 1.296,
+      "end": 1.44
+    },
+    {
+      "text": "el",
+      "start": 1.44,
+      "end": 1.512
+    },
+    {
+      "text": "Polo",
+      "start": 1.512,
+      "end": 1.632
+    },
+    {
+      "text": "Norte.",
+      "start": 1.632,
+      "end": 1.8
+    },
+    {
+      "text": "En",
+      "start": 3.861,
+      "end": 3.911
+    },
+    {
+      "text": "el",
+      "start": 3.861,
+      "end": 4.1
+    },
+    {
+      "text": "mapa",
+      "start": 4.1,
+      "end": 4.24
+    },
+    {
+      "text": "plano",
+      "start": 4.24,
+      "end": 4.56
+    },
+    {
+      "text": "del",
+      "start": 4.56,
+      "end": 4.74
+    },
+    {
+      "text": "asiento",
+      "start": 4.74,
+      "end": 5.08
+    },
+    {
+      "text": "parece",
+      "start": 5.08,
+      "end": 5.4
+    },
+    {
+      "text": "un",
+      "start": 5.4,
+      "end": 5.68
+    },
+    {
+      "text": "rodeo",
+      "start": 5.68,
+      "end": 6.02
+    },
+    {
+      "text": "absurdo",
+      "start": 6.02,
+      "end": 6.42
+    },
+    {
+      "text": "que",
+      "start": 6.42,
+      "end": 6.56
+    },
+    {
+      "text": "desperdicia",
+      "start": 6.56,
+      "end": 7.12
+    },
+    {
+      "text": "combustible.",
+      "start": 7.12,
+      "end": 7.78
+    },
+    {
+      "text": "El",
+      "start": 8.159,
+      "end": 8.3
+    },
+    {
+      "text": "engaño",
+      "start": 8.3,
+      "end": 8.6
+    },
+    {
+      "text": "viene",
+      "start": 8.6,
+      "end": 8.8
+    },
+    {
+      "text": "de",
+      "start": 8.8,
+      "end": 8.98
+    },
+    {
+      "text": "aplanar",
+      "start": 8.98,
+      "end": 9.32
+    },
+    {
+      "text": "un",
+      "start": 9.32,
+      "end": 9.42
+    },
+    {
+      "text": "planeta",
+      "start": 9.42,
+      "end": 9.7
+    },
+    {
+      "text": "esférico",
+      "start": 9.7,
+      "end": 10.26
+    },
+    {
+      "text": "sobre",
+      "start": 10.26,
+      "end": 10.56
+    },
+    {
+      "text": "una",
+      "start": 10.56,
+      "end": 10.78
+    },
+    {
+      "text": "hoja",
+      "start": 10.78,
+      "end": 11.0
+    },
+    {
+      "text": "rectangular.",
+      "start": 11.0,
+      "end": 11.48
+    },
+    {
+      "text": "Casi",
+      "start": 12.04,
+      "end": 12.22
+    },
+    {
+      "text": "todos",
+      "start": 12.22,
+      "end": 12.58
+    },
+    {
+      "text": "los",
+      "start": 12.58,
+      "end": 12.68
+    },
+    {
+      "text": "mapas",
+      "start": 12.68,
+      "end": 13.02
+    },
+    {
+      "text": "escolares",
+      "start": 13.02,
+      "end": 13.5
+    },
+    {
+      "text": "usan",
+      "start": 13.5,
+      "end": 13.84
+    },
+    {
+      "text": "la",
+      "start": 13.84,
+      "end": 13.96
+    },
+    {
+      "text": "proyección",
+      "start": 13.96,
+      "end": 14.34
+    },
+    {
+      "text": "de",
+      "start": 14.34,
+      "end": 14.52
+    },
+    {
+      "text": "Mercator",
+      "start": 14.52,
+      "end": 14.9
+    },
+    {
+      "text": "diseñada",
+      "start": 14.9,
+      "end": 15.4
+    },
+    {
+      "text": "en",
+      "start": 15.4,
+      "end": 15.52
+    },
+    {
+      "text": "1569.",
+      "start": 15.52,
+      "end": 16.7
+    },
+    {
+      "text": "Para",
+      "start": 17.3,
+      "end": 17.42
+    },
+    {
+      "text": "conservar",
+      "start": 17.42,
+      "end": 17.9
+    },
+    {
+      "text": "los",
+      "start": 17.9,
+      "end": 18.08
+    },
+    {
+      "text": "ángulos",
+      "start": 18.08,
+      "end": 18.34
+    },
+    {
+      "text": "de",
+      "start": 18.34,
+      "end": 18.54
+    },
+    {
+      "text": "brújula,",
+      "start": 18.54,
+      "end": 18.98
+    },
+    {
+      "text": "ese",
+      "start": 19.32,
+      "end": 19.46
+    },
+    {
+      "text": "mapa",
+      "start": 19.46,
+      "end": 19.68
+    },
+    {
+      "text": "estira",
+      "start": 19.68,
+      "end": 20.02
+    },
+    {
+      "text": "brutalmente",
+      "start": 20.02,
+      "end": 20.54
+    },
+    {
+      "text": "las",
+      "start": 20.54,
+      "end": 20.8
+    },
+    {
+      "text": "zonas",
+      "start": 20.8,
+      "end": 21.04
+    },
+    {
+      "text": "polares.",
+      "start": 21.04,
+      "end": 21.44
+    },
+    {
+      "text": "Por",
+      "start": 21.956,
+      "end": 22.1
+    },
+    {
+      "text": "eso",
+      "start": 22.1,
+      "end": 22.24
+    },
+    {
+      "text": "Groenlandia",
+      "start": 22.24,
+      "end": 22.8
+    },
+    {
+      "text": "parece",
+      "start": 22.8,
+      "end": 23.02
+    },
+    {
+      "text": "gigante,",
+      "start": 23.02,
+      "end": 23.62
+    },
+    {
+      "text": "aunque",
+      "start": 23.9,
+      "end": 24.06
+    },
+    {
+      "text": "África",
+      "start": 24.06,
+      "end": 24.42
+    },
+    {
+      "text": "es",
+      "start": 24.42,
+      "end": 24.66
+    },
+    {
+      "text": "14",
+      "start": 24.66,
+      "end": 24.92
+    },
+    {
+      "text": "veces",
+      "start": 24.92,
+      "end": 25.32
+    },
+    {
+      "text": "más",
+      "start": 25.32,
+      "end": 25.56
+    },
+    {
+      "text": "grande.",
+      "start": 25.56,
+      "end": 25.96
+    },
+    {
+      "text": "Si",
+      "start": 26.384,
+      "end": 26.56
+    },
+    {
+      "text": "tensas",
+      "start": 26.56,
+      "end": 26.94
+    },
+    {
+      "text": "un",
+      "start": 26.94,
+      "end": 27.1
+    },
+    {
+      "text": "hilo",
+      "start": 27.1,
+      "end": 27.24
+    },
+    {
+      "text": "entre",
+      "start": 27.24,
+      "end": 27.46
+    },
+    {
+      "text": "América",
+      "start": 27.46,
+      "end": 27.76
+    },
+    {
+      "text": "y",
+      "start": 27.76,
+      "end": 28.0
+    },
+    {
+      "text": "Europa",
+      "start": 28.0,
+      "end": 28.24
+    },
+    {
+      "text": "sobre",
+      "start": 28.24,
+      "end": 28.6
+    },
+    {
+      "text": "un",
+      "start": 28.6,
+      "end": 28.78
+    },
+    {
+      "text": "globo",
+      "start": 28.78,
+      "end": 29.0
+    },
+    {
+      "text": "terráqueo",
+      "start": 29.0,
+      "end": 29.48
+    },
+    {
+      "text": "real.",
+      "start": 29.48,
+      "end": 29.74
+    },
+    {
+      "text": "El",
+      "start": 30.21,
+      "end": 30.36
+    },
+    {
+      "text": "hilo",
+      "start": 30.36,
+      "end": 30.48
+    },
+    {
+      "text": "se",
+      "start": 30.48,
+      "end": 30.66
+    },
+    {
+      "text": "inclina",
+      "start": 30.66,
+      "end": 31.02
+    },
+    {
+      "text": "solo",
+      "start": 31.02,
+      "end": 31.24
+    },
+    {
+      "text": "hacia",
+      "start": 31.24,
+      "end": 31.46
+    },
+    {
+      "text": "el",
+      "start": 31.46,
+      "end": 31.62
+    },
+    {
+      "text": "Ártico:",
+      "start": 31.62,
+      "end": 31.94
+    },
+    {
+      "text": "ese",
+      "start": 32.28,
+      "end": 32.46
+    },
+    {
+      "text": "atajo",
+      "start": 32.46,
+      "end": 32.74
+    },
+    {
+      "text": "se",
+      "start": 32.74,
+      "end": 32.94
+    },
+    {
+      "text": "llama",
+      "start": 32.94,
+      "end": 33.14
+    },
+    {
+      "text": "círculo",
+      "start": 33.14,
+      "end": 33.56
+    },
+    {
+      "text": "máximo.",
+      "start": 33.56,
+      "end": 33.94
+    },
+    {
+      "text": "Seguir",
+      "start": 34.52,
+      "end": 34.8
+    },
+    {
+      "text": "la",
+      "start": 34.8,
+      "end": 34.92
+    },
+    {
+      "text": "línea",
+      "start": 34.92,
+      "end": 35.12
+    },
+    {
+      "text": "recta",
+      "start": 35.12,
+      "end": 35.52
+    },
+    {
+      "text": "del",
+      "start": 35.52,
+      "end": 35.66
+    },
+    {
+      "text": "mapa",
+      "start": 35.66,
+      "end": 35.82
+    },
+    {
+      "text": "plano",
+      "start": 35.82,
+      "end": 36.24
+    },
+    {
+      "text": "obligaría",
+      "start": 36.24,
+      "end": 36.72
+    },
+    {
+      "text": "a",
+      "start": 36.72,
+      "end": 36.9
+    },
+    {
+      "text": "recorrer",
+      "start": 36.9,
+      "end": 37.2
+    },
+    {
+      "text": "cientos",
+      "start": 37.2,
+      "end": 37.54
+    },
+    {
+      "text": "de",
+      "start": 37.54,
+      "end": 37.72
+    },
+    {
+      "text": "kilómetros",
+      "start": 37.72,
+      "end": 38.16
+    },
+    {
+      "text": "extra.",
+      "start": 38.16,
+      "end": 38.58
+    },
+    {
+      "text": "Volar",
+      "start": 39.3,
+      "end": 39.52
+    },
+    {
+      "text": "sobre",
+      "start": 39.52,
+      "end": 39.74
+    },
+    {
+      "text": "latitudes",
+      "start": 39.74,
+      "end": 40.16
+    },
+    {
+      "text": "altas",
+      "start": 40.16,
+      "end": 40.58
+    },
+    {
+      "text": "acorta",
+      "start": 40.58,
+      "end": 40.88
+    },
+    {
+      "text": "la",
+      "start": 40.88,
+      "end": 41.08
+    },
+    {
+      "text": "distancia,",
+      "start": 41.08,
+      "end": 41.6
+    },
+    {
+      "text": "reduce",
+      "start": 41.96,
+      "end": 42.16
+    },
+    {
+      "text": "horas",
+      "start": 42.16,
+      "end": 42.48
+    },
+    {
+      "text": "de",
+      "start": 42.48,
+      "end": 42.62
+    },
+    {
+      "text": "vuelo",
+      "start": 42.62,
+      "end": 42.86
+    },
+    {
+      "text": "y",
+      "start": 42.86,
+      "end": 43.0
+    },
+    {
+      "text": "ahorra",
+      "start": 43.0,
+      "end": 43.26
+    },
+    {
+      "text": "combustible.",
+      "start": 43.26,
+      "end": 43.9
+    },
+    {
+      "text": "Los",
+      "start": 44.36,
+      "end": 44.5
+    },
+    {
+      "text": "pilotos",
+      "start": 44.5,
+      "end": 44.88
+    },
+    {
+      "text": "además",
+      "start": 44.88,
+      "end": 45.14
+    },
+    {
+      "text": "ajustan",
+      "start": 45.14,
+      "end": 45.66
+    },
+    {
+      "text": "ese",
+      "start": 45.66,
+      "end": 45.9
+    },
+    {
+      "text": "arco",
+      "start": 45.9,
+      "end": 46.12
+    },
+    {
+      "text": "cada",
+      "start": 46.12,
+      "end": 46.36
+    },
+    {
+      "text": "día",
+      "start": 46.36,
+      "end": 46.54
+    },
+    {
+      "text": "aprovechando",
+      "start": 46.54,
+      "end": 47.1
+    },
+    {
+      "text": "las",
+      "start": 47.1,
+      "end": 47.3
+    },
+    {
+      "text": "corrientes",
+      "start": 47.3,
+      "end": 47.68
+    },
+    {
+      "text": "en",
+      "start": 47.68,
+      "end": 47.92
+    },
+    {
+      "text": "chorro.",
+      "start": 47.92,
+      "end": 48.28
+    },
+    {
+      "text": "El",
+      "start": 48.86,
+      "end": 48.98
+    },
+    {
+      "text": "avión",
+      "start": 48.98,
+      "end": 49.22
+    },
+    {
+      "text": "no",
+      "start": 49.22,
+      "end": 49.38
+    },
+    {
+      "text": "está",
+      "start": 49.38,
+      "end": 49.6
+    },
+    {
+      "text": "dando",
+      "start": 49.6,
+      "end": 49.82
+    },
+    {
+      "text": "rodeos:",
+      "start": 49.82,
+      "end": 50.26
+    },
+    {
+      "text": "está",
+      "start": 50.64,
+      "end": 50.86
+    },
+    {
+      "text": "siguiendo",
+      "start": 50.86,
+      "end": 51.26
+    },
+    {
+      "text": "la",
+      "start": 51.26,
+      "end": 51.38
+    },
+    {
+      "text": "línea",
+      "start": 51.38,
+      "end": 51.58
+    },
+    {
+      "text": "más",
+      "start": 51.58,
+      "end": 51.84
+    },
+    {
+      "text": "corta",
+      "start": 51.84,
+      "end": 52.16
+    },
+    {
+      "text": "de",
+      "start": 52.16,
+      "end": 52.24
+    },
+    {
+      "text": "la",
+      "start": 52.24,
+      "end": 52.36
+    },
+    {
+      "text": "Tierra.",
+      "start": 52.36,
+      "end": 52.62
+    },
+    {
+      "text": "Guárdalo.",
+      "start": 53.64,
+      "end": 54.16
+    },
+    {
+      "text": "Sé",
+      "start": 54.66,
+      "end": 54.77
+    },
+    {
+      "text": "honesto:",
+      "start": 54.77,
+      "end": 55.1
+    },
+    {
+      "text": "¿tú",
+      "start": 55.48,
+      "end": 55.56
+    },
+    {
+      "text": "también",
+      "start": 55.56,
+      "end": 55.82
+    },
+    {
+      "text": "creías",
+      "start": 55.82,
+      "end": 56.2
+    },
+    {
+      "text": "que",
+      "start": 56.2,
+      "end": 56.4
+    },
+    {
+      "text": "el",
+      "start": 56.4,
+      "end": 56.5
+    },
+    {
+      "text": "avión",
+      "start": 56.5,
+      "end": 56.68
+    },
+    {
+      "text": "daba",
+      "start": 56.68,
+      "end": 56.94
+    },
+    {
+      "text": "un",
+      "start": 56.94,
+      "end": 57.06
+    },
+    {
+      "text": "rodeo?",
+      "start": 57.06,
+      "end": 57.46
+    },
+    {
+      "text": "Te",
+      "start": 58.44,
+      "end": 58.6
+    },
+    {
+      "text": "leo",
+      "start": 58.6,
+      "end": 58.8
+    },
+    {
+      "text": "en",
+      "start": 58.8,
+      "end": 58.92
+    },
+    {
+      "text": "los",
+      "start": 58.92,
+      "end": 59.0
+    },
+    {
+      "text": "comentarios.",
+      "start": 59.0,
+      "end": 59.52
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}

@@ -1,0 +1,366 @@
+{
+  "topic": "Por qué los aviones curvan hacia el Polo Norte en lugar de ir recto en el mapa",
+  "topic_id": "cr08",
+  "category": "aviacion",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Por qué tu vuelo curva hacia el Polo Norte en el mapa",
+  "caption": "¿Tú también creías que era un rodeo?\n\n✈️ Cuéntame tu vuelo más largo\n\nNo es un desvío: la línea recta del mapa plano es en realidad mucho más larga 🌍✈️",
+  "hashtags": [
+    "#aviacion",
+    "#geografia",
+    "#mapas",
+    "#aviones",
+    "#curiosidades"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "arctic_cobalt",
+    "name": "Arctic Cobalt",
+    "bgTop": "#0b193d",
+    "bgBottom": "#1e3a8a",
+    "surface": "#122554",
+    "gridColor": "rgba(147,197,253,0.32)",
+    "glowColor": "rgba(56,189,248,0.22)",
+    "cubeColors": [
+      "#FDE047",
+      "#34D399",
+      "#FB7185",
+      "#60A5FA"
+    ],
+    "accent": "#FDE047",
+    "win": "#34D399",
+    "lose": "#FB7185",
+    "neutral": "#60A5FA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#071029",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FDE047",
+    "subtitleBg": "rgba(7,16,41,0.52)",
+    "subtitleStyle": "sharp",
+    "transition": "slide"
+  },
+  "facts": [
+    {
+      "claim": "La proyección de Mercator fue creada en 1569 y estira las regiones polares al proyectar una esfera en un rectángulo",
+      "value": "1569",
+      "source_url": "https://www.britannica.com/science/Mercator-projection"
+    },
+    {
+      "claim": "En el mapa Mercator Groenlandia parece similar a África, aunque África es 14 veces más grande",
+      "value": "14 veces",
+      "source_url": "https://www.britannica.com/science/Mercator-projection"
+    },
+    {
+      "claim": "La ruta más corta sobre una esfera se llama círculo máximo (ortodrómica) y al dibujarla en mapa plano se ve curvada hacia el polo",
+      "value": "círculo máximo",
+      "source_url": "https://www.britannica.com/science/great-circle"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DESVÍO ILUSORIO",
+      "narration": "Has visto en la pantalla del avión que tu vuelo curva hacia el Polo Norte.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el desvío ilusorio",
+      "visual_tags": [
+        "ruta",
+        "mapa",
+        "avion",
+        "aviacion"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ILUSIÓN DEL MAPA"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 3.331,
+      "start": 0.0,
+      "duration": 3.711
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PARECE MÁS LARGO",
+      "narration": "En el mapa plano del asiento parece un rodeo absurdo que desperdicia combustible.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for parece más largo",
+      "visual_tags": [
+        "pantalla",
+        "curva",
+        "duda",
+        "aviacion"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 3.861,
+      "audio_dur": 4.018,
+      "start": 3.711,
+      "duration": 4.298
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CULPA ES DEL MAPA",
+      "narration": "El engaño viene de aplanar un planeta esférico sobre una hoja rectangular.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la culpa es del mapa",
+      "visual_tags": [
+        "globo",
+        "tierra",
+        "geometria",
+        "aviacion"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 8.159,
+      "audio_dur": 3.584,
+      "start": 8.009,
+      "duration": 3.864
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PROYECCIÓN DE 1569",
+      "narration": "Casi todos los mapas escolares usan la proyección de Mercator diseñada en 1569.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for proyección de 1569",
+      "visual_tags": [
+        "mapa",
+        "1569",
+        "historia",
+        "aviacion"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1569"
+      },
+      "data": {},
+      "audio_start": 12.023,
+      "audio_dur": 4.977,
+      "start": 11.873,
+      "duration": 5.257
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "POLOS ESTIRADOS",
+      "narration": "Para conservar los ángulos de brújula, ese mapa estira brutalmente las zonas polares.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for polos estirados",
+      "visual_tags": [
+        "brujula",
+        "polo",
+        "geografia",
+        "aviacion"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 17.28,
+      "audio_dur": 4.396,
+      "start": 17.13,
+      "duration": 4.676
+    },
+    {
+      "id": "s6",
+      "visual_mode": "full_chart",
+      "headline": "DISTORSIÓN EXTREMA",
+      "narration": "Por eso Groenlandia parece gigante, aunque África es 14 veces más grande.",
+      "sfx": "impact",
+      "type": "stat",
+      "data": {
+        "value": 14.0,
+        "prefix": "",
+        "suffix": "x",
+        "decimals": 0,
+        "label": "veces mayor África",
+        "raw": false
+      },
+      "audio_start": 21.956,
+      "audio_dur": 4.148,
+      "start": 21.806,
+      "duration": 4.428
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRUEBA CON UN HILO",
+      "narration": "Si tensas un hilo entre América y Europa sobre un globo terráqueo real.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for prueba con un hilo",
+      "visual_tags": [
+        "globo",
+        "hilo",
+        "arco",
+        "aviacion"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 26.384,
+      "audio_dur": 3.546,
+      "start": 26.234,
+      "duration": 3.826
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CÍRCULO MÁXIMO",
+      "narration": "El hilo se inclina solo hacia el Ártico: ese atajo se llama círculo máximo.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for círculo máximo",
+      "visual_tags": [
+        "artico",
+        "orbita",
+        "geometria",
+        "aviacion"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 30.21,
+      "audio_dur": 3.946,
+      "start": 30.06,
+      "duration": 4.226
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LÍNEA RECTA ENGAÑOSA",
+      "narration": "Seguir la línea recta del mapa plano obligaría a recorrer cientos de kilómetros extra.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for línea recta engañosa",
+      "visual_tags": [
+        "combustible",
+        "distancia",
+        "avion",
+        "aviacion"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 34.436,
+      "audio_dur": 4.341,
+      "start": 34.286,
+      "duration": 4.791
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AHORRO REAL",
+      "narration": "Volar sobre latitudes altas acorta la distancia, reduce horas de vuelo y ahorra combustible.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for ahorro real",
+      "visual_tags": [
+        "eficiencia",
+        "reloj",
+        "vuelo",
+        "aviacion"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 39.227,
+      "audio_dur": 4.815,
+      "start": 39.077,
+      "duration": 5.095
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "VIENTOS DE ALTURA",
+      "narration": "Los pilotos además ajustan ese arco cada día aprovechando las corrientes en chorro.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for vientos de altura",
+      "visual_tags": [
+        "viento",
+        "atmosfera",
+        "aviacion",
+        "navegacion"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 44.322,
+      "audio_dur": 4.078,
+      "start": 44.172,
+      "duration": 4.528
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "El avión no está dando rodeos: está siguiendo la línea más corta de la Tierra. Guárdalo.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "globo",
+        "curiosidades",
+        "aviacion"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "data": {},
+      "audio_start": 48.85,
+      "audio_dur": 5.435,
+      "start": 48.7,
+      "duration": 5.715
+    },
+    {
+      "narration": "Sé honesto: ¿tú también creías que el avión daba un rodeo? Te leo en los comentarios.",
+      "headline": "¿Tú también creías que era un rodeo?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 54.565,
+      "audio_dur": 5.321,
+      "start": 54.415,
+      "duration": 6.671
+    }
+  ],
+  "cta_question": "¿Tú también creías que era un rodeo?",
+  "tts_engine": "edge-tts",
+  "duration": 61.09
+}
