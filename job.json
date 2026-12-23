@@ -1,0 +1,1016 @@
+{
+  "id": "nf25",
+  "title": "Efecto látigo: por qué una pequeña duda vacía los estantes",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Qué viste agotarse?",
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.296,
+      "overlay": [],
+      "frames": 104,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e1"
+      },
+      "start": 4.296,
+      "duration": 4.12,
+      "overlay": [],
+      "frames": 100,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e2"
+      },
+      "start": 8.416,
+      "duration": 4.47,
+      "overlay": [],
+      "frames": 108,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e3"
+      },
+      "start": 12.886,
+      "duration": 5.373,
+      "overlay": [],
+      "frames": 130,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e4"
+      },
+      "start": 18.259,
+      "duration": 5.344,
+      "overlay": [],
+      "frames": 129,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e5"
+      },
+      "start": 23.603,
+      "duration": 4.169,
+      "overlay": [],
+      "frames": 101,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e6"
+      },
+      "start": 27.772,
+      "duration": 6.17,
+      "overlay": [],
+      "frames": 149,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e7"
+      },
+      "start": 33.942,
+      "duration": 4.452,
+      "overlay": [],
+      "frames": 108,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e8"
+      },
+      "start": 38.394,
+      "duration": 5.132,
+      "overlay": [],
+      "frames": 124,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e9"
+      },
+      "start": 43.526,
+      "duration": 4.792,
+      "overlay": [],
+      "frames": 116,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e10"
+      },
+      "start": 48.318,
+      "duration": 4.247,
+      "overlay": [],
+      "frames": 103,
+      "sfx": "riser"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "e11"
+      },
+      "start": 52.565,
+      "duration": 5.716,
+      "overlay": [],
+      "frames": 138,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25",
+        "scene": "fin"
+      },
+      "start": 58.281,
+      "duration": 6.135,
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA TU RESPUESTA",
+          "color": "gold",
+          "at": 2.0
+        }
+      ],
+      "frames": 148,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "¿Por",
+      "start": 0.25,
+      "end": 0.483
+    },
+    {
+      "text": "qué",
+      "start": 0.483,
+      "end": 0.67
+    },
+    {
+      "text": "un",
+      "start": 0.67,
+      "end": 0.809
+    },
+    {
+      "text": "leve",
+      "start": 0.809,
+      "end": 1.043
+    },
+    {
+      "text": "repunte",
+      "start": 1.043,
+      "end": 1.415
+    },
+    {
+      "text": "de",
+      "start": 1.415,
+      "end": 1.555
+    },
+    {
+      "text": "compras",
+      "start": 1.555,
+      "end": 1.928
+    },
+    {
+      "text": "termina",
+      "start": 1.928,
+      "end": 2.301
+    },
+    {
+      "text": "causando",
+      "start": 2.301,
+      "end": 2.721
+    },
+    {
+      "text": "escasez",
+      "start": 2.721,
+      "end": 3.094
+    },
+    {
+      "text": "mundial",
+      "start": 3.094,
+      "end": 3.467
+    },
+    {
+      "text": "meses",
+      "start": 3.467,
+      "end": 3.746
+    },
+    {
+      "text": "después?",
+      "start": 3.746,
+      "end": 4.166
+    },
+    {
+      "text": "Ejecutivos",
+      "start": 4.446,
+      "end": 4.967
+    },
+    {
+      "text": "de",
+      "start": 4.967,
+      "end": 5.11
+    },
+    {
+      "text": "Procter",
+      "start": 5.11,
+      "end": 5.489
+    },
+    {
+      "text": "&",
+      "start": 5.489,
+      "end": 5.584
+    },
+    {
+      "text": "Gamble",
+      "start": 5.584,
+      "end": 5.916
+    },
+    {
+      "text": "notaron",
+      "start": 5.916,
+      "end": 6.295
+    },
+    {
+      "text": "algo",
+      "start": 6.295,
+      "end": 6.532
+    },
+    {
+      "text": "extraño",
+      "start": 6.532,
+      "end": 6.911
+    },
+    {
+      "text": "al",
+      "start": 6.911,
+      "end": 7.053
+    },
+    {
+      "text": "estudiar",
+      "start": 7.053,
+      "end": 7.48
+    },
+    {
+      "text": "pañales",
+      "start": 7.48,
+      "end": 7.859
+    },
+    {
+      "text": "Pampers.",
+      "start": 7.859,
+      "end": 8.286
+    },
+    {
+      "text": "Los",
+      "start": 8.566,
+      "end": 8.77
+    },
+    {
+      "text": "bebés",
+      "start": 8.77,
+      "end": 9.077
+    },
+    {
+      "text": "usaban",
+      "start": 9.077,
+      "end": 9.435
+    },
+    {
+      "text": "pañales",
+      "start": 9.435,
+      "end": 9.843
+    },
+    {
+      "text": "a",
+      "start": 9.843,
+      "end": 9.946
+    },
+    {
+      "text": "un",
+      "start": 9.946,
+      "end": 10.099
+    },
+    {
+      "text": "ritmo",
+      "start": 10.099,
+      "end": 10.406
+    },
+    {
+      "text": "casi",
+      "start": 10.406,
+      "end": 10.661
+    },
+    {
+      "text": "constante",
+      "start": 10.661,
+      "end": 11.172
+    },
+    {
+      "text": "semana",
+      "start": 11.172,
+      "end": 11.53
+    },
+    {
+      "text": "tras",
+      "start": 11.53,
+      "end": 11.785
+    },
+    {
+      "text": "semana",
+      "start": 11.785,
+      "end": 12.143
+    },
+    {
+      "text": "en",
+      "start": 12.143,
+      "end": 12.296
+    },
+    {
+      "text": "tiendas.",
+      "start": 12.296,
+      "end": 12.756
+    },
+    {
+      "text": "Sin",
+      "start": 13.036,
+      "end": 13.25
+    },
+    {
+      "text": "embargo,",
+      "start": 13.25,
+      "end": 13.733
+    },
+    {
+      "text": "al",
+      "start": 13.733,
+      "end": 13.894
+    },
+    {
+      "text": "subir",
+      "start": 13.894,
+      "end": 14.215
+    },
+    {
+      "text": "hacia",
+      "start": 14.215,
+      "end": 14.537
+    },
+    {
+      "text": "distribuidores",
+      "start": 14.537,
+      "end": 15.341
+    },
+    {
+      "text": "y",
+      "start": 15.341,
+      "end": 15.448
+    },
+    {
+      "text": "proveedores,",
+      "start": 15.448,
+      "end": 16.145
+    },
+    {
+      "text": "los",
+      "start": 16.145,
+      "end": 16.36
+    },
+    {
+      "text": "pedidos",
+      "start": 16.36,
+      "end": 16.789
+    },
+    {
+      "text": "oscilaban",
+      "start": 16.789,
+      "end": 17.325
+    },
+    {
+      "text": "violentamente.",
+      "start": 17.325,
+      "end": 18.129
+    },
+    {
+      "text": "Jay",
+      "start": 18.409,
+      "end": 18.665
+    },
+    {
+      "text": "Forrester",
+      "start": 18.665,
+      "end": 19.306
+    },
+    {
+      "text": "en",
+      "start": 19.306,
+      "end": 19.499
+    },
+    {
+      "text": "el",
+      "start": 19.499,
+      "end": 19.691
+    },
+    {
+      "text": "MIT",
+      "start": 19.691,
+      "end": 19.947
+    },
+    {
+      "text": "ya",
+      "start": 19.947,
+      "end": 20.14
+    },
+    {
+      "text": "había",
+      "start": 20.14,
+      "end": 20.524
+    },
+    {
+      "text": "simulado",
+      "start": 20.524,
+      "end": 21.101
+    },
+    {
+      "text": "esa",
+      "start": 21.101,
+      "end": 21.358
+    },
+    {
+      "text": "amplificación",
+      "start": 21.358,
+      "end": 22.255
+    },
+    {
+      "text": "en",
+      "start": 22.255,
+      "end": 22.447
+    },
+    {
+      "text": "cadena",
+      "start": 22.447,
+      "end": 22.896
+    },
+    {
+      "text": "en",
+      "start": 22.896,
+      "end": 23.088
+    },
+    {
+      "text": "1958.",
+      "start": 23.088,
+      "end": 23.473
+    },
+    {
+      "text": "Igual",
+      "start": 23.753,
+      "end": 24.034
+    },
+    {
+      "text": "que",
+      "start": 24.034,
+      "end": 24.222
+    },
+    {
+      "text": "un",
+      "start": 24.222,
+      "end": 24.362
+    },
+    {
+      "text": "leve",
+      "start": 24.362,
+      "end": 24.596
+    },
+    {
+      "text": "giro",
+      "start": 24.596,
+      "end": 24.831
+    },
+    {
+      "text": "de",
+      "start": 24.831,
+      "end": 24.971
+    },
+    {
+      "text": "muñeca",
+      "start": 24.971,
+      "end": 25.299
+    },
+    {
+      "text": "produce",
+      "start": 25.299,
+      "end": 25.674
+    },
+    {
+      "text": "un",
+      "start": 25.674,
+      "end": 25.815
+    },
+    {
+      "text": "chasquido",
+      "start": 25.815,
+      "end": 26.283
+    },
+    {
+      "text": "gigante",
+      "start": 26.283,
+      "end": 26.658
+    },
+    {
+      "text": "al",
+      "start": 26.658,
+      "end": 26.799
+    },
+    {
+      "text": "final",
+      "start": 26.799,
+      "end": 27.08
+    },
+    {
+      "text": "del",
+      "start": 27.08,
+      "end": 27.267
+    },
+    {
+      "text": "látigo.",
+      "start": 27.267,
+      "end": 27.642
+    },
+    {
+      "text": "En",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "1997,",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "el",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "investigador",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "Hau",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "Lee",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "demostró",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "4",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "mecanismos",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "que",
+      "start": 32.585,
+      "end": 32.635
+    },
+    {
+      "text": "disparan",
+      "start": 32.585,
+      "end": 32.9
+    },
+    {
+      "text": "esa",
+      "start": 32.9,
+      "end": 33.12
+    },
+    {
+      "text": "distorsión.",
+      "start": 33.12,
+      "end": 33.7
+    },
+    {
+      "text": "Cada",
+      "start": 34.092,
+      "end": 34.26
+    },
+    {
+      "text": "eslabón",
+      "start": 34.26,
+      "end": 34.66
+    },
+    {
+      "text": "actualiza",
+      "start": 34.66,
+      "end": 35.14
+    },
+    {
+      "text": "pronósticos",
+      "start": 35.14,
+      "end": 35.7
+    },
+    {
+      "text": "con",
+      "start": 35.7,
+      "end": 35.96
+    },
+    {
+      "text": "retraso",
+      "start": 35.96,
+      "end": 36.44
+    },
+    {
+      "text": "y",
+      "start": 36.44,
+      "end": 36.56
+    },
+    {
+      "text": "pide",
+      "start": 36.56,
+      "end": 36.78
+    },
+    {
+      "text": "inventario",
+      "start": 36.78,
+      "end": 37.3
+    },
+    {
+      "text": "extra",
+      "start": 37.3,
+      "end": 37.6
+    },
+    {
+      "text": "por",
+      "start": 37.6,
+      "end": 37.8
+    },
+    {
+      "text": "miedo.",
+      "start": 37.8,
+      "end": 38.02
+    },
+    {
+      "text": "Además,",
+      "start": 38.6,
+      "end": 38.92
+    },
+    {
+      "text": "agrupar",
+      "start": 39.24,
+      "end": 39.56
+    },
+    {
+      "text": "compras",
+      "start": 39.56,
+      "end": 39.94
+    },
+    {
+      "text": "por",
+      "start": 39.94,
+      "end": 40.12
+    },
+    {
+      "text": "lotes",
+      "start": 40.12,
+      "end": 40.44
+    },
+    {
+      "text": "y",
+      "start": 40.44,
+      "end": 40.58
+    },
+    {
+      "text": "promociones",
+      "start": 40.58,
+      "end": 41.02
+    },
+    {
+      "text": "temporales",
+      "start": 41.02,
+      "end": 41.56
+    },
+    {
+      "text": "exagera",
+      "start": 41.56,
+      "end": 42.14
+    },
+    {
+      "text": "las",
+      "start": 42.14,
+      "end": 42.28
+    },
+    {
+      "text": "señales",
+      "start": 42.28,
+      "end": 42.6
+    },
+    {
+      "text": "reales.",
+      "start": 42.6,
+      "end": 43.16
+    },
+    {
+      "text": "Cuando",
+      "start": 43.68,
+      "end": 43.86
+    },
+    {
+      "text": "falta",
+      "start": 43.86,
+      "end": 44.16
+    },
+    {
+      "text": "producto,",
+      "start": 44.16,
+      "end": 44.5
+    },
+    {
+      "text": "todos",
+      "start": 44.98,
+      "end": 45.14
+    },
+    {
+      "text": "piden",
+      "start": 45.14,
+      "end": 45.46
+    },
+    {
+      "text": "el",
+      "start": 45.46,
+      "end": 45.62
+    },
+    {
+      "text": "doble",
+      "start": 45.62,
+      "end": 45.84
+    },
+    {
+      "text": "para",
+      "start": 45.84,
+      "end": 46.02
+    },
+    {
+      "text": "asegurar",
+      "start": 46.02,
+      "end": 46.38
+    },
+    {
+      "text": "cuota",
+      "start": 46.38,
+      "end": 46.78
+    },
+    {
+      "text": "y",
+      "start": 46.78,
+      "end": 46.88
+    },
+    {
+      "text": "saturan",
+      "start": 46.88,
+      "end": 47.2
+    },
+    {
+      "text": "las",
+      "start": 47.2,
+      "end": 47.36
+    },
+    {
+      "text": "fábricas.",
+      "start": 47.36,
+      "end": 47.86
+    },
+    {
+      "text": "Meses",
+      "start": 48.52,
+      "end": 48.84
+    },
+    {
+      "text": "después",
+      "start": 48.84,
+      "end": 49.08
+    },
+    {
+      "text": "sobran",
+      "start": 49.08,
+      "end": 49.44
+    },
+    {
+      "text": "mercancías",
+      "start": 49.44,
+      "end": 49.94
+    },
+    {
+      "text": "por",
+      "start": 49.94,
+      "end": 50.18
+    },
+    {
+      "text": "todas",
+      "start": 50.18,
+      "end": 50.38
+    },
+    {
+      "text": "partes",
+      "start": 50.38,
+      "end": 50.78
+    },
+    {
+      "text": "y",
+      "start": 50.78,
+      "end": 50.98
+    },
+    {
+      "text": "se",
+      "start": 50.98,
+      "end": 51.08
+    },
+    {
+      "text": "desploman",
+      "start": 51.08,
+      "end": 51.48
+    },
+    {
+      "text": "los",
+      "start": 51.48,
+      "end": 51.64
+    },
+    {
+      "text": "precios.",
+      "start": 51.64,
+      "end": 52.0
+    },
+    {
+      "text": "Sin",
+      "start": 52.78,
+      "end": 52.92
+    },
+    {
+      "text": "datos",
+      "start": 52.92,
+      "end": 53.14
+    },
+    {
+      "text": "compartidos,",
+      "start": 53.14,
+      "end": 53.8
+    },
+    {
+      "text": "el",
+      "start": 54.1,
+      "end": 54.22
+    },
+    {
+      "text": "miedo",
+      "start": 54.22,
+      "end": 54.42
+    },
+    {
+      "text": "amplifica",
+      "start": 54.42,
+      "end": 54.92
+    },
+    {
+      "text": "cada",
+      "start": 54.92,
+      "end": 55.16
+    },
+    {
+      "text": "ruido.",
+      "start": 55.16,
+      "end": 55.48
+    },
+    {
+      "text": "Guárdalo",
+      "start": 56.32,
+      "end": 56.94
+    },
+    {
+      "text": "y",
+      "start": 56.94,
+      "end": 57.06
+    },
+    {
+      "text": "comenta",
+      "start": 57.06,
+      "end": 57.38
+    },
+    {
+      "text": "un",
+      "start": 57.38,
+      "end": 57.54
+    },
+    {
+      "text": "ejemplo.",
+      "start": 57.54,
+      "end": 57.94
+    },
+    {
+      "text": "¿Qué",
+      "start": 58.46,
+      "end": 58.54
+    },
+    {
+      "text": "producto",
+      "start": 58.54,
+      "end": 58.84
+    },
+    {
+      "text": "viste",
+      "start": 58.84,
+      "end": 59.26
+    },
+    {
+      "text": "desaparecer",
+      "start": 59.26,
+      "end": 59.9
+    },
+    {
+      "text": "de",
+      "start": 59.9,
+      "end": 59.98
+    },
+    {
+      "text": "los",
+      "start": 59.98,
+      "end": 60.12
+    },
+    {
+      "text": "estantes?",
+      "start": 60.12,
+      "end": 60.54
+    },
+    {
+      "text": "Te",
+      "start": 61.78,
+      "end": 61.94
+    },
+    {
+      "text": "leo",
+      "start": 61.94,
+      "end": 62.14
+    },
+    {
+      "text": "en",
+      "start": 62.14,
+      "end": 62.24
+    },
+    {
+      "text": "los",
+      "start": 62.24,
+      "end": 62.34
+    },
+    {
+      "text": "comentarios.",
+      "start": 62.34,
+      "end": 62.88
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}

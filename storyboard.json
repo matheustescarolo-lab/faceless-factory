@@ -1,0 +1,367 @@
+{
+  "topic": "El efecto látigo: cómo un pequeño cambio dispara la escasez global",
+  "topic_id": "nf25",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Efecto látigo: por qué una pequeña duda vacía los estantes",
+  "caption": "¿Qué viste agotarse?\n\n🧻 ¿Qué se agotó en tu ciudad?\n\nUn pequeño susto en tiendas se convierte en caos gigante en fábricas 🏭📦",
+  "hashtags": [
+    "#economia",
+    "#negocios",
+    "#logistica",
+    "#mercados",
+    "#datos"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "arctic_cobalt",
+    "name": "Arctic Cobalt",
+    "bgTop": "#0b193d",
+    "bgBottom": "#1e3a8a",
+    "surface": "#122554",
+    "gridColor": "rgba(147,197,253,0.32)",
+    "glowColor": "rgba(56,189,248,0.22)",
+    "cubeColors": [
+      "#FDE047",
+      "#34D399",
+      "#FB7185",
+      "#60A5FA"
+    ],
+    "accent": "#FDE047",
+    "win": "#34D399",
+    "lose": "#FB7185",
+    "neutral": "#60A5FA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#071029",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FDE047",
+    "subtitleBg": "rgba(7,16,41,0.52)",
+    "subtitleStyle": "sharp",
+    "transition": "slide"
+  },
+  "facts": [
+    {
+      "claim": "Jay Forrester del MIT describió la amplificación de la demanda en cadenas de suministro en 1958",
+      "value": "1958",
+      "source_url": "https://mitsloan.mit.edu/"
+    },
+    {
+      "claim": "Ejecutivos de Procter & Gamble acuñaron el nombre efecto látigo al analizar los pedidos de pañales Pampers",
+      "value": "Procter & Gamble / Pampers",
+      "source_url": "https://mitsloan.mit.edu/"
+    },
+    {
+      "claim": "Hau Lee y colegas formalizaron en 1997 las 4 causas operativas del efecto látigo",
+      "value": "1997 y 4 causas",
+      "source_url": "https://mitsloan.mit.edu/"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESTANTES VACÍOS",
+      "narration": "¿Por qué un leve repunte de compras termina causando escasez mundial meses después?",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for estantes vacíos",
+      "visual_tags": [
+        "logistica",
+        "economia",
+        "comercio"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO LÁTIGO"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 3.916,
+      "start": 0.0,
+      "duration": 4.296
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CASO PAÑALES",
+      "narration": "Ejecutivos de Procter & Gamble notaron algo extraño al estudiar pañales Pampers.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el caso pañales",
+      "visual_tags": [
+        "negocios",
+        "analisis",
+        "economia"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 4.446,
+      "audio_dur": 3.84,
+      "start": 4.296,
+      "duration": 4.12
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CONSUMO PLANO",
+      "narration": "Los bebés usaban pañales a un ritmo casi constante semana tras semana en tiendas.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for consumo plano",
+      "visual_tags": [
+        "equilibrio",
+        "datos",
+        "comercio"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 8.566,
+      "audio_dur": 4.19,
+      "start": 8.416,
+      "duration": 4.47
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PERO EN FÁBRICAS",
+      "narration": "Sin embargo, al subir hacia distribuidores y proveedores, los pedidos oscilaban violentamente.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for pero en fábricas",
+      "visual_tags": [
+        "industria",
+        "volatilidad",
+        "logistica"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 13.036,
+      "audio_dur": 5.093,
+      "start": 12.886,
+      "duration": 5.373
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MIT 1958",
+      "narration": "Jay Forrester en el MIT ya había simulado esa amplificación en cadena en 1958.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for mit 1958",
+      "visual_tags": [
+        "historia",
+        "ciencia",
+        "engranajes"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "1958"
+      },
+      "data": {},
+      "audio_start": 18.409,
+      "audio_dur": 5.064,
+      "start": 18.259,
+      "duration": 5.344
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMO UN LÁTIGO",
+      "narration": "Igual que un leve giro de muñeca produce un chasquido gigante al final del látigo.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for como un látigo",
+      "visual_tags": [
+        "onda",
+        "fuerza",
+        "economia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 23.753,
+      "audio_dur": 3.889,
+      "start": 23.603,
+      "duration": 4.169
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "HAU LEE 1997",
+      "narration": "En 1997, el investigador Hau Lee demostró 4 mecanismos que disparan esa distorsión.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for hau lee 1997",
+      "visual_tags": [
+        "datos",
+        "analisis",
+        "negocios"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 4.0,
+        "prefix": "",
+        "suffix": "",
+        "decimals": 0,
+        "label": "causas clave",
+        "raw": false
+      },
+      "data": {},
+      "audio_start": 27.922,
+      "audio_dur": 5.89,
+      "start": 27.772,
+      "duration": 6.17
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER FACTOR",
+      "narration": "Cada eslabón actualiza pronósticos con retraso y pide inventario extra por miedo.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for primer factor",
+      "visual_tags": [
+        "miedo",
+        "logistica",
+        "error"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 34.092,
+      "audio_dur": 4.172,
+      "start": 33.942,
+      "duration": 4.452
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PEDIDOS POR LOTES",
+      "narration": "Además, agrupar compras por lotes y promociones temporales exagera las señales reales.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for pedidos por lotes",
+      "visual_tags": [
+        "paquete",
+        "comercio",
+        "precio"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 38.544,
+      "audio_dur": 4.682,
+      "start": 38.394,
+      "duration": 5.132
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "JUEGO DE ESCASEZ",
+      "narration": "Cuando falta producto, todos piden el doble para asegurar cuota y saturan las fábricas.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for juego de escasez",
+      "visual_tags": [
+        "crisis",
+        "industria",
+        "riesgo"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SOBREPEDIDO"
+      },
+      "data": {},
+      "audio_start": 43.676,
+      "audio_dur": 4.342,
+      "start": 43.526,
+      "duration": 4.792
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL REBOTE",
+      "narration": "Meses después sobran mercancías por todas partes y se desploman los precios.",
+      "sfx": "riser",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el rebote",
+      "visual_tags": [
+        "caida",
+        "economia",
+        "ciclos"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 48.468,
+      "audio_dur": 3.797,
+      "start": 48.318,
+      "duration": 4.247
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "Sin datos compartidos, el miedo amplifica cada ruido. Guárdalo y comenta un ejemplo.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "brujula",
+        "economia",
+        "logistica"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "data": {},
+      "audio_start": 52.715,
+      "audio_dur": 5.436,
+      "start": 52.565,
+      "duration": 5.716
+    },
+    {
+      "narration": "¿Qué producto viste desaparecer de los estantes? Te leo en los comentarios.",
+      "headline": "¿Qué viste agotarse?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 58.431,
+      "audio_dur": 4.785,
+      "start": 58.281,
+      "duration": 6.135
+    }
+  ],
+  "cta_question": "¿Qué viste agotarse?",
+  "tts_engine": "edge-tts",
+  "duration": 64.42
+}
