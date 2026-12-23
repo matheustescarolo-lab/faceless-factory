@@ -1,0 +1,685 @@
+{
+  "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
+  "topic_id": "seed13",
+  "category": "errores_inversionistas",
+  "script_type": "finance_dataset",
+  "disclaimer": "Contenido educativo, no es recomendación de inversión.",
+  "format": "",
+  "language": "es",
+  "case_study": "El pánico de una semana que costó años",
+  "angle": "El pánico de una semana que costó años",
+  "title": "Qué hubiera pasado si vendías todo en marzo de 2020",
+  "caption": "¿Tú habrías vendido?\n\n📉 ¿Vendes o aguantas?\n\nQué hubiera pasado si vendías todo en marzo de 2020 📊 ¿Qué opción habrías elegido tú?",
+  "hashtags": [
+    "#finanzas",
+    "#inversion",
+    "#sp500",
+    "#dinero",
+    "#datos"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "crimson_slate",
+    "name": "Crimson Slate",
+    "bgTop": "#1c0e1c",
+    "bgBottom": "#4a152c",
+    "surface": "#2b1325",
+    "gridColor": "rgba(255,120,150,0.28)",
+    "glowColor": "rgba(255,90,110,0.20)",
+    "cubeColors": [
+      "#FF9F1C",
+      "#2EC4B6",
+      "#FF4D6D",
+      "#C77DFF"
+    ],
+    "accent": "#FF9F1C",
+    "win": "#2EC4B6",
+    "lose": "#FF4D6D",
+    "neutral": "#C77DFF",
+    "crash": "#FF3355",
+    "white": "#FFFFFF",
+    "muted": "#9CA3AF",
+    "ink": "#170912",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FF9F1C",
+    "subtitleBg": "rgba(24,9,18,0.56)",
+    "subtitleStyle": "pill",
+    "transition": "wipe"
+  },
+  "facts": [],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [
+    {
+      "id": "d1",
+      "kind": "compound_compare",
+      "currency": "$",
+      "labels": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ],
+      "start_year": 2020,
+      "end_year": 2026,
+      "end_month": "2026-09",
+      "contributions": [
+        {
+          "month": "2020-01",
+          "amount": 10000.0
+        }
+      ],
+      "a": {
+        "label": "S&P 500",
+        "values": [
+          10000.0,
+          11802.0,
+          15162.03,
+          12426.81,
+          15665.23,
+          19562.72,
+          25970.29
+        ],
+        "verified": true,
+        "series": "sp500_tr"
+      },
+      "b": {
+        "label": "Banco",
+        "values": [
+          10000.0,
+          10036.06,
+          10040.03,
+          10249.85,
+          10791.04,
+          11349.96,
+          12199.22
+        ],
+        "verified": true,
+        "series": "tbill_3m"
+      },
+      "event_markers": [
+        {
+          "key": "covid_2020",
+          "year": 2020,
+          "index": 1,
+          "label": "Pandemia -34%",
+          "drawdown_pct": -33.9,
+          "value_a": 8381.61,
+          "trough_month": "2020-03",
+          "color": "#FF3355"
+        },
+        {
+          "key": "inflation_2022",
+          "year": 2022,
+          "index": 3,
+          "label": "Inflación 2022 -25%",
+          "drawdown_pct": -25.4,
+          "value_a": 11873.65,
+          "trough_month": "2022-10",
+          "color": "#FF3355"
+        }
+      ],
+      "metrics": {
+        "final_a": 25970.29,
+        "final_b": 12199.22,
+        "invested": 10000.0,
+        "years": 7,
+        "start_year": 2020,
+        "end_year": 2026,
+        "gain_a_pct": 159.7,
+        "gain_b_pct": 22.0,
+        "a_vs_b_pct": 112.9,
+        "b_vs_a_pct": -53.0,
+        "winner_vs_loser_pct": 112.9,
+        "diff_abs": 13771.07,
+        "multiple_a": 2.6,
+        "multiple_b": 1.22,
+        "worst_year_a_pct": -18.04,
+        "cagr_a_pct": 15.07,
+        "cagr_b_pct": 2.97,
+        "m1_value": 8381.61,
+        "m1_drop_pct": -33.9,
+        "m1_year": 2020,
+        "m2_value": 11873.65,
+        "m2_drop_pct": -25.4,
+        "m2_year": 2022
+      },
+      "verified": true,
+      "source": "S&P 500 mensual con dividendos (forma mensual: Robert Shiller/Yale; cada año calibrado al rendimiento anual oficial de NYU Stern-Damodaran). Banco: T-Bill 3 meses (Damodaran) mensualizado.",
+      "chart_source": "Datos mensuales con dividendos · Shiller (Yale) y NYU Stern"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL COSTO DEL MIEDO",
+      "narration": "Entrar cuando el pánico domina en 2020 asusta, pero mira el resultado.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic scene for Qué hubiera pasado si vendías todo en marzo de 2020",
+      "visual_tags": [
+        "crisis",
+        "tormenta",
+        "desplome",
+        "panico"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SIN ADIVINAR"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 4.085,
+      "start": 0.0,
+      "duration": 4.465
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LAS REGLAS",
+      "narration": "Ponemos 10 mil dólares en S&P 500 contra Banco desde 2020.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D geometric calendar and coins for year 2020",
+      "visual_tags": [
+        "calendario",
+        "tiempo",
+        "estrategia",
+        "inicio"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "year",
+      "overlay_data": {
+        "text": "2020"
+      },
+      "data": {},
+      "audio_start": 4.615,
+      "audio_dur": 3.997,
+      "start": 4.465,
+      "duration": 4.278
+    },
+    {
+      "id": "s3",
+      "visual_mode": "full_chart",
+      "headline": "DESDE 2020",
+      "narration": "Llega el golpe y el índice cae 34%. Muchos venden.",
+      "sfx": "whoosh",
+      "type": "line_chart",
+      "focus_year": 2022,
+      "data": {
+        "labels": [
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "series": [
+          {
+            "name": "S&P 500",
+            "values": [
+              10000.0,
+              11802.0,
+              15162.03,
+              12426.81,
+              15665.23,
+              19562.72,
+              25970.29
+            ],
+            "color": "#2EC4B6"
+          },
+          {
+            "name": "Banco",
+            "values": [
+              10000.0,
+              10036.06,
+              10040.03,
+              10249.85,
+              10791.04,
+              11349.96,
+              12199.22
+            ],
+            "color": "#FF4D6D"
+          }
+        ],
+        "event_markers": [
+          {
+            "key": "covid_2020",
+            "year": 2020,
+            "index": 1,
+            "label": "Pandemia -34%",
+            "drawdown_pct": -33.9,
+            "value_a": 8381.61,
+            "trough_month": "2020-03",
+            "color": "#FF3355"
+          },
+          {
+            "key": "inflation_2022",
+            "year": 2022,
+            "index": 3,
+            "label": "Inflación 2022 -25%",
+            "drawdown_pct": -25.4,
+            "value_a": 11873.65,
+            "trough_month": "2022-10",
+            "color": "#FF3355"
+          }
+        ],
+        "reveal_from": 0,
+        "focus_index": 3,
+        "source": "Datos mensuales con dividendos · Shiller (Yale) y NYU Stern"
+      },
+      "audio_start": 8.893,
+      "audio_dur": 4.862,
+      "start": 8.743,
+      "duration": 5.141
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CAPITAL",
+      "narration": "El capital inicial fue 10 mil dólares, probado frente a desplomes históricos.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D clean stacks of coins and glowing shield on dark obsidian",
+      "visual_tags": [
+        "caida",
+        "tormenta",
+        "riesgo",
+        "volatilidad"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 10000,
+        "prefix": "$",
+        "suffix": "",
+        "decimals": 0,
+        "label": "capital total",
+        "metric": "d1.invested"
+      },
+      "data": {},
+      "audio_start": 14.034,
+      "audio_dur": 4.226,
+      "start": 13.884,
+      "duration": 4.506
+    },
+    {
+      "id": "s5",
+      "visual_mode": "full_chart",
+      "headline": "PUNTO CLAVE",
+      "narration": "Otra caída de 25%, pero quien aguanta sigue acumulando.",
+      "sfx": "impact",
+      "type": "line_chart",
+      "focus_year": 2024,
+      "data": {
+        "labels": [
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "series": [
+          {
+            "name": "S&P 500",
+            "values": [
+              10000.0,
+              11802.0,
+              15162.03,
+              12426.81,
+              15665.23,
+              19562.72,
+              25970.29
+            ],
+            "color": "#2EC4B6"
+          },
+          {
+            "name": "Banco",
+            "values": [
+              10000.0,
+              10036.06,
+              10040.03,
+              10249.85,
+              10791.04,
+              11349.96,
+              12199.22
+            ],
+            "color": "#FF4D6D"
+          }
+        ],
+        "event_markers": [
+          {
+            "key": "covid_2020",
+            "year": 2020,
+            "index": 1,
+            "label": "Pandemia -34%",
+            "drawdown_pct": -33.9,
+            "value_a": 8381.61,
+            "trough_month": "2020-03",
+            "color": "#FF3355"
+          },
+          {
+            "key": "inflation_2022",
+            "year": 2022,
+            "index": 3,
+            "label": "Inflación 2022 -25%",
+            "drawdown_pct": -25.4,
+            "value_a": 11873.65,
+            "trough_month": "2022-10",
+            "color": "#FF3355"
+          }
+        ],
+        "reveal_from": 3,
+        "focus_index": 5,
+        "source": "Datos mensuales con dividendos · Shiller (Yale) y NYU Stern"
+      },
+      "audio_start": 18.54,
+      "audio_dur": 3.885,
+      "start": 18.39,
+      "duration": 4.165
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA DISCIPLINA",
+      "narration": "Cada titular pedía vender, pero mantener el plan protegió la recuperación.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D lighthouse shining through dark geometric storm",
+      "visual_tags": [
+        "recuperacion",
+        "crecimiento",
+        "subida",
+        "paciencia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SIN VENDER"
+      },
+      "data": {},
+      "audio_start": 22.705,
+      "audio_dur": 3.808,
+      "start": 22.555,
+      "duration": 4.088
+    },
+    {
+      "id": "s7",
+      "visual_mode": "full_chart",
+      "headline": "HASTA 2026",
+      "narration": "Tras 7 años, S&P 500 cerró en 26 mil dólares.",
+      "sfx": "riser",
+      "type": "line_chart",
+      "focus_year": null,
+      "data": {
+        "labels": [
+          "2020",
+          "2021",
+          "2022",
+          "2023",
+          "2024",
+          "2025",
+          "2026"
+        ],
+        "prefix": "$",
+        "suffix": "",
+        "series": [
+          {
+            "name": "S&P 500",
+            "values": [
+              10000.0,
+              11802.0,
+              15162.03,
+              12426.81,
+              15665.23,
+              19562.72,
+              25970.29
+            ],
+            "color": "#2EC4B6"
+          },
+          {
+            "name": "Banco",
+            "values": [
+              10000.0,
+              10036.06,
+              10040.03,
+              10249.85,
+              10791.04,
+              11349.96,
+              12199.22
+            ],
+            "color": "#FF4D6D"
+          }
+        ],
+        "event_markers": [
+          {
+            "key": "covid_2020",
+            "year": 2020,
+            "index": 1,
+            "label": "Pandemia -34%",
+            "drawdown_pct": -33.9,
+            "value_a": 8381.61,
+            "trough_month": "2020-03",
+            "color": "#FF3355"
+          },
+          {
+            "key": "inflation_2022",
+            "year": 2022,
+            "index": 3,
+            "label": "Inflación 2022 -25%",
+            "drawdown_pct": -25.4,
+            "value_a": 11873.65,
+            "trough_month": "2022-10",
+            "color": "#FF3355"
+          }
+        ],
+        "reveal_from": 5,
+        "focus_index": 6,
+        "source": "Datos mensuales con dividendos · Shiller (Yale) y NYU Stern"
+      },
+      "audio_start": 26.793,
+      "audio_dur": 3.751,
+      "start": 26.643,
+      "duration": 4.032
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MIENTRAS BANCO",
+      "narration": "Mismas fechas y mismo capital: Banco quedó en 12 mil dólares.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Minimalist low poly vault and piggy bank under cool slate light",
+      "visual_tags": [
+        "banco",
+        "alcancia",
+        "boveda",
+        "ahorro"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 12000,
+        "prefix": "$",
+        "suffix": "",
+        "decimals": 0,
+        "label": "en banco",
+        "metric": "d1.final_b"
+      },
+      "data": {},
+      "audio_start": 30.825,
+      "audio_dur": 3.543,
+      "start": 30.675,
+      "duration": 3.822
+    },
+    {
+      "id": "s9",
+      "visual_mode": "full_chart",
+      "headline": "MISMO DINERO",
+      "narration": "Compara 10 mil dólares en S&P 500 frente a Banco.",
+      "sfx": "pop",
+      "type": "bar_chart",
+      "focus_year": null,
+      "data": {
+        "prefix": "$",
+        "suffix": "",
+        "bars": [
+          {
+            "label": "Aportado",
+            "value": 10000,
+            "color": "#C77DFF"
+          },
+          {
+            "label": "Banco",
+            "value": 12000,
+            "color": "#FF4D6D"
+          },
+          {
+            "label": "S&P 500",
+            "value": 26000,
+            "color": "#2EC4B6"
+          }
+        ]
+      },
+      "audio_start": 34.647,
+      "audio_dur": 3.185,
+      "start": 34.497,
+      "duration": 3.636
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DATO CLAVE",
+      "narration": "Al cerrar 2026, la ventaja real de S&P 500 llegó a 14 mil dólares.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly glowing emerald trophy and brass scale under dramatic rim light",
+      "visual_tags": [
+        "ganador",
+        "balanza",
+        "sorpresa",
+        "bolsa"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 14000,
+        "prefix": "$",
+        "suffix": "",
+        "decimals": 0,
+        "label": "de diferencia",
+        "metric": "d1.diff_abs"
+      },
+      "data": {},
+      "audio_start": 38.283,
+      "audio_dur": 5.185,
+      "start": 38.133,
+      "duration": 5.635
+    },
+    {
+      "id": "s11",
+      "visual_mode": "full_chart",
+      "headline": "LA BRECHA",
+      "narration": "S&P 500 ganó por 113% según datos históricos.",
+      "sfx": "ding",
+      "type": "stat",
+      "data": {
+        "value": 112.9,
+        "prefix": "+",
+        "suffix": "%",
+        "decimals": 0,
+        "label": "ventaja de s&p 500",
+        "metric": "d1.a_vs_b_pct"
+      },
+      "audio_start": 43.918,
+      "audio_dur": 3.995,
+      "start": 43.768,
+      "duration": 4.275
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MULTIPLICADOR",
+      "narration": "Tu capital en S&P 500 creció 2.6 veces sin adivinar nada.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly emerald crystal tree growing out of gold coins under dramatic rim light",
+      "visual_tags": [
+        "arbol",
+        "interes_compuesto",
+        "exito",
+        "futuro"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "stat",
+      "overlay_data": {
+        "value": 2.6,
+        "prefix": "x",
+        "suffix": "",
+        "decimals": 1,
+        "label": "en s&p 500",
+        "metric": "d1.multiple_a"
+      },
+      "data": {},
+      "audio_start": 48.193,
+      "audio_dur": 4.169,
+      "start": 48.043,
+      "duration": 4.449
+    },
+    {
+      "id": "s13",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La paciencia cobra mejor que el pánico. Guárdalo y comenta tu opinión.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly golden compass glowing on dark obsidian pedestal",
+      "visual_tags": [
+        "brujula",
+        "estrategia",
+        "paciencia",
+        "futuro"
+      ],
+      "camera_motion": "pan_down",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA Y COMENTA"
+      },
+      "data": {},
+      "audio_start": 52.642,
+      "audio_dur": 4.46,
+      "start": 52.492,
+      "duration": 4.74
+    },
+    {
+      "narration": "Sé honesto: ¿tú habrías vendido en marzo de 2020? Te leo en los comentarios.",
+      "headline": "¿Tú habrías vendido?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 57.382,
+      "audio_dur": 5.39,
+      "start": 57.232,
+      "duration": 6.74
+    }
+  ],
+  "cta_question": "¿Tú habrías vendido?",
+  "tts_engine": "edge-tts",
+  "duration": 63.97
+}
