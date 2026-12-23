@@ -1,0 +1,1011 @@
+{
+  "id": "cr16",
+  "title": "El espejo natural en Bolivia que la NASA usa para calibrar satélites",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Seco o con lluvia?",
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.715,
+      "overlay": [],
+      "frames": 114,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e1"
+      },
+      "start": 4.715,
+      "duration": 4.435,
+      "overlay": [],
+      "frames": 107,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e2"
+      },
+      "start": 9.15,
+      "duration": 4.246,
+      "overlay": [],
+      "frames": 103,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e3"
+      },
+      "start": 13.396,
+      "duration": 4.76,
+      "overlay": [],
+      "frames": 115,
+      "sfx": "riser"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e4"
+      },
+      "start": 18.156,
+      "duration": 3.966,
+      "overlay": [],
+      "frames": 96,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e5"
+      },
+      "start": 22.122,
+      "duration": 3.969,
+      "overlay": [],
+      "frames": 96,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e6"
+      },
+      "start": 26.091,
+      "duration": 3.732,
+      "overlay": [],
+      "frames": 91,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e7"
+      },
+      "start": 29.823,
+      "duration": 4.184,
+      "overlay": [],
+      "frames": 101,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e8"
+      },
+      "start": 34.007,
+      "duration": 4.414,
+      "overlay": [],
+      "frames": 107,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e9"
+      },
+      "start": 38.421,
+      "duration": 4.084,
+      "overlay": [],
+      "frames": 99,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e10"
+      },
+      "start": 42.505,
+      "duration": 4.034,
+      "overlay": [],
+      "frames": 98,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "e11"
+      },
+      "start": 46.539,
+      "duration": 4.879,
+      "overlay": [],
+      "frames": 118,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr16",
+        "scene": "fin"
+      },
+      "start": 51.418,
+      "duration": 5.939,
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA TU RESPUESTA",
+          "color": "gold",
+          "at": 2.0
+        }
+      ],
+      "frames": 144,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "En",
+      "start": 0.4,
+      "end": 0.45
+    },
+    {
+      "text": "Bolivia",
+      "start": 0.4,
+      "end": 0.72
+    },
+    {
+      "text": "hay",
+      "start": 0.72,
+      "end": 0.94
+    },
+    {
+      "text": "un",
+      "start": 0.94,
+      "end": 1.08
+    },
+    {
+      "text": "desierto",
+      "start": 1.08,
+      "end": 1.32
+    },
+    {
+      "text": "de",
+      "start": 1.32,
+      "end": 1.58
+    },
+    {
+      "text": "sal",
+      "start": 1.58,
+      "end": 1.74
+    },
+    {
+      "text": "tan",
+      "start": 1.74,
+      "end": 2.0
+    },
+    {
+      "text": "plano",
+      "start": 2.0,
+      "end": 2.2
+    },
+    {
+      "text": "que",
+      "start": 2.2,
+      "end": 2.46
+    },
+    {
+      "text": "la",
+      "start": 2.46,
+      "end": 2.58
+    },
+    {
+      "text": "NASA",
+      "start": 2.58,
+      "end": 2.76
+    },
+    {
+      "text": "lo",
+      "start": 2.76,
+      "end": 2.98
+    },
+    {
+      "text": "usó",
+      "start": 2.98,
+      "end": 3.24
+    },
+    {
+      "text": "para",
+      "start": 3.24,
+      "end": 3.42
+    },
+    {
+      "text": "calibrar",
+      "start": 3.42,
+      "end": 3.76
+    },
+    {
+      "text": "satélites.",
+      "start": 3.76,
+      "end": 4.38
+    },
+    {
+      "text": "El",
+      "start": 4.865,
+      "end": 5.0
+    },
+    {
+      "text": "Salar",
+      "start": 5.0,
+      "end": 5.3
+    },
+    {
+      "text": "de",
+      "start": 5.3,
+      "end": 5.4
+    },
+    {
+      "text": "Uyuni",
+      "start": 5.4,
+      "end": 5.68
+    },
+    {
+      "text": "descansa",
+      "start": 5.68,
+      "end": 6.1
+    },
+    {
+      "text": "en",
+      "start": 6.1,
+      "end": 6.26
+    },
+    {
+      "text": "los",
+      "start": 6.26,
+      "end": 6.38
+    },
+    {
+      "text": "Andes",
+      "start": 6.38,
+      "end": 6.72
+    },
+    {
+      "text": "a",
+      "start": 6.72,
+      "end": 6.84
+    },
+    {
+      "text": "3,656",
+      "start": 6.84,
+      "end": 8.2
+    },
+    {
+      "text": "metros",
+      "start": 8.2,
+      "end": 8.34
+    },
+    {
+      "text": "de",
+      "start": 8.34,
+      "end": 8.54
+    },
+    {
+      "text": "altura.",
+      "start": 8.54,
+      "end": 8.84
+    },
+    {
+      "text": "Hace",
+      "start": 9.3,
+      "end": 9.350000000000001
+    },
+    {
+      "text": "milenios",
+      "start": 9.3,
+      "end": 9.654
+    },
+    {
+      "text": "fue",
+      "start": 9.654,
+      "end": 9.886
+    },
+    {
+      "text": "un",
+      "start": 9.886,
+      "end": 10.061
+    },
+    {
+      "text": "inmenso",
+      "start": 10.061,
+      "end": 10.526
+    },
+    {
+      "text": "lago",
+      "start": 10.526,
+      "end": 10.816
+    },
+    {
+      "text": "salado",
+      "start": 10.816,
+      "end": 11.223
+    },
+    {
+      "text": "que",
+      "start": 11.223,
+      "end": 11.456
+    },
+    {
+      "text": "al",
+      "start": 11.456,
+      "end": 11.63
+    },
+    {
+      "text": "secarse",
+      "start": 11.63,
+      "end": 12.095
+    },
+    {
+      "text": "dejó",
+      "start": 12.095,
+      "end": 12.386
+    },
+    {
+      "text": "una",
+      "start": 12.386,
+      "end": 12.619
+    },
+    {
+      "text": "costra",
+      "start": 12.619,
+      "end": 13.025
+    },
+    {
+      "text": "blanca.",
+      "start": 13.025,
+      "end": 13.466000000000001
+    },
+    {
+      "text": "Es",
+      "start": 13.546,
+      "end": 13.665
+    },
+    {
+      "text": "el",
+      "start": 13.665,
+      "end": 13.839
+    },
+    {
+      "text": "salar",
+      "start": 13.839,
+      "end": 14.188
+    },
+    {
+      "text": "más",
+      "start": 14.188,
+      "end": 14.421
+    },
+    {
+      "text": "grande",
+      "start": 14.421,
+      "end": 14.828
+    },
+    {
+      "text": "del",
+      "start": 14.828,
+      "end": 15.06
+    },
+    {
+      "text": "planeta",
+      "start": 15.06,
+      "end": 15.525
+    },
+    {
+      "text": "con",
+      "start": 15.525,
+      "end": 15.758
+    },
+    {
+      "text": "10,582",
+      "start": 15.758,
+      "end": 16.165
+    },
+    {
+      "text": "kilómetros",
+      "start": 16.165,
+      "end": 16.804
+    },
+    {
+      "text": "cuadrados.",
+      "start": 16.804,
+      "end": 17.444
+    },
+    {
+      "text": "Pero",
+      "start": 18.306,
+      "end": 18.356
+    },
+    {
+      "text": "lo",
+      "start": 18.306,
+      "end": 18.356
+    },
+    {
+      "text": "más",
+      "start": 18.306,
+      "end": 18.356
+    },
+    {
+      "text": "llamativo",
+      "start": 18.306,
+      "end": 18.722
+    },
+    {
+      "text": "no",
+      "start": 18.722,
+      "end": 18.897
+    },
+    {
+      "text": "es",
+      "start": 18.897,
+      "end": 19.071
+    },
+    {
+      "text": "su",
+      "start": 19.071,
+      "end": 19.246
+    },
+    {
+      "text": "tamaño,",
+      "start": 19.246,
+      "end": 19.711
+    },
+    {
+      "text": "sino",
+      "start": 19.711,
+      "end": 20.001
+    },
+    {
+      "text": "su",
+      "start": 20.001,
+      "end": 20.176
+    },
+    {
+      "text": "nivelación",
+      "start": 20.176,
+      "end": 20.815
+    },
+    {
+      "text": "casi",
+      "start": 20.815,
+      "end": 21.106
+    },
+    {
+      "text": "perfecta.",
+      "start": 21.106,
+      "end": 21.687
+    },
+    {
+      "text": "En",
+      "start": 22.272,
+      "end": 22.322
+    },
+    {
+      "text": "toda",
+      "start": 22.272,
+      "end": 22.322
+    },
+    {
+      "text": "esa",
+      "start": 22.272,
+      "end": 22.385
+    },
+    {
+      "text": "extensión",
+      "start": 22.385,
+      "end": 22.966
+    },
+    {
+      "text": "gigantesca,",
+      "start": 22.966,
+      "end": 23.664
+    },
+    {
+      "text": "la",
+      "start": 23.664,
+      "end": 23.838
+    },
+    {
+      "text": "altura",
+      "start": 23.838,
+      "end": 24.245
+    },
+    {
+      "text": "varía",
+      "start": 24.245,
+      "end": 24.594
+    },
+    {
+      "text": "menos",
+      "start": 24.594,
+      "end": 24.943
+    },
+    {
+      "text": "de",
+      "start": 24.943,
+      "end": 25.117
+    },
+    {
+      "text": "1",
+      "start": 25.117,
+      "end": 25.233
+    },
+    {
+      "text": "metro.",
+      "start": 25.233,
+      "end": 25.64
+    },
+    {
+      "text": "Con",
+      "start": 26.241,
+      "end": 26.291
+    },
+    {
+      "text": "una",
+      "start": 26.241,
+      "end": 26.291
+    },
+    {
+      "text": "capa",
+      "start": 26.241,
+      "end": 26.396
+    },
+    {
+      "text": "fina",
+      "start": 26.396,
+      "end": 26.686
+    },
+    {
+      "text": "de",
+      "start": 26.686,
+      "end": 26.861
+    },
+    {
+      "text": "lluvia",
+      "start": 26.861,
+      "end": 27.268
+    },
+    {
+      "text": "se",
+      "start": 27.268,
+      "end": 27.442
+    },
+    {
+      "text": "vuelve",
+      "start": 27.442,
+      "end": 27.849
+    },
+    {
+      "text": "el",
+      "start": 27.849,
+      "end": 28.024
+    },
+    {
+      "text": "mayor",
+      "start": 28.024,
+      "end": 28.372
+    },
+    {
+      "text": "espejo",
+      "start": 28.372,
+      "end": 28.779
+    },
+    {
+      "text": "natural",
+      "start": 28.779,
+      "end": 29.244
+    },
+    {
+      "text": "del",
+      "start": 29.244,
+      "end": 29.477
+    },
+    {
+      "text": "planeta.",
+      "start": 29.477,
+      "end": 29.892999999999997
+    },
+    {
+      "text": "Esa",
+      "start": 30.0,
+      "end": 30.22
+    },
+    {
+      "text": "planicie",
+      "start": 30.22,
+      "end": 30.58
+    },
+    {
+      "text": "brillante",
+      "start": 30.58,
+      "end": 31.04
+    },
+    {
+      "text": "es",
+      "start": 31.04,
+      "end": 31.3
+    },
+    {
+      "text": "el",
+      "start": 31.3,
+      "end": 31.44
+    },
+    {
+      "text": "blanco",
+      "start": 31.44,
+      "end": 31.72
+    },
+    {
+      "text": "perfecto",
+      "start": 31.72,
+      "end": 32.22
+    },
+    {
+      "text": "para",
+      "start": 32.22,
+      "end": 32.38
+    },
+    {
+      "text": "satélites",
+      "start": 32.38,
+      "end": 32.8
+    },
+    {
+      "text": "que",
+      "start": 32.8,
+      "end": 33.06
+    },
+    {
+      "text": "miden",
+      "start": 33.06,
+      "end": 33.26
+    },
+    {
+      "text": "la",
+      "start": 33.26,
+      "end": 33.42
+    },
+    {
+      "text": "Tierra.",
+      "start": 33.42,
+      "end": 33.68
+    },
+    {
+      "text": "El",
+      "start": 34.18,
+      "end": 34.28
+    },
+    {
+      "text": "satélite",
+      "start": 34.28,
+      "end": 34.72
+    },
+    {
+      "text": "ICESat",
+      "start": 34.72,
+      "end": 35.26
+    },
+    {
+      "text": "rebotaba",
+      "start": 35.26,
+      "end": 35.76
+    },
+    {
+      "text": "pulsos",
+      "start": 35.76,
+      "end": 36.12
+    },
+    {
+      "text": "láser",
+      "start": 36.12,
+      "end": 36.48
+    },
+    {
+      "text": "contra",
+      "start": 36.48,
+      "end": 36.8
+    },
+    {
+      "text": "el",
+      "start": 36.8,
+      "end": 36.94
+    },
+    {
+      "text": "salar",
+      "start": 36.94,
+      "end": 37.2
+    },
+    {
+      "text": "para",
+      "start": 37.2,
+      "end": 37.4
+    },
+    {
+      "text": "calibrarse.",
+      "start": 37.4,
+      "end": 37.96
+    },
+    {
+      "text": "Con",
+      "start": 38.571,
+      "end": 38.7
+    },
+    {
+      "text": "su",
+      "start": 38.7,
+      "end": 38.84
+    },
+    {
+      "text": "altura",
+      "start": 38.84,
+      "end": 39.08
+    },
+    {
+      "text": "exacta",
+      "start": 39.08,
+      "end": 39.6
+    },
+    {
+      "text": "ajustan",
+      "start": 39.6,
+      "end": 39.98
+    },
+    {
+      "text": "instrumentos",
+      "start": 39.98,
+      "end": 40.56
+    },
+    {
+      "text": "que",
+      "start": 40.56,
+      "end": 40.72
+    },
+    {
+      "text": "vigilan",
+      "start": 40.72,
+      "end": 41.02
+    },
+    {
+      "text": "océanos",
+      "start": 41.02,
+      "end": 41.48
+    },
+    {
+      "text": "y",
+      "start": 41.48,
+      "end": 41.68
+    },
+    {
+      "text": "glaciares.",
+      "start": 41.68,
+      "end": 42.2
+    },
+    {
+      "text": "Un",
+      "start": 42.655,
+      "end": 42.8
+    },
+    {
+      "text": "paisaje",
+      "start": 42.8,
+      "end": 43.26
+    },
+    {
+      "text": "que",
+      "start": 43.26,
+      "end": 43.44
+    },
+    {
+      "text": "parece",
+      "start": 43.44,
+      "end": 43.64
+    },
+    {
+      "text": "otro",
+      "start": 43.64,
+      "end": 43.98
+    },
+    {
+      "text": "planeta",
+      "start": 43.98,
+      "end": 44.28
+    },
+    {
+      "text": "ayuda",
+      "start": 44.28,
+      "end": 44.64
+    },
+    {
+      "text": "a",
+      "start": 44.64,
+      "end": 44.84
+    },
+    {
+      "text": "medir",
+      "start": 44.84,
+      "end": 45.04
+    },
+    {
+      "text": "con",
+      "start": 45.04,
+      "end": 45.22
+    },
+    {
+      "text": "precisión",
+      "start": 45.22,
+      "end": 45.66
+    },
+    {
+      "text": "el",
+      "start": 45.66,
+      "end": 45.78
+    },
+    {
+      "text": "nuestro.",
+      "start": 45.76,
+      "end": 46.04
+    },
+    {
+      "text": "La",
+      "start": 46.7,
+      "end": 46.82
+    },
+    {
+      "text": "mejor",
+      "start": 46.82,
+      "end": 47.04
+    },
+    {
+      "text": "regla",
+      "start": 47.04,
+      "end": 47.36
+    },
+    {
+      "text": "de",
+      "start": 47.36,
+      "end": 47.5
+    },
+    {
+      "text": "calibración",
+      "start": 47.5,
+      "end": 47.96
+    },
+    {
+      "text": "espacial",
+      "start": 47.96,
+      "end": 48.44
+    },
+    {
+      "text": "la",
+      "start": 48.44,
+      "end": 48.66
+    },
+    {
+      "text": "fabricó",
+      "start": 48.66,
+      "end": 49.02
+    },
+    {
+      "text": "la",
+      "start": 49.02,
+      "end": 49.12
+    },
+    {
+      "text": "naturaleza.",
+      "start": 49.12,
+      "end": 49.66
+    },
+    {
+      "text": "Guárdalo.",
+      "start": 50.6,
+      "end": 51.18
+    },
+    {
+      "text": "¿Irías",
+      "start": 51.6,
+      "end": 51.88
+    },
+    {
+      "text": "al",
+      "start": 51.88,
+      "end": 52.06
+    },
+    {
+      "text": "Salar",
+      "start": 52.06,
+      "end": 52.36
+    },
+    {
+      "text": "de",
+      "start": 52.36,
+      "end": 52.46
+    },
+    {
+      "text": "Uyuni",
+      "start": 52.46,
+      "end": 52.78
+    },
+    {
+      "text": "seco",
+      "start": 52.78,
+      "end": 53.08
+    },
+    {
+      "text": "o",
+      "start": 53.08,
+      "end": 53.18
+    },
+    {
+      "text": "con",
+      "start": 53.18,
+      "end": 53.3
+    },
+    {
+      "text": "lluvia?",
+      "start": 53.3,
+      "end": 53.62
+    },
+    {
+      "text": "Te",
+      "start": 54.74,
+      "end": 54.86
+    },
+    {
+      "text": "leo",
+      "start": 54.86,
+      "end": 55.08
+    },
+    {
+      "text": "en",
+      "start": 55.08,
+      "end": 55.18
+    },
+    {
+      "text": "los",
+      "start": 55.18,
+      "end": 55.28
+    },
+    {
+      "text": "comentarios.",
+      "start": 55.28,
+      "end": 55.8
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}

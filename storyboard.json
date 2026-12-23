@@ -1,0 +1,358 @@
+{
+  "topic": "El Salar de Uyuni: el espejo natural más grande del planeta que usan para calibrar satélites",
+  "topic_id": "cr16",
+  "category": "lugares",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "El espejo natural en Bolivia que la NASA usa para calibrar satélites",
+  "caption": "¿Seco o con lluvia?\n\n🇧🇴 ¿Seco o espejo?\n\n10,582 km² tan planos que su desnivel no llega ni a 1 metro 🇧🇴🛰️",
+  "hashtags": [
+    "#lugares",
+    "#bolivia",
+    "#nasa",
+    "#geografia",
+    "#curiosidades"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "deep_ocean",
+    "name": "Deep Ocean",
+    "bgTop": "#061a33",
+    "bgBottom": "#0c4160",
+    "surface": "#0b2747",
+    "gridColor": "rgba(72,219,251,0.30)",
+    "glowColor": "rgba(0,229,195,0.18)",
+    "cubeColors": [
+      "#48DBFB",
+      "#00F5D4",
+      "#FF758F",
+      "#FFE66D"
+    ],
+    "accent": "#FFE66D",
+    "win": "#00F5D4",
+    "lose": "#FF758F",
+    "neutral": "#48DBFB",
+    "crash": "#FF5964",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#051224",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#00F5D4",
+    "subtitleBg": "rgba(5,18,36,0.54)",
+    "subtitleStyle": "glow",
+    "transition": "rise"
+  },
+  "facts": [
+    {
+      "claim": "El Salar de Uyuni en Bolivia cubre aproximadamente 10,582 km² a unos 3,656 metros de altitud",
+      "value": "10,582 km² y 3,656 m",
+      "source_url": "https://earthobservatory.nasa.gov/images/84853/salar-de-uyuni-bolivia"
+    },
+    {
+      "claim": "Su superficie es tan plana que varía menos de 1 metro de elevación en toda su extensión",
+      "value": "1 metro",
+      "source_url": "https://earthobservatory.nasa.gov/images/84853/salar-de-uyuni-bolivia"
+    },
+    {
+      "claim": "Agencias como la NASA y la ESA lo han usado para calibrar altímetros láser de satélites como ICESat",
+      "value": "NASA ICESat",
+      "source_url": "https://earthobservatory.nasa.gov/images/84853/salar-de-uyuni-bolivia"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ESPEJO DEL CIELO",
+      "narration": "En Bolivia hay un desierto de sal tan plano que la NASA lo usó para calibrar satélites.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for espejo del cielo",
+      "visual_tags": [
+        "salar",
+        "espejo",
+        "bolivia",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SALAR DE UYUNI"
+      },
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 4.335,
+      "start": 0.0,
+      "duration": 4.715
+    },
+    {
+      "id": "s2",
+      "visual_mode": "full_chart",
+      "headline": "GRAN ALTITUD",
+      "narration": "El Salar de Uyuni descansa en los Andes a 3,656 metros de altura.",
+      "sfx": "pop",
+      "type": "stat",
+      "data": {
+        "value": 3656.0,
+        "prefix": "",
+        "suffix": " m",
+        "decimals": 0,
+        "label": "metros altura",
+        "raw": false
+      },
+      "audio_start": 4.865,
+      "audio_dur": 4.155,
+      "start": 4.715,
+      "duration": 4.435
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LAGO PREHISTÓRICO",
+      "narration": "Hace milenios fue un inmenso lago salado que al secarse dejó una costra blanca.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for lago prehistórico",
+      "visual_tags": [
+        "sal",
+        "cristal",
+        "geologia",
+        "lugares"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 9.3,
+      "audio_dur": 3.966,
+      "start": 9.15,
+      "duration": 4.246
+    },
+    {
+      "id": "s4",
+      "visual_mode": "full_chart",
+      "headline": "EXTENSIÓN BRUTAL",
+      "narration": "Es el salar más grande del planeta con 10,582 kilómetros cuadrados.",
+      "sfx": "riser",
+      "type": "stat",
+      "data": {
+        "value": 10582.0,
+        "prefix": "",
+        "suffix": " km²",
+        "decimals": 0,
+        "label": "km² de sal",
+        "raw": false
+      },
+      "audio_start": 13.546,
+      "audio_dur": 4.48,
+      "start": 13.396,
+      "duration": 4.76
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PLANO COMO MESA",
+      "narration": "Pero lo más llamativo no es su tamaño, sino su nivelación casi perfecta.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for plano como mesa",
+      "visual_tags": [
+        "nivel",
+        "geometria",
+        "horizonte",
+        "lugares"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 18.306,
+      "audio_dur": 3.686,
+      "start": 18.156,
+      "duration": 3.966
+    },
+    {
+      "id": "s6",
+      "visual_mode": "full_chart",
+      "headline": "DESNIVEL MÍNIMO",
+      "narration": "En toda esa extensión gigantesca, la altura varía menos de 1 metro.",
+      "sfx": "impact",
+      "type": "stat",
+      "data": {
+        "value": 1.0,
+        "prefix": "",
+        "suffix": " m",
+        "decimals": 0,
+        "label": "metro máximo",
+        "raw": false
+      },
+      "audio_start": 22.272,
+      "audio_dur": 3.689,
+      "start": 22.122,
+      "duration": 3.969
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO ESPEJO",
+      "narration": "Con una capa fina de lluvia se vuelve el mayor espejo natural del planeta.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto espejo",
+      "visual_tags": [
+        "agua",
+        "reflejo",
+        "cielo",
+        "lugares"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 26.241,
+      "audio_dur": 3.452,
+      "start": 26.091,
+      "duration": 3.732
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "OBJETIVO ESPACIAL",
+      "narration": "Esa planicie brillante es el blanco perfecto para satélites que miden la Tierra.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for objetivo espacial",
+      "visual_tags": [
+        "satelite",
+        "orbita",
+        "espacio",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 29.973,
+      "audio_dur": 3.904,
+      "start": 29.823,
+      "duration": 4.184
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LÁSERES DE LA NASA",
+      "narration": "El satélite ICESat rebotaba pulsos láser contra el salar para calibrarse.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for láseres de la nasa",
+      "visual_tags": [
+        "laser",
+        "nasa",
+        "tecnologia",
+        "lugares"
+      ],
+      "camera_motion": "pan_up",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 34.157,
+      "audio_dur": 3.964,
+      "start": 34.007,
+      "duration": 4.414
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRECISIÓN CENTIMÉTRICA",
+      "narration": "Con su altura exacta ajustan instrumentos que vigilan océanos y glaciares.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for precisión centimétrica",
+      "visual_tags": [
+        "glaciar",
+        "planeta",
+        "ciencia",
+        "lugares"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 38.571,
+      "audio_dur": 3.805,
+      "start": 38.421,
+      "duration": 4.084
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "TESORO NATURAL",
+      "narration": "Un paisaje que parece otro planeta ayuda a medir con precisión el nuestro.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for tesoro natural",
+      "visual_tags": [
+        "salar",
+        "bolivia",
+        "naturaleza",
+        "lugares"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 42.655,
+      "audio_dur": 3.584,
+      "start": 42.505,
+      "duration": 4.034
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "La mejor regla de calibración espacial la fabricó la naturaleza. Guárdalo.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "salar",
+        "curiosidades",
+        "lugares"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "GUARDA ESTE DATO"
+      },
+      "data": {},
+      "audio_start": 46.689,
+      "audio_dur": 4.599,
+      "start": 46.539,
+      "duration": 4.879
+    },
+    {
+      "narration": "¿Irías al Salar de Uyuni seco o con lluvia? Te leo en los comentarios.",
+      "headline": "¿Seco o con lluvia?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 51.568,
+      "audio_dur": 4.589,
+      "start": 51.418,
+      "duration": 5.939
+    }
+  ],
+  "cta_question": "¿Seco o con lluvia?",
+  "tts_engine": "edge-tts",
+  "duration": 57.36
+}
