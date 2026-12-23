@@ -257,6 +257,23 @@
       "type": "comparacion",
       "status": "pending",
       "added": "2026-12-21"
+    },
+    {
+      "id": "ladron-silencioso",
+      "idea": "La inflacion le quita valor al dinero guardado sin que el ahorrador se de cuenta, hasta que aprende a ponerlo a trabajar.",
+      "tema": "dinero",
+      "forma": "viaje del heroe (cae y se levanta)",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-23T05:20:30+00:00",
+      "upload": {
+        "published": {
+          "youtube": "knGxBcjTobM",
+          "facebook": "2316671128896813",
+          "instagram": "18156005659526250"
+        },
+        "errors": {}
+      }
     }
   ]
 }

@@ -1057,6 +1057,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-23T05:20:30+00:00",
+      "topic": "La inflacion le quita valor al dinero guardado sin que el ahorrador se de cuenta, hasta que aprende a ponerlo a trabajar.",
+      "title": "El ladrón que te roba mientras duermes",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "knGxBcjTobM",
+          "facebook": "2316671128896813",
+          "instagram": "18156005659526250"
+        },
+        "errors": {}
+      }
     }
   ]
 }
