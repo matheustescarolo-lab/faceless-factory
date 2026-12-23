@@ -1,0 +1,49 @@
+{
+ "mod": "nf25",
+ "question": {
+  "question": "¿Qué producto viste desaparecer de los estantes? Te leo en los comentarios.",
+  "screen": "¿Qué viste agotarse?",
+  "caption_hook": "🧻 ¿Qué se agotó en tu ciudad?"
+ },
+ "scenes": [
+  {
+   "scene": "e0"
+  },
+  {
+   "scene": "e1"
+  },
+  {
+   "scene": "e2"
+  },
+  {
+   "scene": "e3"
+  },
+  {
+   "scene": "e4"
+  },
+  {
+   "scene": "e5"
+  },
+  {
+   "scene": "e6"
+  },
+  {
+   "scene": "e7"
+  },
+  {
+   "scene": "e8"
+  },
+  {
+   "scene": "e9"
+  },
+  {
+   "scene": "e10"
+  },
+  {
+   "scene": "e11"
+  }
+ ],
+ "cta": {
+  "scene": "fin"
+ }
+}

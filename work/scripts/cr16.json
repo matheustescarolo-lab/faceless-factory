@@ -34,7 +34,7 @@
     {
       "visual_mode": "ai_3d_scene",
       "headline": "ESPEJO DEL CIELO",
-      "narration": "En Bolivia hay un desierto de sal tan plano que la NASA lo calibra desde órbita.",
+      "narration": "En Bolivia hay un desierto de sal tan plano que la NASA lo usó para calibrar satélites.",
       "image_prompt": "Low poly 3D symbolic visual for espejo del cielo",
       "visual_tags": [
         "salar",
@@ -48,7 +48,7 @@
       "overlay_data": {
         "text": "SALAR DE UYUNI"
       },
-      "_raw": "En Bolivia hay un desierto de sal tan plano que la NASA lo calibra desde órbita."
+      "_raw": "En Bolivia hay un desierto de sal tan plano que la NASA lo usó para calibrar satélites."
     },
     {
       "visual_mode": "full_chart",
@@ -163,7 +163,7 @@
     {
       "visual_mode": "ai_3d_scene",
       "headline": "LÁSERES DE LA NASA",
-      "narration": "Misiones como ICESat rebotan pulsos láser contra el salar para calibrarse.",
+      "narration": "El satélite ICESat rebotaba pulsos láser contra el salar para calibrarse.",
       "image_prompt": "Low poly 3D symbolic visual for láseres de la nasa",
       "visual_tags": [
         "laser",
@@ -175,7 +175,7 @@
       "camera_motion": "pan_up",
       "overlay_type": "none",
       "overlay_data": {},
-      "_raw": "Misiones como ICESat rebotan pulsos láser contra el salar para calibrarse."
+      "_raw": "El satélite ICESat rebotaba pulsos láser contra el salar para calibrarse."
     },
     {
       "visual_mode": "ai_3d_scene",

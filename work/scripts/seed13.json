@@ -1,246 +1,256 @@
 {
   "id": "seed13",
-  "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
   "category": "errores_inversionistas",
-  "script_type": "finance_dataset",
-  "case_study": "El pánico de una semana que costó años",
-  "angle": "El pánico de una semana que costó años",
-  "datasets": [
-    {
-      "id": "d1",
-      "kind": "compound_compare",
-      "principal": 10000,
-      "currency": "$",
-      "start_year": 2020,
-      "end_year": 2025,
-      "a": {
-        "series": "sp500_tr",
-        "label": "S&P 500"
-      },
-      "b": {
-        "series": "tbill_3m",
-        "label": "Banco"
-      },
-      "contributions": [],
-      "event_markers": [
-        "covid_2020",
-        "inflation_2022"
-      ]
-    }
-  ],
-  "title": "Qué hubiera pasado si vendías todo en marzo de 2020",
-  "caption": "Qué hubiera pasado si vendías todo en marzo de 2020 📊 ¿Qué opción habrías elegido tú?",
+  "script_type": "factual_verified",
+  "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
+  "angle_hint": "El pánico de unas semanas que costó años",
+  "title": "Si vendiste todo en marzo de 2020, esto te costó",
+  "caption": "Vender en pánico en marzo de 2020: 9,900 dólares contra 23,000 📉📈",
   "hashtags": [
     "#finanzas",
     "#inversion",
     "#sp500",
     "#dinero",
-    "#datos"
+    "#psicologia"
+  ],
+  "facts": [
+    {
+      "claim": "El S&P 500 cayó casi 34% del 19 de febrero al 23 de marzo de 2020, 33 días, y cerró en nuevo récord el 18 de agosto de 2020",
+      "value": "34%, 33 días, 18 de agosto de 2020",
+      "source_url": "https://fortune.com/2020/08/18/sp-500-new-record-pandemic/"
+    },
+    {
+      "claim": "El desempleo en Estados Unidos subió a 14.7% en abril de 2020",
+      "value": "14.7%",
+      "source_url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm"
+    },
+    {
+      "claim": "10 mil dólares en el S&P 500 con dividendos desde enero de 2020 valían unos 8 mil 400 (8,382) en el promedio de marzo de 2020 y 23 mil (23,041) al cierre de 2025; vendidos en marzo y puestos en T-Bills a 3 meses eran 9 mil 900 (9,905) al cierre de 2025, seis años después",
+      "value": "10 mil, 8 mil 400, 23 mil, 9 mil 900, 2025",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+    },
+    {
+      "claim": "El S&P 500 con dividendos rindió -18.04% en 2022",
+      "value": "18% en 2022",
+      "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+    }
   ],
   "scenes": [
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "EL COSTO DEL MIEDO",
+      "headline": "EL PÁNICO",
+      "narration": "Vendiste todo en marzo de 2020, en pleno pánico. Mira lo que te costó.",
+      "image_prompt": "Low poly 3D symbolic visual for el pánico",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
       "sfx": "impact",
       "camera_motion": "zoom_in",
-      "image_prompt": "Low poly 3D symbolic scene for Qué hubiera pasado si vendías todo en marzo de 2020",
-      "visual_tags": [
-        "crisis",
-        "tormenta",
-        "desplome",
-        "panico"
-      ],
       "overlay_type": "text",
       "overlay_data": {
-        "text": "SIN ADIVINAR"
+        "text": "EL PÁNICO"
       },
-      "narration": "Entrar cuando el pánico domina en 2020 asusta, pero mira el resultado.",
-      "_raw": "Entrar cuando el pánico domina en 2020 asusta, pero mira el resultado."
+      "_raw": "Vendiste todo en marzo de 2020, en pleno pánico. Mira lo que te costó."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "LAS REGLAS",
-      "sfx": "whoosh",
-      "camera_motion": "pan_right",
-      "image_prompt": "Low poly 3D geometric calendar and coins for year 2020",
+      "headline": "ENERO DE 2020",
+      "narration": "Empezaste 2020 con 10 mil dólares en el índice S&P 500.",
+      "image_prompt": "Low poly 3D symbolic visual for enero de 2020",
       "visual_tags": [
-        "calendario",
-        "tiempo",
-        "estrategia",
-        "inicio"
+        "bolsa",
+        "panico",
+        "dinero"
       ],
-      "overlay_type": "year",
-      "overlay_data": {
-        "text": "2020"
-      },
-      "narration": "Ponemos {d1.invested} en S&P 500 contra Banco desde 2020.",
-      "_raw": "Ponemos {d1.invested} en S&P 500 contra Banco desde 2020."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "line_chart",
-      "dataset": "d1",
-      "focus_year": 2022,
       "sfx": "whoosh",
-      "headline": "DESDE 2020",
-      "narration": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden.",
-      "_raw": "Llega el golpe y el índice cae {d1.m1_drop_pct}. Muchos venden."
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ENERO DE 2020"
+      },
+      "_raw": "Empezaste 2020 con 10 mil dólares en el índice S&P 500."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "EL CAPITAL",
-      "sfx": "pop",
-      "camera_motion": "zoom_out",
-      "image_prompt": "Low poly 3D clean stacks of coins and glowing shield on dark obsidian",
+      "headline": "34% EN 33 DÍAS",
+      "narration": "Llegó la pandemia y la bolsa cayó 34% en solo 33 días.",
+      "image_prompt": "Low poly 3D symbolic visual for 34% en 33 días",
       "visual_tags": [
-        "caida",
-        "tormenta",
-        "riesgo",
-        "volatilidad"
+        "bolsa",
+        "panico",
+        "dinero"
       ],
-      "overlay_type": "stat",
-      "overlay_data": {
-        "metric": "d1.invested|screen",
-        "label": "capital total"
-      },
-      "narration": "El capital inicial fue {d1.invested}, probado frente a desplomes históricos.",
-      "_raw": "El capital inicial fue {d1.invested}, probado frente a desplomes históricos."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "line_chart",
-      "dataset": "d1",
-      "focus_year": 2024,
       "sfx": "impact",
-      "headline": "PUNTO CLAVE",
-      "narration": "Otra caída de {d1.m2_drop_pct}, pero quien aguanta sigue acumulando.",
-      "_raw": "Otra caída de {d1.m2_drop_pct}, pero quien aguanta sigue acumulando."
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "34% EN 33 DÍAS"
+      },
+      "_raw": "Llegó la pandemia y la bolsa cayó 34% en solo 33 días."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "LA DISCIPLINA",
+      "headline": "VENDES CON PÉRDIDA",
+      "narration": "En marzo te quedaban unos 8 mil 400 dólares. Y vendiste.",
+      "image_prompt": "Low poly 3D symbolic visual for vendes con pérdida",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VENDES CON PÉRDIDA"
+      },
+      "_raw": "En marzo te quedaban unos 8 mil 400 dólares. Y vendiste."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL BANCO",
+      "narration": "Pasaste el dinero al banco, donde ya no podía caer.",
+      "image_prompt": "Low poly 3D symbolic visual for al banco",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AL BANCO"
+      },
+      "_raw": "Pasaste el dinero al banco, donde ya no podía caer."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "14.7% SIN EMPLEO",
+      "narration": "En abril, el desempleo en Estados Unidos saltó a 14.7%. Parecía buena decisión.",
+      "image_prompt": "Low poly 3D symbolic visual for 14.7% sin empleo",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
       "sfx": "none",
-      "camera_motion": "pan_left",
-      "image_prompt": "Low poly 3D lighthouse shining through dark geometric storm",
-      "visual_tags": [
-        "recuperacion",
-        "crecimiento",
-        "subida",
-        "paciencia"
-      ],
+      "camera_motion": "zoom_in",
       "overlay_type": "text",
       "overlay_data": {
-        "text": "SIN VENDER"
+        "text": "14.7% SIN EMPLEO"
       },
-      "narration": "Cada titular pedía vender, pero mantener el plan protegió la recuperación.",
-      "_raw": "Cada titular pedía vender, pero mantener el plan protegió la recuperación."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "line_chart",
-      "dataset": "d1",
-      "sfx": "riser",
-      "headline": "HASTA 2026",
-      "narration": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}.",
-      "_raw": "Tras {d1.years} años, S&P 500 cerró en {d1.final_a}."
+      "_raw": "En abril, el desempleo en Estados Unidos saltó a 14.7%. Parecía buena decisión."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "MIENTRAS BANCO",
-      "sfx": "pop",
-      "camera_motion": "pan_up",
-      "image_prompt": "Minimalist low poly vault and piggy bank under cool slate light",
+      "headline": "RÉCORD EN AGOSTO",
+      "narration": "Pero la bolsa ya iba subiendo, y el 18 de agosto marcó un nuevo récord.",
+      "image_prompt": "Low poly 3D symbolic visual for récord en agosto",
       "visual_tags": [
-        "banco",
-        "alcancia",
-        "boveda",
-        "ahorro"
+        "bolsa",
+        "panico",
+        "dinero"
       ],
-      "overlay_type": "stat",
+      "sfx": "riser",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
       "overlay_data": {
-        "metric": "d1.final_b|screen",
-        "label": "en banco"
+        "text": "RÉCORD EN AGOSTO"
       },
-      "narration": "Mismas fechas y mismo capital: Banco quedó en {d1.final_b}.",
-      "_raw": "Mismas fechas y mismo capital: Banco quedó en {d1.final_b}."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "bar_chart",
-      "dataset": "d1",
-      "sfx": "pop",
-      "headline": "MISMO DINERO",
-      "narration": "Compara {d1.invested} en S&P 500 frente a Banco.",
-      "_raw": "Compara {d1.invested} en S&P 500 frente a Banco."
+      "_raw": "Pero la bolsa ya iba subiendo, y el 18 de agosto marcó un nuevo récord."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "EL DATO CLAVE",
+      "headline": "OTRA CAÍDA",
+      "narration": "En 2022 volvió a perder 18%, y otra vez se recuperó.",
+      "image_prompt": "Low poly 3D symbolic visual for otra caída",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "OTRA CAÍDA"
+      },
+      "_raw": "En 2022 volvió a perder 18%, y otra vez se recuperó."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "QUIEN AGUANTÓ",
+      "narration": "Quien no tocó nada cerró 2025 con unos 23 mil dólares.",
+      "image_prompt": "Low poly 3D symbolic visual for quien aguantó",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "QUIEN AGUANTÓ"
+      },
+      "_raw": "Quien no tocó nada cerró 2025 con unos 23 mil dólares."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "QUIEN VENDIÓ",
+      "narration": "Quien se quedó en el banco tenía 9 mil 900.",
+      "image_prompt": "Low poly 3D symbolic visual for quien vendió",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
       "sfx": "impact",
       "camera_motion": "zoom_in",
-      "image_prompt": "Low poly glowing emerald trophy and brass scale under dramatic rim light",
-      "visual_tags": [
-        "ganador",
-        "balanza",
-        "sorpresa",
-        "bolsa"
-      ],
-      "overlay_type": "stat",
-      "overlay_data": {
-        "metric": "d1.diff_abs|screen",
-        "label": "de diferencia"
-      },
-      "narration": "Al cerrar 2026, la ventaja real de S&P 500 llegó a {d1.diff_abs}.",
-      "_raw": "Al cerrar 2026, la ventaja real de S&P 500 llegó a {d1.diff_abs}."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "stat",
-      "metric": "d1.a_vs_b_pct",
-      "label": "ventaja de s&p 500",
-      "sfx": "ding",
-      "headline": "LA BRECHA",
-      "narration": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos.",
-      "_raw": "S&P 500 ganó por {d1.a_vs_b_pct} según datos históricos."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "MULTIPLICADOR",
-      "sfx": "pop",
-      "camera_motion": "zoom_out",
-      "image_prompt": "Low poly emerald crystal tree growing out of gold coins under dramatic rim light",
-      "visual_tags": [
-        "arbol",
-        "interes_compuesto",
-        "exito",
-        "futuro"
-      ],
-      "overlay_type": "stat",
-      "overlay_data": {
-        "metric": "d1.multiple_a",
-        "label": "en s&p 500"
-      },
-      "narration": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada.",
-      "_raw": "Tu capital en S&P 500 creció {d1.multiple_a} sin adivinar nada."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "LA LECCIÓN",
-      "sfx": "ding",
-      "camera_motion": "pan_down",
-      "image_prompt": "Low poly golden compass glowing on dark obsidian pedestal",
-      "visual_tags": [
-        "brujula",
-        "estrategia",
-        "paciencia",
-        "futuro"
-      ],
       "overlay_type": "text",
       "overlay_data": {
-        "text": "GUARDA Y COMENTA"
+        "text": "QUIEN VENDIÓ"
       },
-      "narration": "La paciencia cobra mejor que el pánico. Guárdalo y comenta tu opinión.",
-      "_raw": "La paciencia cobra mejor que el pánico. Guárdalo y comenta tu opinión."
+      "_raw": "Quien se quedó en el banco tenía 9 mil 900."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEIS AÑOS DESPUÉS",
+      "narration": "Seis años después, ni siquiera recuperó sus 10 mil dólares iniciales.",
+      "image_prompt": "Low poly 3D symbolic visual for seis años después",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "SEIS AÑOS DESPUÉS"
+      },
+      "_raw": "Seis años después, ni siquiera recuperó sus 10 mil dólares iniciales."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ACERTAR DOS VECES",
+      "narration": "Vender por miedo exige acertar dos veces: cuándo salir y cuándo volver. Guárdalo.",
+      "image_prompt": "Low poly 3D symbolic visual for acertar dos veces",
+      "visual_tags": [
+        "bolsa",
+        "panico",
+        "dinero"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ACERTAR DOS VECES"
+      },
+      "_raw": "Vender por miedo exige acertar dos veces: cuándo salir y cuándo volver. Guárdalo."
     }
   ]
 }
