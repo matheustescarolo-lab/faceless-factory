@@ -274,6 +274,28 @@
         },
         "errors": {}
       }
+    },
+    {
+      "id": "diez-minutos-al-dia",
+      "idea": "El motivado se mata un dia y abandona; el constante hace diez minutos diarios y gana.",
+      "tema": "habitos",
+      "forma": "dos vidas comparadas",
+      "bank": true,
+      "status": "done",
+      "published_at": "2026-12-24T00:17:41+00:00",
+      "upload": {
+        "published": {
+          "youtube": "7UEACD1coGI",
+          "facebook": "3074462902916742",
+          "instagram": "18247196077317050"
+        },
+        "errors": {}
+      },
+      "duplicado": {
+        "youtube": "5bcoT2UxKFY",
+        "facebook": "2414073949423340",
+        "instagram": "18122273668808005"
+      }
     }
   ]
 }

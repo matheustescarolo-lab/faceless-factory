@@ -88,9 +88,4 @@ jobs:
         if: always()
         run: |
           git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
-          git add work/monitos_queue.json work/monitos data/history.json data/ig_pending.json 2>/dev/null || true
-          git add -A -- work/monitos_pin.json 2>/dev/null || true
-          if ! git diff --cached --quiet; then
-            git commit -qm "chore: monitos ${{ steps.gen.outputs.id }} [skip ci]"
-            git pull -q --rebase origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}"
-          fi
+          python scripts/save_state.py "chore: monitos ${{ steps.gen.outputs.id }} [skip ci]" work/monitos_queue.json work/monitos data/history.json data/ig_pending.json work/monitos_pin.json

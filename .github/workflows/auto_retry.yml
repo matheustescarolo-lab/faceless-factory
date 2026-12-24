@@ -12,6 +12,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - run: sleep 90 && gh run rerun ${{ github.event.workflow_run.id }} --failed -R ${{ github.repository }}
+      - name: Reintentar solo si NO alcanzo a publicar (si ya publico, repetir seria un duplicado)
+        run: |
+          ID=${{ github.event.workflow_run.id }}
+          N=$(gh api "repos/${{ github.repository }}/actions/runs/$ID/jobs" --jq '[.jobs[].steps[] | select(.conclusion=="success") | select(.name=="Publicar" or (.name|test("scripts/publish_")))] | length')
+          echo "pasos de publicacion ya hechos: $N"
+          if [ "$N" != "0" ]; then echo "::warning::ya habia publicado; no se reintenta"; exit 0; fi
+          sleep 90 && gh run rerun $ID --failed -R ${{ github.repository }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

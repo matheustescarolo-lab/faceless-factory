@@ -6,7 +6,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline"))
+sys.path.insert(0, str(ROOT / "scripts"))
 from publishers import publish_direct  # noqa: E402
+from ya_publicado import ya_publicado  # noqa: E402
 
 video, mid = Path(sys.argv[1]), sys.argv[2]
 meta = json.loads((ROOT / "work" / "monitos" / f"{mid}.json").read_text(encoding="utf-8"))
@@ -18,8 +20,9 @@ if not item:   # historia del banco publicada desde una vista previa: aun no est
     b = json.loads(bank.read_text(encoding="utf-8")) if bank.exists() else {}
     item = {"id": mid, "idea": b.get("idea") or meta["title"], "tema": b.get("tema"), "forma": b.get("forma"), "status": "rendering", "bank": True}
     q["items"].append(item)
-if item.get("status") == "done":
-    sys.exit(f"{mid} ya estaba publicado")
+if item.get("status") == "done" or ya_publicado(mid, "work/monitos_queue.json", meta["title"]):
+    print(f"{mid} ya estaba publicado; no se vuelve a subir")
+    sys.exit(0)
 sb = {"title": meta["title"], "caption": meta.get("caption", ""), "hashtags": meta.get("hashtags", []), "disclaimer": ""}
 upload = publish_direct(video, sb)
 print("upload:", upload, flush=True)

@@ -1105,6 +1105,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-24T00:17:41+00:00",
+      "topic": "El motivado se mata un dia y abandona; el constante hace diez minutos diarios y gana.",
+      "title": "Entrenó 10 minutos al día y ganó",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "7UEACD1coGI",
+          "facebook": "3074462902916742",
+          "instagram": "18247196077317050"
+        },
+        "errors": {}
+      }
     }
   ]
 }

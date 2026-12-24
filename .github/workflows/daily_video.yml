@@ -172,15 +172,7 @@ jobs:
         run: |
           git config user.name "faceless-bot"
           git config user.email "faceless-bot@users.noreply.github.com"
-          git add data/history.json data/used_media.json work/topics_queue.json data/ig_pending.json
-          if git diff --cached --quiet; then
-            echo "sin cambios"
-          else
-            git commit -m "chore: cola/history $(date -u +%F) [skip ci]"
-            git stash --include-untracked -q || true
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push origin "HEAD:${GITHUB_REF_NAME}"
-          fi
+          python scripts/save_state.py "chore: cola/history $(date -u +%F) [skip ci]" data/history.json data/used_media.json work/topics_queue.json data/ig_pending.json
 # horario reactivado 26/11/2026 
 # sync 26/11/2026 15:45:01,20 
 # sync 26/11/2026 18:13:10,44 

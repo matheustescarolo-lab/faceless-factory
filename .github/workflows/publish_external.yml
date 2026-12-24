@@ -45,7 +45,7 @@ jobs:
         if: always()
         run: |
           git config user.name "faceless-bot" && git config user.email "faceless-bot@users.noreply.github.com"
-          python scripts/save_state.py "${{ github.event.inputs.queue_id }}" "chore: publicado ${{ github.event.inputs.queue_id }} (3D) [skip ci]"
+          python scripts/save_state.py "chore: publicado ${{ github.event.inputs.queue_id }} (3D) [skip ci]" data/history.json work/topics_queue.json data/ig_pending.json
       - name: Limpiar ramas temporales
         if: success()
         continue-on-error: true
