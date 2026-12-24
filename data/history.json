@@ -1089,6 +1089,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-24T00:15:32+00:00",
+      "topic": "La ley de Moore: duplicar transistores cada dos años durante décadas",
+      "title": "La predicción de 1965 que diseñó toda tu tecnología",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "VWypHgzUdD8",
+          "facebook": "2673392183161165",
+          "instagram": "18120759893146839"
+        },
+        "errors": {}
+      }
     }
   ]
 }
