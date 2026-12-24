@@ -11,7 +11,6 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       SECRETS_TOKEN: ${{ secrets.SECRETS_TOKEN }}
-      CODE_URL: ${{ inputs.code_url }}
     steps:
       - uses: actions/checkout@v4
         with: {sparse-checkout: scripts}

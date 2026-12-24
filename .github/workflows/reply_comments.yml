@@ -1,25 +1,42 @@
 name: reply-comments
-# Contesta comentarios nuevos de YouTube con Gemini cada 4 horas (~1 min por corrida)
+# Contesta comentarios nuevos de YouTube, Instagram y Facebook con Gemini (~1 min por corrida).
+# Cada hora en teoria; GitHub se salta muchas corridas programadas, asi que en la practica son varias al dia.
 on:
   schedule:
-    - cron: "17 3,15 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       dry: {description: "1 = solo mostrar respuestas, no publicar", default: "0"}
+      dias: {description: "Contestar comentarios de los ultimos N dias", default: "7"}
+permissions:
+  contents: write
+concurrency: {group: reply-comments, cancel-in-progress: false}
 jobs:
   reply:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      META_COMMENTS_TOKEN: ${{ secrets.META_COMMENTS_TOKEN }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       DRY_RUN: ${{ inputs.dry || '0' }}
+      DAYS: ${{ inputs.dias || '7' }}
+      PYTHONIOENCODING: utf-8
     steps:
       - uses: actions/checkout@v4
-        with: {sparse-checkout: "pipeline\nscripts\nconfig"}
+        with: {sparse-checkout: "pipeline\nscripts\nconfig\ndata"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q requests google-genai python-dotenv
       - run: python scripts/reply_comments.py
+      - name: Guardar
+        if: always()
+        run: |
+          git config user.name "faceless-bot"
+          git config user.email "faceless-bot@users.noreply.github.com"
+          python scripts/save_state.py "chore: comentarios vistos [skip ci]" data/comments_seen.json

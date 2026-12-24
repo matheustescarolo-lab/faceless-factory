@@ -1,0 +1,20 @@
+name: meta-reauth
+# Permiso para contestar comentarios de Instagram y Facebook: convierte el secreto META_USER_TOKEN en META_COMMENTS_TOKEN (no caduca).
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  auth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      META_USER_TOKEN: ${{ secrets.META_USER_TOKEN }}
+      SECRETS_TOKEN: ${{ secrets.SECRETS_TOKEN }}
+      FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: scripts}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests pynacl
+      - run: python scripts/meta_reauth.py
