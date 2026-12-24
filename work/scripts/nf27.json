@@ -4,8 +4,8 @@
   "script_type": "factual_verified",
   "topic": "El mito de Gillette: no regalaba mangos mientras tuvo patente",
   "angle_hint": "Investigación de Randal Picker (U. Chicago): de 1904 a 1921 cobró $5 por mango y bajó a $1 solo al expirar su patente",
-  "title": "El mito del modelo Gillette que enseñan al revés",
-  "caption": "Mientras tuvo patente (1904-1921), Gillette vendió sus mangos caros a $5 🪒📉",
+  "title": "Gillette no regalaba el mango: la historia real",
+  "caption": "Mientras tuvo la patente cobró 5 dólares por su rasuradora. Bajó a 1 dólar hasta 1921 🪒📉",
   "hashtags": [
     "#negocios",
     "#historia",
@@ -15,231 +15,228 @@
   ],
   "facts": [
     {
-      "claim": "Gillette obtuvo sus patentes clave en 1904 y las mantuvo durante 17 años hasta noviembre de 1921",
-      "value": "1904 a 1921 (17 años)",
-      "source_url": "https://chicagounbound.uchicago.edu/law_and_economics/533/"
+      "claim": "En 1903 Gillette vendió 51 rasuradoras",
+      "value": "51 en 1903",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
     },
     {
-      "claim": "Durante su monopolio de patente Gillette vendió su rasuradora a $5 (competidores vendían a $1)",
-      "value": "$5 vs $1 competidores",
-      "source_url": "https://chicagounbound.uchicago.edu/law_and_economics/533/"
+      "claim": "El 15 de noviembre de 1904 obtuvo las patentes 775,134 y 775,135, que duraron 17 años y vencieron el 15 de noviembre de 1921",
+      "value": "1904, 17 años, 1921",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
     },
     {
-      "claim": "Randal Picker (Universidad de Chicago) demostró que Gillette bajó el mango a $1 solo al vencer la patente en 1921",
-      "value": "$1 en 1921",
-      "source_url": "https://chicagounbound.uchicago.edu/law_and_economics/533/"
+      "claim": "El juego de rasuradora costaba 5 dólares, cerca de un tercio del sueldo industrial semanal promedio; un rival (Ever-Ready) vendía el suyo a 1 dólar en 1906",
+      "value": "5 dólares, un tercio, 1 dólar",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "En 1921 vendió su modelo antiguo a un precio de lista de 1 dólar",
+      "value": "1 dólar en 1921",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Vendió 2,090,616 juegos en 1920 y 4,248,069 en 1921: el doble",
+      "value": "2,090,616 y 4,248,069",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Randal Picker (Universidad de Chicago) revisó anuncios, catálogos e informes: Gillette no usó esa estrategia durante la patente y cambió para igualar al mercado",
+      "value": "2011",
+      "source_url": "https://chicagounbound.uchicago.edu/journal_articles/1717"
     }
   ],
   "scenes": [
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "MITO DE NEGOCIOS",
-      "narration": "Las escuelas de negocios repiten que Gillette regalaba el mango para vender cuchillas. Falso.",
-      "image_prompt": "Low poly 3D symbolic visual for mito de negocios",
+      "headline": "EL MITO",
+      "narration": "Dicen que Gillette regalaba el mango para vender cuchillas. Es un mito.",
+      "image_prompt": "Low poly 3D symbolic visual for el mito",
       "visual_tags": [
         "negocios",
-        "mito",
+        "historia",
         "estrategia"
       ],
       "sfx": "impact",
       "camera_motion": "zoom_in",
-      "overlay_type": "text",
-      "overlay_data": {
-        "text": "MITO EMPRESARIAL"
-      },
-      "_raw": "Las escuelas de negocios repiten que Gillette regalaba el mango para vender cuchillas. Falso."
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Dicen que Gillette regalaba el mango para vender cuchillas. Es un mito."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "PATENTE 1904",
-      "narration": "En 1904, King Gillette obtuvo patentes clave sobre su navaja de doble filo.",
-      "image_prompt": "Low poly 3D symbolic visual for patente 1904",
+      "headline": "PRIMER AÑO",
+      "narration": "En 1903, su primer año de ventas, vendió apenas 51 rasuradoras.",
+      "image_prompt": "Low poly 3D symbolic visual for primer año",
       "visual_tags": [
+        "negocios",
         "historia",
-        "llave",
-        "negocios"
+        "estrategia"
       ],
       "sfx": "whoosh",
       "camera_motion": "pan_right",
-      "overlay_type": "year",
-      "overlay_data": {
-        "text": "1904"
-      },
-      "_raw": "En 1904, King Gillette obtuvo patentes clave sobre su navaja de doble filo."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "CON MONOPOLIO",
-      "narration": "Durante 17 años legales nadie más podía fabricar cuchillas compatibles con su mango.",
-      "image_prompt": "Low poly 3D symbolic visual for con monopolio",
-      "visual_tags": [
-        "candado",
-        "escudo",
-        "negocios"
-      ],
-      "sfx": "none",
-      "camera_motion": "zoom_out",
       "overlay_type": "none",
       "overlay_data": {},
-      "_raw": "Durante 17 años legales nadie más podía fabricar cuchillas compatibles con su mango."
-    },
-    {
-      "visual_mode": "full_chart",
-      "type": "bar_chart",
-      "headline": "PRECIO DEL MANGO",
-      "narration": "Lejos de regalarlo, cobraba 5 dólares cuando rivales vendían modelos a 1 dólar.",
-      "bars": [
-        {
-          "label": "Rivales",
-          "value": 1
-        },
-        {
-          "label": "Gillette",
-          "value": 5
-        }
-      ],
-      "prefix": "$",
-      "suffix": "",
-      "sfx": "pop",
-      "_raw": "Lejos de regalarlo, cobraba 5 dólares cuando rivales vendían modelos a 1 dólar."
+      "_raw": "En 1903, su primer año de ventas, vendió apenas 51 rasuradoras."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "LUJO INICIAL",
-      "narration": "Cinco dólares entonces eran un precio alto de lujo, no un anzuelo barato.",
-      "image_prompt": "Low poly 3D symbolic visual for lujo inicial",
+      "headline": "LA PATENTE",
+      "narration": "En noviembre de 1904 consiguió la patente de su navaja de doble filo.",
+      "image_prompt": "Low poly 3D symbolic visual for la patente",
       "visual_tags": [
-        "precio",
-        "valor",
-        "historia"
-      ],
-      "sfx": "none",
-      "camera_motion": "pan_left",
-      "overlay_type": "none",
-      "overlay_data": {},
-      "_raw": "Cinco dólares entonces eran un precio alto de lujo, no un anzuelo barato."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "ESTUDIO DE CHICAGO",
-      "narration": "El profesor Randal Picker de la Universidad de Chicago revisó los registros originales.",
-      "image_prompt": "Low poly 3D symbolic visual for estudio de chicago",
-      "visual_tags": [
-        "libros",
-        "datos",
-        "analisis"
-      ],
-      "sfx": "pop",
-      "camera_motion": "pan_up",
-      "overlay_type": "none",
-      "overlay_data": {},
-      "_raw": "El profesor Randal Picker de la Universidad de Chicago revisó los registros originales."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "EL AÑO 1921",
-      "narration": "Todo cambió en 1921 cuando expiró su patente y cualquiera pudo fabricar cuchillas.",
-      "image_prompt": "Low poly 3D symbolic visual for el año 1921",
-      "visual_tags": [
-        "reloj",
+        "negocios",
         "historia",
-        "competencia"
-      ],
-      "sfx": "impact",
-      "camera_motion": "zoom_in",
-      "overlay_type": "year",
-      "overlay_data": {
-        "text": "1921"
-      },
-      "_raw": "Todo cambió en 1921 cuando expiró su patente y cualquiera pudo fabricar cuchillas."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "GIRO FORZADO",
-      "narration": "Al perder el monopolio, Gillette por fin bajó el mango antiguo a 1 dólar.",
-      "image_prompt": "Low poly 3D symbolic visual for giro forzado",
-      "visual_tags": [
-        "precio",
-        "negocios",
-        "cambio"
-      ],
-      "sfx": "pop",
-      "camera_motion": "pan_right",
-      "overlay_type": "stat",
-      "overlay_data": {
-        "value": 1,
-        "prefix": "$",
-        "label": "desde 1921"
-      },
-      "_raw": "Al perder el monopolio, Gillette por fin bajó el mango antiguo a 1 dólar."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "NUEVA ESTRATEGIA",
-      "narration": "Buscó llenar millones de baños con su base instalada para defender sus repuestos.",
-      "image_prompt": "Low poly 3D symbolic visual for nueva estrategia",
-      "visual_tags": [
-        "embudo",
-        "negocios",
         "estrategia"
       ],
       "sfx": "none",
       "camera_motion": "zoom_out",
       "overlay_type": "none",
       "overlay_data": {},
-      "_raw": "Buscó llenar millones de baños con su base instalada para defender sus repuestos."
+      "_raw": "En noviembre de 1904 consiguió la patente de su navaja de doble filo."
     },
     {
       "visual_mode": "ai_3d_scene",
-      "headline": "EL VERDADERO ORIGEN",
-      "narration": "No fue un plan maestro desde el día uno: fue supervivencia ante competencia abierta.",
-      "image_prompt": "Low poly 3D symbolic visual for el verdadero origen",
+      "headline": "17 AÑOS",
+      "narration": "Durante 17 años pudo bloquear a cualquiera que copiara sus cuchillas.",
+      "image_prompt": "Low poly 3D symbolic visual for 17 años",
       "visual_tags": [
-        "competencia",
-        "mercado",
-        "negocios"
-      ],
-      "sfx": "riser",
-      "camera_motion": "pan_left",
-      "overlay_type": "text",
-      "overlay_data": {
-        "text": "ADAPTACIÓN REAL"
-      },
-      "_raw": "No fue un plan maestro desde el día uno: fue supervivencia ante competencia abierta."
-    },
-    {
-      "visual_mode": "ai_3d_scene",
-      "headline": "HOY PASA IGUAL",
-      "narration": "Impresoras y consolas heredaron ese modelo para competir, no para regalar margen gratis.",
-      "image_prompt": "Low poly 3D symbolic visual for hoy pasa igual",
-      "visual_tags": [
-        "industria",
         "negocios",
-        "economia"
+        "historia",
+        "estrategia"
       ],
-      "sfx": "none",
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Durante 17 años pudo bloquear a cualquiera que copiara sus cuchillas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ERA BARATA",
+      "narration": "¿Y el mango? Lo cobraba a 5 dólares, cuando un rival costaba 1.",
+      "image_prompt": "Low poly 3D symbolic visual for no era barata",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "sfx": "impact",
       "camera_motion": "zoom_in",
       "overlay_type": "none",
       "overlay_data": {},
-      "_raw": "Impresoras y consolas heredaron ese modelo para competir, no para regalar margen gratis."
+      "_raw": "¿Y el mango? Lo cobraba a 5 dólares, cuando un rival costaba 1."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN TERCIO",
+      "narration": "Eso era como un tercio del sueldo de una semana.",
+      "image_prompt": "Low poly 3D symbolic visual for un tercio",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Eso era como un tercio del sueldo de una semana."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PRUEBA",
+      "narration": "Lo comprobó el profesor Randal Picker, de Chicago, con anuncios y catálogos de la época.",
+      "image_prompt": "Low poly 3D symbolic visual for la prueba",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Lo comprobó el profesor Randal Picker, de Chicago, con anuncios y catálogos de la época."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "1921",
+      "narration": "En 1921 venció la patente, y cualquiera pudo fabricar esas cuchillas.",
+      "image_prompt": "Low poly 3D symbolic visual for 1921",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "En 1921 venció la patente, y cualquiera pudo fabricar esas cuchillas."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BAJA EL PRECIO",
+      "narration": "Ese año Gillette vendió su modelo antiguo a 1 dólar.",
+      "image_prompt": "Low poly 3D symbolic visual for baja el precio",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Ese año Gillette vendió su modelo antiguo a 1 dólar."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DOBLE",
+      "narration": "Y vendió el doble de rasuradoras que el año anterior.",
+      "image_prompt": "Low poly 3D symbolic visual for el doble",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "Y vendió el doble de rasuradoras que el año anterior."
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE ADAPTÓ",
+      "narration": "No fue un plan genial desde el inicio: se movió porque llegó la competencia.",
+      "image_prompt": "Low poly 3D symbolic visual for se adaptó",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "No fue un plan genial desde el inicio: se movió porque llegó la competencia."
     },
     {
       "visual_mode": "ai_3d_scene",
       "headline": "LA LECCIÓN",
-      "narration": "Muchas estrategias geniales nacen de perder ventaja. Guárdalo y comenta otro caso.",
+      "narration": "A veces, tu mejor estrategia aparece justo cuando pierdes la ventaja.",
       "image_prompt": "Low poly 3D symbolic visual for la lección",
       "visual_tags": [
         "negocios",
-        "brujula",
+        "historia",
         "estrategia"
       ],
-      "sfx": "ding",
-      "camera_motion": "zoom_out",
-      "overlay_type": "text",
-      "overlay_data": {
-        "text": "GUARDA Y COMENTA"
-      },
-      "_raw": "Muchas estrategias geniales nacen de perder ventaja. Guárdalo y comenta otro caso."
+      "sfx": "pop",
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "_raw": "A veces, tu mejor estrategia aparece justo cuando pierdes la ventaja."
     }
   ]
 }

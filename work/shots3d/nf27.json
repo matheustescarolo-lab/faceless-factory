@@ -1,0 +1,49 @@
+{
+ "mod": "nf27",
+ "question": {
+  "question": "¿Qué producto barato te sale caro por sus repuestos? Te leo en los comentarios.",
+  "screen": "¿Qué repuesto sale caro?",
+  "caption_hook": "🪒 ¿Qué repuesto te sale carísimo?"
+ },
+ "scenes": [
+  {
+   "scene": "e0"
+  },
+  {
+   "scene": "e1"
+  },
+  {
+   "scene": "e2"
+  },
+  {
+   "scene": "e3"
+  },
+  {
+   "scene": "e4"
+  },
+  {
+   "scene": "e5"
+  },
+  {
+   "scene": "e6"
+  },
+  {
+   "scene": "e7"
+  },
+  {
+   "scene": "e8"
+  },
+  {
+   "scene": "e9"
+  },
+  {
+   "scene": "e10"
+  },
+  {
+   "scene": "e11"
+  }
+ ],
+ "cta": {
+  "scene": "fin"
+ }
+}
