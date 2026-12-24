@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q requests google-genai python-dotenv
-      - run: python scripts/reply_comments.py
+      - run: python scripts/reply_comments.py && python scripts/demo_tmp.py
       - name: Guardar
         if: always()
         run: |
