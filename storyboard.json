@@ -1,0 +1,367 @@
+{
+  "topic": "El mito de Gillette: no regalaba mangos mientras tuvo patente",
+  "topic_id": "nf27",
+  "category": "negocios",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Gillette no regalaba el mango: la historia real",
+  "caption": "¿Qué repuesto sale caro?\n\n🪒 ¿Qué repuesto te sale carísimo?\n\nMientras tuvo la patente cobró 5 dólares por su rasuradora. Bajó a 1 dólar hasta 1921 🪒📉",
+  "hashtags": [
+    "#negocios",
+    "#historia",
+    "#estrategia",
+    "#mitos",
+    "#economia"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "midnight_emerald",
+    "name": "Midnight Emerald",
+    "bgTop": "#0f103f",
+    "bgBottom": "#32155e",
+    "surface": "#1a184f",
+    "gridColor": "rgba(122,162,255,0.34)",
+    "glowColor": "rgba(255,210,63,0.18)",
+    "cubeColors": [
+      "#FFD23F",
+      "#2EE59D",
+      "#FF5A6E",
+      "#7AA2FF"
+    ],
+    "accent": "#FFD23F",
+    "win": "#2EE59D",
+    "lose": "#FF5A6E",
+    "neutral": "#7AA2FF",
+    "crash": "#FF5A6E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#0b0b1e",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FFD23F",
+    "subtitleBg": "rgba(8,8,24,0.52)",
+    "subtitleStyle": "pill",
+    "transition": "slide"
+  },
+  "facts": [
+    {
+      "claim": "En 1903 Gillette vendió 51 rasuradoras",
+      "value": "51 en 1903",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "El 15 de noviembre de 1904 obtuvo las patentes 775,134 y 775,135, que duraron 17 años y vencieron el 15 de noviembre de 1921",
+      "value": "1904, 17 años, 1921",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "El juego de rasuradora costaba 5 dólares, cerca de un tercio del sueldo industrial semanal promedio; un rival (Ever-Ready) vendía el suyo a 1 dólar en 1906",
+      "value": "5 dólares, un tercio, 1 dólar",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "En 1921 vendió su modelo antiguo a un precio de lista de 1 dólar",
+      "value": "1 dólar en 1921",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Vendió 2,090,616 juegos en 1920 y 4,248,069 en 1921: el doble",
+      "value": "2,090,616 y 4,248,069",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Randal Picker (Universidad de Chicago) revisó anuncios, catálogos e informes: Gillette no usó esa estrategia durante la patente y cambió para igualar al mercado",
+      "value": "2011",
+      "source_url": "https://chicagounbound.uchicago.edu/journal_articles/1717"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MITO",
+      "narration": "Dicen que Gillette regalaba el mango para vender cuchillas. Es un mito.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el mito",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 4.529,
+      "start": 0.0,
+      "duration": 4.909
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRIMER AÑO",
+      "narration": "En 1903, su primer año de ventas, vendió apenas 51 rasuradoras.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for primer año",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 5.059,
+      "audio_dur": 5.064,
+      "start": 4.909,
+      "duration": 5.344
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PATENTE",
+      "narration": "En noviembre de 1904 consiguió la patente de su navaja de doble filo.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la patente",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 10.403,
+      "audio_dur": 4.151,
+      "start": 10.253,
+      "duration": 4.431
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "17 AÑOS",
+      "narration": "Durante 17 años pudo bloquear a cualquiera que copiara sus cuchillas.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for 17 años",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 14.834,
+      "audio_dur": 3.7,
+      "start": 14.684,
+      "duration": 3.98
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO ERA BARATA",
+      "narration": "¿Y el mango? Lo cobraba a 5 dólares, cuando un rival costaba 1.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for no era barata",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 18.814,
+      "audio_dur": 4.808,
+      "start": 18.664,
+      "duration": 5.088
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN TERCIO",
+      "narration": "Eso era como un tercio del sueldo de una semana.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for un tercio",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 23.902,
+      "audio_dur": 2.393,
+      "start": 23.752,
+      "duration": 2.672
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PRUEBA",
+      "narration": "Lo comprobó el profesor Randal Picker, de Chicago, con anuncios y catálogos de la época.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la prueba",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 26.574,
+      "audio_dur": 4.635,
+      "start": 26.424,
+      "duration": 4.915
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "1921",
+      "narration": "En 1921 venció la patente, y cualquiera pudo fabricar esas cuchillas.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for 1921",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 31.489,
+      "audio_dur": 4.579,
+      "start": 31.339,
+      "duration": 4.859
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BAJA EL PRECIO",
+      "narration": "Ese año Gillette vendió su modelo antiguo a 1 dólar.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for baja el precio",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 36.348,
+      "audio_dur": 2.63,
+      "start": 36.198,
+      "duration": 3.08
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DOBLE",
+      "narration": "Y vendió el doble de rasuradoras que el año anterior.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el doble",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 39.428,
+      "audio_dur": 2.507,
+      "start": 39.278,
+      "duration": 2.787
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE ADAPTÓ",
+      "narration": "No fue un plan genial desde el inicio: se movió porque llegó la competencia.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for se adaptó",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 42.215,
+      "audio_dur": 3.779,
+      "start": 42.065,
+      "duration": 4.059
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA LECCIÓN",
+      "narration": "A veces, tu mejor estrategia aparece justo cuando pierdes la ventaja.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la lección",
+      "visual_tags": [
+        "negocios",
+        "historia",
+        "estrategia"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 46.274,
+      "audio_dur": 3.788,
+      "start": 46.124,
+      "duration": 4.068
+    },
+    {
+      "narration": "¿Qué producto barato te sale caro por sus repuestos? Te leo en los comentarios.",
+      "headline": "¿Qué repuesto sale caro?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 50.342,
+      "audio_dur": 4.882,
+      "start": 50.192,
+      "duration": 6.232
+    }
+  ],
+  "cta_question": "¿Qué repuesto sale caro?",
+  "tts_engine": "edge-tts",
+  "duration": 56.42
+}
