@@ -1,0 +1,528 @@
+{
+  "id": "el-que-decia-si",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Le pidieron un *favor* y dijo que sí",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.65,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              },
+              {
+                "at": 0.55,
+                "act": "celebrate"
+              }
+            ]
+          },
+          {
+            "id": "c",
+            "label": "FAVOR",
+            "x": 0.1,
+            "color": "gray",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.4
+              },
+              {
+                "at": 0.6,
+                "act": "give"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Luego otro, y *otro* más",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.7,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "carry"
+              }
+            ],
+            "hold": "box"
+          },
+          {
+            "id": "c",
+            "label": "FAVOR",
+            "x": 0.08,
+            "color": "gray",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.45
+              },
+              {
+                "at": 0.6,
+                "act": "give"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 4.4,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "build",
+        "camera": "follow",
+        "scroll": 0,
+        "text": "Terminó cargando lo de *todos*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.3,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.6
+              }
+            ],
+            "hold": "box",
+            "chain": "FAVORES"
+          }
+        ],
+        "props": []
+      },
+      "start": 8.8,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Su sueño se quedó *atrás*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.4,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.6
+              },
+              {
+                "at": 0.75,
+                "act": "sad"
+              }
+            ],
+            "chain": "FAVORES",
+            "bubble": "trophy"
+          }
+        ],
+        "props": []
+      },
+      "start": 13.4,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "De noche ya no podía *más*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.4,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "stress"
+              },
+              {
+                "at": 0.6,
+                "act": "sad"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 17.8,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Ni en la cama soltaba el *celular*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.5,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "phone"
+              },
+              {
+                "at": 0.6,
+                "act": "stress"
+              }
+            ],
+            "hold": "phone"
+          }
+        ],
+        "props": []
+      },
+      "start": 22.2,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Quiso *subir* con todo encima",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.25,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 0.6,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.55
+              },
+              {
+                "at": 0.8,
+                "act": "tired"
+              }
+            ],
+            "chain": "FAVORES"
+          }
+        ],
+        "props": []
+      },
+      "start": 26.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y se *cayó*",
+        "fx": "dust",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.45,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              },
+              {
+                "at": 0.3,
+                "act": "fall"
+              }
+            ],
+            "chain": "FAVORES"
+          }
+        ],
+        "props": []
+      },
+      "start": 31.2,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Al siguiente favor contestó: *hoy no*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.7,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              },
+              {
+                "at": 0.45,
+                "act": "shrug"
+              }
+            ]
+          },
+          {
+            "id": "c",
+            "label": "FAVOR",
+            "x": 0.08,
+            "color": "gray",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.4
+              },
+              {
+                "at": 0.6,
+                "act": "idle"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 35.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y no pasó nada *malo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.7,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "wave"
+              },
+              {
+                "at": 0.5,
+                "act": "dance"
+              }
+            ]
+          },
+          {
+            "id": "c",
+            "label": "FAVOR",
+            "x": 0.42,
+            "color": "gray",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "idle"
+              },
+              {
+                "at": 0.2,
+                "act": "walk",
+                "to": 0.08
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 40.2,
+      "duration": 4.4
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Con las manos *libres* volvió a subir",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.25,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.2,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 44.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "mountain",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Esta vez llegó a la *cima*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "SÍ A TODO",
+            "x": 0.5,
+            "color": "gold",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb"
+              },
+              {
+                "at": 0.4,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 49.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Cada sí tiene un *costo*",
+        "sub": "Elige bien los tuyos",
+        "act": "idle"
+      },
+      "start": 53.8,
+      "duration": 4.0
+    }
+  ],
+  "music": {
+    "style": "pizzicato",
+    "esc": "mayor",
+    "prog": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "pat": [
+      0,
+      null,
+      2,
+      3,
+      null,
+      2,
+      4,
+      null
+    ],
+    "root": 50,
+    "bpm": 106,
+    "mel": 85876
+  }
+}
