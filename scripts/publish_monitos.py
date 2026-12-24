@@ -28,6 +28,10 @@ upload = publish_direct(video, sb)
 print("upload:", upload, flush=True)
 now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
 item.update(status="done", published_at=now, upload=upload)
+try:   # la cancion que uso (compose_monitos.py la dejo en job.json): los siguientes videos no la repiten
+    item["music"] = json.loads((ROOT / "work" / "monitos_job" / "job.json").read_text(encoding="utf-8"))["music"]
+except Exception as e:  # noqa: BLE001
+    print("sin registro de musica:", e)
 qf.write_text(json.dumps(q, ensure_ascii=False, indent=2), encoding="utf-8")
 hf = ROOT / "data" / "history.json"
 hist = json.loads(hf.read_text(encoding="utf-8")) if hf.exists() else {"videos": []}
