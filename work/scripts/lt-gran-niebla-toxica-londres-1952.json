@@ -1,0 +1,220 @@
+{
+  "id": "lt-gran-niebla-toxica-londres-1952",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "La tragedia de la Gran Niebla tóxica de Londres de 1952",
+  "angle_hint": "Avance del video largo: La niebla química que asfixió a 12.000 personas en Londres",
+  "title": "La niebla química que mató a 12.000 personas en Londres",
+  "caption": "En 1952, una trampa química perfecta cubrió Londres y cobró miles de vidas en pocos días. 🌫️☠️",
+  "hashtags": [
+    "#Londres1952",
+    "#Historia",
+    "#Contaminacion",
+    "#GranNiebla",
+    "#DatosCuriosos"
+  ],
+  "facts": [
+    {
+      "claim": "Año del desastre de la Gran Niebla en Londres",
+      "value": "1952",
+      "source_url": "https://es.wikipedia.org/wiki/Gran_Niebla_de_Londres"
+    },
+    {
+      "claim": "Cifra total de muertes por la Gran Niebla de Londres",
+      "value": "12.000 personas",
+      "source_url": "https://es.wikipedia.org/wiki/Gran_Niebla_de_Londres"
+    },
+    {
+      "claim": "Área cubierta por la niebla tóxica",
+      "value": "1.000 millas cuadradas",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+    },
+    {
+      "claim": "Emisiones diarias de dióxido de azufre",
+      "value": "370 toneladas",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+    },
+    {
+      "claim": "Conversión diaria a ácido sulfúrico",
+      "value": "800 toneladas",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+    },
+    {
+      "claim": "Visibilidad reducida el 7 de diciembre",
+      "value": "30 centímetros",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Smog_of_London"
+    },
+    {
+      "claim": "Cantidad de personas gravemente enfermas",
+      "value": "100.000 personas",
+      "source_url": "https://es.wikipedia.org/wiki/Gran_Niebla_de_Londres"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LONDRES BAJO ASFIXIA",
+      "narration": "En diciembre de mil novecientos cincuenta y dos, doce mil personas murieron asfixiadas en Londres.",
+      "_raw": "En diciembre de mil novecientos cincuenta y dos, doce mil personas murieron asfixiadas en Londres.",
+      "visual_tags": [
+        "historic london fog",
+        "1950s smog streets",
+        "dramatic historical atmosphere"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LONDRES BAJO ASFIXIA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LONDRES BAJO ASFIXIA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NUBE TÓXICA MASIVA",
+      "narration": "Una densa nube tóxica cubrió más de mil millas cuadradas, atrapando a toda la metrópoli.",
+      "_raw": "Una densa nube tóxica cubrió más de mil millas cuadradas, atrapando a toda la metrópoli.",
+      "visual_tags": [
+        "aerial fog city",
+        "toxic air cloud",
+        "london thames river fog"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for NUBE TÓXICA MASIVA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "NUBE TÓXICA MASIVA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CRISIS DE COMBUSTIBLE",
+      "narration": "El país exportó su mejor carbón para pagar deudas, obligando a quemar combustible muy contaminante.",
+      "_raw": "El país exportó su mejor carbón para pagar deudas, obligando a quemar combustible muy contaminante.",
+      "visual_tags": [
+        "coal burning furnace",
+        "black chimney smoke",
+        "post war industry"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CRISIS DE COMBUSTIBLE",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CRISIS DE COMBUSTIBLE"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LLUVIA DE ÁCIDO",
+      "narration": "Cada día se liberaban trescientas setenta toneladas de dióxido de azufre a la atmósfera británica.",
+      "_raw": "Cada día se liberaban trescientas setenta toneladas de dióxido de azufre a la atmósfera británica.",
+      "visual_tags": [
+        "factory smokestack emissions",
+        "chemical sky reaction",
+        "dark urban sky"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LLUVIA DE ÁCIDO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LLUVIA DE ÁCIDO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REACCIÓN MORTAL",
+      "narration": "Ese gas se convertía en ochocientas toneladas diarias de ácido sulfúrico sobre la población indefensa.",
+      "_raw": "Ese gas se convertía en ochocientas toneladas diarias de ácido sulfúrico sobre la población indefensa.",
+      "visual_tags": [
+        "sulfuric acid droplets",
+        "corrosive smog visual",
+        "toxic air particles"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for REACCIÓN MORTAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REACCIÓN MORTAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VISIBILIDAD CERO",
+      "narration": "El domingo siete de diciembre, la visibilidad en las calles bajó a solo treinta centímetros.",
+      "_raw": "El domingo siete de diciembre, la visibilidad en las calles bajó a solo treinta centímetros.",
+      "visual_tags": [
+        "person walking in dense fog",
+        "vintage street lamp fog",
+        "blind pedestrian london"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for VISIBILIDAD CERO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VISIBILIDAD CERO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CIUDAD PARALIZADA",
+      "narration": "El humo tóxico filtrado cerró cines, suspendió el transporte y colapsó los hospitales de urgencias.",
+      "_raw": "El humo tóxico filtrado cerró cines, suspendió el transporte y colapsó los hospitales de urgencias.",
+      "visual_tags": [
+        "abandoned foggy cinema",
+        "vintage ambulance queue",
+        "hospital ward overload"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LA CIUDAD PARALIZADA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LA CIUDAD PARALIZADA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CIEN MIL ENFERMOS",
+      "narration": "Cien mil ciudadanos enfermaron gravemente mientras las autoridades intentaron atribuir las muertes a la gripe.",
+      "_raw": "Cien mil ciudadanos enfermaron gravemente mientras las autoridades intentaron atribuir las muertes a la gripe.",
+      "visual_tags": [
+        "medical chart vintage",
+        "coughing patient doctor",
+        "official report document"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CIEN MIL ENFERMOS",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CIEN MIL ENFERMOS"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL IMPACTO FUTURO",
+      "narration": "Pero las devastadoras secuelas que sufrieron los recién nacidos aún estaban por descubrirse.",
+      "_raw": "Pero las devastadoras secuelas que sufrieron los recién nacidos aún estaban por descubrirse.",
+      "visual_tags": [
+        "baby in vintage crib",
+        "mysterious silhouette fog",
+        "dramatic suspense ending"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL IMPACTO FUTURO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL IMPACTO FUTURO"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=rDW1HrOa5Ag",
+  "channel_url": "",
+  "long_title": "La niebla química que asfixió a 12.000 personas en Londres"
+}

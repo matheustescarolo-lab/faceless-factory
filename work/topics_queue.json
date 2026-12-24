@@ -2615,6 +2615,17 @@
       "title": "Lo que pasa si le cambias los dientes a tu moto",
       "published": true,
       "style": "3d"
+    },
+    {
+      "id": "lt-gran-niebla-toxica-londres-1952",
+      "topic": "La tragedia de la Gran Niebla tóxica de Londres de 1952",
+      "category": "historia",
+      "angle_hint": "Avance del video largo: La niebla química que asfixió a 12.000 personas en Londres",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-24",
+      "attempts": 0
     }
   ]
 }
