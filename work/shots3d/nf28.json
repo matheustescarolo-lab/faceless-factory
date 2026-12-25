@@ -1,0 +1,49 @@
+{
+ "mod": "nf28",
+ "question": {
+  "question": "¿Qué otra cuenta imposible quieres que haga? Te leo en los comentarios.",
+  "screen": "¿Qué cuenta hago ahora?",
+  "caption_hook": "🌙 ¿Qué cuenta imposible hago ahora?"
+ },
+ "scenes": [
+  {
+   "scene": "e0"
+  },
+  {
+   "scene": "e1"
+  },
+  {
+   "scene": "e2"
+  },
+  {
+   "scene": "e3"
+  },
+  {
+   "scene": "e4"
+  },
+  {
+   "scene": "e5"
+  },
+  {
+   "scene": "e6"
+  },
+  {
+   "scene": "e7"
+  },
+  {
+   "scene": "e8"
+  },
+  {
+   "scene": "e9"
+  },
+  {
+   "scene": "e10"
+  },
+  {
+   "scene": "e11"
+  }
+ ],
+ "cta": {
+  "scene": "fin"
+ }
+}

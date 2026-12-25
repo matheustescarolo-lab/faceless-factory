@@ -1,0 +1,49 @@
+{
+ "mod": "cr12",
+ "question": {
+  "question": "¿Tú qué manejas, moto o coche? Te leo en los comentarios.",
+  "screen": "¿Moto o coche?",
+  "caption_hook": "🏍️ ¿Moto o coche?"
+ },
+ "scenes": [
+  {
+   "scene": "e0"
+  },
+  {
+   "scene": "e1"
+  },
+  {
+   "scene": "e2"
+  },
+  {
+   "scene": "e3"
+  },
+  {
+   "scene": "e4"
+  },
+  {
+   "scene": "e5"
+  },
+  {
+   "scene": "e6"
+  },
+  {
+   "scene": "e7"
+  },
+  {
+   "scene": "e8"
+  },
+  {
+   "scene": "e9"
+  },
+  {
+   "scene": "e10"
+  },
+  {
+   "scene": "e11"
+  }
+ ],
+ "cta": {
+  "scene": "fin"
+ }
+}
