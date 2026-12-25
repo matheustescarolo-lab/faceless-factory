@@ -13,8 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      EDGE_TTS_VOICE: ${{ inputs.voice || vars.EDGE_TTS_VOICE || 'es-ES-AlvaroNeural' }}
-      EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+4%' }}
+      EDGE_TTS_VOICE: ${{ inputs.voice || vars.EDGE_TTS_VOICE || 'es-MX-JorgeNeural' }}
+      EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+10%' }}
       EDGE_TTS_PITCH: ${{ vars.EDGE_TTS_PITCH || '-4Hz' }}
       WHISPER_MODEL: ${{ vars.WHISPER_MODEL || 'base' }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

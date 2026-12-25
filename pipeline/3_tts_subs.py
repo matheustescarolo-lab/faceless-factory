@@ -48,9 +48,9 @@ def tts_elevenlabs(text: str, out: Path) -> None:
     out.write_bytes(r.content)
 
 
-# VOZ OFICIAL DEL CANAL (confirmada por Matheus el 1-dic-2026 con el video de Punto Nemo):
-# edge-tts es-ES-AlvaroNeural, rate +4 %, pitch -4 Hz, ritmo por escena (scene_rate) + VOICE_FX. No cambiar sin su OK.
-DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
+# VOZ OFICIAL DE LOS SHORTS (elegida por Matheus el 25-dic-2026 tras escuchar las muestras; antes, es-ES-AlvaroNeural +4 %):
+# edge-tts es-MX-JorgeNeural, rate +10 % (habla ~5.5 % mas lento que Alvaro: asi queda a la misma velocidad), pitch -4 Hz, ritmo por escena (scene_rate) + VOICE_FX. No cambiar sin su OK.
+DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-MX-JorgeNeural", "+10%", "-4Hz"
 
 
 async def _edge(text: str, out: Path, voice: str, rate: str, pitch: str) -> None:

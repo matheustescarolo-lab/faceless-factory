@@ -46,8 +46,8 @@ jobs:
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID || vars.ELEVENLABS_VOICE_ID }}
       ELEVENLABS_MODEL: ${{ vars.ELEVENLABS_MODEL || 'eleven_flash_v2_5' }}
-      EDGE_TTS_VOICE: ${{ vars.EDGE_TTS_VOICE || 'es-ES-AlvaroNeural' }}
-      EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+4%' }}
+      EDGE_TTS_VOICE: ${{ vars.EDGE_TTS_VOICE || 'es-MX-JorgeNeural' }}
+      EDGE_TTS_RATE: ${{ vars.EDGE_TTS_RATE || '+10%' }}
       EDGE_TTS_PITCH: ${{ vars.EDGE_TTS_PITCH || '-4Hz' }}
       IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'none' }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
