@@ -296,6 +296,47 @@
         "facebook": "2414073949423340",
         "instagram": "18122273668808005"
       }
+    },
+    {
+      "id": "el-que-decia-si",
+      "idea": "Uno que dice si a todos carga con lo de otros hasta que se cae; aprende a decir no y por fin llega a su meta.",
+      "tema": "productividad",
+      "forma": "viaje del heroe (cae y se levanta)",
+      "added": "2026-12-25",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-25T00:10:07+00:00",
+      "upload": {
+        "published": {
+          "youtube": "tBM4NE9XZQY",
+          "facebook": "3796415523856623",
+          "instagram": "17959963980343012"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "pizzicato",
+        "esc": "mayor",
+        "prog": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "pat": [
+          0,
+          null,
+          2,
+          3,
+          null,
+          2,
+          4,
+          null
+        ],
+        "root": 50,
+        "bpm": 106,
+        "mel": 85876
+      }
     }
   ]
 }
