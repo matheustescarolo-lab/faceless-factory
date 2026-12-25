@@ -1137,6 +1137,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-25T00:09:44+00:00",
+      "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
+      "title": "Si vendiste todo en marzo de 2020, esto te costó",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "5eRO5kHMleg",
+          "facebook": "1731409998428122",
+          "instagram": "18382175869211839"
+        },
+        "errors": {}
+      }
     }
   ]
 }
