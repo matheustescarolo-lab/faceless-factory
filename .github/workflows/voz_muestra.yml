@@ -1,0 +1,29 @@
+name: voz-muestra
+# Muestras de voz para que Matheus escuche antes de cambiarla. No toca la voz oficial ni publica: deja MP3 en la rama voz-muestra-<corrida>.
+on:
+  workflow_dispatch:
+    inputs:
+      voices: {description: "voces separadas por espacio", required: true}
+      text: {description: "texto", required: true}
+      rate: {description: "velocidad", required: false, default: "+4%"}
+permissions: {contents: write}
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: {VOICES: "${{ inputs.voices }}", TEXT: "${{ inputs.text }}", RATE: "${{ inputs.rate }}", PYTHONIOENCODING: utf-8}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -q -y && sudo apt-get install -y -q --no-install-recommends ffmpeg && pip install -q -r requirements.txt
+      - run: |
+          mkdir /tmp/m && cd pipeline && python - <<'PY'
+          import importlib, os, sys, subprocess
+          from pathlib import Path
+          sys.path.insert(0, "."); T = importlib.import_module("3_tts_subs")
+          for v in os.environ["VOICES"].split():
+              os.environ["EDGE_TTS_VOICE"] = v; p = Path(f"/tmp/m/{v}.mp3"); T.tts_edge(T.tts_text(os.environ["TEXT"]), p, os.environ["RATE"])
+              d = T.to_pcm(p); w = Path(f"/tmp/m/{v}.wav"); T.write_wav(w, d); T.voice_fx(w); print(v, round(len(d) / T.SR, 2), "s"); p.unlink()
+          PY
+          cd /tmp/m && ls -la && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"

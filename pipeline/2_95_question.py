@@ -39,6 +39,12 @@ def main() -> int:
     scenes = sb.get("scenes") or []
     if not scenes or sb.get("cta_question"):
         return 0
+    if str(sb.get("format", "")) == "corto":   # el final empata con el inicio: la pregunta va en la descripcion, no se narra
+        q = (load_json(WORK / "shots3d" / f"{load_json(WORK / 'topic.json', {}).get('queue_id')}.json", {}) or {}).get("question") or {}
+        sb["caption"] = "\n\n".join(x for x in (q.get("caption_hook"), sb.get("caption", "")) if x)
+        save_json(sp, sb)
+        log(STAGE, "formato corto: pregunta solo en la descripcion")
+        return 0
     if sb.get("long_url"):   # avance de un video largo
         scenes.append({"narration": "Si te interesó, la historia completa está en nuestro canal. Te dejo el video completo.",
                        "headline": "VIDEO COMPLETO EN EL CANAL", "visual_tags": ["video completo"], "cta": True, "sfx": "ding",

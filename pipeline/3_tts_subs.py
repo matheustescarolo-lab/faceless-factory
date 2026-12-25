@@ -300,11 +300,15 @@ def main() -> int:
         if (i + 1 in (9, 10, 11) and scenes[i + 1].get("sfx") in ("impact", "riser", "ding")) or (i + 1 == 9)
     }
     twist_extra = max(0.0, TWIST_PAUSE - GAP) * len(twist_indices)
+    corto = str(sb.get("format", "")) == "corto"   # 30-45 s: arranca hablando y acaba pegado al inicio (se repite sin hueco); nunca se acelera la voz
+    lead = 0.08 if corto else LEAD_IN
+    if corto:
+        twist_indices, twist_extra, max_s = set(), 0.0, 45.0
     fixed = LEAD_IN + GAP * (len(clips) - 1) + twist_extra + TAIL
     tempo = 1.0
     if str(sb.get("format", "")) == "v2":   # v2 admite hasta 88 s: no acelerar la voz antes de tiempo
         max_s = 50.0 if str(sb.get("topic_id", sb.get("id", ""))).startswith("rayo01") else 88.0
-    if speech + fixed > max_s - 1.2:
+    if speech + fixed > max_s - 1.2 and not corto:
         tempo = min(1.10, speech / max(1.0, max_s - 1.4 - fixed))  # acelerar poco: si no, la voz suena cortada
         log(STAGE, f"Narracion de {speech:.1f}s demasiado larga: acelerando x{tempo:.3f}")
         clips = [to_pcm(p, tempo) for p in mp3s]
@@ -314,7 +318,11 @@ def main() -> int:
     if str(sb.get("format", "")) == "v2":  # v2: 60-85 s (Facebook Reels por API acepta hasta 90 s); cola minima para el bucle
         min_s, max_s = (20.0, 50.0) if str(sb.get("topic_id", sb.get("id", ""))).startswith("rayo01") else (58.0, 88.0)
         gap, tail = min(GAP, 0.3), 0.35
-    total = speech + LEAD_IN + gap * (len(clips) - 1) + max(0.0, TWIST_PAUSE - gap) * len(twist_indices) + tail
+    if corto:
+        min_s, gap, tail = 28.0, 0.17, 0.14
+        if speech + lead + gap * (len(clips) - 1) + tail > 45.0:
+            raise SystemExit(f"[{STAGE}] guion corto de {speech + lead + gap * (len(clips) - 1) + tail:.1f}s: pasa de 45 s, hay que recortar palabras (la voz no se acelera)")
+    total = speech + lead + gap * (len(clips) - 1) + max(0.0, TWIST_PAUSE - gap) * len(twist_indices) + tail
     if total > max_s - 0.8:
         over = total - (max_s - 0.8)
         trim_tail = min(max(0.0, tail - 0.65), over)
@@ -330,7 +338,7 @@ def main() -> int:
         log(STAGE, f"Narracion corta ({total:.1f}s): pausas {gap:.2f}s, cola {tail:.2f}s")
 
     # componer pista de voz (pausa dramatica antes del giro/dato sorpresa: escenas 10-12 o sfx=impact)
-    parts, t = [np.zeros(int(LEAD_IN * SR), np.float32)], LEAD_IN
+    parts, t = [np.zeros(int(lead * SR), np.float32)], lead
     for i, (s, c) in enumerate(zip(scenes, clips)):
         s["audio_start"] = round(t, 3)
         s["audio_dur"] = round(len(c) / SR, 3)

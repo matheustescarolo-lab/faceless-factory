@@ -379,7 +379,7 @@ def main() -> int:
     if STYLE == "2d":
         out = build2d(scenes, sb, subs, qid, allowed, fps)
     job = {"id": qid, "title": sb.get("title", ""), "fps": fps, "style": STYLE, "cta_question": sb.get("cta_question"), "scenes": out, "words": spread_words(subs.get("words", props.get("words", [])), out),
-           "end": "like", "samples": 10}
+           "end": "like", "samples": 10, **({"loop": True} if sb.get("format") == "corto" else {})}
     jd = WORK / "job"
     if jd.exists():
         shutil.rmtree(jd)

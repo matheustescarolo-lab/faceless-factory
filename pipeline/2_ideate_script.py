@@ -579,6 +579,8 @@ def validate(sb: dict, missing: list[str]) -> list[str]:
         wmin, wmax, smin, smax = 80, 130, 6, 11   # primer piloto corto (30 s)
     else:
         wmin, wmax, smin, smax = (170, 240, 12, 20) if v2 else (128, 162, 12, 15)
+    if str(sb.get("format", "")) == "corto":   # 25/12/2026 (datos de retencion): 30-45 s, respuesta antes del segundo 4, final que empata con el inicio
+        wmin, wmax, smin, smax = 65, 112, 7, 13
     if not wmin <= words <= wmax:
         problems.append(f"{words} palabras (objetivo {wmin}-{wmax})")
     if not smin <= len(sc) <= smax:
