@@ -860,11 +860,13 @@
       "id": "seed13",
       "topic": "Qué hubiera pasado si vendías todo en marzo de 2020",
       "angle_hint": "El pánico de una semana que costó años",
-      "status": "pending",
-      "attempts": 0,
+      "status": "rendering",
+      "attempts": 1,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "errores_inversionistas",
-      "script_type": "factual_verified"
+      "script_type": "factual_verified",
+      "rendering_at": "2026-12-25T00:08:15+00:00",
+      "render_job": "final-seed13-143444-r51257506286-re51298908101"
     },
     {
       "id": "nf24",
