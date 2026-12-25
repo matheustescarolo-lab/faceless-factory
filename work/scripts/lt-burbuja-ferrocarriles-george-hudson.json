@@ -1,0 +1,228 @@
+{
+  "id": "lt-burbuja-ferrocarriles-george-hudson",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "El colapso financiero de la Manía del Ferrocarril británica en la década de 1840",
+  "angle_hint": "Avance del video largo: La Gran Burbuja del Ferrocarril: El Colapso de 1840",
+  "title": "La Gran Burbuja del Ferrocarril: El Colapso de 1840",
+  "caption": "Descubre cómo la codicia por los trenes arruinó a miles de familias en el siglo XIX. 🚂💸",
+  "hashtags": [
+    "#Historia",
+    "#Economia",
+    "#Ferrocarriles",
+    "#BurbujaFinanciera",
+    "#GranBretaña"
+  ],
+  "facts": [
+    {
+      "claim": "Año del clímax de la especulación ferroviaria en Gran Bretaña",
+      "value": "1846",
+      "source_url": "https://es.wikipedia.org/wiki/Railway_Mania"
+    },
+    {
+      "claim": "Depósito inicial necesario para adquirir acciones ferroviarias",
+      "value": "10%",
+      "source_url": "https://es.wikipedia.org/wiki/Railway_Mania"
+    },
+    {
+      "claim": "Porcentaje pendiente exigible a los accionistas por contrato",
+      "value": "90%",
+      "source_url": "https://es.wikipedia.org/wiki/Railway_Mania"
+    },
+    {
+      "claim": "Número récord de actas aprobadas por el Parlamento para nuevas empresas ferroviarias",
+      "value": "272",
+      "source_url": "https://es.wikipedia.org/wiki/Railway_Mania"
+    },
+    {
+      "claim": "Año en que el Banco de Inglaterra incrementó los tipos de interés",
+      "value": "1845",
+      "source_url": "https://es.wikipedia.org/wiki/Railway_Mania"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COLAPSO HISTÓRICO",
+      "narration": "En mil ochocientos cuarenta y seis, Gran Bretaña colapsó tras desatarse la Manía del Ferrocarril.",
+      "_raw": "En mil ochocientos cuarenta y seis, Gran Bretaña colapsó tras desatarse la Manía del Ferrocarril.",
+      "visual_tags": [
+        "1840s steam train",
+        "london stock exchange",
+        "historical crowd panic"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for COLAPSO HISTÓRICO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "COLAPSO HISTÓRICO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA SEÑUELA",
+      "narration": "Para atraer inversores, las empresas exigían únicamente un depósito inicial del diez por ciento.",
+      "_raw": "Para atraer inversores, las empresas exigían únicamente un depósito inicial del diez por ciento.",
+      "visual_tags": [
+        "gold coins stacks",
+        "19th century contracts",
+        "middle class family signing"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LA SEÑUELA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LA SEÑUELA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA TRAMPA",
+      "narration": "Pero los contratos permitían a las compañías exigir judicialmente el noventa por ciento restante.",
+      "_raw": "Pero los contratos permitían a las compañías exigir judicialmente el noventa por ciento restante.",
+      "visual_tags": [
+        "fine print contract",
+        "magnifying glass",
+        "victorian lawyer office"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LA TRAMPA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LA TRAMPA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LEYES A CIEGAS",
+      "narration": "El Parlamento británico aprobó doscientas setenta y dos leyes impulsando vías totalmente imposibles.",
+      "_raw": "El Parlamento británico aprobó doscientas setenta y dos leyes impulsando vías totalmente imposibles.",
+      "visual_tags": [
+        "british parliament 1840s",
+        "railway map plans",
+        "politicians debating"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for LEYES A CIEGAS",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "LEYES A CIEGAS"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL REY PONZI",
+      "narration": "Detrás del auge estaba George Hudson, financista que aplicaba un descarado esquema Ponzi.",
+      "_raw": "Detrás del auge estaba George Hudson, financista que aplicaba un descarado esquema Ponzi.",
+      "visual_tags": [
+        "george hudson portrait",
+        "victorian tycoon",
+        "financial fraud sketch"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL REY PONZI",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL REY PONZI"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ILUSIÓN MONETARIA",
+      "narration": "Hudson pagaba dividendos a viejos accionistas usando solo el capital de los nuevos.",
+      "_raw": "Hudson pagaba dividendos a viejos accionistas usando solo el capital de los nuevos.",
+      "visual_tags": [
+        "handing money stacks",
+        "pyramid investment diagram",
+        "victorian investors"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for ILUSIÓN MONETARIA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ILUSIÓN MONETARIA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CAMBIO DE REGLAS",
+      "narration": "A finales de mil ochocientos cuarenta y cinco, el Banco de Inglaterra subió los intereses.",
+      "_raw": "A finales de mil ochocientos cuarenta y cinco, el Banco de Inglaterra subió los intereses.",
+      "visual_tags": [
+        "bank of england 1840s",
+        "rising graph chart",
+        "economic crisis symbol"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CAMBIO DE REGLAS",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CAMBIO DE REGLAS"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COBRO FORZOSO",
+      "narration": "Sin dinero, las empresas exigieron de golpe el noventa por ciento a miles de familias.",
+      "_raw": "Sin dinero, las empresas exigieron de golpe el noventa por ciento a miles de familias.",
+      "visual_tags": [
+        "court summon document",
+        "distressed victorian family",
+        "debt collector door"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for COBRO FORZOSO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "COBRO FORZOSO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RUINA MASIVA",
+      "narration": "Miles de personas de la clase media cayeron en la ruina y lo perdieron todo.",
+      "_raw": "Miles de personas de la clase media cayeron en la ruina y lo perdieron todo.",
+      "visual_tags": [
+        "empty pockets man",
+        "bankrupt home foreclosure",
+        "sad London street"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for RUINA MASIVA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RUINA MASIVA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO EN CADENA",
+      "narration": "Y las trágicas consecuencias de esta gran especulación apenas comenzaban a salir a la luz.",
+      "_raw": "Y las trágicas consecuencias de esta gran especulación apenas comenzaban a salir a la luz.",
+      "visual_tags": [
+        "dramatic foggy railway track",
+        "mystery shadow train",
+        "suspense atmosphere"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EFECTO EN CADENA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EFECTO EN CADENA"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=h__dyKmyy8s",
+  "channel_url": "",
+  "long_title": "La Gran Burbuja del Ferrocarril: El Colapso de 1840"
+}

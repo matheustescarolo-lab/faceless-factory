@@ -2912,6 +2912,17 @@
       "status": "idea",
       "attempts": 0,
       "added_at": "2026-12-25"
+    },
+    {
+      "id": "lt-burbuja-ferrocarriles-george-hudson",
+      "topic": "El colapso financiero de la Manía del Ferrocarril británica en la década de 1840",
+      "category": "historia",
+      "angle_hint": "Avance del video largo: La Gran Burbuja del Ferrocarril: El Colapso de 1840",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-25",
+      "attempts": 0
     }
   ]
 }
