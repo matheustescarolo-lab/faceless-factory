@@ -337,6 +337,45 @@
         "bpm": 106,
         "mel": 85876
       }
+    },
+    {
+      "id": "el-momento-perfecto",
+      "idea": "Uno quiere correr una carrera pero siempre espera el momento perfecto; un dia sale sin estar listo y por fin llega a la meta.",
+      "tema": "tiempo",
+      "forma": "la trampa (parece buena idea y no lo es)",
+      "added": "2026-12-25",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-25T23:53:22+00:00",
+      "upload": {
+        "published": {
+          "youtube": "SRWfpdcH2jQ",
+          "facebook": "1541213994776777",
+          "instagram": "18661307326059486"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "cajita",
+        "esc": "mayor",
+        "prog": [
+          3,
+          0,
+          4,
+          5
+        ],
+        "pat": [
+          0,
+          null,
+          2,
+          3,
+          4,
+          3
+        ],
+        "root": 56,
+        "bpm": 118,
+        "mel": 495935
+      }
     }
   ]
 }

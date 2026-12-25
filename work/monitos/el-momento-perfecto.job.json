@@ -1,0 +1,548 @@
+{
+  "id": "el-momento-perfecto",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Soñaba con ganar una *carrera*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              },
+              {
+                "at": 0.6,
+                "act": "jump"
+              }
+            ],
+            "bubble": "trophy"
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pero primero, *cinco* minutos más",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.45,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.8
+              },
+              {
+                "at": 0.35,
+                "act": "sleep",
+                "to": 0.8
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 4.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Salió, y estaba *lloviendo*",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.2,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.5
+              },
+              {
+                "at": 0.65,
+                "act": "look_up"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 9.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Mejor *luego*, pensó",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.55,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "shrug"
+              },
+              {
+                "at": 0.4,
+                "act": "walk",
+                "to": 0.15
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 13.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Le faltaban unos mejores *tenis*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.2,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.55
+              },
+              {
+                "at": 0.7,
+                "act": "point"
+              }
+            ],
+            "hold": "card"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.85,
+              "size": 1.2,
+              "layer": "back"
+            },
+            {
+              "icon": "bag-shopping",
+              "x": 0.12,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 18.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Compró de todo, menos *empezar*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.6,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "dance"
+              },
+              {
+                "at": 0.55,
+                "act": "walk",
+                "to": 0.3
+              }
+            ],
+            "hold": "bag"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.85,
+              "size": 1.2,
+              "layer": "back"
+            },
+            {
+              "icon": "bag-shopping",
+              "x": 0.12,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 22.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y el *tiempo* seguía corriendo",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "phone"
+              }
+            ],
+            "hold": "phone"
+          }
+        ],
+        "props": [
+          {
+            "kind": "hourglass",
+            "x": 0.72,
+            "size": 1.1,
+            "at": 0,
+            "count": 1.0
+          }
+        ],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.85,
+              "size": 1.2,
+              "layer": "back"
+            },
+            {
+              "icon": "bag-shopping",
+              "x": 0.12,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 27.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Otros *ya* iban corriendo",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "YA",
+            "x": 0.3,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sprint",
+                "to": 0.8
+              }
+            ]
+          },
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.12,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sad"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 31.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Un día salió sin estar *listo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.15,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.35
+              },
+              {
+                "at": 0.45,
+                "act": "run",
+                "to": 0.75
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 36.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Corrió feo, lento y *cansado*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.3,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.6
+              },
+              {
+                "at": 0.8,
+                "act": "kneel"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 40.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "build",
+        "camera": "follow",
+        "scroll": 0,
+        "text": "Pero volvió, hasta con *lluvia*",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.3,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run",
+                "to": 0.7
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 45.2,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "build",
+        "camera": "follow",
+        "scroll": 0,
+        "text": "Cada día, un poco *mejor*",
+        "fx": "dust",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.25,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.3,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sprint",
+                "to": 0.7
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 49.7,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "track",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y por fin cruzó la *meta*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "LUEGO",
+            "x": 0.2,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sprint",
+                "to": 0.78
+              },
+              {
+                "at": 0.55,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "finish",
+            "x": 0.55,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 54.2,
+      "duration": 4.8
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "El momento perfecto *no llega*",
+        "sub": "Empieza con lo que tienes",
+        "act": "idle"
+      },
+      "start": 59.0,
+      "duration": 4.0
+    }
+  ]
+}
