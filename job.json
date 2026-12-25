@@ -1,0 +1,1031 @@
+{
+  "id": "nf28",
+  "title": "Dobla una hoja 42 veces y pasas la Luna",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Qué cuenta hago ahora?",
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.488,
+      "overlay": [],
+      "frames": 109,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e1"
+      },
+      "start": 4.488,
+      "duration": 5.205,
+      "overlay": [],
+      "frames": 126,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e2"
+      },
+      "start": 9.693,
+      "duration": 5.967,
+      "overlay": [],
+      "frames": 144,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e3"
+      },
+      "start": 15.66,
+      "duration": 6.097,
+      "overlay": [],
+      "frames": 147,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e4"
+      },
+      "start": 21.757,
+      "duration": 5.084,
+      "overlay": [],
+      "frames": 123,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e5"
+      },
+      "start": 26.841,
+      "duration": 5.576,
+      "overlay": [],
+      "frames": 135,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e6"
+      },
+      "start": 32.417,
+      "duration": 5.226,
+      "overlay": [],
+      "frames": 126,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e7"
+      },
+      "start": 37.643,
+      "duration": 3.755,
+      "overlay": [],
+      "frames": 91,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e8"
+      },
+      "start": 41.398,
+      "duration": 6.696,
+      "overlay": [],
+      "frames": 162,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e9"
+      },
+      "start": 48.094,
+      "duration": 5.563,
+      "overlay": [],
+      "frames": 135,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e10"
+      },
+      "start": 53.657,
+      "duration": 3.779,
+      "overlay": [],
+      "frames": 92,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "e11"
+      },
+      "start": 57.436,
+      "duration": 4.766,
+      "overlay": [],
+      "frames": 115,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28",
+        "scene": "fin"
+      },
+      "start": 62.202,
+      "duration": 5.697,
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA TU RESPUESTA",
+          "color": "gold",
+          "at": 2.0
+        }
+      ],
+      "frames": 138,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "Si",
+      "start": 0.25,
+      "end": 0.42
+    },
+    {
+      "text": "pudieras",
+      "start": 0.42,
+      "end": 0.84
+    },
+    {
+      "text": "doblar",
+      "start": 0.84,
+      "end": 1.06
+    },
+    {
+      "text": "una",
+      "start": 1.06,
+      "end": 1.3
+    },
+    {
+      "text": "hoja",
+      "start": 1.3,
+      "end": 1.5
+    },
+    {
+      "text": "42",
+      "start": 1.5,
+      "end": 1.92
+    },
+    {
+      "text": "veces,",
+      "start": 1.92,
+      "end": 2.48
+    },
+    {
+      "text": "llegaría",
+      "start": 2.88,
+      "end": 3.1
+    },
+    {
+      "text": "más",
+      "start": 3.1,
+      "end": 3.42
+    },
+    {
+      "text": "lejos",
+      "start": 3.42,
+      "end": 3.68
+    },
+    {
+      "text": "que",
+      "start": 3.68,
+      "end": 3.86
+    },
+    {
+      "text": "la",
+      "start": 3.86,
+      "end": 3.96
+    },
+    {
+      "text": "Luna.",
+      "start": 3.96,
+      "end": 4.14
+    },
+    {
+      "text": "Una",
+      "start": 4.66,
+      "end": 4.82
+    },
+    {
+      "text": "hoja",
+      "start": 4.82,
+      "end": 5.08
+    },
+    {
+      "text": "mide",
+      "start": 5.08,
+      "end": 5.32
+    },
+    {
+      "text": "cerca",
+      "start": 5.32,
+      "end": 5.56
+    },
+    {
+      "text": "de",
+      "start": 5.56,
+      "end": 5.78
+    },
+    {
+      "text": "una",
+      "start": 5.78,
+      "end": 5.94
+    },
+    {
+      "text": "décima",
+      "start": 5.94,
+      "end": 6.26
+    },
+    {
+      "text": "de",
+      "start": 6.26,
+      "end": 6.4
+    },
+    {
+      "text": "milímetro:",
+      "start": 6.4,
+      "end": 6.84
+    },
+    {
+      "text": "necesitas",
+      "start": 7.26,
+      "end": 7.7
+    },
+    {
+      "text": "10",
+      "start": 7.7,
+      "end": 7.9
+    },
+    {
+      "text": "para",
+      "start": 7.9,
+      "end": 8.18
+    },
+    {
+      "text": "juntar",
+      "start": 8.18,
+      "end": 8.52
+    },
+    {
+      "text": "un",
+      "start": 8.52,
+      "end": 8.68
+    },
+    {
+      "text": "solo",
+      "start": 8.68,
+      "end": 8.86
+    },
+    {
+      "text": "milímetro.",
+      "start": 8.86,
+      "end": 9.38
+    },
+    {
+      "text": "Cada",
+      "start": 9.86,
+      "end": 10.04
+    },
+    {
+      "text": "doblez",
+      "start": 10.04,
+      "end": 10.4
+    },
+    {
+      "text": "duplica",
+      "start": 10.4,
+      "end": 10.74
+    },
+    {
+      "text": "las",
+      "start": 10.74,
+      "end": 10.9
+    },
+    {
+      "text": "capas:",
+      "start": 10.9,
+      "end": 11.26
+    },
+    {
+      "text": "2,",
+      "start": 11.74,
+      "end": 11.9
+    },
+    {
+      "text": "4,",
+      "start": 12.4,
+      "end": 12.8
+    },
+    {
+      "text": "8,",
+      "start": 13.14,
+      "end": 13.44
+    },
+    {
+      "text": "16,",
+      "start": 13.84,
+      "end": 14.26
+    },
+    {
+      "text": "32.",
+      "start": 14.8,
+      "end": 15.24
+    },
+    {
+      "text": "Con",
+      "start": 15.82,
+      "end": 15.94
+    },
+    {
+      "text": "7",
+      "start": 15.94,
+      "end": 16.22
+    },
+    {
+      "text": "dobleces",
+      "start": 16.22,
+      "end": 16.72
+    },
+    {
+      "text": "ya",
+      "start": 16.72,
+      "end": 16.9
+    },
+    {
+      "text": "son",
+      "start": 16.9,
+      "end": 17.08
+    },
+    {
+      "text": "128",
+      "start": 17.08,
+      "end": 17.7
+    },
+    {
+      "text": "capas.",
+      "start": 17.7,
+      "end": 18.42
+    },
+    {
+      "text": "Mucha",
+      "start": 19.22,
+      "end": 19.82
+    },
+    {
+      "text": "gente",
+      "start": 19.82,
+      "end": 20.0
+    },
+    {
+      "text": "cree",
+      "start": 20.0,
+      "end": 20.36
+    },
+    {
+      "text": "que",
+      "start": 20.36,
+      "end": 20.58
+    },
+    {
+      "text": "ese",
+      "start": 20.58,
+      "end": 20.8
+    },
+    {
+      "text": "es",
+      "start": 20.8,
+      "end": 21.0
+    },
+    {
+      "text": "el",
+      "start": 21.0,
+      "end": 21.16
+    },
+    {
+      "text": "límite.",
+      "start": 21.16,
+      "end": 21.46
+    },
+    {
+      "text": "Pero",
+      "start": 21.94,
+      "end": 22.06
+    },
+    {
+      "text": "en",
+      "start": 22.06,
+      "end": 22.16
+    },
+    {
+      "text": "2002",
+      "start": 22.16,
+      "end": 22.5
+    },
+    {
+      "text": "Britney",
+      "start": 22.5,
+      "end": 23.08
+    },
+    {
+      "text": "Gallivan",
+      "start": 23.08,
+      "end": 23.38
+    },
+    {
+      "text": "logró",
+      "start": 23.38,
+      "end": 23.7
+    },
+    {
+      "text": "12,",
+      "start": 23.7,
+      "end": 24.0
+    },
+    {
+      "text": "con",
+      "start": 24.36,
+      "end": 24.46
+    },
+    {
+      "text": "un",
+      "start": 24.46,
+      "end": 24.6
+    },
+    {
+      "text": "rollo",
+      "start": 24.6,
+      "end": 24.86
+    },
+    {
+      "text": "de",
+      "start": 24.86,
+      "end": 25.0
+    },
+    {
+      "text": "1,219",
+      "start": 25.0,
+      "end": 26.1
+    },
+    {
+      "text": "metros.",
+      "start": 26.1,
+      "end": 26.42
+    },
+    {
+      "text": "Ahora",
+      "start": 26.991,
+      "end": 27.2
+    },
+    {
+      "text": "sigue",
+      "start": 27.2,
+      "end": 27.5
+    },
+    {
+      "text": "la",
+      "start": 27.5,
+      "end": 27.66
+    },
+    {
+      "text": "cuenta",
+      "start": 27.66,
+      "end": 27.84
+    },
+    {
+      "text": "sin",
+      "start": 27.84,
+      "end": 28.16
+    },
+    {
+      "text": "límite:",
+      "start": 28.16,
+      "end": 28.54
+    },
+    {
+      "text": "con",
+      "start": 28.92,
+      "end": 29.02
+    },
+    {
+      "text": "14",
+      "start": 29.02,
+      "end": 29.36
+    },
+    {
+      "text": "dobleces,",
+      "start": 29.36,
+      "end": 29.94
+    },
+    {
+      "text": "la",
+      "start": 30.32,
+      "end": 30.4
+    },
+    {
+      "text": "pila",
+      "start": 30.4,
+      "end": 30.64
+    },
+    {
+      "text": "ya",
+      "start": 30.64,
+      "end": 30.8
+    },
+    {
+      "text": "mide",
+      "start": 30.8,
+      "end": 31.0
+    },
+    {
+      "text": "1.6",
+      "start": 31.0,
+      "end": 31.64
+    },
+    {
+      "text": "metros.",
+      "start": 31.64,
+      "end": 32.0
+    },
+    {
+      "text": "Con",
+      "start": 32.58,
+      "end": 32.7
+    },
+    {
+      "text": "23",
+      "start": 32.7,
+      "end": 33.18
+    },
+    {
+      "text": "mide",
+      "start": 33.18,
+      "end": 33.3
+    },
+    {
+      "text": "838",
+      "start": 33.18,
+      "end": 34.58
+    },
+    {
+      "text": "metros,",
+      "start": 34.58,
+      "end": 34.98
+    },
+    {
+      "text": "y",
+      "start": 35.34,
+      "end": 35.44
+    },
+    {
+      "text": "rebasa",
+      "start": 35.44,
+      "end": 35.76
+    },
+    {
+      "text": "al",
+      "start": 35.76,
+      "end": 35.96
+    },
+    {
+      "text": "edificio",
+      "start": 35.96,
+      "end": 36.42
+    },
+    {
+      "text": "más",
+      "start": 36.42,
+      "end": 36.58
+    },
+    {
+      "text": "alto",
+      "start": 36.58,
+      "end": 36.88
+    },
+    {
+      "text": "del",
+      "start": 36.88,
+      "end": 37.02
+    },
+    {
+      "text": "mundo.",
+      "start": 37.02,
+      "end": 37.32
+    },
+    {
+      "text": "Con",
+      "start": 37.8,
+      "end": 37.94
+    },
+    {
+      "text": "30",
+      "start": 37.94,
+      "end": 38.26
+    },
+    {
+      "text": "son",
+      "start": 38.26,
+      "end": 38.48
+    },
+    {
+      "text": "107",
+      "start": 38.48,
+      "end": 39.16
+    },
+    {
+      "text": "kilómetros:",
+      "start": 39.16,
+      "end": 39.62
+    },
+    {
+      "text": "ya",
+      "start": 40.04,
+      "end": 40.22
+    },
+    {
+      "text": "salió",
+      "start": 40.22,
+      "end": 40.52
+    },
+    {
+      "text": "al",
+      "start": 40.52,
+      "end": 40.66
+    },
+    {
+      "text": "espacio.",
+      "start": 40.66,
+      "end": 41.04
+    },
+    {
+      "text": "Con",
+      "start": 41.58,
+      "end": 41.7
+    },
+    {
+      "text": "41",
+      "start": 41.7,
+      "end": 42.12
+    },
+    {
+      "text": "lleva",
+      "start": 42.12,
+      "end": 42.52
+    },
+    {
+      "text": "219,902",
+      "start": 42.52,
+      "end": 44.68
+    },
+    {
+      "text": "kilómetros,",
+      "start": 44.68,
+      "end": 45.12
+    },
+    {
+      "text": "apenas",
+      "start": 45.12,
+      "end": 46.04
+    },
+    {
+      "text": "pasa",
+      "start": 46.04,
+      "end": 46.26
+    },
+    {
+      "text": "la",
+      "start": 46.26,
+      "end": 46.42
+    },
+    {
+      "text": "mitad",
+      "start": 46.42,
+      "end": 46.66
+    },
+    {
+      "text": "del",
+      "start": 46.66,
+      "end": 46.86
+    },
+    {
+      "text": "camino",
+      "start": 46.86,
+      "end": 47.1
+    },
+    {
+      "text": "a",
+      "start": 47.1,
+      "end": 47.28
+    },
+    {
+      "text": "la",
+      "start": 47.28,
+      "end": 47.36
+    },
+    {
+      "text": "Luna.",
+      "start": 47.36,
+      "end": 47.56
+    },
+    {
+      "text": "Y",
+      "start": 48.244,
+      "end": 48.36
+    },
+    {
+      "text": "un",
+      "start": 48.36,
+      "end": 48.48
+    },
+    {
+      "text": "solo",
+      "start": 48.48,
+      "end": 48.7
+    },
+    {
+      "text": "doblez",
+      "start": 48.7,
+      "end": 49.12
+    },
+    {
+      "text": "más",
+      "start": 49.12,
+      "end": 49.28
+    },
+    {
+      "text": "la",
+      "start": 49.28,
+      "end": 49.44
+    },
+    {
+      "text": "lleva",
+      "start": 49.44,
+      "end": 49.6
+    },
+    {
+      "text": "a",
+      "start": 49.6,
+      "end": 49.8
+    },
+    {
+      "text": "439,805:",
+      "start": 49.8,
+      "end": 52.1
+    },
+    {
+      "text": "ya",
+      "start": 52.46,
+      "end": 52.62
+    },
+    {
+      "text": "rebasó",
+      "start": 52.62,
+      "end": 53.0
+    },
+    {
+      "text": "la",
+      "start": 53.0,
+      "end": 53.12
+    },
+    {
+      "text": "Luna.",
+      "start": 53.12,
+      "end": 53.32
+    },
+    {
+      "text": "Ese",
+      "start": 53.807,
+      "end": 54.02
+    },
+    {
+      "text": "último",
+      "start": 54.02,
+      "end": 54.26
+    },
+    {
+      "text": "doblez",
+      "start": 54.26,
+      "end": 54.74
+    },
+    {
+      "text": "suma",
+      "start": 54.74,
+      "end": 54.96
+    },
+    {
+      "text": "lo",
+      "start": 54.96,
+      "end": 55.06
+    },
+    {
+      "text": "mismo",
+      "start": 55.06,
+      "end": 55.32
+    },
+    {
+      "text": "que",
+      "start": 55.32,
+      "end": 55.5
+    },
+    {
+      "text": "los",
+      "start": 55.5,
+      "end": 55.58
+    },
+    {
+      "text": "41",
+      "start": 55.58,
+      "end": 56.06
+    },
+    {
+      "text": "anteriores",
+      "start": 56.06,
+      "end": 56.62
+    },
+    {
+      "text": "juntos.",
+      "start": 56.62,
+      "end": 57.02
+    },
+    {
+      "text": "Así",
+      "start": 57.6,
+      "end": 57.8
+    },
+    {
+      "text": "crece",
+      "start": 57.8,
+      "end": 58.08
+    },
+    {
+      "text": "todo",
+      "start": 58.08,
+      "end": 58.28
+    },
+    {
+      "text": "lo",
+      "start": 58.28,
+      "end": 58.46
+    },
+    {
+      "text": "que",
+      "start": 58.46,
+      "end": 58.56
+    },
+    {
+      "text": "se",
+      "start": 58.56,
+      "end": 58.68
+    },
+    {
+      "text": "duplica:",
+      "start": 58.68,
+      "end": 59.1
+    },
+    {
+      "text": "al",
+      "start": 59.38,
+      "end": 59.5
+    },
+    {
+      "text": "principio",
+      "start": 59.5,
+      "end": 59.86
+    },
+    {
+      "text": "parece",
+      "start": 59.86,
+      "end": 60.16
+    },
+    {
+      "text": "nada,",
+      "start": 60.16,
+      "end": 60.54
+    },
+    {
+      "text": "y",
+      "start": 60.88,
+      "end": 60.96
+    },
+    {
+      "text": "al",
+      "start": 60.96,
+      "end": 61.04
+    },
+    {
+      "text": "final",
+      "start": 61.04,
+      "end": 61.28
+    },
+    {
+      "text": "ya",
+      "start": 61.28,
+      "end": 61.52
+    },
+    {
+      "text": "no",
+      "start": 61.52,
+      "end": 61.64
+    },
+    {
+      "text": "cabe.",
+      "start": 61.64,
+      "end": 61.92
+    },
+    {
+      "text": "¿Qué",
+      "start": 62.38,
+      "end": 62.48
+    },
+    {
+      "text": "otra",
+      "start": 62.48,
+      "end": 62.68
+    },
+    {
+      "text": "cuenta",
+      "start": 62.68,
+      "end": 62.92
+    },
+    {
+      "text": "imposible",
+      "start": 62.92,
+      "end": 63.44
+    },
+    {
+      "text": "quieres",
+      "start": 63.44,
+      "end": 63.7
+    },
+    {
+      "text": "que",
+      "start": 63.7,
+      "end": 63.94
+    },
+    {
+      "text": "haga?",
+      "start": 63.94,
+      "end": 64.12
+    },
+    {
+      "text": "Te",
+      "start": 65.16,
+      "end": 65.4
+    },
+    {
+      "text": "leo",
+      "start": 65.4,
+      "end": 65.62
+    },
+    {
+      "text": "en",
+      "start": 65.62,
+      "end": 65.72
+    },
+    {
+      "text": "los",
+      "start": 65.72,
+      "end": 65.82
+    },
+    {
+      "text": "comentarios.",
+      "start": 65.82,
+      "end": 66.32
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
