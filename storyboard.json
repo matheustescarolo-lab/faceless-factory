@@ -1,0 +1,377 @@
+{
+  "topic": "Por qué las llantas de moto son redondas y las de coche son planas",
+  "topic_id": "cr12",
+  "category": "motos",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Por qué la llanta de moto es redonda y la de coche plana",
+  "caption": "¿Moto o coche?\n\n🏍️ ¿Moto o coche?\n\nPrueba con un vaso: acuéstalo y empújalo. La llanta de moto hace lo mismo 🏍️",
+  "hashtags": [
+    "#motos",
+    "#autos",
+    "#llantas",
+    "#fisica",
+    "#ingenieria"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "crisis_crimson_slate",
+    "name": "Crisis Crimson Slate",
+    "bgTop": "#0D1117",
+    "bgBottom": "#161B22",
+    "surface": "#161B22",
+    "gridColor": "rgba(239,68,68,0.26)",
+    "glowColor": "rgba(245,158,11,0.18)",
+    "cubeColors": [
+      "#EF4444",
+      "#F59E0B",
+      "#F87171",
+      "#FBBF24"
+    ],
+    "accent": "#F59E0B",
+    "win": "#10B981",
+    "lose": "#EF4444",
+    "neutral": "#9CA3AF",
+    "crash": "#EF4444",
+    "white": "#FFFFFF",
+    "muted": "#9CA3AF",
+    "ink": "#080b10",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#EF4444",
+    "subtitleBg": "rgba(13,17,23,0.66)",
+    "subtitleStyle": "sharp",
+    "transition": "wipe"
+  },
+  "facts": [
+    {
+      "claim": "El perfil de la llanta de moto es redondo porque está hecha para inclinarse; la de coche es cuadrada y da su máximo agarre cuando todo el ancho toca el camino",
+      "value": "perfil redondo y plano",
+      "source_url": "https://www.rideapart.com/articles/391215/car-tire-motorcycle-bad-idea/"
+    },
+    {
+      "claim": "Con llanta de coche en una moto inclinada, esta queda sobre su orilla, con cerca de un tercio de la banda en el piso",
+      "value": "solo la orilla",
+      "source_url": "https://www.rideapart.com/articles/391215/car-tire-motorcycle-bad-idea/"
+    },
+    {
+      "claim": "En los coches el ángulo de caída siempre es muy chico; van sobre 4 ruedas y la moto sobre 2",
+      "value": "4 ruedas, 2 ruedas",
+      "source_url": "https://www.cycleworld.com/blogs/ask-kevin/how-motorcycles-turn-camber-thrust-explained"
+    },
+    {
+      "claim": "La inclinación máxima de la mayoría de las motos está entre 25 y 50 grados",
+      "value": "25 a 50 grados",
+      "source_url": "https://www.jsheld.com/uploads/Validation-of-Equations-for-Motorcycle-and-Rider-Lean-on-a-Curve.pdf"
+    },
+    {
+      "claim": "En MotoGP se inclinan hasta 65 grados",
+      "value": "65 grados",
+      "source_url": "https://www.motogp.com/en/blog-articles/how-do-motogp-riders-corner-so-fast/1088112"
+    },
+    {
+      "claim": "El borde de afuera de la huella tiene mayor circunferencia que el de adentro y trata de rodar más: eso la dirige hacia la curva (camber thrust)",
+      "value": "empuje de caída",
+      "source_url": "https://www.cycleworld.com/blogs/ask-kevin/how-motorcycles-turn-camber-thrust-explained"
+    },
+    {
+      "claim": "Un vaso cónico acostado y empujado gira en círculo porque su lado más ancho avanza más por vuelta; la llanta inclinada hace lo mismo",
+      "value": "vaso",
+      "source_url": "https://kamg.org.uk/wp-content/uploads/Total_full_control.pdf"
+    },
+    {
+      "claim": "El empuje de caída puede ser el que más aporta a la fuerza que hace girar a una moto",
+      "value": "empuje de caída",
+      "source_url": "https://en.wikipedia.org/wiki/Camber_thrust"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PLANA Y REDONDA",
+      "narration": "La llanta de un coche es plana. La de una moto es redonda. Y no es por estilo.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for plana y redonda",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.25,
+      "audio_dur": 6.021,
+      "start": 0.0,
+      "duration": 6.401
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUATRO RUEDAS",
+      "narration": "Un coche da la curva casi derecho, apoyado en 4 ruedas.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for cuatro ruedas",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 6.551,
+      "audio_dur": 3.359,
+      "start": 6.401,
+      "duration": 3.638
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "TODO EL ANCHO",
+      "narration": "Por eso le sirve una llanta plana: agarra mejor cuando apoya todo su ancho.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for todo el ancho",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 10.189,
+      "audio_dur": 3.863,
+      "start": 10.039,
+      "duration": 4.143
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE ACUESTA",
+      "narration": "La moto solo tiene 2. Para dar la curva, se tiene que acostar.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for se acuesta",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 14.332,
+      "audio_dur": 4.528,
+      "start": 14.182,
+      "duration": 4.808
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "50 Y 65 GRADOS",
+      "narration": "La mayoría puede inclinarse entre 25 y 50 grados. En MotoGP llegan a 65.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for 50 y 65 grados",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 19.14,
+      "audio_dur": 6.239,
+      "start": 18.99,
+      "duration": 6.52
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI FUERA PLANA",
+      "narration": "Con una llanta plana, al acostarse quedaría apoyada solo en la orilla.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for si fuera plana",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 25.66,
+      "audio_dur": 3.532,
+      "start": 25.51,
+      "duration": 3.812
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SIEMPRE APOYA",
+      "narration": "La redonda no: derecha o acostada, siempre tiene goma en el piso.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for siempre apoya",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 29.472,
+      "audio_dur": 3.789,
+      "start": 29.322,
+      "duration": 4.069
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL VASO",
+      "narration": "Y tiene un truco. Acuesta un vaso y empújalo: no va derecho, gira en círculo.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for el vaso",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 33.541,
+      "audio_dur": 5.389,
+      "start": 33.391,
+      "duration": 5.669
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA BOCA Y EL FONDO",
+      "narration": "Es porque la boca es más ancha que el fondo, y avanza más en cada vuelta.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la boca y el fondo",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 39.21,
+      "audio_dur": 3.548,
+      "start": 39.06,
+      "duration": 3.998
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LO MISMO",
+      "narration": "La llanta inclinada hace igual: un lado de la huella rueda más, y la jala hacia la curva.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for lo mismo",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "pan_right",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 43.208,
+      "audio_dur": 4.398,
+      "start": 43.058,
+      "duration": 4.678
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EMPUJE DE CAÍDA",
+      "narration": "Se llama empuje de caída, y es una de las fuerzas que más ayudan a la moto a girar.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for empuje de caída",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "zoom_out",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 47.886,
+      "audio_dur": 4.077,
+      "start": 47.736,
+      "duration": 4.357
+    },
+    {
+      "id": "s12",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA RAZÓN",
+      "narration": "Una nació para ir plana. La otra, para acostarse sin soltar el piso.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for la razón",
+      "visual_tags": [
+        "llanta",
+        "moto",
+        "fisica"
+      ],
+      "camera_motion": "pan_left",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 52.243,
+      "audio_dur": 4.66,
+      "start": 52.093,
+      "duration": 4.941
+    },
+    {
+      "narration": "¿Tú qué manejas, moto o coche? Te leo en los comentarios.",
+      "headline": "¿Moto o coche?",
+      "visual_tags": [
+        "pregunta"
+      ],
+      "cta": true,
+      "sfx": "ding",
+      "image_prompt": "a giant glowing orange question mark floating in a dark moody room, cinematic, dramatic light",
+      "audio_start": 57.184,
+      "audio_dur": 4.128,
+      "start": 57.034,
+      "duration": 5.478
+    }
+  ],
+  "cta_question": "¿Moto o coche?",
+  "tts_engine": "edge-tts",
+  "duration": 62.51
+}

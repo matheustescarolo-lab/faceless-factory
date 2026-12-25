@@ -1,0 +1,1106 @@
+{
+  "id": "cr12",
+  "title": "Por qué la llanta de moto es redonda y la de coche plana",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": "¿Moto o coche?",
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 6.401,
+      "overlay": [],
+      "frames": 155,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e1"
+      },
+      "start": 6.401,
+      "duration": 3.638,
+      "overlay": [],
+      "frames": 88,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e2"
+      },
+      "start": 10.039,
+      "duration": 4.143,
+      "overlay": [],
+      "frames": 100,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e3"
+      },
+      "start": 14.182,
+      "duration": 4.808,
+      "overlay": [],
+      "frames": 116,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e4"
+      },
+      "start": 18.99,
+      "duration": 6.52,
+      "overlay": [],
+      "frames": 157,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e5"
+      },
+      "start": 25.51,
+      "duration": 3.812,
+      "overlay": [],
+      "frames": 92,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e6"
+      },
+      "start": 29.322,
+      "duration": 4.069,
+      "overlay": [],
+      "frames": 99,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e7"
+      },
+      "start": 33.391,
+      "duration": 5.669,
+      "overlay": [],
+      "frames": 137,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e8"
+      },
+      "start": 39.06,
+      "duration": 3.998,
+      "overlay": [],
+      "frames": 97,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e9"
+      },
+      "start": 43.058,
+      "duration": 4.678,
+      "overlay": [],
+      "frames": 113,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e10"
+      },
+      "start": 47.736,
+      "duration": 4.357,
+      "overlay": [],
+      "frames": 106,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "e11"
+      },
+      "start": 52.093,
+      "duration": 4.941,
+      "overlay": [],
+      "frames": 120,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12",
+        "scene": "fin"
+      },
+      "start": 57.034,
+      "duration": 5.478,
+      "overlay": [
+        {
+          "type": "pill",
+          "text": "COMENTA TU RESPUESTA",
+          "color": "gold",
+          "at": 2.0
+        }
+      ],
+      "frames": 132,
+      "sfx": "ding"
+    }
+  ],
+  "words": [
+    {
+      "text": "La",
+      "start": 0.25,
+      "end": 0.38
+    },
+    {
+      "text": "llanta",
+      "start": 0.38,
+      "end": 0.66
+    },
+    {
+      "text": "de",
+      "start": 0.66,
+      "end": 0.82
+    },
+    {
+      "text": "un",
+      "start": 0.82,
+      "end": 0.96
+    },
+    {
+      "text": "coche",
+      "start": 0.96,
+      "end": 1.22
+    },
+    {
+      "text": "es",
+      "start": 1.22,
+      "end": 1.36
+    },
+    {
+      "text": "plana.",
+      "start": 1.36,
+      "end": 1.8
+    },
+    {
+      "text": "La",
+      "start": 2.42,
+      "end": 2.94
+    },
+    {
+      "text": "de",
+      "start": 2.94,
+      "end": 3.04
+    },
+    {
+      "text": "una",
+      "start": 3.04,
+      "end": 3.22
+    },
+    {
+      "text": "moto",
+      "start": 3.22,
+      "end": 3.44
+    },
+    {
+      "text": "es",
+      "start": 3.44,
+      "end": 3.68
+    },
+    {
+      "text": "redonda.",
+      "start": 3.68,
+      "end": 4.02
+    },
+    {
+      "text": "Y",
+      "start": 5.02,
+      "end": 5.32
+    },
+    {
+      "text": "no",
+      "start": 5.32,
+      "end": 5.44
+    },
+    {
+      "text": "es",
+      "start": 5.44,
+      "end": 5.58
+    },
+    {
+      "text": "por",
+      "start": 5.58,
+      "end": 5.72
+    },
+    {
+      "text": "estilo.",
+      "start": 5.72,
+      "end": 6.02
+    },
+    {
+      "text": "Un",
+      "start": 6.58,
+      "end": 6.7
+    },
+    {
+      "text": "coche",
+      "start": 6.7,
+      "end": 6.98
+    },
+    {
+      "text": "da",
+      "start": 6.98,
+      "end": 7.1
+    },
+    {
+      "text": "la",
+      "start": 7.1,
+      "end": 7.22
+    },
+    {
+      "text": "curva",
+      "start": 7.22,
+      "end": 7.48
+    },
+    {
+      "text": "casi",
+      "start": 7.48,
+      "end": 7.76
+    },
+    {
+      "text": "derecho,",
+      "start": 7.76,
+      "end": 8.1
+    },
+    {
+      "text": "apoyado",
+      "start": 8.6,
+      "end": 8.94
+    },
+    {
+      "text": "en",
+      "start": 8.94,
+      "end": 9.06
+    },
+    {
+      "text": "4",
+      "start": 9.06,
+      "end": 9.32
+    },
+    {
+      "text": "ruedas.",
+      "start": 9.32,
+      "end": 9.8
+    },
+    {
+      "text": "Por",
+      "start": 10.2,
+      "end": 10.32
+    },
+    {
+      "text": "eso",
+      "start": 10.32,
+      "end": 10.5
+    },
+    {
+      "text": "le",
+      "start": 10.5,
+      "end": 10.64
+    },
+    {
+      "text": "sirve",
+      "start": 10.64,
+      "end": 10.9
+    },
+    {
+      "text": "una",
+      "start": 10.9,
+      "end": 11.08
+    },
+    {
+      "text": "llanta",
+      "start": 11.08,
+      "end": 11.34
+    },
+    {
+      "text": "plana:",
+      "start": 11.34,
+      "end": 11.76
+    },
+    {
+      "text": "agarra",
+      "start": 12.02,
+      "end": 12.28
+    },
+    {
+      "text": "mejor",
+      "start": 12.28,
+      "end": 12.54
+    },
+    {
+      "text": "cuando",
+      "start": 12.54,
+      "end": 12.82
+    },
+    {
+      "text": "apoya",
+      "start": 12.82,
+      "end": 13.14
+    },
+    {
+      "text": "todo",
+      "start": 13.14,
+      "end": 13.38
+    },
+    {
+      "text": "su",
+      "start": 13.38,
+      "end": 13.6
+    },
+    {
+      "text": "ancho.",
+      "start": 13.6,
+      "end": 13.88
+    },
+    {
+      "text": "La",
+      "start": 14.4,
+      "end": 14.48
+    },
+    {
+      "text": "moto",
+      "start": 14.48,
+      "end": 14.7
+    },
+    {
+      "text": "solo",
+      "start": 14.7,
+      "end": 14.96
+    },
+    {
+      "text": "tiene",
+      "start": 14.96,
+      "end": 15.22
+    },
+    {
+      "text": "2.",
+      "start": 15.22,
+      "end": 15.48
+    },
+    {
+      "text": "Para",
+      "start": 16.6,
+      "end": 16.84
+    },
+    {
+      "text": "dar",
+      "start": 16.84,
+      "end": 17.0
+    },
+    {
+      "text": "la",
+      "start": 17.0,
+      "end": 17.14
+    },
+    {
+      "text": "curva,",
+      "start": 17.14,
+      "end": 17.46
+    },
+    {
+      "text": "se",
+      "start": 17.84,
+      "end": 17.9
+    },
+    {
+      "text": "tiene",
+      "start": 17.9,
+      "end": 18.12
+    },
+    {
+      "text": "que",
+      "start": 18.12,
+      "end": 18.28
+    },
+    {
+      "text": "acostar.",
+      "start": 18.28,
+      "end": 18.74
+    },
+    {
+      "text": "La",
+      "start": 19.2,
+      "end": 19.28
+    },
+    {
+      "text": "mayoría",
+      "start": 19.28,
+      "end": 19.52
+    },
+    {
+      "text": "puede",
+      "start": 19.52,
+      "end": 19.94
+    },
+    {
+      "text": "inclinarse",
+      "start": 19.94,
+      "end": 20.44
+    },
+    {
+      "text": "entre",
+      "start": 20.44,
+      "end": 20.72
+    },
+    {
+      "text": "25",
+      "start": 20.72,
+      "end": 21.28
+    },
+    {
+      "text": "y",
+      "start": 21.28,
+      "end": 21.44
+    },
+    {
+      "text": "50",
+      "start": 21.44,
+      "end": 21.88
+    },
+    {
+      "text": "grados.",
+      "start": 21.88,
+      "end": 22.38
+    },
+    {
+      "text": "En",
+      "start": 23.14,
+      "end": 23.5
+    },
+    {
+      "text": "MotoGP",
+      "start": 23.5,
+      "end": 24.02
+    },
+    {
+      "text": "llegan",
+      "start": 24.02,
+      "end": 24.42
+    },
+    {
+      "text": "a",
+      "start": 24.42,
+      "end": 24.5
+    },
+    {
+      "text": "65.",
+      "start": 24.5,
+      "end": 24.96
+    },
+    {
+      "text": "Con",
+      "start": 25.66,
+      "end": 25.8
+    },
+    {
+      "text": "una",
+      "start": 25.8,
+      "end": 25.96
+    },
+    {
+      "text": "llanta",
+      "start": 25.96,
+      "end": 26.2
+    },
+    {
+      "text": "plana,",
+      "start": 26.2,
+      "end": 26.66
+    },
+    {
+      "text": "al",
+      "start": 26.96,
+      "end": 27.062
+    },
+    {
+      "text": "acostarse",
+      "start": 27.062,
+      "end": 27.4
+    },
+    {
+      "text": "quedaría",
+      "start": 27.4,
+      "end": 27.82
+    },
+    {
+      "text": "apoyada",
+      "start": 27.82,
+      "end": 28.26
+    },
+    {
+      "text": "solo",
+      "start": 28.26,
+      "end": 28.5
+    },
+    {
+      "text": "en",
+      "start": 28.5,
+      "end": 28.66
+    },
+    {
+      "text": "la",
+      "start": 28.66,
+      "end": 28.74
+    },
+    {
+      "text": "orilla.",
+      "start": 28.74,
+      "end": 29.0
+    },
+    {
+      "text": "La",
+      "start": 29.48,
+      "end": 29.6
+    },
+    {
+      "text": "redonda",
+      "start": 29.6,
+      "end": 29.9
+    },
+    {
+      "text": "no:",
+      "start": 29.9,
+      "end": 29.98
+    },
+    {
+      "text": "derecha",
+      "start": 30.54,
+      "end": 30.78
+    },
+    {
+      "text": "o",
+      "start": 30.78,
+      "end": 30.92
+    },
+    {
+      "text": "acostada,",
+      "start": 30.92,
+      "end": 31.4
+    },
+    {
+      "text": "siempre",
+      "start": 31.82,
+      "end": 32.08
+    },
+    {
+      "text": "tiene",
+      "start": 32.08,
+      "end": 32.34
+    },
+    {
+      "text": "goma",
+      "start": 32.34,
+      "end": 32.56
+    },
+    {
+      "text": "en",
+      "start": 32.56,
+      "end": 32.68
+    },
+    {
+      "text": "el",
+      "start": 32.68,
+      "end": 32.82
+    },
+    {
+      "text": "piso.",
+      "start": 32.82,
+      "end": 33.08
+    },
+    {
+      "text": "Y",
+      "start": 33.541,
+      "end": 33.64
+    },
+    {
+      "text": "tiene",
+      "start": 33.64,
+      "end": 33.86
+    },
+    {
+      "text": "un",
+      "start": 33.86,
+      "end": 34.02
+    },
+    {
+      "text": "truco.",
+      "start": 34.02,
+      "end": 34.32
+    },
+    {
+      "text": "Acuesta",
+      "start": 35.36,
+      "end": 35.74
+    },
+    {
+      "text": "un",
+      "start": 35.74,
+      "end": 35.96
+    },
+    {
+      "text": "vaso",
+      "start": 35.96,
+      "end": 36.22
+    },
+    {
+      "text": "y",
+      "start": 36.22,
+      "end": 36.32
+    },
+    {
+      "text": "empújalo:",
+      "start": 36.32,
+      "end": 36.8
+    },
+    {
+      "text": "no",
+      "start": 37.1,
+      "end": 37.2
+    },
+    {
+      "text": "va",
+      "start": 37.2,
+      "end": 37.3
+    },
+    {
+      "text": "derecho,",
+      "start": 37.3,
+      "end": 37.52
+    },
+    {
+      "text": "gira",
+      "start": 38.1,
+      "end": 38.26
+    },
+    {
+      "text": "en",
+      "start": 38.26,
+      "end": 38.38
+    },
+    {
+      "text": "círculo.",
+      "start": 38.38,
+      "end": 38.74
+    },
+    {
+      "text": "Es",
+      "start": 39.21,
+      "end": 39.36
+    },
+    {
+      "text": "porque",
+      "start": 39.36,
+      "end": 39.62
+    },
+    {
+      "text": "la",
+      "start": 39.62,
+      "end": 39.76
+    },
+    {
+      "text": "boca",
+      "start": 39.76,
+      "end": 39.92
+    },
+    {
+      "text": "es",
+      "start": 39.92,
+      "end": 40.12
+    },
+    {
+      "text": "más",
+      "start": 40.12,
+      "end": 40.24
+    },
+    {
+      "text": "ancha",
+      "start": 40.24,
+      "end": 40.54
+    },
+    {
+      "text": "que",
+      "start": 40.54,
+      "end": 40.68
+    },
+    {
+      "text": "el",
+      "start": 40.68,
+      "end": 40.82
+    },
+    {
+      "text": "fondo,",
+      "start": 40.82,
+      "end": 41.0
+    },
+    {
+      "text": "y",
+      "start": 41.38,
+      "end": 41.46
+    },
+    {
+      "text": "avanza",
+      "start": 41.46,
+      "end": 41.7
+    },
+    {
+      "text": "más",
+      "start": 41.7,
+      "end": 41.92
+    },
+    {
+      "text": "en",
+      "start": 41.92,
+      "end": 42.08
+    },
+    {
+      "text": "cada",
+      "start": 42.08,
+      "end": 42.24
+    },
+    {
+      "text": "vuelta.",
+      "start": 42.24,
+      "end": 42.54
+    },
+    {
+      "text": "La",
+      "start": 43.22,
+      "end": 43.34
+    },
+    {
+      "text": "llanta",
+      "start": 43.34,
+      "end": 43.6
+    },
+    {
+      "text": "inclinada",
+      "start": 43.6,
+      "end": 44.06
+    },
+    {
+      "text": "hace",
+      "start": 44.06,
+      "end": 44.32
+    },
+    {
+      "text": "igual:",
+      "start": 44.32,
+      "end": 44.56
+    },
+    {
+      "text": "un",
+      "start": 44.84,
+      "end": 44.96
+    },
+    {
+      "text": "lado",
+      "start": 44.96,
+      "end": 45.14
+    },
+    {
+      "text": "de",
+      "start": 45.14,
+      "end": 45.26
+    },
+    {
+      "text": "la",
+      "start": 45.26,
+      "end": 45.36
+    },
+    {
+      "text": "huella",
+      "start": 45.36,
+      "end": 45.6
+    },
+    {
+      "text": "rueda",
+      "start": 45.6,
+      "end": 45.84
+    },
+    {
+      "text": "más,",
+      "start": 45.84,
+      "end": 46.12
+    },
+    {
+      "text": "y",
+      "start": 46.12,
+      "end": 46.48
+    },
+    {
+      "text": "la",
+      "start": 46.48,
+      "end": 46.58
+    },
+    {
+      "text": "jala",
+      "start": 46.58,
+      "end": 46.8
+    },
+    {
+      "text": "hacia",
+      "start": 46.8,
+      "end": 46.98
+    },
+    {
+      "text": "la",
+      "start": 46.98,
+      "end": 47.12
+    },
+    {
+      "text": "curva.",
+      "start": 47.12,
+      "end": 47.44
+    },
+    {
+      "text": "Se",
+      "start": 47.92,
+      "end": 48.06
+    },
+    {
+      "text": "llama",
+      "start": 48.06,
+      "end": 48.24
+    },
+    {
+      "text": "empuje",
+      "start": 48.24,
+      "end": 48.62
+    },
+    {
+      "text": "de",
+      "start": 48.62,
+      "end": 48.78
+    },
+    {
+      "text": "caída,",
+      "start": 48.78,
+      "end": 49.1
+    },
+    {
+      "text": "y",
+      "start": 49.46,
+      "end": 49.56
+    },
+    {
+      "text": "es",
+      "start": 49.56,
+      "end": 49.7
+    },
+    {
+      "text": "una",
+      "start": 49.7,
+      "end": 49.84
+    },
+    {
+      "text": "de",
+      "start": 49.84,
+      "end": 49.94
+    },
+    {
+      "text": "las",
+      "start": 49.94,
+      "end": 50.1
+    },
+    {
+      "text": "fuerzas",
+      "start": 50.1,
+      "end": 50.4
+    },
+    {
+      "text": "que",
+      "start": 50.4,
+      "end": 50.6
+    },
+    {
+      "text": "más",
+      "start": 50.6,
+      "end": 50.74
+    },
+    {
+      "text": "ayudan",
+      "start": 50.74,
+      "end": 51.1
+    },
+    {
+      "text": "a",
+      "start": 51.1,
+      "end": 51.2
+    },
+    {
+      "text": "la",
+      "start": 51.2,
+      "end": 51.28
+    },
+    {
+      "text": "moto",
+      "start": 51.28,
+      "end": 51.44
+    },
+    {
+      "text": "a",
+      "start": 51.44,
+      "end": 51.6
+    },
+    {
+      "text": "girar.",
+      "start": 51.6,
+      "end": 51.88
+    },
+    {
+      "text": "Una",
+      "start": 52.26,
+      "end": 52.42
+    },
+    {
+      "text": "nació",
+      "start": 52.42,
+      "end": 52.7
+    },
+    {
+      "text": "para",
+      "start": 52.7,
+      "end": 52.92
+    },
+    {
+      "text": "ir",
+      "start": 52.92,
+      "end": 53.02
+    },
+    {
+      "text": "plana.",
+      "start": 53.02,
+      "end": 53.4
+    },
+    {
+      "text": "La",
+      "start": 54.42,
+      "end": 54.56
+    },
+    {
+      "text": "otra,",
+      "start": 54.56,
+      "end": 54.78
+    },
+    {
+      "text": "para",
+      "start": 55.08,
+      "end": 55.26
+    },
+    {
+      "text": "acostarse",
+      "start": 55.26,
+      "end": 55.72
+    },
+    {
+      "text": "sin",
+      "start": 55.72,
+      "end": 55.98
+    },
+    {
+      "text": "soltar",
+      "start": 55.98,
+      "end": 56.28
+    },
+    {
+      "text": "el",
+      "start": 56.28,
+      "end": 56.44
+    },
+    {
+      "text": "piso.",
+      "start": 56.44,
+      "end": 56.74
+    },
+    {
+      "text": "¿Tú",
+      "start": 57.2,
+      "end": 57.32
+    },
+    {
+      "text": "qué",
+      "start": 57.32,
+      "end": 57.44
+    },
+    {
+      "text": "manejas,",
+      "start": 57.4,
+      "end": 57.78
+    },
+    {
+      "text": "moto",
+      "start": 57.78,
+      "end": 58.28
+    },
+    {
+      "text": "o",
+      "start": 58.28,
+      "end": 58.5
+    },
+    {
+      "text": "coche?",
+      "start": 58.5,
+      "end": 58.76
+    },
+    {
+      "text": "Te",
+      "start": 58.76,
+      "end": 60.02
+    },
+    {
+      "text": "leo",
+      "start": 60.02,
+      "end": 60.24
+    },
+    {
+      "text": "en",
+      "start": 60.24,
+      "end": 60.32
+    },
+    {
+      "text": "los",
+      "start": 60.32,
+      "end": 60.44
+    },
+    {
+      "text": "comentarios.",
+      "start": 60.44,
+      "end": 60.94
+    }
+  ],
+  "end": "like",
+  "samples": 10
+}
