@@ -304,6 +304,8 @@ def main() -> int:
     lead = 0.08 if corto else LEAD_IN
     if corto:
         twist_indices, twist_extra, max_s = set(), 0.0, 45.0
+    else:      # guiones viejos y avances del video largo: su propia duracion, sin acelerar la voz para que quepan en 45 s
+        min_s, max_s = 45.0, 88.0
     fixed = LEAD_IN + GAP * (len(clips) - 1) + twist_extra + TAIL
     tempo = 1.0
     if str(sb.get("format", "")) == "v2":   # v2 admite hasta 88 s: no acelerar la voz antes de tiempo

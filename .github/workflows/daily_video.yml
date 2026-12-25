@@ -142,7 +142,7 @@ jobs:
 
       - name: Produce batch (cola work/topics_queue.json)
         if: steps.route.outputs.routed != '1'
-        run: python pipeline/run_batch.py --limit ${{ github.event.inputs.limit || '1' }} --auto-refill 10 --refill-below 6 ${{ github.event.inputs.force_id && format('--force-id {0}', github.event.inputs.force_id) || '' }}
+        run: python pipeline/run_batch.py --limit ${{ github.event.inputs.limit || '1' }} ${{ github.event.inputs.force_id && format('--force-id {0}', github.event.inputs.force_id) || '' }}
 
       - name: Aviso por Telegram si algo falla
         if: failure()

@@ -120,6 +120,12 @@ def main() -> int:
             return out(1, rdy["id"])
         except Exception as e:
             log(STAGE, f"no se pudo publicar el Short listo {rdy['id']}: {str(e)[:160]}; sigo con la cola")
+    if not fid:   # formato corto (25/12/2026): sin un Short 3D listo, solo sale un guion corto o un avance del largo; si no hay, el turno se salta (1-2 al dia basta)
+        ok = lambda t: t["id"].startswith("lt-") or str((load_json(WORK / "scripts" / f"{t['id']}.json", {}) or {}).get("format", "")) == "corto"
+        q = {**q, "topics": [t for t in q["topics"] if t.get("status") != "pending" or ok(t)]}
+        if not any(t.get("status") == "pending" for t in q["topics"]):
+            log(STAGE, "no hay Shorts cortos listos: este turno se salta (no se publica uno largo)")
+            return out(1)
     item = next((t for t in q["topics"] if t["id"] == fid), None) if fid else pick_next_pending(q)
     if not item:
         log(STAGE, "no hay temas pendientes")

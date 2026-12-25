@@ -971,9 +971,10 @@
       "script_type": "factual_verified",
       "topic": "Por qué doblar una hoja 42 veces llegaría hasta la Luna",
       "angle_hint": "Una hoja de 0.1 mm duplicada 42 veces (2^42) mide ~439,805 km, superando los 384,400 km a la Luna",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
+      "created_at": "2026-11-27T20:19:19+00:00",
+      "reason": "sale la version corta nf28c"
     },
     {
       "id": "cr12",
@@ -1010,9 +1011,10 @@
       "script_type": "factual_verified",
       "topic": "Quién descifró primero la máquina Enigma antes de Bletchley Park",
       "angle_hint": "Marian Rejewski y criptólogos polacos rompieron Enigma en 1932; en 1939 entregaron sus planos a Turing",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
+      "created_at": "2026-11-27T20:19:19+00:00",
+      "reason": "fuera del nicho (25/12): biografia/historia"
     },
     {
       "id": "nf32",
@@ -1020,9 +1022,10 @@
       "script_type": "factual_verified",
       "topic": "El día en que el creador de la Web la regaló gratis al mundo",
       "angle_hint": "Tim Berners-Lee propuso la Web en 1989 en el CERN, lanzó el primer sitio en 1991 y el CERN la liberó gratis en 1993",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
+      "created_at": "2026-11-27T20:19:19+00:00",
+      "reason": "fuera del nicho (25/12): biografia"
     },
     {
       "id": "nf31",
@@ -1038,10 +1041,11 @@
       "id": "seed16",
       "topic": "Por qué 2022 asustó a todos y 2023 lo borró",
       "angle_hint": "Inflación, tasas y la memoria corta del mercado",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf33",
@@ -1078,9 +1082,10 @@
       "category": "crisis_historicas",
       "topic": "La Guerra del Golfo de 1990: el desplome de tres meses que detonó una década récord",
       "angle_hint": "Caída de casi 20% en 1990 seguida por el mayor auge del S&P 500 en los noventa frente al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf36",
@@ -1098,9 +1103,10 @@
       "script_type": "factual_verified",
       "topic": "Por qué el hielo flota: la anomalía del 9% que salvó la vida marina",
       "angle_hint": "El agua alcanza densidad máxima a 4 °C y al congelarse a 0 °C se expande 9%, aislando lagos desde arriba",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
+      "created_at": "2026-11-27T20:19:19+00:00",
+      "reason": "ese tema ya se publico"
     },
     {
       "id": "nf38",
@@ -1127,9 +1133,10 @@
       "script_type": "factual_verified",
       "topic": "El efecto Hawthorne: cómo saber que te observan cambia tu rendimiento",
       "angle_hint": "Entre 1924 y 1932 en Western Electric subió la productividad tanto al subir como al bajar la luz; bautizado en 1953",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
+      "created_at": "2026-11-27T20:19:19+00:00",
+      "reason": "fuera del nicho (25/12): autoayuda"
     },
     {
       "id": "nf40",
@@ -1156,9 +1163,10 @@
       "category": "oro_vs_mercado",
       "topic": "Oro contra el banco desde 1985: el refugio silencioso que arrasó al ahorro seguro",
       "angle_hint": "Comparativa directa entre oro y bonos del Tesoro a 3 meses durante cuatro décadas",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf42",
@@ -1186,18 +1194,20 @@
       "script_type": "factual_verified",
       "topic": "El efecto Zeigarnik: por qué tu mente no suelta lo inconcluso",
       "angle_hint": "Bluma Zeigarnik (1927): las tareas interrumpidas generan tensión cognitiva y se recuerdan hasta 90% mejor",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:23+00:00"
+      "created_at": "2026-11-27T20:19:23+00:00",
+      "reason": "fuera del nicho (25/12): autoayuda"
     },
     {
       "id": "v04",
       "category": "bonos_vs_acciones",
       "topic": "Los años en que el banco pagó casi cero: 2009-2015 y 2020-2021",
       "angle_hint": "De 2009 a 2015 los bonos del Tesoro a 3 meses pagaron menos de 0.2% anual y volvieron cerca de cero en 2020-2021 frente al S&P 500",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf45",
@@ -1234,9 +1244,10 @@
       "category": "ahorro_periodico",
       "topic": "Invertir mil dólares cada enero desde 2000: S&P 500 contra oro",
       "angle_hint": "Dos ahorradores constantes arrancan en el año de la burbuja puntocom y compiten hasta el cierre de 2025 con datos reales",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf48",
@@ -1254,9 +1265,10 @@
       "script_type": "factual_verified",
       "topic": "El Canal de Panamá de 1914: 82 km que ahorraron 15,000 km al comercio",
       "angle_hint": "Inaugurado en 1914 con 82 km de longitud, evitó rodear el Cabo de Hornos y recortó ~15,000 km de ruta marítima",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:23+00:00"
+      "created_at": "2026-11-27T20:19:23+00:00",
+      "reason": "ese tema ya se publico"
     },
     {
       "id": "nf49",
@@ -1264,18 +1276,20 @@
       "script_type": "factual_verified",
       "topic": "La Fosa de las Marianas: más profunda que el Everest hacia arriba",
       "angle_hint": "El Abismo Challenger alcanza ~10,935 m (NOAA) frente a 8,849 m del Everest, con presión 1,000 veces mayor",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:23+00:00"
+      "created_at": "2026-11-27T20:19:23+00:00",
+      "reason": "ese tema ya se publico"
     },
     {
       "id": "v05",
       "category": "timing_mercado",
       "topic": "El inversionista que solo compró S&P 500 después de cada gran desplome desde 1990",
       "angle_hint": "Aportar en los años posteriores a cada caída (1991, 2003, 2009 y 2023) frente a dejar el dinero en el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf51",
@@ -1283,9 +1297,10 @@
       "script_type": "factual_verified",
       "topic": "El efecto halo: cómo una sola primera impresión distorsiona todo tu juicio",
       "angle_hint": "Edward Thorndike (1920) halló que oficiales militares calificaban inteligencia y liderazgo según el físico del soldado",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:23+00:00"
+      "created_at": "2026-11-27T20:19:23+00:00",
+      "reason": "fuera del nicho (25/12): autoayuda"
     },
     {
       "id": "nf52",
@@ -1312,9 +1327,10 @@
       "category": "dividendos_reinvertidos",
       "topic": "La década perdida del S&P 500 (2000-2009) y el giro que nadie vio venir después",
       "angle_hint": "Quien abandonó tras diez años frustrantes se perdió el despegue compuesto con dividendos reinvertidos",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf54",
@@ -1351,9 +1367,10 @@
       "category": "errores_inversionistas",
       "topic": "El error de comprar oro en 2011 cuando todos decían que nunca bajaría",
       "angle_hint": "Entrar tras diez años de euforia dorada y comparar lo que rindió frente al S&P 500 hasta hoy",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf57",
@@ -1381,18 +1398,20 @@
       "script_type": "factual_verified",
       "topic": "El sesgo de confirmación: el experimento 2-4-6 que nos deja en evidencia",
       "angle_hint": "Peter Wason (1960): tras ver 2-4-6, casi todos buscaron confirmar 'sumar 2' y no probaron romper su hipótesis",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:24+00:00"
+      "created_at": "2026-11-27T20:19:24+00:00",
+      "reason": "fuera del nicho (25/12): autoayuda"
     },
     {
       "id": "v09",
       "category": "tasas_e_inflacion_2022",
       "topic": "Cuando el banco volvió a pagar 5% en 2023: por qué aun así perdió contra la bolsa",
       "angle_hint": "Comparar bonos del Tesoro a 3 meses contra el S&P 500 desde 2022 tras el golpe de tasas",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "nf60",
@@ -1409,1108 +1428,1231 @@
       "category": "comparativas_decadas",
       "topic": "Qué hubiera pasado si invertías 10 mil dólares el mes antes de la pandemia en 2020",
       "angle_hint": "Comprar en febrero de 2020, soportar el desplome de marzo y comparar S&P 500 contra el banco hasta hoy",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v11",
       "category": "crisis_historicas",
       "topic": "Tres años seguidos perdiendo dinero: sobrevivir a 2000, 2001 y 2002 en la bolsa",
       "angle_hint": "El desgaste emocional de tres años rojos consecutivos en el S&P 500 y la recompensa de no rendirse",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v12",
       "category": "oro_vs_mercado",
       "topic": "Oro contra S&P 500 desde 2020: el duelo inesperado de los últimos seis años",
       "angle_hint": "Con el salto histórico del oro en 2024 y 2025, el metal terminó superando al S&P 500 desde la pandemia",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v13",
       "category": "interes_compuesto",
       "topic": "Invertir en 1995 contra invertir en 2005: cuánto cuesta esperar diez años",
       "angle_hint": "El mismo aporte inicial en el S&P 500 con dividendos reinvertidos, pero una década entera de diferencia",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v15",
       "category": "timing_mercado",
       "topic": "Comprar en el fondo de marzo de 2009 contra comprar en el pico de 2007",
       "angle_hint": "La brecha real entre el mejor y el peor mes de la crisis de 2008 en el S&P 500",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v14",
       "category": "bonos_vs_acciones",
       "topic": "El ahorrador que eligió bonos del Tesoro en 1985 cuando pagaban casi 8%",
       "angle_hint": "Parecía una tasa imbatible sin sobresaltos, pero en cuatro décadas el S&P 500 lo dejó muy atrás",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v16",
       "category": "ahorro_periodico",
       "topic": "Ahorrar 500 dólares cada enero desde 1985 en el banco contra invertirlos en el S&P 500",
       "angle_hint": "Más de cuarenta aportes anuales modestos que muestran la distancia brutal entre liquidez y crecimiento compuesto",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v17",
       "category": "errores_inversionistas",
       "topic": "Cambiar de bando en 2013: el año en que el oro se desplomó y el S&P 500 explotó",
       "angle_hint": "Por qué perseguir al activo ganador de la década anterior suele castigar justo cuando cambia el ciclo",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v18",
       "category": "dividendos_reinvertidos",
       "topic": "Qué logró un solo aporte de 10 mil dólares en el S&P 500 desde 1995 con dividendos",
       "angle_hint": "Treinta años de reinversión continua atravesando cuatro desplomes sin agregar un solo dólar extra",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v19",
       "category": "tasas_e_inflacion_2022",
       "topic": "El susto de 2018 y el desplome de 2022: cuando subir tasas sacude al S&P 500",
       "angle_hint": "Dos años rojos disparados por tasas altas que parecían el fin y terminaron siendo solo pausas",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "v20",
       "category": "comparativas_decadas",
       "topic": "Si hubieras invertido 10 mil dólares en el año 2000 en oro en vez del S&P 500",
       "angle_hint": "El raro punto de partida donde el oro superó al S&P 500 por más del doble en 25 años",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T04:45:00+00:00"
+      "created_at": "2026-11-27T04:45:00+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q001",
       "topic": "Qué pasó con 10 mil dólares invertidos justo el mes antes del Lunes Negro de 1987",
       "angle_hint": "Caída de 33.5% en pocos meses seguida por una recuperación histórica del S&P 500 frente al banco hasta hoy",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q011",
       "topic": "La época en que el oro perdió dinero durante quince años seguidos: 1985 a 1999",
       "angle_hint": "Entre 1985 y 1999 el oro cayó por debajo de los 10 mil iniciales mientras el S&P 500 se multiplicó más de trece veces",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q002",
       "topic": "La crisis de 2008 duró 17 meses de terror: cuánto tardó en recuperarse quien no vendió",
       "angle_hint": "Del pico de octubre de 2007 al mínimo de marzo de 2009 el S&P 500 cayó 56.8%, pero en pocos años marcó nuevos récords",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q012",
       "topic": "Oro contra S&P 500 desde 2007: el empate casi exacto que nadie imaginaba",
       "angle_hint": "Diez mil dólares desde 2007 en oro o en S&P 500 terminan casi empatados en 2025, ambos muy lejos del banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q003",
       "topic": "Los seis grandes desplomes del S&P 500 desde 1985 y cuánto ganaron quienes aguantaron",
       "angle_hint": "De 1987 a 2022 hubo caídas de 20% a 57%, y aun así la bolsa multiplicó casi por cien el dinero frente al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q013",
       "topic": "Qué pasó si compraste oro en 2002 justo antes de su década más explosiva",
       "angle_hint": "Del 2002 al 2025 el oro superó al S&P 500 con el empujón final de 2024 y 2025",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q014",
       "topic": "El desplome olvidado del oro en 2013: menos 27% en un solo año mientras la bolsa volaba",
       "angle_hint": "En 2013 el oro se hundió 27.6% y el S&P 500 subió 32.1%, mostrando cómo cambian los ciclos",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q004",
       "topic": "Por qué la caída de marzo de 2020 fue la más rápida y la recuperación más feroz",
       "angle_hint": "El S&P 500 perdió casi 34% en semanas, cerró 2020 con +18% y dejó atrás al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q005",
       "topic": "Invertir 10 mil dólares en plena recesión de 1990 cuando todos temían una guerra larga",
       "angle_hint": "La Guerra del Golfo asustó al mercado en 1990, pero el S&P 500 respondió con +30% en 1991 y una década dorada",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q015",
       "topic": "Oro contra el banco desde el año 2000: la paliza silenciosa del metal dorado",
       "angle_hint": "Desde 2000 el oro multiplicó casi por quince el dinero mientras el banco ni siquiera llegó a duplicarlo",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q016",
       "topic": "Por qué el oro brilló en la década perdida de 2000 a 2009 cuando la bolsa cayó",
       "angle_hint": "Mientras el S&P 500 cerró la década en negativo, el oro multiplicó casi por cuatro el capital",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q006",
       "topic": "Qué pasó con tu dinero si entraste al S&P 500 en 2001 en medio del derrumbe puntocom",
       "angle_hint": "Aunque 2002 todavía cayó casi 22%, mantener hasta hoy multiplicó varias veces el capital frente al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q007",
       "topic": "Sobrevivir al año 2008 sin tocar el botón de vender: S&P 500 contra el banco hasta hoy",
       "angle_hint": "Quien entró en 2007 y aguantó un desplome de más de la mitad terminó multiplicando su dinero varias veces más que el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q017",
       "topic": "Si invertías 10 mil dólares en oro en 1990 y esperabas diez años: la decepción de los noventa",
       "angle_hint": "De 1990 a 1999 el oro perdió casi un tercio de su valor mientras el S&P 500 multiplicó por cinco el capital",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q009",
       "topic": "Las dos peores crisis del siglo XXI juntas: sobrevivir a 2000 y 2008 sin salir del S&P 500",
       "angle_hint": "Quien resistió dos desplomes de casi 50% terminó con mucho más dinero que dejándolo seguro en bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q018",
       "topic": "El salto histórico del oro en 2024 y 2025: cómo dio vuelta al duelo desde 2018",
       "angle_hint": "Con +26% en 2024 y +66% en 2025, el oro terminó superando al S&P 500 para quien empezó en 2018",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f01",
       "category": "bonos_vs_acciones",
       "topic": "El mito de guardar dinero seguro: T-bills vs S&P 500 con dividendos",
       "angle_hint": "Cuatro décadas desde 1985 muestran el enorme costo real de quedarse en bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f02",
       "category": "crisis_historicas",
       "topic": "Invertir justo antes del crash de 1987: cuánto tardó en recuperarse",
       "angle_hint": "Comprar en agosto de 1987 antes del desplome de 33.5% y ver la recuperación mensual real",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f03",
       "category": "dividendos_reinvertidos",
       "topic": "El poder oculto de los dividendos: S&P 500 con dividendos vs solo precio",
       "angle_hint": "Desde 1960 el 85% del retorno total del S&P 500 vino de dividendos reinvertidos según Hartford Funds / S&P",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:52:53+00:00",
-      "script_type": "factual_verified"
+      "script_type": "factual_verified",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f06",
       "category": "crisis_historicas",
       "topic": "2008: cuando el pánico transfirió riqueza a los pacientes",
       "angle_hint": "Soportar el desplome de 56.8% en el S&P 500 multiplicó el capital frente a los bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f08",
       "category": "tasas_e_inflacion_2022",
       "topic": "2022: quién resistió mejor entre T-bills, oro y acciones",
       "angle_hint": "Desde enero de 2022 el oro lideró con claridad al S&P 500 y a los bonos del Tesoro hasta 2025",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f10",
       "category": "oro_vs_mercado",
       "topic": "Oro en crisis: cuándo protegió y cuándo falló (1987-2022)",
       "angle_hint": "El oro subió en 1987, 2008 y 2020 pero cayó en 1990 y 2000; en largo plazo el S&P 500 dominó",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f11",
       "category": "bonos_vs_acciones",
       "topic": "T-bills: cuándo tienen sentido y cuándo cuestan oportunidad",
       "angle_hint": "Ganaron al S&P 500 en 2000-2009 pero en 25 años quedaron muy atrás de la bolsa",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f12",
       "category": "comparativas_decadas",
       "topic": "La década perdida 2000-2010: el oro brilló, el S&P sufrió",
       "angle_hint": "Arrancar en el año 2000 dio al oro una ventaja histórica que conservó incluso hasta 2025",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f13",
       "category": "crisis_historicas",
       "topic": "Recuperación en V vs lenta: 2020 frente a 2008",
       "angle_hint": "Dos caídas brutales del S&P 500 con tiempos de recuperación totalmente opuestos",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f16",
       "category": "oro_vs_mercado",
       "topic": "S&P 500 vs oro en 30 años: la brecha que nadie imagina",
       "angle_hint": "Entre 1995 y 2025 el S&P 500 más que duplicó al oro con dividendos reinvertidos",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f17",
       "category": "crisis_historicas",
       "topic": "Qué tienen en común todas las crisis de 1987 a 2022",
       "angle_hint": "Seis desplomes históricos de 20% a 57% y un mismo patrón de recuperación en el S&P 500",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "f19",
       "category": "timing_mercado",
       "topic": "Un solo activo para sobrevivir a 3 crisis seguidas: datos reales",
       "angle_hint": "Aportar justo antes de 2000, 2008 y 2020 en el S&P 500 contra guardar ese dinero en el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
-      "created_at": "2026-11-27T19:52:53+00:00"
+      "created_at": "2026-11-27T19:52:53+00:00",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q008",
       "topic": "Cuando 2022 borró un cuarto de la bolsa: el rebote de 2023 y 2024 que pocos aprovecharon",
       "angle_hint": "Tras caer 18% en 2022, el S&P 500 encadenó dos años de más de 24% anual superando al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q020",
       "topic": "Oro contra el banco desde 2015: diez años donde el metal casi triplicó al ahorro seguro",
       "angle_hint": "Entre 2015 y 2025 el oro multiplicó más de tres veces el capital frente a un avance modesto del banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q010",
       "topic": "Por qué el año 1987 terminó en positivo a pesar del Lunes Negro",
       "angle_hint": "Incluso con un desplome de 33.5%, el S&P 500 cerró 1987 ganando casi 6% y arrancó una racha histórica",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "crisis_historicas"
+      "category": "crisis_historicas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q019",
       "topic": "Oro contra S&P 500 desde 2009: la revancha brutal de las acciones tras la crisis",
       "angle_hint": "Desde 2009 el S&P 500 multiplicó por diez el dinero y duplicó con creces el resultado del oro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "oro_vs_mercado"
+      "category": "oro_vs_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q021",
       "topic": "Cuánto crecen 10 mil dólares en el S&P 500 durante cuarenta años sin tocar nada",
       "angle_hint": "De 1985 a 2025 un solo aporte se acerca al millón de dólares frente a menos de 40 mil en el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q031",
       "topic": "El mito de la seguridad total: treinta años en bonos del Tesoro contra el S&P 500 desde 1995",
       "angle_hint": "En tres décadas el banco apenas duplicó el dinero mientras el S&P 500 lo multiplicó más de veinticinco veces",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q022",
       "topic": "Por qué los primeros diez años en bolsa parecen lentos y los últimos diez explotan",
       "angle_hint": "Comparar el ritmo inicial del S&P 500 desde 1985 con la aceleración exponencial de la última década",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q032",
       "topic": "La única década en cuarenta años donde el banco le ganó al S&P 500: 2000 a 2009",
       "angle_hint": "En esa década exacta los bonos del Tesoro superaron a la bolsa, pero quien siguió ahí perdió la gran recuperación",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q023",
       "topic": "Empezar en 1990 contra empezar en 2000: el precio real de esperar una década",
       "angle_hint": "El mismo capital en el S&P 500 genera más de cinco veces más dinero si arrancas diez años antes",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q033",
       "topic": "Cuando el banco pagaba 6% en el año 2000 y parecía mejor idea que invertir en bolsa",
       "angle_hint": "Las tasas bajaron rápido tras 2000 y en veinticinco años el S&P 500 cuadruplicó al ahorro bancario",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q024",
       "topic": "Qué logran 25 mil dólares en el S&P 500 durante veinte años desde 2005",
       "angle_hint": "Incluso atravesando 2008, 2020 y 2022, veinte años de interés compuesto multiplican por ocho el capital",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q034",
       "topic": "Diez años con tasas casi en cero: qué pasó con tu ahorro bancario de 2010 a 2019",
       "angle_hint": "Mientras el banco apenas creció 6% en diez años, el S&P 500 multiplicó más de tres veces el dinero",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q025",
       "topic": "Invertir 10 mil dólares al nacer en 1995 y abrir la cuenta al cumplir treinta años",
       "angle_hint": "Un solo aporte en 1995 en el S&P 500 supera los 250 mil dólares frente a poco más de 21 mil en el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q035",
       "topic": "Ahorrar 50 mil dólares en el banco desde 2005 contra ponerlos en el S&P 500",
       "angle_hint": "En veinte años la diferencia absoluta supera los trescientos mil dólares con el mismo capital inicial",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q026",
       "topic": "Quince años de interés compuesto en el S&P 500 desde 2010 contra dejarlo en el banco",
       "angle_hint": "De 2010 a 2025 la bolsa multiplicó más de ocho veces el capital mientras el banco apenas sumó un cuarto",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q036",
       "topic": "Por qué ganar 5% seguro en el banco desde 2022 aun así se quedó corto frente a la bolsa",
       "angle_hint": "Incluso empezando en el mal año 2022, el rebote de 2023-2025 dejó al S&P 500 por encima de los bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q027",
       "topic": "Invertir 5 mil dólares en 1987 contra 20 mil dólares en 2005: quién junta más dinero",
       "angle_hint": "El poder del tiempo hace que empezar mucho antes con menos dinero supere a entrar tarde con cuatro veces más",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q037",
       "topic": "El ahorrador ultraconservador de 1990: cero sustos en el banco y una fortuna perdida",
       "angle_hint": "De 1990 a 2025 la tranquilidad del banco costó cientos de miles de dólares en crecimiento compuesto",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q028",
       "topic": "Treinta y cinco años sin hacer nada: 10 mil dólares en el S&P 500 desde 1990",
       "angle_hint": "Casi 400 mil dólares sin agregar un solo centavo extra, frente a menos de 27 mil en el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q038",
       "topic": "Comparar bonos del Tesoro contra el S&P 500 en los años noventa: tasas del 5% contra euforia",
       "angle_hint": "De 1990 a 1999 el banco rindió más de 60%, pero el S&P 500 multiplicó el dinero más de cinco veces",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q029",
       "topic": "Cuántas veces se duplicó el S&P 500 entre 1985 y 2025 gracias al interés compuesto",
       "angle_hint": "Más de seis duplicaciones consecutivas que transformaron 10 mil dólares en casi un millón",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q039",
       "topic": "Qué pasó con 10 mil dólares en el banco desde 2015 frente a invertirlos en el S&P 500",
       "angle_hint": "En diez años el banco creció apenas 25% mientras el S&P 500 cuadruplicó el dinero",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q030",
       "topic": "El efecto bola de nieve en quince años: 2009 a 2025 en el S&P 500 contra el banco",
       "angle_hint": "Un solo aporte en 2009 multiplicó por diez su valor frente a un crecimiento mínimo en bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "interes_compuesto"
+      "category": "interes_compuesto",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q040",
       "topic": "Bonos del Tesoro contra oro desde 2005: dos opciones defensivas con resultados opuestos",
       "angle_hint": "En veinte años el oro multiplicó casi por diez el dinero frente a menos de 1.5 veces del banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "bonos_vs_acciones"
+      "category": "bonos_vs_acciones",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q041",
       "topic": "Comprar en el peor mes de 1987 contra esperar cinco años en el banco para entrar seguro",
       "angle_hint": "Incluso comprando justo antes del Lunes Negro, entrar temprano en el S&P 500 derrotó a esperar años",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q051",
       "topic": "Invertir 2 mil dólares cada año desde 1995 en el S&P 500 contra guardarlos en el banco",
       "angle_hint": "Treinta aportes anuales iguales muestran cómo la bolsa convierte disciplina en una gran diferencia",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q042",
       "topic": "El inversionista que compró justo en el pico de marzo de 2000 y nunca vendió",
       "angle_hint": "Entrar en el peor techo de la burbuja puntocom aun así multiplicó más de siete veces el dinero frente al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q052",
       "topic": "Aportar mil dólares cada año desde 2005: S&P 500 contra oro durante veinte años",
       "angle_hint": "Dos ahorradores disciplinados que jamás se saltaron un año compiten hasta cierre de 2025",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q043",
       "topic": "Esperar al piso perfecto de 2009 contra invertir en 2007: cuánto importó el timing al final",
       "angle_hint": "Ambos multiplicaron su capital muchas veces más que el banco: el tiempo pesó más que adivinar el día exacto",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q053",
       "topic": "Invertir 3 mil dólares cada enero desde 2010 en el S&P 500 frente al banco",
       "angle_hint": "Quince años de aportes anuales constantes durante la era de tasas bajas y el salto posterior",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q044",
       "topic": "Comprar en enero de 2022 justo antes de la caída por inflación y mantener hasta hoy",
       "angle_hint": "Tras perder casi un cuarto en meses, la recuperación del S&P 500 dejó ganancias claras sobre el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q054",
       "topic": "Qué pasa si aportabas 500 dólares cada enero desde 2000 en el S&P 500 sin parar en las crisis",
       "angle_hint": "Comprar barato durante 2002 y 2008 convirtió una década difícil en el motor de tus ganancias futuras",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q046",
       "topic": "El que invirtió en el pico de 2007 contra el que esperó en el banco hasta 2015",
       "angle_hint": "Quien compró antes de la peor crisis del siglo terminó con mucho más dinero que quien esperó ocho años",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q055",
       "topic": "Ahorrar mil dólares al año en oro desde 1985 contra dejarlos en el banco",
       "angle_hint": "Cuarenta años de compras constantes en oro aplastaron el rendimiento de los bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q045",
       "topic": "Qué pasa si inviertes solo en años en que el S&P 500 cerró en rojo desde 1990",
       "angle_hint": "Aportar en 1990, 2000, 2001, 2002, 2008, 2018 y 2022 frente a guardar ese dinero en el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q056",
       "topic": "Invertir 5 mil dólares cada cinco años en el S&P 500 desde 1990 hasta hoy",
       "angle_hint": "Aportes espaciados cada lustro sin mirar noticias ni adivinar precios frente al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q047",
       "topic": "Comprar en el mínimo de octubre de 2002: la recompensa de entrar cuando nadie quería bolsa",
       "angle_hint": "Tras tres años rojos consecutivos, entrar en 2002 multiplicó más de nueve veces el dinero en el S&P 500",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q057",
       "topic": "Aportar mil dólares cada enero desde 2015: S&P 500 contra oro en la última década",
       "angle_hint": "Diez años de constancia atravesando 2018, 2020, 2022 y el rally dorado de 2024-2025",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q048",
       "topic": "Entrar en el pico de febrero de 2020 contra esperar en el banco todo ese año",
       "angle_hint": "Incluso sufriendo el desplome de marzo, quien siguió invertido superó con holgura al ahorro bancario",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q058",
       "topic": "Dos ahorradores desde 2007: uno aporta 2 mil al año en el S&P 500 y otro en el banco",
       "angle_hint": "Empezar justo antes de la crisis de 2008 y seguir aportando cada año multiplicó el patrimonio",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q049",
       "topic": "El inversionista con peor suerte en oro: comprar en el techo de 2011 frente al S&P 500",
       "angle_hint": "Quien compró oro tras su rally de diez años tardó casi una década en recuperarse mientras el S&P 500 voló",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q059",
       "topic": "Invertir mil dólares cada enero desde 1990 en el S&P 500 contra comprar oro cada año",
       "angle_hint": "Treinta y cinco años de aportes constantes revelan qué activo acumuló más riqueza",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q050",
       "topic": "Invertir en cada techo histórico antes de una crisis: 1987, 2000, 2007 y 2022",
       "angle_hint": "Cuatro compras con el peor timing posible en el S&P 500 que igual aplastaron al rendimiento del banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "timing_mercado"
+      "category": "timing_mercado",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q060",
       "topic": "Aportar 2 mil dólares cada enero desde 2020: S&P 500 contra el banco tras la pandemia",
       "angle_hint": "Seis años de aportes constantes atravesando pandemia, inflación y tasas altas",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "ahorro_periodico"
+      "category": "ahorro_periodico",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q062",
       "topic": "El error de refugiarse en el banco tras la caída de 2002 justo antes del rebote de 2003",
       "angle_hint": "Después de tres años rojos, el S&P 500 subió 28% en 2003 y dejó atrás a quien huyó al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q071",
       "topic": "La magia silenciosa de reinvertir dividendos en el S&P 500 durante cuarenta años",
       "angle_hint": "De 1985 a 2025 el retorno total con dividendos reinvertidos transformó 10 mil dólares en casi un millón",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q061",
       "topic": "El error de perseguir al ganador del pasado: pasarse a oro en 2011 cuando ya había subido diez años",
       "angle_hint": "Quien cambió bolsa por oro tras la década 2000-2011 se perdió el gran boom del S&P 500",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q072",
       "topic": "Por qué el S&P 500 con dividendos reinvertidos se recuperó de la burbuja de 2000 antes de lo que crees",
       "angle_hint": "Los dividendos amortiguaron la década difícil y aceleraron el crecimiento compuesto desde 2009",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q063",
       "topic": "Vender por miedo en 2022 cuando subieron las tasas y perderse 2023 y 2024",
       "angle_hint": "Pasarse al banco tras el golpe de 2022 costó dos años consecutivos de más de 24% en la bolsa",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q073",
       "topic": "Qué logró un solo aporte de 10 mil dólares en el S&P 500 desde 1985 sin volver a mirar la cuenta",
       "angle_hint": "Cuatro décadas de dividendos reinvertidos superaron por más de veinticinco veces al ahorro bancario",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q064",
       "topic": "El miedo a los máximos históricos: por qué esperar una caída en 2013 salió carísimo",
       "angle_hint": "Quien esperó en el banco porque la bolsa parecía cara en 2013 vio al S&P 500 multiplicarse por seis",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q074",
       "topic": "Los años noventa en el S&P 500: cómo 10 mil dólares se volvieron más de 50 mil en diez años",
       "angle_hint": "Entre 1990 y 1999 la bolsa encadenó años de +20% y +30% con dividendos reinvertidos",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q065",
       "topic": "Cambiar de estrategia cada crisis: por qué no hacer nada suele vencer al pánico",
       "angle_hint": "Comparar mantener el S&P 500 desde 1999 frente a refugiarse en bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q075",
       "topic": "La década de 2010 a 2019 en el S&P 500: diez años casi sin tropiezos",
       "angle_hint": "Un solo año ligeramente rojo en 2018 y un crecimiento de más de 250% con dividendos reinvertidos",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q067",
       "topic": "Comprar en euforia en 1999: por qué incluso ese error se arregló con paciencia",
       "angle_hint": "Aunque 1999 fue antes de la burbuja, quien mantuvo el S&P 500 hasta hoy multiplicó casi por nueve su dinero",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q076",
       "topic": "Cómo el S&P 500 multiplicó por seis el dinero desde 2013 en apenas trece años",
       "angle_hint": "De 2013 a 2025 el retorno compuesto con dividendos reinvertidos aplastó tanto al oro como al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q066",
       "topic": "El costo oculto de dejar 20 mil dólares dormidos en el banco durante quince años desde 2010",
       "angle_hint": "Con tasas cercanas a cero casi toda la década, la inercia costó más de cien mil dólares en oportunidad",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q077",
       "topic": "Invertir 10 mil dólares en 2003 después del estallido puntocom y reinvertir dividendos hasta hoy",
       "angle_hint": "Más de veinte años de interés compuesto con dividendos frente a la lentitud de los bonos del Tesoro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q068",
       "topic": "El error de juzgar una inversión por solo tres años: 2000 a 2002 contra los 20 años siguientes",
       "angle_hint": "Tres años seguidos de pérdidas escondían una recuperación gigantesca para quien amplió el horizonte",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q078",
       "topic": "El poder de reinvertir dividendos cuando la bolsa cae: el ejemplo de 2008 a 2025",
       "angle_hint": "Los dividendos reinvertidos durante los años baratos impulsaron una multiplicación de diez veces desde 2009",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q069",
       "topic": "Por qué la impaciencia destruyó a quienes compraron oro en 2012 y vendieron en 2018",
       "angle_hint": "Siete años sin ganancias desesperaron a muchos antes de que el oro despertara con fuerza desde 2019",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q079",
       "topic": "Veinticinco años de S&P 500 con dividendos desde 2000 contra el ahorro bancario",
       "angle_hint": "Incluso empezando en el peor año posible, los dividendos reinvertidos multiplicaron por siete el capital",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q070",
       "topic": "El costo de esperar a que las noticias mejoren después del desplome de 2020",
       "angle_hint": "Cuando todo parecía seguro en el banco, el S&P 500 ya había recuperado el terreno y seguía subiendo",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "errores_inversionistas"
+      "category": "errores_inversionistas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q081",
       "topic": "Por qué 2022 fue el golpe más duro para la bolsa desde 2008 y qué vino después",
       "angle_hint": "La subida rápida de tasas provocó una caída de 18% en 2022, pero 2023 y 2024 borraron el susto",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q080",
       "topic": "Cinco años de dividendos y rebote: S&P 500 desde 2020 hasta hoy frente al banco",
       "angle_hint": "En solo seis años atravesando dos desplomes, el S&P 500 más que duplicó el dinero frente al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "dividendos_reinvertidos"
+      "category": "dividendos_reinvertidos",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q082",
       "topic": "Cuando los bonos del Tesoro pagaban 8% en 1989 contra el 0.03% de 2014",
       "angle_hint": "Las tasas bancarias cambian por ciclos extremos, mientras el S&P 500 mantuvo su ventaja de largo plazo",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q091",
       "topic": "Los años noventa contra los años dos mil: dos décadas opuestas en el S&P 500",
       "angle_hint": "De multiplicar por cinco en 1990-1999 a terminar en rojo en 2000-2009: la lección del largo plazo",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q083",
       "topic": "Tasas al 5% en 2023 y 2024: por qué el banco pareció atractivo pero perdió contra oro y bolsa",
       "angle_hint": "Pese a pagar más de 5%, los bonos del Tesoro quedaron muy detrás del S&P 500 y del oro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q092",
       "topic": "Qué hubiera pasado si invertías 10 mil dólares en 1985 en S&P 500, oro o banco",
       "angle_hint": "Cuarenta años de datos reales revelan una brecha de cientos de miles de dólares entre las tres opciones",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q085",
       "topic": "De tasas casi cero en 2021 a tasas de más de 5% en 2023: qué activo ganó desde 2021",
       "angle_hint": "Comparar el golpe y la recuperación de S&P 500, oro y bonos del Tesoro en el nuevo ciclo de tasas",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q093",
       "topic": "Duelo de décadas: 2000-2009 para el oro contra 2010-2019 para el S&P 500",
       "angle_hint": "El ganador de una década suele enfriarse en la siguiente, como muestran los datos verificados",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q084",
       "topic": "El año 1994: cuando la subida de tasas frenó al S&P 500 antes de explotar +37% en 1995",
       "angle_hint": "Un año plano por tasas altas en 1994 dio paso al mejor año bursátil de la década en 1995",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q095",
       "topic": "Qué hubiera pasado si invertías 10 mil dólares en 2005: el duelo cerrado entre oro y S&P 500",
       "angle_hint": "En veinte años el oro tomó ventaja final sobre el S&P 500 y ambos multiplicaron varias veces al banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q086",
       "topic": "El golpe de tasas de 2018: la caída que asustó al mercado antes del +31% de 2019",
       "angle_hint": "Tras caer 4.2% en 2018 con tasas subiendo, el S&P 500 rebotó más de 31% al año siguiente",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q094",
       "topic": "Qué hubiera pasado si entrabas en 1999 justo antes del nuevo milenio: oro contra bolsa",
       "angle_hint": "De 1999 a 2025 el oro superó al S&P 500 por casi 70% gracias a la década perdida y el boom reciente",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q087",
       "topic": "Qué pasó con 10 mil dólares en bonos del Tesoro entre 2008 y 2021: trece años de tasas congeladas",
       "angle_hint": "Durante más de una década el banco casi no movió la aguja mientras el S&P 500 se disparó",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q096",
       "topic": "La década de 1985 a 1999: quince años en que el S&P 500 aplastó al oro y al banco",
       "angle_hint": "El S&P 500 multiplicó más de trece veces el dinero mientras el oro terminó por debajo del punto de partida",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q088",
       "topic": "Por qué las tasas altas de 2022 a 2025 no detuvieron el rally histórico del oro",
       "angle_hint": "Contra lo que muchos esperaban, el oro brilló con tasas de 4% a 5% y superó al S&P 500 desde 2022",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q097",
       "topic": "Qué hubiera pasado si invertías 10 mil dólares en 2011: S&P 500 contra oro y contra banco",
       "angle_hint": "Desde 2011 la bolsa más que duplicó al oro y superó casi por seis veces al ahorro bancario",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q089",
       "topic": "El banco en 1990 pagaba casi 8%: cómo le fue a quien apostó por esa tasa frente al S&P 500",
       "angle_hint": "Una tasa inicial alta no duró para siempre y en 35 años el S&P 500 multiplicó catorce veces más que el banco",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q098",
       "topic": "Qué hubiera pasado si empezabas a invertir justo en 2018 antes de dos desplomes",
       "angle_hint": "Atravesar 2018, 2020 y 2022 aun así multiplicó casi por tres el capital en bolsa y más de tres en oro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q090",
       "topic": "Ciclos de tasas desde 2000: por qué vivir solo de intereses bancarios se queda corto",
       "angle_hint": "En veinticinco años las tasas oscilaron entre 6% y 0.03%, dejando al banco muy lejos de la bolsa y el oro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "tasas_e_inflacion_2022"
+      "category": "tasas_e_inflacion_2022",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q099",
       "topic": "El año 2000 contra el año 2009: cómo el punto de partida cambia por completo el duelo oro vs bolsa",
       "angle_hint": "Entrar en 2000 favoreció al oro, mientras entrar en 2009 dio una victoria aplastante al S&P 500",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "q100",
       "topic": "Qué hubiera pasado si invertías 10 mil dólares en 1995 y jamás vendías hasta 2025",
       "angle_hint": "En treinta años el S&P 500 multiplicó más de veinticinco veces el dinero, más del doble que el oro",
-      "status": "pending",
+      "status": "pausado",
       "attempts": 0,
       "created_at": "2026-11-27T19:07:48+00:00",
-      "category": "comparativas_decadas"
+      "category": "comparativas_decadas",
+      "reason": "comparativas de inversion: fuera del nicho \"que pasa si / como funciona\" (25/12)"
     },
     {
       "id": "rayo01",
@@ -2655,6 +2797,114 @@
       "status": "prueba",
       "attempts": 0,
       "created_at": "2026-11-27T20:19:19+00:00"
+    },
+    {
+      "id": "qp01",
+      "topic": "¿Qué le pasa a tu cuerpo en el espacio sin traje?",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp02",
+      "topic": "¿Qué pasa si la Tierra deja de girar de golpe?",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp03",
+      "topic": "¿Qué pasa si alguien intenta abrir la puerta del avión en pleno vuelo?",
+      "category": "curiosidades",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp04",
+      "topic": "¿Qué pasa si se rompe el cable de un elevador?",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp05",
+      "topic": "¿Qué pasa si caes en arena movediza?",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp06",
+      "topic": "¿Cómo sabe una máquina que un billete es falso?",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp07",
+      "topic": "¿Qué pasa si rompes un billete a la mitad?",
+      "category": "economia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp08",
+      "topic": "¿Cómo flota un barco de acero que pesa miles de toneladas?",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp09",
+      "topic": "¿Qué le pasa a tu cerebro si no duermes en toda la noche?",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp10",
+      "topic": "¿Qué te pasa si caes en un hoyo negro?",
+      "category": "ciencia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp11",
+      "topic": "¿Cómo frena un avión de cientos de toneladas en una pista mojada?",
+      "category": "tecnologia",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
+    },
+    {
+      "id": "qp12",
+      "topic": "¿Qué pasa dentro de tu cuerpo cuando aguantas la respiración?",
+      "category": "salud",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "attempts": 0,
+      "added_at": "2026-12-25"
     }
   ]
 }
