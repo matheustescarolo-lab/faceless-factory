@@ -1,0 +1,335 @@
+{
+  "topic": "¿Qué pasa si doblas una hoja 42 veces? (formato corto)",
+  "topic_id": "nf28c",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "corto",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "¿Qué pasa si doblas una hoja 42 veces?",
+  "caption": "🌙 ¿Qué cuenta imposible hago ahora?\n\nCon 41 dobleces vas a la mitad del camino. Con 1 más, ya la rebasaste 📄🌙",
+  "hashtags": [
+    "#curiosidades",
+    "#matematicas",
+    "#exponencial",
+    "#luna",
+    "#ciencia"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "velvet_teal",
+    "name": "Velvet Teal",
+    "bgTop": "#071b24",
+    "bgBottom": "#134e5e",
+    "surface": "#0d2d3b",
+    "gridColor": "rgba(94,234,212,0.30)",
+    "glowColor": "rgba(250,204,21,0.18)",
+    "cubeColors": [
+      "#FACC15",
+      "#5EEAD4",
+      "#FB7185",
+      "#A78BFA"
+    ],
+    "accent": "#FACC15",
+    "win": "#5EEAD4",
+    "lose": "#FB7185",
+    "neutral": "#A78BFA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#051218",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FACC15",
+    "subtitleBg": "rgba(5,18,24,0.54)",
+    "subtitleStyle": "pill",
+    "transition": "flip"
+  },
+  "facts": [
+    {
+      "claim": "El papel mide entre 0.07 y 0.18 mm de grueso; la cuenta usa 0.1 mm (10 hojas = 1 milímetro)",
+      "value": "0.1 mm; 10 hojas",
+      "source_url": "https://en.wikipedia.org/wiki/Paper"
+    },
+    {
+      "claim": "Cada doblez duplica las capas: 2, 4, 8, 16, 32... 7 dobleces = 128 capas (2^7)",
+      "value": "2, 4, 8, 16, 32, 7, 128",
+      "source_url": "https://www.mentalfloss.com/article/62865/how-many-times-can-you-fold-piece-paper"
+    },
+    {
+      "claim": "Récord Guinness: Britney Gallivan, 12 dobleces, 27 de enero de 2002, papel de 4,000 pies (1,219 metros)",
+      "value": "12; 2002; 1,219 metros",
+      "source_url": "https://www.guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper"
+    },
+    {
+      "claim": "Grosor calculado = 0.1 mm x 2^n: 14 dobleces = 1.638 m; 23 = 838.9 m; 30 = 107.4 km; 41 = 219,902 km; 42 = 439,805 km",
+      "value": "14 = 1.6 metros; 23 = 838 metros; 30 = 107 kilómetros; 41 = 219,902; 42 = 439,805",
+      "source_url": "https://en.wikipedia.org/wiki/Paper"
+    },
+    {
+      "claim": "El edificio más alto del mundo, el Burj Khalifa, mide 828 metros",
+      "value": "828 metros",
+      "source_url": "https://www.guinnessworldrecords.com/world-records/tallest-building"
+    },
+    {
+      "claim": "El espacio empieza por convención a los 100 kilómetros (línea de Kármán, FAI)",
+      "value": "100 kilómetros",
+      "source_url": "https://en.wikipedia.org/wiki/K%C3%A1rm%C3%A1n_line"
+    },
+    {
+      "claim": "La Luna está en promedio a 384,400 km",
+      "value": "384,400 km",
+      "source_url": "https://science.nasa.gov/moon/facts/"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LLEGA A LA LUNA",
+      "narration": "Si doblas una hoja 42 veces, llega a la Luna.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.08,
+      "audio_dur": 3.337,
+      "start": 0.0,
+      "duration": 3.437
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE DUPLICA",
+      "narration": "Cada doblez duplica las capas: 2, 4, 8.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 3.587,
+      "audio_dur": 3.515,
+      "start": 3.437,
+      "duration": 3.685
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON 7",
+      "narration": "Con 7 ya son 128 capas.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 7.272,
+      "audio_dur": 2.447,
+      "start": 7.122,
+      "duration": 2.617
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RÉCORD",
+      "narration": "El récord mundial es 12, con más de un kilómetro de papel.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 9.889,
+      "audio_dur": 3.617,
+      "start": 9.739,
+      "duration": 3.787
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON 14",
+      "narration": "Pero si pudieras seguir, con 14 ya mide 1.6 metros.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 13.676,
+      "audio_dur": 3.985,
+      "start": 13.526,
+      "duration": 4.155
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON 23",
+      "narration": "Con 23 rebasa al edificio más alto del mundo.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 17.831,
+      "audio_dur": 2.942,
+      "start": 17.681,
+      "duration": 3.112
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON 30",
+      "narration": "Con 30 ya llega al espacio.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 20.943,
+      "audio_dur": 1.72,
+      "start": 20.793,
+      "duration": 1.891
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON 41",
+      "narration": "Con 41 apenas pasa la mitad del camino.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 22.834,
+      "audio_dur": 2.569,
+      "start": 22.684,
+      "duration": 2.738
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON 42",
+      "narration": "Y con uno más, rebasa la Luna.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 25.572,
+      "audio_dur": 2.04,
+      "start": 25.422,
+      "duration": 2.21
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL ÚLTIMO",
+      "narration": "Ese último doblez suma lo mismo que los 41 anteriores juntos.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 27.782,
+      "audio_dur": 3.827,
+      "start": 27.632,
+      "duration": 3.997
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Por eso,",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for más lejos que la luna",
+      "visual_tags": [
+        "papel",
+        "luna",
+        "matematicas"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 31.779,
+      "audio_dur": 0.545,
+      "start": 31.629,
+      "duration": 0.835
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 32.46
+}

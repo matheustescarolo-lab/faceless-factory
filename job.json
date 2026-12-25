@@ -1,0 +1,591 @@
+{
+  "id": "nf28c",
+  "title": "¿Qué pasa si doblas una hoja 42 veces?",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c0"
+      },
+      "start": 0.0,
+      "duration": 3.437,
+      "overlay": [],
+      "frames": 83,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c1"
+      },
+      "start": 3.437,
+      "duration": 3.685,
+      "overlay": [],
+      "frames": 89,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c2"
+      },
+      "start": 7.122,
+      "duration": 2.617,
+      "overlay": [],
+      "frames": 64,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c3"
+      },
+      "start": 9.739,
+      "duration": 3.787,
+      "overlay": [],
+      "frames": 92,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c4"
+      },
+      "start": 13.526,
+      "duration": 4.155,
+      "overlay": [],
+      "frames": 101,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c5"
+      },
+      "start": 17.681,
+      "duration": 3.112,
+      "overlay": [],
+      "frames": 76,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c6"
+      },
+      "start": 20.793,
+      "duration": 1.891,
+      "overlay": [],
+      "frames": 46,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c7"
+      },
+      "start": 22.684,
+      "duration": 2.738,
+      "overlay": [],
+      "frames": 67,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c8"
+      },
+      "start": 25.422,
+      "duration": 2.21,
+      "overlay": [],
+      "frames": 54,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "c9"
+      },
+      "start": 27.632,
+      "duration": 3.997,
+      "overlay": [],
+      "frames": 97,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf28c",
+        "scene": "bucle"
+      },
+      "start": 31.629,
+      "duration": 0.835,
+      "overlay": [],
+      "frames": 21,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "Si",
+      "start": 0.3,
+      "end": 0.35
+    },
+    {
+      "text": "doblas",
+      "start": 0.3,
+      "end": 0.66
+    },
+    {
+      "text": "una",
+      "start": 0.66,
+      "end": 0.86
+    },
+    {
+      "text": "hoja",
+      "start": 0.86,
+      "end": 1.14
+    },
+    {
+      "text": "42",
+      "start": 1.14,
+      "end": 1.66
+    },
+    {
+      "text": "veces,",
+      "start": 1.66,
+      "end": 2.14
+    },
+    {
+      "text": "llega",
+      "start": 2.56,
+      "end": 2.74
+    },
+    {
+      "text": "a",
+      "start": 2.74,
+      "end": 2.92
+    },
+    {
+      "text": "la",
+      "start": 2.92,
+      "end": 2.98
+    },
+    {
+      "text": "Luna.",
+      "start": 2.98,
+      "end": 3.24
+    },
+    {
+      "text": "Cada",
+      "start": 3.62,
+      "end": 3.78
+    },
+    {
+      "text": "doblez",
+      "start": 3.78,
+      "end": 4.16
+    },
+    {
+      "text": "duplica",
+      "start": 4.16,
+      "end": 4.5
+    },
+    {
+      "text": "las",
+      "start": 4.5,
+      "end": 4.7
+    },
+    {
+      "text": "capas:",
+      "start": 4.7,
+      "end": 5.1
+    },
+    {
+      "text": "2,",
+      "start": 5.46,
+      "end": 5.62
+    },
+    {
+      "text": "4,",
+      "start": 6.0,
+      "end": 6.4
+    },
+    {
+      "text": "8.",
+      "start": 6.66,
+      "end": 6.96
+    },
+    {
+      "text": "Con",
+      "start": 7.3,
+      "end": 7.4
+    },
+    {
+      "text": "7",
+      "start": 7.4,
+      "end": 7.7
+    },
+    {
+      "text": "ya",
+      "start": 7.7,
+      "end": 7.96
+    },
+    {
+      "text": "son",
+      "start": 7.96,
+      "end": 8.16
+    },
+    {
+      "text": "128",
+      "start": 8.16,
+      "end": 8.94
+    },
+    {
+      "text": "capas.",
+      "start": 8.94,
+      "end": 9.62
+    },
+    {
+      "text": "El",
+      "start": 9.92,
+      "end": 10.08
+    },
+    {
+      "text": "récord",
+      "start": 10.08,
+      "end": 10.42
+    },
+    {
+      "text": "mundial",
+      "start": 10.42,
+      "end": 10.8
+    },
+    {
+      "text": "es",
+      "start": 10.8,
+      "end": 11.06
+    },
+    {
+      "text": "12,",
+      "start": 11.06,
+      "end": 11.34
+    },
+    {
+      "text": "con",
+      "start": 11.72,
+      "end": 11.82
+    },
+    {
+      "text": "más",
+      "start": 11.82,
+      "end": 12.02
+    },
+    {
+      "text": "de",
+      "start": 12.02,
+      "end": 12.18
+    },
+    {
+      "text": "un",
+      "start": 12.18,
+      "end": 12.32
+    },
+    {
+      "text": "kilómetro",
+      "start": 12.32,
+      "end": 12.82
+    },
+    {
+      "text": "de",
+      "start": 12.82,
+      "end": 12.98
+    },
+    {
+      "text": "papel.",
+      "start": 12.98,
+      "end": 13.3
+    },
+    {
+      "text": "Pero",
+      "start": 13.7,
+      "end": 13.84
+    },
+    {
+      "text": "si",
+      "start": 13.84,
+      "end": 14.0
+    },
+    {
+      "text": "pudieras",
+      "start": 14.0,
+      "end": 14.34
+    },
+    {
+      "text": "seguir,",
+      "start": 14.34,
+      "end": 14.68
+    },
+    {
+      "text": "con",
+      "start": 15.08,
+      "end": 15.18
+    },
+    {
+      "text": "14",
+      "start": 15.18,
+      "end": 15.54
+    },
+    {
+      "text": "ya",
+      "start": 15.54,
+      "end": 15.88
+    },
+    {
+      "text": "mide",
+      "start": 15.88,
+      "end": 16.14
+    },
+    {
+      "text": "1.6",
+      "start": 16.14,
+      "end": 17.0
+    },
+    {
+      "text": "metros.",
+      "start": 17.0,
+      "end": 17.42
+    },
+    {
+      "text": "Con",
+      "start": 17.84,
+      "end": 17.98
+    },
+    {
+      "text": "23",
+      "start": 17.98,
+      "end": 18.36
+    },
+    {
+      "text": "rebasa",
+      "start": 18.36,
+      "end": 18.88
+    },
+    {
+      "text": "al",
+      "start": 18.88,
+      "end": 19.12
+    },
+    {
+      "text": "edificio",
+      "start": 19.12,
+      "end": 19.58
+    },
+    {
+      "text": "más",
+      "start": 19.58,
+      "end": 19.78
+    },
+    {
+      "text": "alto",
+      "start": 19.78,
+      "end": 20.14
+    },
+    {
+      "text": "del",
+      "start": 20.14,
+      "end": 20.3
+    },
+    {
+      "text": "mundo.",
+      "start": 20.3,
+      "end": 20.66
+    },
+    {
+      "text": "Con",
+      "start": 20.98,
+      "end": 21.08
+    },
+    {
+      "text": "30",
+      "start": 21.08,
+      "end": 21.4
+    },
+    {
+      "text": "ya",
+      "start": 21.4,
+      "end": 21.66
+    },
+    {
+      "text": "llega",
+      "start": 21.66,
+      "end": 21.96
+    },
+    {
+      "text": "al",
+      "start": 21.96,
+      "end": 22.12
+    },
+    {
+      "text": "espacio.",
+      "start": 22.12,
+      "end": 22.5
+    },
+    {
+      "text": "Con",
+      "start": 22.86,
+      "end": 22.96
+    },
+    {
+      "text": "41",
+      "start": 22.96,
+      "end": 23.44
+    },
+    {
+      "text": "apenas",
+      "start": 23.44,
+      "end": 23.92
+    },
+    {
+      "text": "pasa",
+      "start": 23.92,
+      "end": 24.18
+    },
+    {
+      "text": "la",
+      "start": 24.18,
+      "end": 24.4
+    },
+    {
+      "text": "mitad",
+      "start": 24.4,
+      "end": 24.66
+    },
+    {
+      "text": "del",
+      "start": 24.66,
+      "end": 24.9
+    },
+    {
+      "text": "camino.",
+      "start": 24.9,
+      "end": 25.22
+    },
+    {
+      "text": "Y",
+      "start": 25.58,
+      "end": 25.68
+    },
+    {
+      "text": "con",
+      "start": 25.68,
+      "end": 25.84
+    },
+    {
+      "text": "uno",
+      "start": 25.84,
+      "end": 26.04
+    },
+    {
+      "text": "más,",
+      "start": 26.04,
+      "end": 26.34
+    },
+    {
+      "text": "rebasa",
+      "start": 26.7,
+      "end": 27.0
+    },
+    {
+      "text": "la",
+      "start": 27.0,
+      "end": 27.18
+    },
+    {
+      "text": "Luna.",
+      "start": 27.18,
+      "end": 27.48
+    },
+    {
+      "text": "Ese",
+      "start": 27.82,
+      "end": 28.02
+    },
+    {
+      "text": "último",
+      "start": 28.02,
+      "end": 28.36
+    },
+    {
+      "text": "doblez",
+      "start": 28.36,
+      "end": 28.82
+    },
+    {
+      "text": "suma",
+      "start": 28.82,
+      "end": 29.04
+    },
+    {
+      "text": "lo",
+      "start": 29.04,
+      "end": 29.18
+    },
+    {
+      "text": "mismo",
+      "start": 29.18,
+      "end": 29.46
+    },
+    {
+      "text": "que",
+      "start": 29.46,
+      "end": 29.68
+    },
+    {
+      "text": "los",
+      "start": 29.68,
+      "end": 29.86
+    },
+    {
+      "text": "41",
+      "start": 30.44,
+      "end": 30.490000000000002
+    },
+    {
+      "text": "anteriores",
+      "start": 30.44,
+      "end": 31.0
+    },
+    {
+      "text": "juntos.",
+      "start": 31.0,
+      "end": 31.38
+    },
+    {
+      "text": "Por",
+      "start": 31.779,
+      "end": 31.94
+    },
+    {
+      "text": "eso,",
+      "start": 31.94,
+      "end": 32.18
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
