@@ -109,7 +109,7 @@
       "type": "que_pasaria",
       "idea": "¿Qué pasaría realmente si detonamos la bomba termonuclear más potente en el punto más profundo del océano?",
       "hook": "Contrario a las películas de tsunamis apocalípticos, la física de la presión hidrostática extrema contiene la explosión en una burbuja mortal que colapsa sobre sí misma con un resultado mucho más perturbador.",
-      "status": "pending"
+      "status": "rendering"
     },
     {
       "id": "almacenes-oscuros-automatizados",
@@ -123,6 +123,111 @@
       "type": "como_paso",
       "idea": "Cómo las petroleras defendieron el plomo en la gasolina sabiendo que reducía el coeficiente intelectual mundial.",
       "hook": "Un científico aislado financiado por su propia cuenta tuvo que inventar salas esterilizadas de ultra-precisión para demostrarle al mundo que el aire que respiraban contenía veneno comercializado a sabiendas durante medio siglo.",
+      "status": "pending"
+    },
+    {
+      "id": "que-paso-vuelo-varig-967",
+      "type": "misterio",
+      "idea": "¿Qué pasó con el vuelo Varig 967, el avión de carga que se esfumó en el Pacífico con 153 obras maestras de arte millonario?",
+      "hook": "Despegó de Tokio hacia Los Ángeles y 30 minutos después desapareció sin emitir auxilio ni dejar una sola gota de combustible o resto flotante; la investigación paso a paso entre hipótesis de despresurización o un robo de arte aéreo sin precedentes mantiene al espectador analizando cada pista técnica.",
+      "status": "pending"
+    },
+    {
+      "id": "que-pasaria-colapso-amoc",
+      "type": "que_pasaria",
+      "idea": "¿Qué pasaría si la Corriente de Circulación del Atlántico (AMOC) colapsa por completo en los próximos 10 años?",
+      "hook": "Científicos acaban de alertar que el 'punto de inflexión' está más cerca de lo estimado: el video revela cronológicamente mes a mes cómo Europa caería en una era de hielo mientras el hemisferio sur ardería en sequías y el nivel del mar ahogaría la costa este de EE.UU.",
+      "status": "pending"
+    },
+    {
+      "id": "esto-paso-lago-nyos",
+      "type": "que_paso",
+      "idea": "Esto fue lo que pasó en el Lago Nyos: la noche en que un lago africano 'eructó' una nube invisible que asfixió a 1.700 personas mientras dormían.",
+      "hook": "Nadie escuchó explosiones ni vio fuego, pero pueblos enteros aparecieron muertos a la mañana siguiente con sus fogatas aún encendidas; la explicación de la erupción límnica se desentraña como una película forense de terror geológico.",
+      "status": "pending"
+    },
+    {
+      "id": "que-paso-mv-joyita",
+      "type": "misterio",
+      "idea": "¿Qué pasó con las 25 personas a bordo del MV Joyita, el buque mercante hallado a la deriva que era técnicamente imposible de hundir?",
+      "hook": "Cuando lo encontraron cinco semanas después, el barco flotaba pero estaba desierto: los relojes parados a la misma hora, la radio sintonizada en auxilio, vendajes ensangrentados en cubierta y los botes salvavidas desaparecidos sin explicación lógica.",
+      "status": "pending"
+    },
+    {
+      "id": "como-funciona-cables-submarinos",
+      "type": "como_se_hace",
+      "idea": "Cómo funciona la red de cables submarinos que transporta el 99% de los datos mundiales y qué tan fácil es sabotear la economía global cortándolos.",
+      "hook": "La gente cree que Internet vive en 'la nube' o en satélites, pero el video muestra los barcos especializados que depositan fibras del grosor de una manguera en fosas abisales y los incidentes reales donde anclas y sospechas de espionaje dejaron a países enteros a oscuras.",
+      "status": "pending"
+    },
+    {
+      "id": "que-paso-salon-de-ambar",
+      "type": "misterio",
+      "idea": "¿Qué pasó con el legendario Salón de Ámbar, la 'octava maravilla del mundo' saqueada por los nazis y esfumada en 1945?",
+      "hook": "Seis toneladas de ámbar y oro desmontadas panel por panel en Rusia que llegaron al castillo de Königsberg y nunca más fueron vistas; la búsqueda expone pistas en túneles subterráneos inundados, barcos torpedeados y la misteriosa muerte de investigadores que creyeron hallarlo.",
+      "status": "pending"
+    },
+    {
+      "id": "como-paso-falsa-alarma-nuclear",
+      "type": "como_paso",
+      "idea": "Cómo un chip defectuoso de 46 centavos en una computadora de NORAD casi desata una guerra termonuclear total en 1979.",
+      "hook": "La reconstrucción minuto a minuto de cómo tres minutos de datos corruptos hicieron que los bombarderos nucleares estadounidenses encendieran motores y los silos de misiles se prepararan para disparar antes de que un operador notara una anomalía inverosímil.",
+      "status": "pending"
+    },
+    {
+      "id": "que-pasaria-sindrome-kessler",
+      "type": "que_pasaria",
+      "idea": "¿Qué pasaría si dos satélites chocan en órbita baja y detonan el temido Síndrome de Kessler en 48 horas?",
+      "hook": "Una reacción en cadena incontrolable de metralla orbital destruiría la infraestructura de telecomunicaciones, la navegación marítima, los pronósticos climáticos y confinaría a la humanidad en la Tierra durante generaciones sin poder volver al espacio.",
+      "status": "pending"
+    },
+    {
+      "id": "que-paso-flying-tiger-739",
+      "type": "misterio",
+      "idea": "¿Qué pasó con el vuelo 739 de Flying Tiger Line, el avión militar con más de 100 soldados de élite que se desvaneció sin rastro en el Pacífico?",
+      "hook": "Sin señales de socorro y con el clima despejado, la búsqueda aeronaval más grande en la historia de la Guerra Fría no halló ni un chaleco salvavidas, mientras el testimonio del capitán de un superpetrolero sobre una luz en el cielo divide a los expertos hasta hoy.",
+      "status": "pending"
+    },
+    {
+      "id": "esto-paso-biosfera-2",
+      "type": "que_paso",
+      "idea": "Esto fue lo que pasó en Biosfera 2: el encierro de ocho personas en un ecosistema artificial que casi termina en asfixia y locura colectiva.",
+      "hook": "Iba a ser la prueba definitiva de que podíamos colonizar Marte, pero en meses el oxígeno se desplomó al nivel de la cima del Everest, las cucarachas devoraron los cultivos y el grupo se dividió en dos facciones irreconciliables que casi sabotean el proyecto.",
+      "status": "pending"
+    },
+    {
+      "id": "como-se-hace-oro-boveda-fed",
+      "type": "como_se_hace",
+      "idea": "Cómo funciona la bóveda del Banco de la Reserva Federal de Nueva York a 24 metros bajo el nivel del mar, donde se custodian miles de millones en lingotes.",
+      "hook": "El protocolo hermético donde países mueven toneladas de oro de un casillero a otro sin sacarlas de la habitación usando zapatos con punta de magnesio y puertas cilíndricas de 90 toneladas que giran sobre roca sólida de Manhattan.",
+      "status": "pending"
+    },
+    {
+      "id": "que-paso-percy-fawcett",
+      "type": "misterio",
+      "idea": "¿Qué pasó con Percy Fawcett y su expedición perdida en busca de la 'Ciudad Z' en las profundidades del Amazonas en 1925?",
+      "hook": "El explorador más experimentado del mundo dejó coordenadas falsas deliberadas para que nadie lo siguiera y desapareció junto a su hijo; más de 100 exploradores murieron décadas después intentando rescatarlo o encontrar sus diarios perdidos.",
+      "status": "pending"
+    },
+    {
+      "id": "como-paso-quiebra-enron",
+      "type": "como_paso",
+      "idea": "Cómo los ejecutivos más brillantes de Wall Street derrumbaron al gigante Enron en apenas 24 días usando empresas fantasma y contabilidad mágica.",
+      "hook": "La empresa vendía la ilusión de miles de millones en ganancias mientras perdía dinero en cada proyecto real, desencadenando una carrera contrarreloj donde destruyeron toneladas de documentos en trituradoras industriales antes de que el FBI cruzara la puerta.",
+      "status": "pending"
+    },
+    {
+      "id": "esto-paso-accidente-tokaimura",
+      "type": "que_paso",
+      "idea": "Esto fue lo que pasó en Tokaimura: el día en que operarios vertieron uranio en un balde de acero inoxidable provocando un destello azul letal.",
+      "hook": "La recreación técnica de un accidente de criticidad que ocurrió sin ninguna explosión aparente, pero que destruyó el ADN de los involucrados en una fracción de segundo, documentando una de las batallas médicas más dramáticas y éticamente cuestionadas de la historia.",
+      "status": "pending"
+    },
+    {
+      "id": "que-pasaria-megatsunami-la-palma",
+      "type": "que_pasaria",
+      "idea": "¿Qué pasaría realmente si la cumbre del volcán Cumbre Vieja en La Palma colapsa hacia el océano?",
+      "hook": "El debate científico entre los modelos que predicen una ola de cientos de metros cruzando el Atlántico a velocidad de avión de línea y los geólogos escépticos, analizado con mapas de inundación reales de costas densamente pobladas.",
       "status": "pending"
     }
   ]
