@@ -376,6 +376,47 @@
         "bpm": 118,
         "mel": 495935
       }
+    },
+    {
+      "id": "primero-la-mas-chica",
+      "idea": "Las compras chiquitas se le juntan en deudas; con una lista y pagando primero la mas chica, queda libre.",
+      "tema": "consumo y deudas",
+      "forma": "una regla en 3 pasos",
+      "added": "2026-12-26",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-26T23:33:22+00:00",
+      "upload": {
+        "published": {
+          "youtube": "brAMxldNA1s",
+          "facebook": "1527778035978798",
+          "instagram": "18227036782350303"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "guitarra",
+        "esc": "menor",
+        "prog": [
+          0,
+          2,
+          6,
+          3
+        ],
+        "pat": [
+          0,
+          3,
+          2,
+          3,
+          1,
+          3,
+          2,
+          3
+        ],
+        "root": 54,
+        "bpm": 94,
+        "mel": 738748
+      }
     }
   ]
 }

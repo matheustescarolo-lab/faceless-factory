@@ -1,0 +1,487 @@
+{
+  "id": "primero-la-mas-chica",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Solo era una compra *chiquita*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.2,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.55
+              },
+              {
+                "at": 0.7,
+                "act": "celebrate"
+              }
+            ],
+            "hold": "card"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "indoor_warm",
+          "objects": [
+            {
+              "icon": "shop",
+              "x": 0.85,
+              "size": 1.2,
+              "layer": "back"
+            },
+            {
+              "icon": "shirt",
+              "x": 0.12,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        }
+      },
+      "start": 0.0,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Luego otra, y *otra* más",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.25,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "push",
+                "to": 0.48
+              }
+            ],
+            "hold": "cart"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "indoor_warm",
+          "objects": [
+            {
+              "icon": "shop",
+              "x": 0.85,
+              "size": 1.2,
+              "layer": "back"
+            },
+            {
+              "icon": "shirt",
+              "x": 0.12,
+              "size": 0.8,
+              "layer": "back"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        }
+      },
+      "start": 4.5,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Las *deudas* se le juntaron",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.2,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.55
+              }
+            ],
+            "chain": "DEUDAS"
+          }
+        ],
+        "props": []
+      },
+      "start": 9.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Hasta que ya no *pudo*",
+        "fx": "dust",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.45,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired"
+              },
+              {
+                "at": 0.35,
+                "act": "fall"
+              }
+            ],
+            "chain": "DEUDAS"
+          }
+        ],
+        "props": []
+      },
+      "start": 13.6,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Trabajaba solo para *pagar*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.36,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type"
+              },
+              {
+                "at": 0.65,
+                "act": "stress"
+              }
+            ],
+            "chain": "DEUDAS"
+          }
+        ],
+        "props": []
+      },
+      "start": 18.1,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Paso 1: *anota* todo lo que debes",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.3,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "read"
+              }
+            ],
+            "hold": "book"
+          }
+        ],
+        "props": []
+      },
+      "start": 22.6,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Paso 2: paga la más *chica*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.15,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.5
+              },
+              {
+                "at": 0.55,
+                "act": "give"
+              }
+            ],
+            "hold": "money"
+          }
+        ],
+        "props": []
+      },
+      "start": 27.4,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "En las demás, solo el *mínimo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.35,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "count"
+              }
+            ],
+            "hold": "coins"
+          }
+        ],
+        "props": [
+          {
+            "kind": "coins",
+            "x": 0.75,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 32.2,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bank",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Paso 3: ahora ve por la *siguiente*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              },
+              {
+                "at": 0.4,
+                "act": "walk",
+                "to": 0.8
+              }
+            ],
+            "hold": "money"
+          }
+        ],
+        "props": []
+      },
+      "start": 37.0,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Las fue pagando *una* por una",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.15,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.4
+              },
+              {
+                "at": 0.45,
+                "act": "give"
+              },
+              {
+                "at": 0.75,
+                "act": "walk",
+                "to": 0.65
+              }
+            ],
+            "hold": "money",
+            "chain": "DEUDAS"
+          }
+        ],
+        "props": []
+      },
+      "start": 41.8,
+      "duration": 4.5
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y un día amaneció *libre*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.5,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "jump"
+              },
+              {
+                "at": 0.4,
+                "act": "dance"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 46.3,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Ese dinero ahora es *suyo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "COMPRADOR",
+            "x": 0.35,
+            "color": "red",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "give"
+              },
+              {
+                "at": 0.5,
+                "act": "celebrate"
+              }
+            ],
+            "hold": "coins"
+          }
+        ],
+        "props": [
+          {
+            "kind": "piggy",
+            "x": 0.75,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 51.1,
+      "duration": 4.8
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Primero la más *chica*",
+        "sub": "Y luego la que sigue",
+        "act": "idle"
+      },
+      "start": 55.9,
+      "duration": 4.0
+    }
+  ]
+}
