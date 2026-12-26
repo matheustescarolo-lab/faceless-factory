@@ -979,11 +979,16 @@
       "category": "fenomenos",
       "angle_hint": "En océano profundo corre a 800 km/h con menos de 1 m de altura y al frenar en la costa sube hasta 30 m",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-12-26",
       "attempts": 1,
       "rendering_at": "2026-12-26T16:08:19+00:00",
-      "render_job": "final-cr20c-204535-r51885885815-1"
+      "render_job": "final-cr20c-204535-r51885885815-1",
+      "finished_at": "2026-12-26T16:15:19+00:00",
+      "error": null,
+      "title": "Un tsunami corre tan rápido como un avión",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf28",
