@@ -1,0 +1,221 @@
+{
+  "id": "cr20c",
+  "category": "fenomenos",
+  "script_type": "factual_verified",
+  "topic": "Por qué un tsunami corre tan rápido como un avión",
+  "angle_hint": "En océano profundo corre a 800 km/h con menos de 1 m de altura y al frenar en la costa sube hasta 30 m",
+  "title": "Un tsunami corre tan rápido como un avión",
+  "caption": "En mar abierto casi ni se nota. Cerca de la costa frena... y crece 🌊",
+  "hashtags": [
+    "#fenomenos",
+    "#tsunami",
+    "#oceano",
+    "#fisica",
+    "#ciencia"
+  ],
+  "facts": [
+    {
+      "claim": "En mar profundo un tsunami supera los 800 km/h, como un avión; mientras más profunda el agua, más rápido va",
+      "value": "800 km/h",
+      "source_url": "https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation"
+    },
+    {
+      "claim": "En mar abierto rara vez mide más de 1 metro, su longitud de onda puede ser de cientos de kilómetros y los barcos normalmente no lo notan",
+      "value": "1 metro, cientos de kilómetros",
+      "source_url": "https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation"
+    },
+    {
+      "claim": "A diferencia de las olas del viento, que solo afectan la superficie, se mueve por toda la profundidad del océano",
+      "value": "toda la columna de agua",
+      "source_url": "https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation"
+    },
+    {
+      "claim": "Cerca de la costa frena a entre 30 y 50 km/h, como un coche",
+      "value": "30 a 50 km/h",
+      "source_url": "https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation"
+    },
+    {
+      "claim": "La mayoría mide menos de 3 metros (10 pies); en casos extremos supera los 30 metros (100 pies)",
+      "value": "3 metros, 30 metros",
+      "source_url": "https://www.weather.gov/safety/tsunami-about"
+    },
+    {
+      "claim": "Parece una inundación que sube rápido o un muro de agua, no una ola de surf; a veces el mar se retira antes y deja ver el fondo",
+      "value": "inundación rápida, el mar se retira",
+      "source_url": "https://www.weather.gov/safety/tsunami-about"
+    },
+    {
+      "claim": "Más del 80% de los tsunamis probables desde 1900 los generaron sismos; ante una señal natural hay que ir a un lugar alto",
+      "value": "80%, lugar alto",
+      "source_url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis"
+    }
+  ],
+  "format": "corto",
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMO UN AVIÓN",
+      "narration": "Un tsunami corre tan rápido como un avión.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "800 KM/H",
+      "narration": "En mar profundo pasa los 800 kilómetros por hora.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NI LO NOTAS",
+      "narration": "Y si vas en un barco, casi ni lo notas.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOLO 1 METRO",
+      "narration": "Ahí rara vez mide más de 1 metro.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA CLAVE",
+      "narration": "Mientras más hondo el mar, más rápido corre.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FRENA",
+      "narration": "Por eso cerca de la costa frena, a unos 50 kilómetros por hora.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CRECE",
+      "narration": "Pero atrás sigue llegando agua, y la ola crece.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HASTA 30 METROS",
+      "narration": "Casi todos miden menos de 3 metros. Los peores, más de 30.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA SEÑAL",
+      "narration": "A veces, antes de llegar, el mar se retira.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LUGAR ALTO",
+      "narration": "Si lo ves, sube a un lugar alto.",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Todo empieza mar adentro, donde",
+      "image_prompt": "Low poly 3D symbolic visual for tsunami",
+      "visual_tags": [
+        "oceano",
+        "tsunami",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ]
+}

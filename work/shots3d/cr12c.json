@@ -1,0 +1,38 @@
+{
+ "mod": "cr12c",
+ "question": {
+  "caption_hook": "🏍️ ¿Moto o coche?"
+ },
+ "scenes": [
+  {
+   "scene": "c0"
+  },
+  {
+   "scene": "c1"
+  },
+  {
+   "scene": "c2"
+  },
+  {
+   "scene": "c3"
+  },
+  {
+   "scene": "c4"
+  },
+  {
+   "scene": "c5"
+  },
+  {
+   "scene": "c6"
+  },
+  {
+   "scene": "c7"
+  },
+  {
+   "scene": "c8"
+  },
+  {
+   "scene": "bucle"
+  }
+ ]
+}

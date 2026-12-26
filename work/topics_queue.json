@@ -973,6 +973,16 @@
       "attempts": 0
     },
     {
+      "id": "cr20c",
+      "topic": "Por qué un tsunami corre tan rápido como un avión",
+      "category": "fenomenos",
+      "angle_hint": "En océano profundo corre a 800 km/h con menos de 1 m de altura y al frenar en la costa sube hasta 30 m",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "added_at": "2026-12-26",
+      "attempts": 0
+    },
+    {
       "id": "nf28",
       "category": "curiosidades",
       "script_type": "factual_verified",
@@ -991,6 +1001,16 @@
       "script_type": "factual_verified",
       "status": "pending",
       "added_at": "2026-11-27",
+      "attempts": 0
+    },
+    {
+      "id": "cr12c",
+      "topic": "Por qué la llanta de moto es redonda",
+      "category": "motos",
+      "angle_hint": "Al inclinarse, una llanta curva actúa como un cono rodante que empuja la moto dentro de la curva",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "added_at": "2026-12-26",
       "attempts": 0
     },
     {
