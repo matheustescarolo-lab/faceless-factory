@@ -1,0 +1,599 @@
+{
+  "id": "cr12c",
+  "title": "¿Por qué la llanta de moto es redonda?",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c0"
+      },
+      "start": 0.0,
+      "duration": 3.881,
+      "overlay": [],
+      "frames": 94,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c1"
+      },
+      "start": 3.881,
+      "duration": 2.957,
+      "overlay": [],
+      "frames": 72,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c2"
+      },
+      "start": 6.838,
+      "duration": 2.119,
+      "overlay": [],
+      "frames": 52,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c3"
+      },
+      "start": 8.957,
+      "duration": 3.638,
+      "overlay": [],
+      "frames": 88,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c4"
+      },
+      "start": 12.595,
+      "duration": 2.71,
+      "overlay": [],
+      "frames": 66,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c5"
+      },
+      "start": 15.305,
+      "duration": 6.398,
+      "overlay": [],
+      "frames": 155,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c6"
+      },
+      "start": 21.703,
+      "duration": 3.881,
+      "overlay": [],
+      "frames": 94,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c7"
+      },
+      "start": 25.584,
+      "duration": 1.806,
+      "overlay": [],
+      "frames": 44,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "c8"
+      },
+      "start": 27.39,
+      "duration": 1.834,
+      "overlay": [],
+      "frames": 45,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cr12c",
+        "scene": "bucle"
+      },
+      "start": 29.224,
+      "duration": 1.836,
+      "overlay": [],
+      "frames": 45,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "¿Por",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "text": "qué",
+      "start": 0.2,
+      "end": 0.32
+    },
+    {
+      "text": "la",
+      "start": 0.32,
+      "end": 0.42
+    },
+    {
+      "text": "llanta",
+      "start": 0.42,
+      "end": 0.7
+    },
+    {
+      "text": "de",
+      "start": 0.7,
+      "end": 0.84
+    },
+    {
+      "text": "moto",
+      "start": 0.84,
+      "end": 1.04
+    },
+    {
+      "text": "es",
+      "start": 1.04,
+      "end": 1.32
+    },
+    {
+      "text": "redonda?",
+      "start": 1.32,
+      "end": 1.58
+    },
+    {
+      "text": "Para",
+      "start": 2.5,
+      "end": 2.74
+    },
+    {
+      "text": "acostarse",
+      "start": 2.74,
+      "end": 3.22
+    },
+    {
+      "text": "en",
+      "start": 3.22,
+      "end": 3.4
+    },
+    {
+      "text": "la",
+      "start": 3.4,
+      "end": 3.46
+    },
+    {
+      "text": "curva.",
+      "start": 3.46,
+      "end": 3.76
+    },
+    {
+      "text": "El",
+      "start": 4.06,
+      "end": 4.2
+    },
+    {
+      "text": "coche",
+      "start": 4.2,
+      "end": 4.46
+    },
+    {
+      "text": "gira",
+      "start": 4.46,
+      "end": 4.76
+    },
+    {
+      "text": "casi",
+      "start": 4.76,
+      "end": 5.06
+    },
+    {
+      "text": "derecho,",
+      "start": 5.06,
+      "end": 5.38
+    },
+    {
+      "text": "en",
+      "start": 5.78,
+      "end": 5.92
+    },
+    {
+      "text": "4",
+      "start": 5.92,
+      "end": 6.24
+    },
+    {
+      "text": "ruedas.",
+      "start": 6.24,
+      "end": 6.7
+    },
+    {
+      "text": "Su",
+      "start": 7.04,
+      "end": 7.16
+    },
+    {
+      "text": "llanta",
+      "start": 7.16,
+      "end": 7.46
+    },
+    {
+      "text": "plana",
+      "start": 7.46,
+      "end": 7.82
+    },
+    {
+      "text": "apoya",
+      "start": 7.82,
+      "end": 8.1
+    },
+    {
+      "text": "todo",
+      "start": 8.1,
+      "end": 8.38
+    },
+    {
+      "text": "el",
+      "start": 8.38,
+      "end": 8.56
+    },
+    {
+      "text": "ancho.",
+      "start": 8.56,
+      "end": 8.82
+    },
+    {
+      "text": "Si",
+      "start": 9.16,
+      "end": 9.28
+    },
+    {
+      "text": "la",
+      "start": 9.28,
+      "end": 9.42
+    },
+    {
+      "text": "moto",
+      "start": 9.42,
+      "end": 9.6
+    },
+    {
+      "text": "la",
+      "start": 9.6,
+      "end": 9.8
+    },
+    {
+      "text": "usara,",
+      "start": 9.8,
+      "end": 10.14
+    },
+    {
+      "text": "al",
+      "start": 10.48,
+      "end": 10.58
+    },
+    {
+      "text": "acostarse",
+      "start": 10.58,
+      "end": 11.04
+    },
+    {
+      "text": "quedaría",
+      "start": 11.04,
+      "end": 11.52
+    },
+    {
+      "text": "apoyada",
+      "start": 11.52,
+      "end": 11.96
+    },
+    {
+      "text": "en",
+      "start": 11.96,
+      "end": 12.1
+    },
+    {
+      "text": "la",
+      "start": 12.1,
+      "end": 12.16
+    },
+    {
+      "text": "orilla.",
+      "start": 12.16,
+      "end": 12.46
+    },
+    {
+      "text": "La",
+      "start": 12.82,
+      "end": 12.88
+    },
+    {
+      "text": "redonda",
+      "start": 12.88,
+      "end": 13.22
+    },
+    {
+      "text": "no:",
+      "start": 13.22,
+      "end": 13.44
+    },
+    {
+      "text": "siempre",
+      "start": 13.8,
+      "end": 14.08
+    },
+    {
+      "text": "tiene",
+      "start": 14.08,
+      "end": 14.38
+    },
+    {
+      "text": "goma",
+      "start": 14.38,
+      "end": 14.62
+    },
+    {
+      "text": "en",
+      "start": 14.62,
+      "end": 14.76
+    },
+    {
+      "text": "el",
+      "start": 14.76,
+      "end": 14.86
+    },
+    {
+      "text": "piso.",
+      "start": 14.86,
+      "end": 15.16
+    },
+    {
+      "text": "La",
+      "start": 15.5,
+      "end": 15.58
+    },
+    {
+      "text": "mayoría",
+      "start": 15.58,
+      "end": 15.82
+    },
+    {
+      "text": "puede",
+      "start": 15.82,
+      "end": 16.24
+    },
+    {
+      "text": "inclinarse",
+      "start": 16.24,
+      "end": 16.72
+    },
+    {
+      "text": "entre",
+      "start": 16.72,
+      "end": 16.96
+    },
+    {
+      "text": "25",
+      "start": 16.96,
+      "end": 17.46
+    },
+    {
+      "text": "y",
+      "start": 17.46,
+      "end": 17.66
+    },
+    {
+      "text": "50",
+      "start": 17.66,
+      "end": 18.08
+    },
+    {
+      "text": "grados.",
+      "start": 18.08,
+      "end": 18.58
+    },
+    {
+      "text": "En",
+      "start": 19.36,
+      "end": 19.62
+    },
+    {
+      "text": "MotoGP,",
+      "start": 19.62,
+      "end": 20.22
+    },
+    {
+      "text": "hasta",
+      "start": 20.52,
+      "end": 20.72
+    },
+    {
+      "text": "65.",
+      "start": 20.72,
+      "end": 21.34
+    },
+    {
+      "text": "Y",
+      "start": 21.853,
+      "end": 21.96
+    },
+    {
+      "text": "tiene",
+      "start": 21.96,
+      "end": 22.16
+    },
+    {
+      "text": "un",
+      "start": 22.16,
+      "end": 22.36
+    },
+    {
+      "text": "truco:",
+      "start": 22.36,
+      "end": 22.66
+    },
+    {
+      "text": "empuja",
+      "start": 22.98,
+      "end": 23.36
+    },
+    {
+      "text": "un",
+      "start": 23.36,
+      "end": 23.52
+    },
+    {
+      "text": "vaso",
+      "start": 23.52,
+      "end": 23.76
+    },
+    {
+      "text": "acostado,",
+      "start": 23.76,
+      "end": 24.24
+    },
+    {
+      "text": "y",
+      "start": 24.54,
+      "end": 24.62
+    },
+    {
+      "text": "gira",
+      "start": 24.62,
+      "end": 24.88
+    },
+    {
+      "text": "en",
+      "start": 24.88,
+      "end": 25.02
+    },
+    {
+      "text": "círculo.",
+      "start": 25.02,
+      "end": 25.44
+    },
+    {
+      "text": "La",
+      "start": 25.78,
+      "end": 25.86
+    },
+    {
+      "text": "llanta",
+      "start": 25.86,
+      "end": 26.14
+    },
+    {
+      "text": "inclinada",
+      "start": 26.14,
+      "end": 26.6
+    },
+    {
+      "text": "hace",
+      "start": 26.6,
+      "end": 26.92
+    },
+    {
+      "text": "igual,",
+      "start": 26.92,
+      "end": 27.18
+    },
+    {
+      "text": "y",
+      "start": 27.56,
+      "end": 27.66
+    },
+    {
+      "text": "jala",
+      "start": 27.66,
+      "end": 27.96
+    },
+    {
+      "text": "a",
+      "start": 27.96,
+      "end": 28.08
+    },
+    {
+      "text": "la",
+      "start": 28.08,
+      "end": 28.14
+    },
+    {
+      "text": "moto",
+      "start": 28.14,
+      "end": 28.32
+    },
+    {
+      "text": "hacia",
+      "start": 28.32,
+      "end": 28.62
+    },
+    {
+      "text": "la",
+      "start": 28.62,
+      "end": 28.74
+    },
+    {
+      "text": "curva.",
+      "start": 28.74,
+      "end": 29.08
+    },
+    {
+      "text": "Así",
+      "start": 29.374,
+      "end": 29.6
+    },
+    {
+      "text": "que",
+      "start": 29.6,
+      "end": 29.78
+    },
+    {
+      "text": "si",
+      "start": 29.78,
+      "end": 29.94
+    },
+    {
+      "text": "alguien",
+      "start": 29.94,
+      "end": 30.18
+    },
+    {
+      "text": "te",
+      "start": 30.18,
+      "end": 30.38
+    },
+    {
+      "text": "pregunta:",
+      "start": 30.38,
+      "end": 30.62
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
