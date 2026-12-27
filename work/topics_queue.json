@@ -2975,11 +2975,16 @@
       "category": "lugares",
       "angle_hint": "El Salar de Uyuni es tan plano que sirvió de regla para calibrar un satélite",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-12-27",
       "attempts": 1,
       "rendering_at": "2026-12-27T16:08:03+00:00",
-      "render_job": "final-cr16c-204333-r52046060207-1"
+      "render_job": "final-cr16c-204333-r52046060207-1",
+      "finished_at": "2026-12-27T16:11:21+00:00",
+      "error": null,
+      "title": "¿Por qué la NASA probó su láser en este desierto?",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "seed14c",
