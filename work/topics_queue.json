@@ -1018,9 +1018,11 @@
       "category": "motos",
       "angle_hint": "Al inclinarse, una llanta curva actúa como un cono rodante que empuja la moto dentro de la curva",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-12-26",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-27T00:08:24+00:00",
+      "render_job": "final-cr12c-204553-r51885917344-1"
     },
     {
       "id": "nf29",
