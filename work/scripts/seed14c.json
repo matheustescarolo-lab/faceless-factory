@@ -40,7 +40,7 @@
     {
       "visual_mode": "ai_3d_scene",
       "headline": "72 ÷ TASA",
-      "narration": "¿En cuántos años se duplica tu dinero? Divide 72 entre la tasa.",
+      "narration": "¿En cuántos años se duplica tu dinero? 72 entre tu tasa.",
       "image_prompt": "Low poly 3D symbolic visual for regla del 72",
       "visual_tags": [
         "dinero",
