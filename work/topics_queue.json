@@ -947,11 +947,12 @@
       "id": "seed14",
       "topic": "La regla del 72: cuánto tarda tu dinero en duplicarse",
       "angle_hint": "Banco vs bolsa en una sola cuenta mental",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
       "created_at": "2026-11-26T00:00:00+00:00",
       "category": "interes_compuesto",
-      "script_type": "factual_verified"
+      "script_type": "factual_verified",
+      "reason": "sale la version corta seed14c"
     },
     {
       "id": "nf27",
@@ -2984,7 +2985,7 @@
       "category": "interes_compuesto",
       "angle_hint": "Una división de memoria que sirve para ahorros, inflación y deudas",
       "script_type": "factual_verified",
-      "status": "idea",
+      "status": "pending",
       "added_at": "2026-12-27",
       "attempts": 0
     }
