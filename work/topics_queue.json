@@ -921,9 +921,10 @@
       "category": "lugares",
       "angle_hint": "10,582 km² en Bolivia con menos de 1 metro de desnivel, usado por la NASA para calibrar altímetros",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rejected",
       "added_at": "2026-11-27",
-      "attempts": 0
+      "attempts": 0,
+      "reason": "sale la version corta cr16c"
     },
     {
       "id": "nf26",
@@ -2973,7 +2974,7 @@
       "category": "lugares",
       "angle_hint": "El Salar de Uyuni es tan plano que sirvió de regla para calibrar un satélite",
       "script_type": "factual_verified",
-      "status": "idea",
+      "status": "pending",
       "added_at": "2026-12-27",
       "attempts": 0
     },
