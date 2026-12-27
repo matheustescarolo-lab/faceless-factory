@@ -1,0 +1,652 @@
+{
+  "id": "nadie-entraba",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Abrió su negocio y *esperó*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.2,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.5
+              },
+              {
+                "at": 0.6,
+                "act": "look_up"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.86,
+              "size": 1.25,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.12,
+              "size": 0.7,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 0.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El primer día no entró *nadie*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.5,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "shrug"
+              },
+              {
+                "at": 0.45,
+                "act": "walk",
+                "to": 0.3
+              },
+              {
+                "at": 0.75,
+                "act": "sad"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.86,
+              "size": 1.25,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.12,
+              "size": 0.7,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 4.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "El segundo día, *tampoco*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.32,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "phone"
+              }
+            ]
+          }
+        ],
+        "props": [
+          {
+            "kind": "hourglass",
+            "x": 0.62,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.86,
+              "size": 1.25,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.12,
+              "size": 0.7,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 9.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Esa noche casi no *durmió*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "stress"
+              },
+              {
+                "at": 0.45,
+                "act": "walk",
+                "to": 0.8
+              },
+              {
+                "at": 0.75,
+                "act": "sleep",
+                "to": 0.8
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 13.8,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Ya pensaba en *cerrar*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.3,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              },
+              {
+                "at": 0.5,
+                "act": "walk",
+                "to": 0.42
+              },
+              {
+                "at": 0.8,
+                "act": "sad"
+              }
+            ],
+            "bubble": "store"
+          }
+        ],
+        "props": []
+      },
+      "start": 18.4,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pero esta vez salió a la *calle*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.15,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.6
+              },
+              {
+                "at": 0.7,
+                "act": "wave"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": []
+      },
+      "start": 23.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Al primero le ofreció: dijo que *no*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.25,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "give"
+              }
+            ],
+            "hold": "box"
+          },
+          {
+            "id": "b",
+            "label": "CLIENTE",
+            "x": 0.6,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "shrug"
+              },
+              {
+                "at": 0.45,
+                "act": "walk",
+                "to": 0.85
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 27.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Le *llovieron* los no",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.2,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.55
+              },
+              {
+                "at": 0.7,
+                "act": "stress"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 32.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "rain",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y fue por una puerta *más*",
+        "fx": "rain",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.15,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.42
+              },
+              {
+                "at": 0.6,
+                "act": "give"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": [
+          {
+            "kind": "house",
+            "x": 0.75,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ]
+      },
+      "start": 36.8,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Hasta que alguien dijo que *sí*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "CLIENTE",
+            "x": 0.7,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "give"
+              }
+            ],
+            "face": "left",
+            "hold": "money"
+          },
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.3,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "look_up"
+              },
+              {
+                "at": 0.4,
+                "act": "jump"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 41.4,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Ese cliente trajo a *otro*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "CLIENTE",
+            "x": 0.15,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.5
+              },
+              {
+                "at": 0.6,
+                "act": "point"
+              }
+            ]
+          },
+          {
+            "id": "c",
+            "label": "AMIGO",
+            "x": 0.05,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.24
+              },
+              {
+                "at": 0.6,
+                "act": "wave"
+              }
+            ]
+          },
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.78,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "wave"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.86,
+              "size": 1.25,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.12,
+              "size": 0.7,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 46.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y un día ya no *cabían*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "VENDEDOR",
+            "x": 0.78,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "celebrate"
+              },
+              {
+                "at": 0.5,
+                "act": "dance"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "CLIENTE",
+            "x": 0.52,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "jump"
+              }
+            ],
+            "hold": "bag"
+          },
+          {
+            "id": "c",
+            "label": "AMIGO",
+            "x": 0.24,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "dance"
+              }
+            ],
+            "hold": "bag"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "store",
+              "x": 0.86,
+              "size": 1.25,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.12,
+              "size": 0.7,
+              "layer": "back"
+            }
+          ],
+          "skyline": "city",
+          "light": "sun"
+        }
+      },
+      "start": 50.6,
+      "duration": 4.8
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Los clientes no llegan *solos*",
+        "sub": "Hay que salir por ellos",
+        "act": "idle"
+      },
+      "start": 55.4,
+      "duration": 4.0
+    }
+  ]
+}

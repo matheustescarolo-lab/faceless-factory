@@ -1281,6 +1281,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-27T23:49:26+00:00",
+      "topic": "Uno abre su negocio y se sienta a esperar clientes; nadie llega hasta que sale a buscarlos y aguanta muchos no.",
+      "title": "Abrió su negocio y no entró nadie",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "DP5b523tgI0",
+          "facebook": "1567287595223246",
+          "instagram": "18349659703272685"
+        },
+        "errors": {}
+      }
     }
   ]
 }

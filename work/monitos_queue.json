@@ -417,6 +417,47 @@
         "bpm": 94,
         "mel": 738748
       }
+    },
+    {
+      "id": "nadie-entraba",
+      "idea": "Uno abre su negocio y se sienta a esperar clientes; nadie llega hasta que sale a buscarlos y aguanta muchos no.",
+      "tema": "negocios",
+      "forma": "un error comun y su solucion",
+      "added": "2026-12-27",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-27T23:49:26+00:00",
+      "upload": {
+        "published": {
+          "youtube": "DP5b523tgI0",
+          "facebook": "1567287595223246",
+          "instagram": "18349659703272685"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "marimba",
+        "esc": "mayor",
+        "prog": [
+          0,
+          4,
+          5,
+          3
+        ],
+        "pat": [
+          0,
+          2,
+          4,
+          2,
+          3,
+          2,
+          4,
+          2
+        ],
+        "root": 55,
+        "bpm": 104,
+        "mel": 192480
+      }
     }
   ]
 }
