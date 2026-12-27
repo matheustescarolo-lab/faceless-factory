@@ -1,0 +1,196 @@
+{
+  "id": "cr16c",
+  "category": "lugares",
+  "script_type": "factual_verified",
+  "topic": "Por qué la NASA probó su láser en un desierto de sal",
+  "angle_hint": "El Salar de Uyuni es tan plano que sirvió de regla para calibrar un satélite",
+  "title": "¿Por qué la NASA probó su láser en este desierto?",
+  "caption": "10,582 km² de sal y su altura varía menos de 1 metro 🇧🇴🛰️",
+  "hashtags": [
+    "#ciencia",
+    "#bolivia",
+    "#nasa",
+    "#espacio",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "El Salar de Uyuni cubre 10,582 km² y los científicos de ICESat (NASA) y Envisat (ESA) lo aprovecharon para calibrar sensores a bordo; los salares sirven porque son superficies grandes, estables y de reflejo fuerte",
+      "value": "10,582 km²",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/an-expanse-of-white-in-bolivia-84853/"
+    },
+    {
+      "claim": "La elevación de su superficie varía menos de 1 metro (otra medición, sin contar islas de roca: menos de 40 cm)",
+      "value": "1 metro",
+      "source_url": "https://www.livescience.com/59748-satellite-sees-bolivian-salt-plain-photo.html"
+    },
+    {
+      "claim": "Viene de lagos antiguos enormes que se secaron; en muchas zonas la costra de sal mide más de 10 metros de espesor",
+      "value": "más de 10 metros",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/an-expanse-of-white-in-bolivia-84853/"
+    },
+    {
+      "claim": "La inundación anual de la temporada de lluvias lo mantiene extraordinariamente plano y liso",
+      "value": "cada año",
+      "source_url": "https://ntrs.nasa.gov/citations/20050071074"
+    },
+    {
+      "claim": "Se midió una cuadrícula con GPS de 40 x 50 km para calibrar el ICESat, y las pasadas del láser cruzan la zona",
+      "value": "GPS, ICESat",
+      "source_url": "https://ntrs.nasa.gov/citations/20050071074"
+    }
+  ],
+  "format": "corto",
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR PLANO",
+      "narration": "¿Por qué la NASA probó su láser en este desierto? Por plano.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SALAR DE UYUNI",
+      "narration": "Es el Salar de Uyuni, en Bolivia: 10,582 kilómetros cuadrados.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MENOS DE 1 METRO",
+      "narration": "Y en todo eso, la altura varía menos de 1 metro.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ANTES, UN LAGO",
+      "narration": "Antes fue un lago enorme, que se secó y dejó una costra de sal.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "10 METROS DE SAL",
+      "narration": "En muchas zonas mide más de 10 metros.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE ALISA SOLO",
+      "narration": "Cada año, la lluvia la inunda, la alisa y la vuelve un espejo.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON GPS",
+      "narration": "Los científicos midieron su altura con GPS,",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PULSOS LÁSER",
+      "narration": "y el satélite ICESat la midió con pulsos láser.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CALIBRADO",
+      "narration": "Si los dos números coinciden, el satélite mide bien.",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Ahora ya sabes qué contestar:",
+      "image_prompt": "Low poly 3D symbolic visual for salar de uyuni",
+      "visual_tags": [
+        "salar",
+        "satelite",
+        "laser"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ]
+}

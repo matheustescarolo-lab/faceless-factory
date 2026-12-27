@@ -2966,6 +2966,26 @@
       "priority": true,
       "added_at": "2026-12-25",
       "attempts": 0
+    },
+    {
+      "id": "cr16c",
+      "topic": "Por qué la NASA probó su láser en un desierto de sal",
+      "category": "lugares",
+      "angle_hint": "El Salar de Uyuni es tan plano que sirvió de regla para calibrar un satélite",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "added_at": "2026-12-27",
+      "attempts": 0
+    },
+    {
+      "id": "seed14c",
+      "topic": "En cuántos años se duplica tu dinero: la regla del 72",
+      "category": "interes_compuesto",
+      "angle_hint": "Una división de memoria que sirve para ahorros, inflación y deudas",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "added_at": "2026-12-27",
+      "attempts": 0
     }
   ]
 }
