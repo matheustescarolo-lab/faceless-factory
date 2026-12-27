@@ -1,0 +1,593 @@
+{
+ "id": "el-coche-del-vecino",
+ "tema": "decisiones",
+ "forma": "mito vs realidad",
+ "idea": "Uno se endeuda por un coche como el del vecino, y descubre que el vecino tambien lo debe todo; lo vende, paga y vive ligero.",
+ "title": "Quiso un coche como el de su vecino",
+ "caption": "Lo que ves es el coche, no la deuda. ¿Tú qué harías?",
+ "hashtags": [
+  "#dinero",
+  "#deudas",
+  "#decisiones",
+  "#mentalidad",
+  "#monitos"
+ ],
+ "order": 9,
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Su vecino estrenó *coche*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.4,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "wave"
+       },
+       {
+        "at": 0.5,
+        "act": "celebrate"
+       }
+      ],
+      "label": "VECINO",
+      "color": "blue"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.74,
+      "size": 1.0,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.12,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.9,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Y él también *quiso* uno",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "think"
+       },
+       {
+        "at": 0.5,
+        "act": "walk",
+        "to": 0.6
+       },
+       {
+        "at": 0.8,
+        "act": "look_up"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "car"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.12,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.9,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "bank",
+    "mood": "build",
+    "camera": "static",
+    "text": "Lo sacó a *crédito*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.5
+       },
+       {
+        "at": 0.55,
+        "act": "give"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "card"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "El suyo era más *grande*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.25,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "jump"
+       },
+       {
+        "at": 0.5,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.7,
+      "size": 1.3,
+      "color": "orange"
+     }
+    ],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.12,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.9,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "bank",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Pero cada mes había que *pagar*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired",
+        "to": 0.5
+       },
+       {
+        "at": 0.6,
+        "act": "give"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "money",
+      "chain": "DEUDA"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "office",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Trabajaba *doble* para el coche",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "type"
+       },
+       {
+        "at": 0.6,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "car"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "office",
+    "mood": "low",
+    "camera": "static",
+    "text": "Hasta en la *noche* seguía",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "stress"
+       },
+       {
+        "at": 0.35,
+        "act": "type"
+       },
+       {
+        "at": 0.75,
+        "act": "sad"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "chain": "DEUDA"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "custom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Un día vio al vecino *triste*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.32
+       },
+       {
+        "at": 0.5,
+        "act": "look_up"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.7,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "sad"
+       },
+       {
+        "at": 0.5,
+        "act": "kneel"
+       }
+      ],
+      "label": "VECINO",
+      "color": "blue",
+      "chain": "DEUDA"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.12,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.9,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "custom",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Él también lo *debía* todo",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "chain": "DEUDA"
+     },
+     {
+      "id": "b",
+      "x": 0.68,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       },
+       {
+        "at": 0.5,
+        "act": "stress"
+       }
+      ],
+      "label": "VECINO",
+      "color": "blue",
+      "chain": "DEUDA"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.12,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.9,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Así que *vendió* el coche",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.25,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "wave"
+       },
+       {
+        "at": 0.5,
+        "act": "count"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "money"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.7,
+      "size": 1.0,
+      "color": "orange",
+      "dir": "right"
+     }
+    ],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.12,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.9,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.6,
+   "params": {
+    "scene": "bank",
+    "mood": "build",
+    "camera": "static",
+    "text": "Y pagó *toda* la deuda",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.5
+       },
+       {
+        "at": 0.45,
+        "act": "give"
+       },
+       {
+        "at": 0.8,
+        "act": "look_up"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "money",
+      "chain": "DEUDA"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.8,
+   "params": {
+    "scene": "city",
+    "mood": "high",
+    "camera": "static",
+    "text": "Ahora camina, pero *ligero*",
+    "fx": "confetti",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run",
+        "to": 0.6
+       },
+       {
+        "at": 0.55,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.0,
+   "params": {
+    "text": "El coche se ve, la deuda *no*",
+    "sub": "No compres para alcanzar a nadie",
+    "act": "idle"
+   }
+  }
+ ]
+}
