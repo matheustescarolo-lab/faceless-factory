@@ -1,0 +1,298 @@
+{
+  "topic": "En cuántos años se duplica tu dinero: la regla del 72",
+  "topic_id": "seed14c",
+  "category": "interes_compuesto",
+  "script_type": "factual_verified",
+  "disclaimer": "Contenido educativo, no es recomendación de inversión.",
+  "format": "corto",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "¿En cuántos años se duplica tu dinero?",
+  "caption": "🧮 Haz tu cuenta: 72 ÷ tasa\n\n72 entre tu tasa = años para duplicar. También sirve para tu deuda 💳⏳",
+  "hashtags": [
+    "#dinero",
+    "#finanzas",
+    "#interescompuesto",
+    "#ahorro",
+    "#curiosidades"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "velvet_teal",
+    "name": "Velvet Teal",
+    "bgTop": "#071b24",
+    "bgBottom": "#134e5e",
+    "surface": "#0d2d3b",
+    "gridColor": "rgba(94,234,212,0.30)",
+    "glowColor": "rgba(250,204,21,0.18)",
+    "cubeColors": [
+      "#FACC15",
+      "#5EEAD4",
+      "#FB7185",
+      "#A78BFA"
+    ],
+    "accent": "#FACC15",
+    "win": "#5EEAD4",
+    "lose": "#FB7185",
+    "neutral": "#A78BFA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#051218",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FACC15",
+    "subtitleBg": "rgba(5,18,24,0.54)",
+    "subtitleStyle": "pill",
+    "transition": "flip"
+  },
+  "facts": [
+    {
+      "claim": "Regla del 72: años para duplicar = 72 / tasa anual. 3% = 24 años, 6% = 12 años, 12% = 6 años (exacto: 23.45, 11.90 y 6.12). Es una aproximación",
+      "value": "72, 3% = 24, 6% = 12, 12% = 6",
+      "source_url": "https://en.wikipedia.org/wiki/Rule_of_72"
+    },
+    {
+      "claim": "En 24 años, al 3% hay 1 duplicación y al 12% hay 4 duplicaciones: 1, 2, 4, 8, 16 (exacto 1.12^24 = 15.2; con la regla, 16)",
+      "value": "24 años, 4 veces, 16",
+      "source_url": "https://en.wikipedia.org/wiki/Rule_of_72"
+    },
+    {
+      "claim": "Para saber cuándo el dinero pierde la mitad de su poder de compra se divide 72 entre la inflación: al 6%, 12 años (exacto 1/1.06^12 = 0.497)",
+      "value": "6%, 12 años, la mitad",
+      "source_url": "https://en.wikipedia.org/wiki/Rule_of_72"
+    },
+    {
+      "claim": "La regla sirve igual para la deuda de una tarjeta de crédito: 72 / tasa; al 36%, 2 años (con 3% mensual, 23.4 meses)",
+      "value": "36%, 2 años",
+      "source_url": "https://www.cbsnews.com/news/what-is-the-rule-of-72-for-credit-card-debt-and-why-does-it-matter"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "72 ÷ TASA",
+      "narration": "¿En cuántos años se duplica tu dinero? Divide 72 entre la tasa.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.08,
+      "audio_dur": 4.55,
+      "start": 0.0,
+      "duration": 4.65
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL 3%",
+      "narration": "Al 3% anual, son 24 años.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 4.8,
+      "audio_dur": 2.75,
+      "start": 4.65,
+      "duration": 2.92
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL 6%",
+      "narration": "Al 6%, son 12 años.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 7.72,
+      "audio_dur": 2.32,
+      "start": 7.57,
+      "duration": 2.489
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL 12%",
+      "narration": "Y al 12%, solo 6 años.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 10.209,
+      "audio_dur": 2.351,
+      "start": 10.059,
+      "duration": 2.521
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UNA VEZ",
+      "narration": "En 24 años, al 3% se duplica una vez.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 12.73,
+      "audio_dur": 3.485,
+      "start": 12.58,
+      "duration": 3.655
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUATRO VECES",
+      "narration": "Al 12%, 4 veces: cada peso se vuelve casi 16.",
+      "sfx": "riser",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 16.385,
+      "audio_dur": 4.31,
+      "start": 16.235,
+      "duration": 4.48
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "AL REVÉS",
+      "narration": "La inflación hace lo contrario: al 6%, tu ahorro guardado vale la mitad en 12 años.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 20.865,
+      "audio_dur": 5.579,
+      "start": 20.715,
+      "duration": 5.749
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "DEUDA",
+      "narration": "Y si no pagas una tarjeta al 36%, la deuda se duplica en unos 2 años.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 26.614,
+      "audio_dur": 5.095,
+      "start": 26.464,
+      "duration": 5.265
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "DE MEMORIA",
+      "narration": "No es exacta, pero la haces de memoria.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 31.879,
+      "audio_dur": 2.321,
+      "start": 31.729,
+      "duration": 2.491
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Ponle tu tasa y pregúntate:",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for regla del 72",
+      "visual_tags": [
+        "dinero",
+        "tiempo",
+        "interes"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 34.37,
+      "audio_dur": 1.421,
+      "start": 34.22,
+      "duration": 1.711
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 35.93
+}
