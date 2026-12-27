@@ -2995,6 +2995,17 @@
       "status": "pending",
       "added_at": "2026-12-27",
       "attempts": 0
+    },
+    {
+      "id": "lt-almacenes-oscuros-automatizados",
+      "topic": "El funcionamiento de los almacenes a oscuras totalmente automatizados",
+      "category": "tecnologia",
+      "angle_hint": "Avance del video largo: Almacenes a oscuras: las fortalezas donde ningún humano pone un pie",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-27",
+      "attempts": 0
     }
   ]
 }

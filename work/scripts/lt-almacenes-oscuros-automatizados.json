@@ -1,0 +1,218 @@
+{
+  "id": "lt-almacenes-oscuros-automatizados",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "El funcionamiento de los almacenes a oscuras totalmente automatizados",
+  "angle_hint": "Avance del video largo: Almacenes a oscuras: las fortalezas donde ningún humano pone un pie",
+  "title": "Almacenes a Oscuras: Las Fortalezas Sin Humanos",
+  "caption": "Descubre los secretos de las fortalezas robóticas que mueven el comercio mundial en total oscuridad. 🤖📦",
+  "hashtags": [
+    "#Tecnologia",
+    "#Robotica",
+    "#Logistica",
+    "#AlmacenAutomatico",
+    "#Ingenieria"
+  ],
+  "facts": [
+    {
+      "claim": "Bajo la definición estricta de almacén automático, los productos no son manipulados por personas desde la entrada hasta la salida.",
+      "value": "Definición estricta",
+      "source_url": "https://es.wikipedia.org/wiki/Almac%C3%A9n_autom%C3%A1tico"
+    },
+    {
+      "claim": "Los transelevadores se dividen en Unit Load para paletas y Mini Load para bultos ligeros.",
+      "value": "Unit Load y Mini Load",
+      "source_url": "https://es.wikipedia.org/wiki/Almac%C3%A9n_autom%C3%A1tico"
+    },
+    {
+      "claim": "El software utiliza la gestión FEFO para dar prioridad a despachar productos con la fecha de caducidad más próxima.",
+      "value": "Gestión FEFO",
+      "source_url": "https://es.wikipedia.org/wiki/Almac%C3%A9n_autom%C3%A1tico"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FORTALEZAS SIN LUZ",
+      "narration": "Imagina fortalezas gigantes de acero donde miles de máquinas operan a oscuras sin humanos.",
+      "_raw": "Imagina fortalezas gigantes de acero donde miles de máquinas operan a oscuras sin humanos.",
+      "visual_tags": [
+        "dark warehouse",
+        "industrial robots",
+        "cinematic lighting"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for FORTALEZAS SIN LUZ",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FORTALEZAS SIN LUZ"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VELOCIDAD VERTIGINOSA",
+      "narration": "En estos almacenes, enormes transelevadores mueven toneladas de carga a velocidades vertiginosas e intimidantes.",
+      "_raw": "En estos almacenes, enormes transelevadores mueven toneladas de carga a velocidades vertiginosas e intimidantes.",
+      "visual_tags": [
+        "transelevator",
+        "high speed pallets",
+        "steel shelves"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for VELOCIDAD VERTIGINOSA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VELOCIDAD VERTIGINOSA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FRÍO CRIOGÉNICO",
+      "narration": "Las instalaciones criogénicas operan en condiciones de congelación profunda intolerables para personas de carne y hueso.",
+      "_raw": "Las instalaciones criogénicas operan en condiciones de congelación profunda intolerables para personas de carne y hueso.",
+      "visual_tags": [
+        "freezer warehouse",
+        "frost atmospheric",
+        "robotic arms"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for FRÍO CRIOGÉNICO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FRÍO CRIOGÉNICO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PRECISIÓN QUIRÚRGICA",
+      "narration": "Adentro, brazos robóticos y torres móviles ejecutan maniobras con exactitud quirúrgica y precisión milimétrica.",
+      "_raw": "Adentro, brazos robóticos y torres móviles ejecutan maniobras con exactitud quirúrgica y precisión milimétrica.",
+      "visual_tags": [
+        "robotic precision",
+        "laser scanner",
+        "automated engineering"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for PRECISIÓN QUIRÚRGICA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PRECISIÓN QUIRÚRGICA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERO CONTACTO",
+      "narration": "En su definición estricta, ningún ser humano toca la mercancía desde la entrada hasta la salida.",
+      "_raw": "En su definición estricta, ningún ser humano toca la mercancía desde la entrada hasta la salida.",
+      "visual_tags": [
+        "automated conveyor",
+        "loading dock",
+        "no human"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CERO CONTACTO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CERO CONTACTO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CEREBRO COMPUTACIONAL",
+      "narration": "Un software central supervisa la coreografía mediante escáneres ópticos que leen códigos de barras continuamente.",
+      "_raw": "Un software central supervisa la coreografía mediante escáneres ópticos que leen códigos de barras continuamente.",
+      "visual_tags": [
+        "barcode scanner",
+        "server control",
+        "data stream"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CEREBRO COMPUTACIONAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CEREBRO COMPUTACIONAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CONTROL TIEMPO REAL",
+      "narration": "El sistema controla el inventario en tiempo real para despachar prioritariamente los productos por caducidad.",
+      "_raw": "El sistema controla el inventario en tiempo real para despachar prioritariamente los productos por caducidad.",
+      "visual_tags": [
+        "fefo system",
+        "digital inventory",
+        "automated packing"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CONTROL TIEMPO REAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CONTROL TIEMPO REAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AHORRO MASIVO",
+      "narration": "Trabajar en la oscuridad genera un ahorro energético masivo al eliminar totalmente la iluminación del edificio.",
+      "_raw": "Trabajar en la oscuridad genera un ahorro energético masivo al eliminar totalmente la iluminación del edificio.",
+      "visual_tags": [
+        "pitch black facility",
+        "energy saving",
+        "dark architecture"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for AHORRO MASIVO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AHORRO MASIVO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RIESGO GLOBAL",
+      "narration": "Sin embargo, un fallo mínimo en esta cadena perfecta podría detener para siempre la logística global.",
+      "_raw": "Sin embargo, un fallo mínimo en esta cadena perfecta podría detener para siempre la logística global.",
+      "visual_tags": [
+        "system warning",
+        "error glitch",
+        "stopped conveyor"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for RIESGO GLOBAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RIESGO GLOBAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "AMENAZA OCULTA",
+      "narration": "Y el peligro oculto que acecha a estas fortalezas ciegas está a punto de desatarse...",
+      "_raw": "Y el peligro oculto que acecha a estas fortalezas ciegas está a punto de desatarse...",
+      "visual_tags": [
+        "suspense mystery",
+        "dark warehouse shadow",
+        "dramatic slow zoom"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for AMENAZA OCULTA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "AMENAZA OCULTA"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=r1Rc9QuDu8I",
+  "channel_url": "",
+  "long_title": "Almacenes a oscuras: las fortalezas donde ningún humano pone un pie"
+}
