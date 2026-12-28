@@ -607,6 +607,29 @@ def used(x) -> bool:
     return x in PIX_USED or str(x) in PAST_IDS
 
 
+def dedupe_anims(scenes: list[dict]) -> None:
+    """Autocorreccion: si el director repitio una animacion identica, esa escena pasa a otra imagen (video nuevo o ilustracion)."""
+    sig, n = set(), 0
+    for s in scenes:
+        v = s["visual"]; P = v.get("params", {})
+        if P.get("video_url") or P.get("image") or v["template"] in ("L_illustration", "L_stock"):
+            continue
+        z = json.dumps([v["template"], P], sort_keys=True, ensure_ascii=False)
+        if z not in sig:
+            sig.add(z)
+            continue
+        n += 1
+        c = next((c for c in pixabay_video(str(P.get("subject") or TOPIC_EN[0]), float(s.get("duration", 5)))
+                  if c["serie"] not in SERIES), None)
+        if c:
+            PIX_USED.add(c["pid"]); SERIES[c["serie"]] = -1
+            s["visual"] = {"template": "L_stock", "params": {"video_url": c["video_url"], "ss": c["ss"]}}
+        else:
+            s["visual"] = {"template": "L_illustration", "params": {"prompt": f"{TOPIC_EN[0]}, {s['narration'][:120]}", "motion": "zoom_in"}}
+    if n:
+        log(STAGE, f"{n} animaciones repetidas cambiadas por tomas nuevas")
+
+
 def unique_check(scenes: list[dict], item_id: str) -> None:
     """Ultimo candado: ningun clip, foto o imagen sale dos veces y ninguna animacion es identica a otra."""
     seen, sig = {}, {}
@@ -1165,6 +1188,7 @@ def main() -> int:
             s["visual"] = {"template": "L_quote", "params": {"name": "¿Y tú qué opinas?", "quote": script["question"],
                                                              "icon": "comments"}}
     assets(scenes, f"{item['idea']} ({script.get('title', '')})", str(script.get("topic_en", "")))
+    dedupe_anims(scenes)
     illustrate(scenes, script, item)
     unique_check(scenes, item["id"])
     job = build_job(item, script, scenes, total)
