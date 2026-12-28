@@ -34,7 +34,7 @@ VOICE, RATE, PITCH = "es-MX-JorgeNeural", "+4%", "-4Hz"   # ya no se usa: la voz
 MIN_SECONDS = 510            # 8:30 -> pasa de 8:00 (anuncios a mitad del video); meta 8:30-10:00
 MAX_IMAGES = int(os.environ.get("LONG_MAX_IMAGES", "30"))   # pruebas: menos para no gastar la cuota de Cloudflare (§0.18)
 MAX_CUTOUTS = min(12, MAX_IMAGES)                                           # objetos recortados para L_studio
-WORDS_LO, WORDS_HI, WORDS_TARGET = 1450, 1720, 1580
+WORDS_LO, WORDS_HI, WORDS_TARGET = 1340, 1560, 1450   # Fenrir dice ~156 palabras por minuto: 8:35-10:00
 IMG_STYLE = ("cinematic digital painting, dramatic volumetric lighting, rich detail, muted warm color palette, documentary "
              "illustration style, wide establishing shot, 16:9 composition, people only as small distant figures or silhouettes, "
              "no close-up faces, no hands in focus, no text, no letters, no signs, no logos, no watermark")
