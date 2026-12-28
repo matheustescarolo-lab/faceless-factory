@@ -1,9 +1,9 @@
 name: reply-comments
 # Contesta comentarios nuevos de YouTube, Instagram y Facebook con Gemini (~1 min por corrida).
-# Cada hora en teoria; GitHub se salta muchas corridas programadas, asi que en la practica son varias al dia.
+# Una vez al dia (pedido de Matheus, 29-dic-2026). Con mas de 100 pendientes solo contesta preguntas y comentarios con contenido.
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "43 2 * * *"     # 20:43 CDMX, despues del ultimo Short
   workflow_dispatch:
     inputs:
       dry: {description: "1 = solo mostrar respuestas, no publicar", default: "0"}
@@ -14,7 +14,7 @@ concurrency: {group: reply-comments, cancel-in-progress: false}
 jobs:
   reply:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     env:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}

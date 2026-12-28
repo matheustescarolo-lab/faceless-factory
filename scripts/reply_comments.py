@@ -1,5 +1,7 @@
 """Contesta los comentarios nuevos de YouTube, Instagram y Facebook con Gemini (gratis), en nombre del canal.
-- Solo comentarios principales sin respuesta del canal, de los ultimos DAYS dias, maximo MAX_REPLIES por red y corrida.
+- Una corrida al dia. Solo comentarios principales sin respuesta del canal, de los ultimos DAYS dias, maximo MAX_REPLIES por red.
+- Regla de Matheus (29-dic-2026): hasta 100 pendientes se contestan todos; con mas de 100, solo preguntas y comentarios que den de que
+  hablar. Las reacciones cortas ("wow", "jaja", emojis) se dejan sin respuesta. Las preguntas van siempre primero.
 - Gemini recibe el titulo y la descripcion del video para contestar con la explicacion correcta; se salta spam, links, odio y temas delicados.
 - data/comments_seen.json guarda los ids ya contestados o descartados (sin textos ni nombres: el repo es publico).
 - Cada red es independiente: si a una le falta permiso, avisa y las otras siguen. Si una red que YA funcionaba pierde el permiso, la
@@ -29,7 +31,8 @@ STATE = ROOT / "data" / "comments_seen.json"
 PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip() or "1533040103216010"
 IG_NAME = "facelessfactorytv"
 DRY = "--dry" in sys.argv or os.environ.get("DRY_RUN") == "1"
-MAX_REPLIES = int(os.environ.get("MAX_REPLIES") or 20)
+MAX_REPLIES = int(os.environ.get("MAX_REPLIES") or 60)   # YouTube: cada respuesta gasta 50 de las 10,000 unidades diarias
+MUCHOS = int(os.environ.get("MUCHOS") or 100)            # arriba de esto (sumando las 3 redes) solo lo que se pueda contestar
 DAYS = int(os.environ.get("DAYS") or 7)
 SINCE = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=DAYS)
 LINK = re.compile(r"https?://|www\.|\b[\w-]+\.(?:com|net|org|io|me|ly|xyz|shop|top)\b", re.I)
@@ -54,6 +57,17 @@ Devuelve SOLO JSON: {"replies": [{"id": "...", "reply": "..."}]}
 
 COMENTARIOS (un JSON por linea):
 """
+SELECTIVO = """HOY HAY MUCHISIMOS COMENTARIOS. Contesta SOLO preguntas y comentarios que aporten algo: una duda, una opinion, una correccion, una
+experiencia o una critica. A las simples reacciones o halagos cortos ("wow", "que buen video", "increible", risas, emojis, etiquetar a un
+amigo) devuelve reply "".
+
+"""
+PREGUNTA = re.compile(r"[?¿]|^\W*(por ?qu[eé]|c[oó]mo|cu[aá]l(es)?|cu[aá]nt[oa]s?|cu[aá]ndo|d[oó]nde|qui[eé]n(es)?|what|why|how|when|where|who)\b", re.I)
+
+
+def es_reaccion(t: str) -> bool:
+    """Reaccion corta sin nada que contestar: emojis, risas, "wow", "muy buen video"."""
+    return not PREGUNTA.search(t) and len([w for w in re.findall(r"[^\W_]+", re.sub(r"@\S+", " ", t))]) <= 3
 
 
 class SinPermiso(Exception):
@@ -240,14 +254,14 @@ class Facebook:
 
 
 # ------------------------------------------------------------------ respuestas
-def write_replies(pend: list[dict]) -> dict[str, str]:
+def write_replies(pend: list[dict], selectivo: bool = False) -> dict[str, str]:
     """id -> respuesta ("" = no contestar). Lo que Gemini no devuelva se queda fuera y se intenta en la siguiente corrida."""
     out = {}
     for i in range(0, len(pend), 15):
         lote = {f"c{j}": p for j, p in enumerate(pend[i:i + 15])}
         items = "\n".join(json.dumps({"id": k, "video": " ".join(p["about"].split())[:450], "comentario": p["text"][:500]}, ensure_ascii=False)
                           for k, p in lote.items())
-        d = parse_json_loose(gemini_generate(PROMPT + items, temperature=0.85))
+        d = parse_json_loose(gemini_generate((SELECTIVO if selectivo else "") + PROMPT + items, temperature=0.85))
         for r in (d.get("replies", []) if isinstance(d, dict) else []):
             p = lote.get(str(r.get("id")))
             if p:
@@ -293,13 +307,21 @@ def main() -> int:
                 seen[p["key"]] = today
             else:
                 good.append(p)
-        pend += good[:MAX_REPLIES]
+        pend += good
         rows.append((C.name, "ok", len(good)))
         print(f"[comentarios] {C.name}: {len(good)} por contestar")
     sent = dict.fromkeys(nets, 0)
+    muchos = len(pend) > MUCHOS
+    if muchos:
+        cortos = [p for p in pend if es_reaccion(p["text"])]
+        seen.update({p["key"]: today for p in cortos})
+        pend = [p for p in pend if p["key"] not in seen]
+        print(f"[comentarios] mas de {MUCHOS}: modo selectivo, {len(cortos)} reacciones cortas sin respuesta, quedan {len(pend)}")
+    pend.sort(key=lambda p: not PREGUNTA.search(p["text"]))      # preguntas primero (orden estable: dentro, los mas viejos)
+    pend = [p for k in nets for p in [q for q in pend if q["net"] == k][:MAX_REPLIES]]
     if pend:
         try:
-            replies = write_replies(pend)
+            replies = write_replies(pend, muchos)
         except Exception as e:  # noqa: BLE001
             print(f"::warning::[comentarios] Gemini no respondio; se intenta en la siguiente corrida ({str(e)[:200]})")
             replies = {}
