@@ -1,0 +1,216 @@
+{
+  "id": "cine-bengalas",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "Cómo una bengala engaña a un misil",
+  "angle_hint": "El misil busca calor; la bengala de magnesio arde más caliente que el escape",
+  "title": "Así engaña un caza a un misil",
+  "caption": "El misil no ve el avión: ve su calor 🔥",
+  "hashtags": [
+    "#aviones",
+    "#ciencia",
+    "#comofunciona",
+    "#ingenieria",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Una bengala señuelo es una contramedida contra misiles que buscan calor",
+      "value": "calor, bengala",
+      "source_url": "https://en.wikipedia.org/wiki/Flare_(countermeasure)"
+    },
+    {
+      "claim": "Suelen ser de magnesio u otro metal que arde igual o más caliente que el escape del motor",
+      "value": "magnesio",
+      "source_url": "https://en.wikipedia.org/wiki/Flare_(countermeasure)"
+    },
+    {
+      "claim": "Se queman por menos de 10 segundos y son más calientes que el escape",
+      "value": "menos de 10 segundos",
+      "source_url": "https://www.globalsecurity.org/military/systems/aircraft/systems/flares.htm"
+    },
+    {
+      "claim": "Tras soltarlas, el avión gira en ángulo cerrado y reduce potencia para bajar su calor",
+      "value": "gira y baja la potencia",
+      "source_url": "https://en.wikipedia.org/wiki/Flare_(countermeasure)"
+    },
+    {
+      "claim": "Los buscadores modernos forman una imagen: un avión y una bengala no se ven igual",
+      "value": "forma",
+      "source_url": "https://migflug.com/afterburner/how-heat-seeking-missile-infrared-seeker-works/"
+    },
+    {
+      "claim": "Las bengalas de magnesio y teflón son cada vez menos efectivas contra misiles modernos",
+      "value": "menos efectivas",
+      "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5834680"
+    }
+  ],
+  "format": "corto",
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ENGAÑA AL MISIL",
+      "narration": "Este misil persigue calor, y una bengala lo puede engañar.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VE CALOR",
+      "narration": "No ve el avión: ve sus motores encendidos.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEGUNDOS",
+      "narration": "El piloto tiene segundos para reaccionar.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BENGALAS",
+      "narration": "Suelta las bengalas.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MAGNESIO",
+      "narration": "Son de magnesio, y arden más calientes que el escape del avión.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "GIRA",
+      "narration": "Mientras caen, el caza gira con todo y baja la potencia.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MUCHOS SOLES",
+      "narration": "Para el misil, de pronto hay muchos soles en el cielo.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE EQUIVOCA",
+      "narration": "Y se va tras el equivocado.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VE LA FORMA",
+      "narration": "Pero los misiles modernos ya reconocen la forma del avión.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "YA NO BASTA",
+      "narration": "Por eso, una sola bengala ya no basta.",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Sobre todo, cuando",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ]
+}
