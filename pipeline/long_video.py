@@ -170,7 +170,7 @@ Estructura para retener al espectador:
 2. 5 o 6 CAPITULOS con titulo corto y llamativo. Cada capitulo termina con un mini gancho hacia el siguiente ("pero lo peor aun no habia pasado").
 3. Cambia el ritmo cada 30-40 segundos: una cifra, una comparacion, una pregunta al espectador, un giro.
 4. CIERRE: conclusion fuerte + una pregunta que provoque comentarios (que opinen, elijan bando o se pongan en la situacion).
-Reglas: 1,450-1,700 palabras en total (8.5 a 10 minutos narrados; ni una mas). Cada escena = UNA frase de 8 a 18 palabras
+Reglas: 1,340-1,540 palabras en total (8.5 a 10 minutos narrados; ni una mas). Cada escena = UNA frase de 8 a 18 palabras
 (cada escena es un corte de imagen de unos 5 segundos). Nada de "en este video", ni pedir suscripcion
 al inicio. Si es hipotetico, dilo claramente ("probablemente", "segun historiadores"). Sin contenido grafico ni odio.
 Devuelve SOLO JSON:
