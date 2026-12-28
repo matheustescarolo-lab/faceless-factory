@@ -16,12 +16,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q -U edge-tts google-genai
+      - run: pip install -q -U edge-tts
       - run: |
           mkdir /tmp/m && timeout 900 python - <<'PY'
-          import asyncio, json, os, re, time, wave, edge_tts
-          from google import genai
-          from google.genai import types
+          import asyncio, json, os, time, edge_tts
           D=json.load(open(f"work/voz/{os.environ['TEXT']}.json"))
           async def ed(v,k,l):
               for q in range(4):
@@ -31,22 +29,22 @@ jobs:
               for v in ("es-MX-JorgeNeural","es-MX-DaliaNeural"):
                   for k,l in enumerate(D["lineas"]): await ed(v,k,l)
           asyncio.run(al())
-          c=genai.Client(api_key=os.environ["GEMINI_API_KEY"],http_options=types.HttpOptions(timeout=120000))
-          print("lista",[m.name for m in c.models.list()][:60],flush=True)
-          M=["gemini-3.1-flash-tts-preview","gemini-2.5-pro-preview-tts","gemini-2.5-flash-preview-tts"];mal=set()
+          import base64, urllib.request, urllib.error
+          def pide(n,v):
+              txt=" <short pause>\n".join(D["lineas"])
+              b={"model":n,"input":[{"type":"user_input","content":[{"type":"text","text":txt,"annotations":[{"type":"speech_metadata","style":D["estilo"]}]}]}],"response_format":{"type":"audio"},"generation_config":{"speech_config":[{"voice":v}]}}
+              q=urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/interactions",json.dumps(b).encode(),{"Content-Type":"application/json","x-goog-api-key":os.environ["GEMINI_API_KEY"]})
+              try: r=json.load(urllib.request.urlopen(q,timeout=150))
+              except urllib.error.HTTPError as e: raise RuntimeError(str(e.code)+" "+e.read().decode()[:400])
+              a=[x["data"] for t in r["steps"] if t.get("type")=="model_output" for x in t["content"] if x.get("type")=="audio"];return base64.b64decode(a[-1])
+          M=["gemini-3.8-flash-tts","gemini-3.8-flash-lite-tts"];mal=set()
           for v in os.environ["VOICES"].split():
-              ok=False
               for n in M:
-                  if n in mal or ok: continue
-                  for q in range(2):
-                      try:
-                          r=c.models.generate_content(model=n,contents=D["estilo"]+"\n\n"+"\n\n".join(D["lineas"]),config=types.GenerateContentConfig(response_modalities=["AUDIO"],speech_config=types.SpeechConfig(language_code="es-MX",voice_config=types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=v)))))
-                          b=r.candidates[0].content.parts[0].inline_data;sr=int((re.findall(r"rate=(\d+)",b.mime_type or "") or ["24000"])[0])
-                          w=wave.open(f"/tmp/m/G_{v}.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes(b.data);w.close();print(v,n,round(len(b.data)/2/sr,1),"s",flush=True);ok=True;break
-                      except Exception as e:
-                          s=str(e);print(v,n,s[:230].replace("\n"," "),flush=True)
-                          if "429" in s or "404" in s: mal.add(n);break
-                          time.sleep(8)
-              time.sleep(7)
+                  if n in mal: continue
+                  try: open(f"/tmp/m/G_{v}.wav","wb").write(pide(n,v));print("OK",v,n,flush=True);break
+                  except Exception as e:
+                      m=str(e);print("FALLA",v,n,m[:420].replace("\n"," "),flush=True)
+                      if m[:3] in("404","403") or "PerDay" in m or "limit: 0" in m: mal.add(n)
+              time.sleep(9)
           PY
           cd /tmp/m && ls && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"
