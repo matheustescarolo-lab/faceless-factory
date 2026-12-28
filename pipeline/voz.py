@@ -225,7 +225,7 @@ def take(lines: list[str], style: str = STYLE, floor: float = 0.86) -> tuple[lis
         log(STAGE, f"toma {k + 1} ({m}, {env('GEMINI_VOICE', VOICE)}): {len(x) / SR:.1f}s, parecido con el guion {ratio:.2f}")
         if ratio < floor:
             if best is None or (best[1] is None and ratio > best[0]):
-                best = (ratio, None, *_split(x, words, counts))
+                best = (ratio, None, *(_split(x, words, counts) if ratio >= .70 else ([], [])))
             continue
         clips, ws = _split(x, words, counts)
         pen, bad = firmeza(clips)
