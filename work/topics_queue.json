@@ -2992,9 +2992,11 @@
       "category": "interes_compuesto",
       "angle_hint": "Una división de memoria que sirve para ahorros, inflación y deudas",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "rendering",
       "added_at": "2026-12-27",
-      "attempts": 0
+      "attempts": 1,
+      "rendering_at": "2026-12-28T00:08:07+00:00",
+      "render_job": "final-seed14c-204727-r52046459637-re52051238838"
     },
     {
       "id": "lt-almacenes-oscuros-automatizados",
