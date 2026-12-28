@@ -1313,6 +1313,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-28T13:30:28+00:00",
+      "topic": "Cómo una bengala engaña a un misil",
+      "title": "Así engaña un caza a un misil",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "ILGeKMH-1Wk",
+          "facebook": "1714787120304856",
+          "instagram": "18431156776153872"
+        },
+        "errors": {}
+      }
     }
   ]
 }

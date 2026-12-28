@@ -3042,9 +3042,14 @@
       "category": "curiosidades",
       "angle_hint": "El misil busca calor; la bengala de magnesio arde más caliente que el escape",
       "script_type": "factual_verified",
-      "status": "pending",
+      "status": "done",
       "added_at": "2026-12-28",
-      "attempts": 0
+      "attempts": 0,
+      "finished_at": "2026-12-28T13:30:28+00:00",
+      "error": null,
+      "title": "Así engaña un caza a un misil",
+      "published": true,
+      "style": "3d"
     }
   ]
 }
