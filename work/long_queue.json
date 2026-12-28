@@ -128,6 +128,14 @@
       "status": "pending"
     },
     {
+      "id": "como-se-hace-conclave-papa",
+      "type": "como_se_hace",
+      "idea": "Cómo se elige un papa: qué pasa de verdad dentro de la Capilla Sixtina durante un cónclave",
+      "hook": "Puertas cerradas con llave, cardenales incomunicados, votos quemados en una estufa y humo negro o blanco: el proceso paso a paso, con sus reglas y su origen histórico.",
+      "status": "pending",
+      "serie": "iglesia-prueba"
+    },
+    {
       "id": "que-paso-vuelo-varig-967",
       "type": "misterio",
       "idea": "¿Qué pasó con el vuelo Varig 967, el avión de carga que se esfumó en el Pacífico con 153 obras maestras de arte millonario?",
@@ -135,11 +143,27 @@
       "status": "pending"
     },
     {
+      "id": "que-paso-sabana-santa-turin",
+      "type": "misterio",
+      "idea": "¿Qué se sabe de la Sábana Santa de Turín? La investigación científica de la tela más estudiada del mundo",
+      "hook": "La imagen que apareció en el negativo de una foto de 1898, la datación por carbono 14 de 1988 y las objeciones posteriores, contadas paso a paso, con respeto y separando lo comprobado de lo que sigue en debate.",
+      "status": "pending",
+      "serie": "iglesia-prueba"
+    },
+    {
       "id": "que-pasaria-colapso-amoc",
       "type": "que_pasaria",
       "idea": "¿Qué pasaría si la Corriente de Circulación del Atlántico (AMOC) colapsa por completo en los próximos 10 años?",
       "hook": "Científicos acaban de alertar que el 'punto de inflexión' está más cerca de lo estimado: el video revela cronológicamente mes a mes cómo Europa caería en una era de hielo mientras el hemisferio sur ardería en sequías y el nivel del mar ahogaría la costa este de EE.UU.",
       "status": "pending"
+    },
+    {
+      "id": "como-se-hace-basilica-san-pedro",
+      "type": "como_se_hace",
+      "idea": "Cómo se construyó la Basílica de San Pedro: más de un siglo de obra y una cúpula que parecía imposible",
+      "hook": "Bramante, Miguel Ángel y los arquitectos que se relevaron en la obra, cómo se levantó la cúpula, cómo se financió y qué hay debajo del altar.",
+      "status": "pending",
+      "serie": "iglesia-prueba"
     },
     {
       "id": "esto-paso-lago-nyos",
