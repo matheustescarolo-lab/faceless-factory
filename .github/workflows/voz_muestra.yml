@@ -1,29 +1,34 @@
-name: voz-muestra
-# Muestras de voz para que Matheus escuche antes de cambiarla. No toca la voz oficial ni publica: deja MP3 en la rama voz-muestra-<corrida>.
+name: voz-cine
+# Etapa 3 del proceso: graba con la voz oficial (pipeline/voz.py) las frases de work/voz/<nombre>.json {"lineas": [...], "estilo": ""}
+# y deja un WAV por frase y sus palabras en la rama voz-<nombre>-<corrida>. No publica.
 on:
   workflow_dispatch:
     inputs:
-      voices: {description: "voces separadas por espacio", required: true}
-      text: {description: "texto", required: true}
-      rate: {description: "velocidad", required: false, default: "+4%"}
+      nombres: {description: "archivos de work/voz sin .json", required: true}
+      voz: {description: "otra voz de Gemini solo para comparar", required: false, default: ""}
 permissions: {contents: write}
 jobs:
   voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    env: {VOICES: "${{ inputs.voices }}", TEXT: "${{ inputs.text }}", RATE: "${{ inputs.rate }}", PYTHONIOENCODING: utf-8}
+    timeout-minutes: 25
+    env: {NOMBRES: "${{ inputs.nombres }}", GEMINI_VOICE: "${{ inputs.voz || 'Fenrir' }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", WHISPER_MODEL: small, PYTHONIOENCODING: utf-8}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12", cache: pip}
-      - run: sudo apt-get update -q -y && sudo apt-get install -y -q --no-install-recommends ffmpeg && pip install -q -r requirements.txt
+        with: {python-version: "3.12"}
+      - run: (which ffmpeg || (sudo apt-get update -q -y && sudo apt-get install -y -q --no-install-recommends ffmpeg)) && pip install -q numpy requests python-dotenv faster-whisper google-genai
       - run: |
-          mkdir /tmp/m && cd pipeline && python - <<'PY'
-          import importlib, os, sys, subprocess
-          from pathlib import Path
-          sys.path.insert(0, "."); T = importlib.import_module("3_tts_subs")
-          for v in os.environ["VOICES"].split():
-              os.environ["EDGE_TTS_VOICE"] = v; p = Path(f"/tmp/m/{v}.mp3"); T.tts_edge(T.tts_text(os.environ["TEXT"]), p, os.environ["RATE"])
-              d = T.to_pcm(p); w = Path(f"/tmp/m/{v}.wav"); T.write_wav(w, d); T.voice_fx(w); print(v, round(len(d) / T.SR, 2), "s"); p.unlink()
+          for N in $NOMBRES; do
+          rm -rf /tmp/m && mkdir /tmp/m && python - "$N" <<'PY'
+          import json, sys, wave
+          sys.path.insert(0, "pipeline")
+          import numpy as np, voz
+          n = sys.argv[1]; D = json.load(open(f"work/voz/{n}.json"))
+          clips, ws = voz.take(D["lineas"], D.get("estilo") or voz.STYLE)
+          for i, c in enumerate(clips):
+              with wave.open(f"/tmp/m/{i:02d}.wav", "wb") as w:
+                  w.setnchannels(1); w.setsampwidth(2); w.setframerate(voz.SR); w.writeframes((np.clip(c, -1, 1) * 32767).astype(np.int16).tobytes())
+          json.dump(dict(lineas=D["lineas"], palabras=ws, dur=[round(len(c) / voz.SR, 3) for c in clips]), open("/tmp/m/voz.json", "w"), ensure_ascii=False)
           PY
-          cd /tmp/m && ls -la && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"
+          (cd /tmp/m && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm voz && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-$N-${{ github.run_id }}")
+          done
