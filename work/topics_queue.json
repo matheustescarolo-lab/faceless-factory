@@ -3035,6 +3035,16 @@
       "status": "pending",
       "added_at": "2026-12-28",
       "attempts": 0
+    },
+    {
+      "id": "cine-bengalas",
+      "topic": "Cómo una bengala engaña a un misil",
+      "category": "curiosidades",
+      "angle_hint": "El misil busca calor; la bengala de magnesio arde más caliente que el escape",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "added_at": "2026-12-28",
+      "attempts": 0
     }
   ]
 }
