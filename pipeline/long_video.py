@@ -30,7 +30,7 @@ LDIR = WORK / "long"
 JOB = WORK / "long_job"
 CAT = load_json(Path(__file__).resolve().parent / "data" / "render_long_catalog.json", {})
 SR = 24000
-VOICE, RATE, PITCH = "es-ES-AlvaroNeural", "+4%", "-4Hz"
+VOICE, RATE, PITCH = "es-MX-JorgeNeural", "+4%", "-4Hz"   # ya no se usa: la voz sale de voz.py
 MIN_SECONDS = 510            # 8:30 -> pasa de 8:00 (anuncios a mitad del video); meta 8:30-10:00
 MAX_IMAGES = int(os.environ.get("LONG_MAX_IMAGES", "30"))   # pruebas: menos para no gastar la cuota de Cloudflare (§0.18)
 MAX_CUTOUTS = min(12, MAX_IMAGES)                                           # objetos recortados para L_studio
@@ -244,48 +244,42 @@ def _norm(w: str) -> str:
     return re.sub(r"[^0-9a-záéíóúüñ]", "", w.lower())
 
 
+TAKES: dict = {}
+
+
 def voice(scenes: list[dict], rate: str = RATE) -> float:
-    """Una sintesis por CAPITULO (entonacion continua, sin uniones raras); las escenas se ubican con WordBoundary."""
-    import difflib
+    """Voz oficial (voz.py, Fenrir): tomas de ~2.5 min y cada escena ubicada dentro de la toma."""
     tmp = JOB / "tts"
     tmp.mkdir(parents=True, exist_ok=True)
+    import voz
     groups = {}
     for i, s in enumerate(scenes):
         groups.setdefault(s.get("chapter_n", 0), []).append(i)
-    lead, between, tail = 0.4, 0.75, 1.4
+    slow = rate != RATE                      # segunda pasada: misma toma, pausas mas largas (no gasta otra vez la cuota)
+    if not slow or not TAKES:                # un bloque = capitulos seguidos hasta ~2,300 letras (~2.5 min): pocas llamadas y voz pareja
+        TAKES.clear()
+        blocks, size = [[]], 0
+        for g, idx in sorted(groups.items()):
+            n = sum(len(scenes[i]["narration"]) for i in idx)
+            if blocks[-1] and size + n > 2300:
+                blocks.append([]); size = 0
+            blocks[-1] += idx; size += n
+        for b in blocks:
+            clips, ws = voz.take([scenes[i]["narration"] for i in b], voz.STYLE_LONG)
+            TAKES.update({i: (c, w) for i, c, w in zip(b, clips, ws)})
+            time.sleep(8)
+    gap, lead, between, tail = (0.55, 0.4, 1.1, 1.4) if slow else (0.34, 0.4, 0.8, 1.4)
     parts, t, words = [np.zeros(int(lead * SR), np.float32)], lead, []
-    for gi, (g, idx) in enumerate(sorted(groups.items())):
-        text_ = " ".join(scenes[i]["narration"] for i in idx)
-        p = tmp / f"c{g:02d}.mp3"
-        for k in range(3):
-            try:
-                wl = asyncio.run(_tts_rate(text_, p, rate))
-                break
-            except Exception as e:
-                log(STAGE, f"voz capitulo {g} intento {k + 1}: {e}")
-                time.sleep(3)
-        else:
-            raise RuntimeError(f"voz fallo en capitulo {g}")
-        clip = pcm(p)
-        toks, owner = [], []
-        for i in idx:
-            for w in scenes[i]["narration"].split():
-                if _norm(w):
-                    toks.append(_norm(w)); owner.append(i)
-        heard = [_norm(w["text"]) for w in wl]
-        sm = difflib.SequenceMatcher(a=toks, b=heard, autojunk=False)
-        first = {}
-        for blk in sm.get_matching_blocks():
-            for k in range(blk.size):
-                first.setdefault(owner[blk.a + k], wl[blk.b + k]["start"])
-        prev = 0.0
-        for j, i in enumerate(idx):
-            st = first.get(i)
-            st = prev if st is None or st < prev else st
-            scenes[i]["audio_start"] = round(t + st, 3); prev = st
-        words += [{"text": w["text"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)} for w in wl]
+    order = [i for _, idx in sorted(groups.items()) for i in idx]
+    for k, i in enumerate(order):
+        clip, ws = TAKES[i]
+        scenes[i]["audio_start"] = round(t, 3)
+        words += [{"text": w["text"], "start": round(t + w["start"], 3), "end": round(t + w["end"], 3)} for w in ws]
         parts.append(clip); t += len(clip) / SR
-        pause = between if gi < len(groups) - 1 else tail
+        nx = order[k + 1] if k + 1 < len(order) else None
+        # frase partida en dos tomas (sin punto final): se dice de corrido
+        run_on = not re.search(r"[.!?…:]\W*$", scenes[i]["narration"])
+        pause = tail if nx is None else between if scenes[nx].get("chapter_n") != scenes[i].get("chapter_n") else 0.06 if run_on else gap
         parts.append(np.zeros(int(pause * SR), np.float32)); t += pause
     v = np.concatenate(parts)
     wav = JOB / "voice.wav"
@@ -331,16 +325,19 @@ TEMA DEL VIDEO: {topic}
 Plantillas y parametros (usa solo estas):
 {cat}
 MEZCLA OBLIGATORIA en cada bloque de 10 escenas (aprox.):
-- 3 a 4 L_stock: video real de lo que se nombra (lugares, maquinas, naturaleza, ciudades, procesos, gente de lejos). La
+- 2 a 3 L_stock (nunca mas de 3): video real de lo que se nombra (lugares, maquinas, naturaleza, ciudades, procesos, gente de lejos). La
   "query" EN INGLES debe ser algo que de verdad existe filmado en un banco de videos gratis: concreto y visual
   ("cargo ship storm", "airplane landing runway", "gold mine tunnel"), nunca conceptos abstractos ni metaforas (nada de
   "fuego" para una crisis o "mar" para una economia). Si la frase ocurre en un lugar, ponlo ("reykjavik city", "london bank").
-- 3 a 4 de ANIMACION: L_sim (lo que se mueve, viaja, choca, desaparece; recreaciones), L_flow (como funciona / causas),
+- 5 a 6 de SIMULACION Y ANIMACION (es lo principal: si algo se puede simular, simulalo antes que poner stock): L_sim (lo que
+  se mueve, viaja, choca, desaparece; recreaciones), L_flow (como funciona / causas),
   L_icons (cantidades), L_map/L_globe (geografia), L_timeline, L_number, L_bars, L_versus, L_document, L_quote.
 - 1 a 2 L_studio: explicar UN objeto o mecanismo con un dato animado (contador, pasos, diagrama de factores o etiqueta).
 - 0 a 1 L_photo: solo cuando la frase nombra algo REAL con nombre propio que tiene foto historica (persona, barco, avion,
   edificio, evento). 0 a 1 L_illustration: solo para algo que no se puede filmar (epoca antigua, escena hipotetica).
 Reglas:
+- NINGUNA TOMA SE REPITE en todo el video: cada "query" es distinta de todas las demas (otro lugar, objeto o angulo) y cada
+  animacion muestra algo nuevo, nunca los mismos parametros dos veces.
 - Nunca la misma plantilla mas de 2 escenas seguidas (L_stock puede ir 2 seguidas si las tomas son distintas).
 - L_sim: con map/radar usa coordenadas reales [lon, lat] y "region" ajustada; con street/sea/sky usa [x, y] de 0 a 1.
   Mantén continuidad: si el mismo avion/barco aparece en escenas seguidas, que siga desde donde se quedo.
@@ -599,7 +596,34 @@ def balance(scenes: list[dict]) -> None:
 
 
 # ---------------------------------------------------------------- 4b. video real, fotos de archivo y objetos del estudio
-PIX_USED: set = set()
+PIX_USED: set = set()          # clips y fotos usados en ESTE video
+USED_FILE = ROOT / "data" / "long_used.json"   # ... y en los anteriores: una toma no se repite nunca (Matheus, 28/12)
+PAST: dict = load_json(USED_FILE, {}) or {}
+PAST_IDS = {x for v in PAST.values() for x in v}
+SERIES: dict = {}              # mismo autor y mismas etiquetas = misma toma con otro numero
+
+
+def used(x) -> bool:
+    return x in PIX_USED or str(x) in PAST_IDS
+
+
+def unique_check(scenes: list[dict], item_id: str) -> None:
+    """Ultimo candado: ningun clip, foto o imagen sale dos veces y ninguna animacion es identica a otra."""
+    seen, sig = {}, {}
+    for i, s in enumerate(scenes):
+        P = s["visual"].get("params", {})
+        for k in ("video_url", "image"):
+            if P.get(k):
+                if P[k] in seen:
+                    raise RuntimeError(f"toma repetida en las escenas {seen[P[k]]} y {i}: {P[k][-60:]}")
+                seen[P[k]] = i
+        if not P.get("video_url") and not P.get("image"):
+            z = json.dumps([s["visual"]["template"], P], sort_keys=True, ensure_ascii=False)
+            if z in sig:
+                raise RuntimeError(f"animacion identica en las escenas {sig[z]} y {i} ({s['visual']['template']})")
+            sig[z] = i
+    PAST[item_id] = sorted({str(x) for x in PIX_USED})
+    log(STAGE, f"sin tomas repetidas: {len(seen)} clips e imagenes distintos, {len(sig)} animaciones distintas")
 
 
 GENERIC = {"the", "a", "of", "and", "in", "on", "at", "with", "for", "to", "view", "shot", "close", "up", "closeup", "aerial",
@@ -632,8 +656,8 @@ def pixabay_video(query: str, need: float, n: int = 3) -> list[dict]:
             continue
         ranked = []
         for h in hits:
-            if h.get("id") in PIX_USED or any(h.get("id") == o["pid"] for o in out):
-                continue
+            if used(h.get("id")) or any(h.get("id") == o["pid"] for o in out) or h.get("duration", 0) < need + 0.3:
+                continue   # ya usado, o mas corto que la escena (se repetiria en bucle)
             tags = {_stem(t) for t in re.split(r"[,\s]+", str(h.get("tags", ""))) if t}
             if need_kw and not (need_kw & tags):
                 continue
@@ -649,7 +673,7 @@ def pixabay_video(query: str, need: float, n: int = 3) -> list[dict]:
         for _, h, pick, thumb in ranked[:n - len(out)]:
             dur = float(h.get("duration", 0))
             ss = round(min(1.0, max(0.0, dur - need - 0.2)) if dur > need + 0.5 else 0.0, 2)
-            out.append({"video_url": pick["url"], "ss": ss, "pid": h["id"], "thumb": thumb, "tags": h.get("tags", "")})
+            out.append({"video_url": pick["url"], "ss": ss, "pid": h["id"], "thumb": thumb, "tags": h.get("tags", ""), "serie": f"{h.get('user_id')}|{h.get('tags', '')}"})
     return out
 
 
@@ -699,7 +723,7 @@ def pixabay_photo(query: str, name: str) -> str | None:
             "key": key, "q": query[:100], "image_type": "photo", "orientation": "horizontal", "min_width": 1600,
             "safesearch": "true", "per_page": 10})
         for h in (r.json().get("hits", []) if r.ok else []):
-            if h.get("id") in PIX_USED:
+            if used(h.get("id")):
                 continue
             im = Image.open(io.BytesIO(requests.get(h["largeImageURL"], timeout=60).content))
             _cover169(im, 1920, 1080).save(JOB / "img" / f"{name}.jpg", quality=90)
@@ -731,9 +755,9 @@ def assets(scenes: list[dict], topic: str = "", topic_en: str = "") -> None:
             if not cands[i]:
                 stock_fail(i, s, P); st["fallback"] += 1
         elif tp == "L_photo":
-            pool = stock_pool([str(P.get("query", ""))], 1) if P.get("query") else []
+            pool = stock_pool([str(P.get("query", ""))], 8) if P.get("query") else []
             ok = False
-            for u, cred in pool[:2]:
+            for u, cred in [x for x in pool if not used(x[0])][:3]:
                 try:
                     im = Image.open(io.BytesIO(requests.get(u, headers=UA, timeout=60).content))
                     if im.width < 900:
@@ -741,7 +765,7 @@ def assets(scenes: list[dict], topic: str = "", topic_en: str = "") -> None:
                     im.convert("RGB").save(JOB / "img" / f"h{i:03d}.jpg", quality=90)
                     P["image"], P["credit"] = f"img/h{i:03d}.jpg", cred[:80]
                     CREDITS.append(cred)
-                    ok = True; st["photo"] += 1
+                    PIX_USED.add(u); ok = True; st["photo"] += 1
                     break
                 except Exception as e:
                     log(STAGE, f"foto archivo {i}: {str(e)[:80]}")
@@ -778,20 +802,31 @@ def assets(scenes: list[dict], topic: str = "", topic_en: str = "") -> None:
                 if not cands[i]:
                     stock_fail(i, s, s["visual"]["params"]); st["fallback"] += 1
     # el ojo: cada clip se revisa contra su frase; si no sirve, el siguiente candidato; si ninguno, respaldo
-    for rnd in range(3):
+    for rnd in range(4):
+        tomados = set()
+        for i in cands:            # dos escenas nunca compiten por el mismo clip ni por la misma serie
+            cands[i] = [c for c in cands[i] if not used(c["pid"]) and c["serie"] not in SERIES]
+            for k, c in enumerate(cands[i]):
+                if c["pid"] not in tomados and c["serie"] not in tomados:
+                    cands[i].insert(0, cands[i].pop(k)); tomados |= {c["pid"], c["serie"]}
+                    break
+            else:
+                if cands[i] or scenes[i]["visual"]["template"] == "L_stock" and not scenes[i]["visual"]["params"].get("video_url"):
+                    cands[i] = []
+                    stock_fail(i, scenes[i], scenes[i]["visual"]["params"]); st["fallback"] += 1
         todo = [(i, c[0]) for i, c in cands.items() if c]
         if not todo:
             break
-        ok = eye_check([(i, scenes[i]["narration"], c["thumb"]) for i, c in todo if c.get("thumb")], topic) if rnd < 2 else {}
+        ok = eye_check([(i, scenes[i]["narration"], c["thumb"]) for i, c in todo if c.get("thumb")], topic) if rnd < 3 else {}
         for i, c in todo:
-            if ok.get(i, rnd < 2 and not c.get("thumb")):
+            if ok.get(i, rnd < 3 and not c.get("thumb")):
                 P = scenes[i]["visual"]["params"]
                 P.update({k: c[k] for k in ("video_url", "ss")})
-                PIX_USED.add(c["pid"]); st["stock"] += 1
+                PIX_USED.add(c["pid"]); SERIES[c["serie"]] = i; st["stock"] += 1
                 cands[i] = []
             else:
                 st["eye_no"] += 1
-                cands[i] = cands[i][1:] if rnd < 2 else []
+                cands[i] = cands[i][1:] if rnd < 3 else []
                 if not cands[i]:
                     stock_fail(i, scenes[i], scenes[i]["visual"]["params"]); st["fallback"] += 1
     log(STAGE, "recursos: " + json.dumps(st))
@@ -958,6 +993,9 @@ def fill_missing(names: list[str], n: int, need_n: int, item: dict, script: dict
         for nm in miss:
             while pool:
                 u, cred = pool.pop(0)
+                if used(u):
+                    continue
+                PIX_USED.add(u)
                 try:
                     r = requests.get(u, headers=UA, timeout=60)
                     im = Image.open(io.BytesIO(r.content))
@@ -1006,12 +1044,26 @@ def illustrate(scenes: list[dict], script: dict, item: dict | None = None) -> No
             f = JOB / "img" / f"s{i:03d}.jpg"
             if f.exists():
                 s["visual"]["params"]["image"] = f"img/{f.name}"
-            else:   # sin imagen: rotar entre las ya generadas (nunca la misma varias veces seguidas)
-                pool = sorted((JOB / "img").glob("s*.jpg"))
-                if pool:
-                    s["visual"]["params"]["image"] = f"img/{pool[(i * 7) % len(pool)].name}"
-                    s["visual"]["params"]["motion"] = ["pan_left", "pan_right", "zoom_out", "pan_up"][i % 4]
-                    s["visual"]["params"].pop("callouts", None)
+            else:   # sin imagen propia: otra foto que no haya salido; nunca se recicla una del mismo video
+                P = s["visual"]["params"]
+                q = " ".join(re.findall(r"[A-Za-z]+", str(P.get("prompt", "")))[:4])
+                im = pixabay_photo(q, f"s{i:03d}") if q else None
+                if not im:
+                    for u, cred in [x for x in stock_pool([q] + _queries(item or {}, script)[:3], 60) if not used(x[0])]:
+                        try:
+                            ph = Image.open(io.BytesIO(requests.get(u, headers=UA, timeout=60).content))
+                            if ph.width < 900:
+                                continue
+                            _cover169(ph, 1920, 1080).save(f, quality=90)
+                            PIX_USED.add(u); CREDITS.append(cred); im = f"img/{f.name}"
+                            break
+                        except Exception as e:
+                            log(STAGE, f"foto {i}: {str(e)[:80]}")
+                if not im:
+                    code_image(9000 + i).save(f, quality=92); im = f"img/{f.name}"
+                P["image"] = im
+                P["motion"] = ["pan_left", "pan_right", "zoom_out", "pan_up"][i % 4]
+                P.pop("callouts", None)
     # objetos animados (recortados del fondo blanco)
     import importlib.util
     spec = importlib.util.spec_from_file_location("ill", Path(__file__).resolve().parent / "2_10_illustrate.py")
@@ -1114,6 +1166,7 @@ def main() -> int:
                                                              "icon": "comments"}}
     assets(scenes, f"{item['idea']} ({script.get('title', '')})", str(script.get("topic_en", "")))
     illustrate(scenes, script, item)
+    unique_check(scenes, item["id"])
     job = build_job(item, script, scenes, total)
     save_json(JOB / "job.json", job)
     LDIR.mkdir(parents=True, exist_ok=True)
@@ -1128,6 +1181,7 @@ def main() -> int:
     if not dry:
         item["status"] = "rendering"
         save_json(QUEUE, q)
+        save_json(USED_FILE, PAST)
     log(STAGE, f"listo: {job['title']} ({total / 60:.1f} min, {len(job['scenes'])} tomas)")
     out = os.environ.get("GITHUB_OUTPUT")
     if out:

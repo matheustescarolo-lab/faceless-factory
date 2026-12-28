@@ -4,7 +4,8 @@ name: voice-job
 on:
   workflow_dispatch:
     inputs:
-      ids: {description: "ids separados por espacio", required: true}
+      ids: {description: "ids separados por espacio", required: false, default: ""}
+      largo: {description: "prueba de voz larga: 'id n_escenas' (opcional)", required: false, default: ""}
       voice: {description: "voz solo para esta prueba (vacio = la oficial)", required: false, default: ""}
 permissions: {contents: write}
 concurrency: {group: voice-job, cancel-in-progress: false}
@@ -43,3 +44,10 @@ jobs:
             (cd /tmp/vj && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm "$ID" \
               && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/vj-$ID-${{ github.run_id }}")
           done
+      - name: Prueba de voz larga
+        if: inputs.largo != ''
+        env: {LG: "${{ inputs.largo }}"}
+        run: |
+          python scripts/test_voz_larga.py $LG
+          rm -rf /tmp/vl && mkdir /tmp/vl && cp work/long_job/voice.wav work/long_job/prueba.json /tmp/vl/ && cd /tmp/vl && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm largo
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/vl-${{ github.run_id }}"

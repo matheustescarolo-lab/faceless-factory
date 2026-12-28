@@ -48,7 +48,8 @@ def tts_elevenlabs(text: str, out: Path) -> None:
     out.write_bytes(r.content)
 
 
-# VOZ OFICIAL DE LOS SHORTS (elegida por Matheus el 25-dic-2026 tras escuchar las muestras; antes, es-ES-AlvaroNeural +4 %):
+# VOZ OFICIAL desde el 28-dic-2026: Gemini TTS "Fenrir" (pipeline/voz.py), una toma completa por guion. Lo de abajo (edge-tts) solo se usa con TTS_ENGINE=edge.
+# Voz anterior (elegida por Matheus el 25-dic-2026 tras escuchar las muestras; antes, es-ES-AlvaroNeural +4 %):
 # edge-tts es-MX-JorgeNeural, rate +10 % (habla ~5.5 % mas lento que Alvaro: asi queda a la misma velocidad), pitch -4 Hz, ritmo por escena (scene_rate) + VOICE_FX. No cambiar sin su OK.
 DEFAULT_VOICE, DEFAULT_RATE, DEFAULT_PITCH = "es-MX-JorgeNeural", "+10%", "-4Hz"
 
@@ -278,10 +279,13 @@ def main() -> int:
 
     engine = None
     mp3s = []
+    gem = env("TTS_ENGINE", "gemini").lower() == "gemini"
+    if gem:
+        import voz
     voice_id = "|".join([env("TTS_ENGINE", "edge"), env("EDGE_TTS_VOICE", DEFAULT_VOICE), env("EDGE_TTS_RATE", DEFAULT_RATE),
                          env("EDGE_TTS_PITCH", DEFAULT_PITCH), env("ELEVENLABS_VOICE_ID")])
     base_rate = env("EDGE_TTS_RATE", DEFAULT_RATE)
-    for i, s in enumerate(scenes):
+    for i, s in enumerate(scenes if not gem else []):
         text = tts_text(s["narration"])
         rate = scene_rate(base_rate, i, len(scenes), s["narration"])
         h = hashlib.md5((voice_id + "|" + rate + "|" + text).encode()).hexdigest()[:12]
@@ -291,9 +295,13 @@ def main() -> int:
         else:
             engine = synthesize(text, p, rate)
         mp3s.append(p)
-    log(STAGE, f"Voz generada con {engine} ({len(mp3s)} clips)")
-
-    clips = [to_pcm(p) for p in mp3s]
+    if gem:
+        raw, gwords = voz.take([s["narration"] for s in scenes])
+        engine = f"gemini {voz.VOICE}"
+        clips = [np.interp(np.arange(int(len(c) * SR / voz.SR)) * voz.SR / SR, np.arange(len(c)), c).astype(np.float32) for c in raw]
+    else:
+        clips = [to_pcm(p) for p in mp3s]
+    log(STAGE, f"Voz generada con {engine} ({len(clips)} clips)")
     speech = sum(len(c) for c in clips) / SR
     twist_indices = {
         i for i in range(len(scenes) - 1)
@@ -310,7 +318,7 @@ def main() -> int:
     tempo = 1.0
     if str(sb.get("format", "")) == "v2":   # v2 admite hasta 88 s: no acelerar la voz antes de tiempo
         max_s = 50.0 if str(sb.get("topic_id", sb.get("id", ""))).startswith("rayo01") else 88.0
-    if speech + fixed > max_s - 1.2 and not corto:
+    if speech + fixed > max_s - 1.2 and not corto and not gem:
         tempo = min(1.10, speech / max(1.0, max_s - 1.4 - fixed))  # acelerar poco: si no, la voz suena cortada
         log(STAGE, f"Narracion de {speech:.1f}s demasiado larga: acelerando x{tempo:.3f}")
         clips = [to_pcm(p, tempo) for p in mp3s]
@@ -321,7 +329,9 @@ def main() -> int:
         min_s, max_s = (20.0, 50.0) if str(sb.get("topic_id", sb.get("id", ""))).startswith("rayo01") else (58.0, 88.0)
         gap, tail = min(GAP, 0.3), 0.35
     if corto:
-        min_s, gap, tail = 28.0, 0.17, 0.14
+        min_s, gap, tail = (24.0, 0.38, 0.30) if gem else (28.0, 0.17, 0.14)   # Matheus 28/12: pausa clara entre tomas
+        if gem and speech + lead + gap * (len(clips) - 1) + tail > 45.0:       # guion largo: se aprietan las pausas, no la voz
+            gap = max(0.20, (45.0 - speech - lead - tail - 0.1) / max(1, len(clips) - 1))
         if speech + lead + gap * (len(clips) - 1) + tail > 45.0:
             raise SystemExit(f"[{STAGE}] guion corto de {speech + lead + gap * (len(clips) - 1) + tail:.1f}s: pasa de 45 s, hay que recortar palabras (la voz no se acelera)")
     total = speech + lead + gap * (len(clips) - 1) + max(0.0, TWIST_PAUSE - gap) * len(twist_indices) + tail
@@ -368,10 +378,15 @@ def main() -> int:
     # subtitulos
     full_text = " ".join(s["narration"] for s in scenes)
     try:
-        heard = whisper_words(WORK / "voice.wav", full_text, sb.get("language", "es"))
+        if gem:
+            words = [{"text": w["text"], "start": round(s["audio_start"] + w["start"], 3), "end": round(s["audio_start"] + w["end"], 3)}
+                     for s, ws in zip(scenes, gwords) for w in ws]
+            heard = words
+        else:
+            heard = whisper_words(WORK / "voice.wav", full_text, sb.get("language", "es"))
         if len(heard) < 0.5 * len(full_text.split()):
             raise RuntimeError(f"whisper devolvio pocas palabras ({len(heard)})")
-        words = clamp_to_scenes(align_to_script(full_text.split(), heard), scenes)
+        words = words if gem else clamp_to_scenes(align_to_script(full_text.split(), heard), scenes)
         log(STAGE, f"whisper: {len(heard)} palabras oidas -> {len(words)} alineadas al guion")
     except Exception as e:
         log(STAGE, f"Whisper fallo ({e}); tiempos proporcionales")
