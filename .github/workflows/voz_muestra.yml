@@ -32,8 +32,8 @@ jobs:
                   for k,l in enumerate(D["lineas"]): await ed(v,k,l)
           asyncio.run(al())
           c=genai.Client(api_key=os.environ["GEMINI_API_KEY"],http_options=types.HttpOptions(timeout=120000))
-          M=[m.name.removeprefix("models/") for m in c.models.list() if "tts" in m.name];print("modelos",M,flush=True)
-          M.sort(key=lambda n:(float((re.findall(r"gemini-(\d+(?:\.\d+)?)",n) or ["0"])[0]),"pro" in n,"lite" not in n),reverse=True);mal=set()
+          print("lista",[m.name for m in c.models.list()][:60],flush=True)
+          M=["gemini-3.1-flash-tts-preview","gemini-2.5-pro-preview-tts","gemini-2.5-flash-preview-tts"];mal=set()
           for v in os.environ["VOICES"].split():
               ok=False
               for n in M:
