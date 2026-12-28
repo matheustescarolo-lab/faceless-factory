@@ -1,0 +1,308 @@
+{
+  "topic": "El efecto látigo: por qué un producto desaparece de todas las tiendas",
+  "topic_id": "nf25c",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "corto",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "¿Por qué desaparece un producto de todas las tiendas?",
+  "caption": "📦 ¿Qué producto dejaste de encontrar un día?\n\nLos bebés gastaban los mismos pañales, y aun así los pedidos enloquecían 🧷📦",
+  "hashtags": [
+    "#economia",
+    "#comofunciona",
+    "#supermercado",
+    "#dinero",
+    "#curiosidades"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "arctic_cobalt",
+    "name": "Arctic Cobalt",
+    "bgTop": "#0b193d",
+    "bgBottom": "#1e3a8a",
+    "surface": "#122554",
+    "gridColor": "rgba(147,197,253,0.32)",
+    "glowColor": "rgba(56,189,248,0.22)",
+    "cubeColors": [
+      "#FDE047",
+      "#34D399",
+      "#FB7185",
+      "#60A5FA"
+    ],
+    "accent": "#FDE047",
+    "win": "#34D399",
+    "lose": "#FB7185",
+    "neutral": "#60A5FA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#071029",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FDE047",
+    "subtitleBg": "rgba(7,16,41,0.52)",
+    "subtitleStyle": "sharp",
+    "transition": "slide"
+  },
+  "facts": [
+    {
+      "claim": "Procter & Gamble llamó 'efecto látigo' a lo que vio con los pañales Pampers: los bebés los consumían a un ritmo estable, los pedidos de los distribuidores variaban mucho y los pedidos de P&G a sus proveedores variaban todavía más",
+      "value": "consumo estable, pedidos cada vez más variables",
+      "source_url": "https://sloanreview.mit.edu/article/the-bullwhip-effect-in-supply-chains"
+    },
+    {
+      "claim": "El nombre viene de que un giro de muñeca se amplifica a lo largo del látigo",
+      "value": "látigo",
+      "source_url": "https://www.techtarget.com/searcherp/definition/bullwhip-effect"
+    },
+    {
+      "claim": "Una causa es procesar la señal de demanda con inventario de seguridad: cada eslabón pide de más (Lee, Padmanabhan y Whang, 1997)",
+      "value": "4 causas",
+      "source_url": "https://courses.ie.bilkent.edu.tr/ie102/wp-content/uploads/sites/12/2019/02/Lee-Padmanabhan-Whang-1997-MS.pdf"
+    },
+    {
+      "claim": "En escasez, para conseguir las 100 impresoras que quiere, la tienda pide 200 (ejemplo de Stanford)",
+      "value": "100 y 200",
+      "source_url": "https://www.gsb.stanford.edu/insights/whang-lee-eliminating-bullwhip-effect-supply-chains"
+    },
+    {
+      "claim": "Consecuencia: inventario excesivo en todo el sistema. Remedio: que la tienda comparta sus ventas reales con los fabricantes",
+      "value": "exceso de inventario; compartir ventas",
+      "source_url": "https://www.gsb.stanford.edu/insights/whang-lee-eliminating-bullwhip-effect-supply-chains"
+    },
+    {
+      "claim": "El papel de baño es un ejemplo real conocido del efecto látigo",
+      "value": "papel de baño",
+      "source_url": "https://www.techtarget.com/searcherp/definition/bullwhip-effect"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EFECTO LÁTIGO",
+      "narration": "¿Por qué desaparece un producto de las tiendas? Por el efecto látigo.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.08,
+      "audio_dur": 4.033,
+      "start": 0.0,
+      "duration": 4.133
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN GIRO LEVE",
+      "narration": "Mueves poco la muñeca, y la punta truena.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 4.283,
+      "audio_dur": 2.338,
+      "start": 4.133,
+      "duration": 2.508
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LOS PAÑALES",
+      "narration": "Procter & Gamble lo descubrió con sus pañales.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 6.791,
+      "audio_dur": 2.396,
+      "start": 6.641,
+      "duration": 2.567
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISMO RITMO",
+      "narration": "Los bebés gastaban casi lo mismo cada semana,",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 9.358,
+      "audio_dur": 2.39,
+      "start": 9.208,
+      "duration": 2.56
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA OLA CRECE",
+      "narration": "pero los pedidos brincaban más y más en cada eslabón, hasta la fábrica.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 11.918,
+      "audio_dur": 3.596,
+      "start": 11.768,
+      "duration": 3.766
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "POR SI ACASO",
+      "narration": "¿Por qué? Porque todos piden de más, por si acaso.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 15.684,
+      "audio_dur": 3.473,
+      "start": 15.534,
+      "duration": 3.643
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PIDE 200",
+      "narration": "Y si hay escasez, la tienda que quiere 100 pide 200.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 19.327,
+      "audio_dur": 3.421,
+      "start": 19.177,
+      "duration": 3.591
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LUEGO SOBRA",
+      "narration": "Así primero falta, y luego sobra de todo.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 22.918,
+      "audio_dur": 2.444,
+      "start": 22.768,
+      "duration": 2.613
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL REMEDIO",
+      "narration": "El remedio: que la tienda comparta sus ventas reales.",
+      "sfx": "ding",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 25.531,
+      "audio_dur": 3.018,
+      "start": 25.381,
+      "duration": 3.188
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Y cuando no lo hace, vuelve la pregunta:",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual for efecto látigo",
+      "visual_tags": [
+        "logistica",
+        "tienda",
+        "fabrica"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 28.719,
+      "audio_dur": 2.156,
+      "start": 28.569,
+      "duration": 2.446
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 31.02
+}

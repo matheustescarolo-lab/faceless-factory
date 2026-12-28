@@ -1,0 +1,609 @@
+{
+  "id": "nf25c",
+  "title": "¿Por qué desaparece un producto de todas las tiendas?",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c0"
+      },
+      "start": 0.0,
+      "duration": 4.133,
+      "overlay": [],
+      "frames": 100,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c1"
+      },
+      "start": 4.133,
+      "duration": 2.508,
+      "overlay": [],
+      "frames": 61,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c2"
+      },
+      "start": 6.641,
+      "duration": 2.567,
+      "overlay": [],
+      "frames": 63,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c3"
+      },
+      "start": 9.208,
+      "duration": 2.56,
+      "overlay": [],
+      "frames": 62,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c4"
+      },
+      "start": 11.768,
+      "duration": 3.766,
+      "overlay": [],
+      "frames": 91,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c5"
+      },
+      "start": 15.534,
+      "duration": 3.643,
+      "overlay": [],
+      "frames": 88,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c6"
+      },
+      "start": 19.177,
+      "duration": 3.591,
+      "overlay": [],
+      "frames": 87,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c7"
+      },
+      "start": 22.768,
+      "duration": 2.613,
+      "overlay": [],
+      "frames": 64,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "c8"
+      },
+      "start": 25.381,
+      "duration": 3.188,
+      "overlay": [],
+      "frames": 78,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf25c",
+        "scene": "bucle"
+      },
+      "start": 28.569,
+      "duration": 2.446,
+      "overlay": [],
+      "frames": 60,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "¿Por",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "text": "qué",
+      "start": 0.2,
+      "end": 0.34
+    },
+    {
+      "text": "desaparece",
+      "start": 0.34,
+      "end": 0.88
+    },
+    {
+      "text": "un",
+      "start": 0.88,
+      "end": 1.0
+    },
+    {
+      "text": "producto",
+      "start": 1.0,
+      "end": 1.26
+    },
+    {
+      "text": "de",
+      "start": 1.26,
+      "end": 1.52
+    },
+    {
+      "text": "las",
+      "start": 1.52,
+      "end": 1.7
+    },
+    {
+      "text": "tiendas?",
+      "start": 1.7,
+      "end": 2.12
+    },
+    {
+      "text": "Por",
+      "start": 2.92,
+      "end": 3.14
+    },
+    {
+      "text": "el",
+      "start": 3.14,
+      "end": 3.28
+    },
+    {
+      "text": "efecto",
+      "start": 3.28,
+      "end": 3.54
+    },
+    {
+      "text": "látigo.",
+      "start": 3.54,
+      "end": 4.02
+    },
+    {
+      "text": "Mueves",
+      "start": 4.36,
+      "end": 4.54
+    },
+    {
+      "text": "poco",
+      "start": 4.54,
+      "end": 4.76
+    },
+    {
+      "text": "la",
+      "start": 4.76,
+      "end": 4.96
+    },
+    {
+      "text": "muñeca,",
+      "start": 4.96,
+      "end": 5.36
+    },
+    {
+      "text": "y",
+      "start": 5.66,
+      "end": 5.72
+    },
+    {
+      "text": "la",
+      "start": 5.72,
+      "end": 5.84
+    },
+    {
+      "text": "punta",
+      "start": 5.84,
+      "end": 6.16
+    },
+    {
+      "text": "truena.",
+      "start": 6.16,
+      "end": 6.52
+    },
+    {
+      "text": "Procter",
+      "start": 6.84,
+      "end": 7.12
+    },
+    {
+      "text": "&",
+      "start": 7.12,
+      "end": 7.24
+    },
+    {
+      "text": "Gamble",
+      "start": 7.24,
+      "end": 7.56
+    },
+    {
+      "text": "lo",
+      "start": 7.56,
+      "end": 7.72
+    },
+    {
+      "text": "descubrió",
+      "start": 7.72,
+      "end": 8.14
+    },
+    {
+      "text": "con",
+      "start": 8.14,
+      "end": 8.34
+    },
+    {
+      "text": "sus",
+      "start": 8.34,
+      "end": 8.5
+    },
+    {
+      "text": "pañales.",
+      "start": 8.5,
+      "end": 8.98
+    },
+    {
+      "text": "Los",
+      "start": 9.358,
+      "end": 9.52
+    },
+    {
+      "text": "bebés",
+      "start": 9.52,
+      "end": 9.8
+    },
+    {
+      "text": "gastaban",
+      "start": 9.8,
+      "end": 10.16
+    },
+    {
+      "text": "casi",
+      "start": 10.16,
+      "end": 10.48
+    },
+    {
+      "text": "lo",
+      "start": 10.48,
+      "end": 10.64
+    },
+    {
+      "text": "mismo",
+      "start": 10.64,
+      "end": 10.92
+    },
+    {
+      "text": "cada",
+      "start": 10.92,
+      "end": 11.18
+    },
+    {
+      "text": "semana,",
+      "start": 11.18,
+      "end": 11.58
+    },
+    {
+      "text": "pero",
+      "start": 11.94,
+      "end": 12.06
+    },
+    {
+      "text": "los",
+      "start": 12.06,
+      "end": 12.22
+    },
+    {
+      "text": "pedidos",
+      "start": 12.22,
+      "end": 12.56
+    },
+    {
+      "text": "brincaban",
+      "start": 12.56,
+      "end": 13.04
+    },
+    {
+      "text": "más",
+      "start": 13.04,
+      "end": 13.28
+    },
+    {
+      "text": "y",
+      "start": 13.28,
+      "end": 13.42
+    },
+    {
+      "text": "más",
+      "start": 13.42,
+      "end": 13.56
+    },
+    {
+      "text": "en",
+      "start": 13.56,
+      "end": 13.76
+    },
+    {
+      "text": "cada",
+      "start": 13.76,
+      "end": 13.98
+    },
+    {
+      "text": "eslabón,",
+      "start": 13.98,
+      "end": 14.42
+    },
+    {
+      "text": "hasta",
+      "start": 14.62,
+      "end": 14.84
+    },
+    {
+      "text": "la",
+      "start": 14.84,
+      "end": 14.96
+    },
+    {
+      "text": "fábrica.",
+      "start": 14.96,
+      "end": 15.34
+    },
+    {
+      "text": "¿Por",
+      "start": 15.7,
+      "end": 15.86
+    },
+    {
+      "text": "qué?",
+      "start": 15.86,
+      "end": 16.0
+    },
+    {
+      "text": "Porque",
+      "start": 16.82,
+      "end": 17.1
+    },
+    {
+      "text": "todos",
+      "start": 17.1,
+      "end": 17.38
+    },
+    {
+      "text": "piden",
+      "start": 17.38,
+      "end": 17.74
+    },
+    {
+      "text": "de",
+      "start": 17.74,
+      "end": 17.88
+    },
+    {
+      "text": "más,",
+      "start": 17.88,
+      "end": 18.08
+    },
+    {
+      "text": "por",
+      "start": 18.38,
+      "end": 18.54
+    },
+    {
+      "text": "si",
+      "start": 18.54,
+      "end": 18.68
+    },
+    {
+      "text": "acaso.",
+      "start": 18.68,
+      "end": 19.04
+    },
+    {
+      "text": "Y",
+      "start": 19.34,
+      "end": 19.44
+    },
+    {
+      "text": "si",
+      "start": 19.44,
+      "end": 19.6
+    },
+    {
+      "text": "hay",
+      "start": 19.6,
+      "end": 19.76
+    },
+    {
+      "text": "escasez,",
+      "start": 19.76,
+      "end": 20.3
+    },
+    {
+      "text": "la",
+      "start": 20.62,
+      "end": 20.7
+    },
+    {
+      "text": "tienda",
+      "start": 20.7,
+      "end": 20.96
+    },
+    {
+      "text": "que",
+      "start": 20.96,
+      "end": 21.16
+    },
+    {
+      "text": "quiere",
+      "start": 21.16,
+      "end": 21.42
+    },
+    {
+      "text": "100",
+      "start": 21.42,
+      "end": 21.66
+    },
+    {
+      "text": "pide",
+      "start": 21.66,
+      "end": 22.04
+    },
+    {
+      "text": "200.",
+      "start": 22.04,
+      "end": 22.46
+    },
+    {
+      "text": "Así",
+      "start": 22.92,
+      "end": 23.14
+    },
+    {
+      "text": "primero",
+      "start": 23.14,
+      "end": 23.48
+    },
+    {
+      "text": "falta,",
+      "start": 23.48,
+      "end": 23.84
+    },
+    {
+      "text": "y",
+      "start": 24.16,
+      "end": 24.26
+    },
+    {
+      "text": "luego",
+      "start": 24.26,
+      "end": 24.44
+    },
+    {
+      "text": "sobra",
+      "start": 24.44,
+      "end": 24.82
+    },
+    {
+      "text": "de",
+      "start": 24.82,
+      "end": 24.96
+    },
+    {
+      "text": "todo.",
+      "start": 24.96,
+      "end": 25.24
+    },
+    {
+      "text": "El",
+      "start": 25.54,
+      "end": 25.68
+    },
+    {
+      "text": "remedio:",
+      "start": 25.68,
+      "end": 26.12
+    },
+    {
+      "text": "que",
+      "start": 26.36,
+      "end": 26.52
+    },
+    {
+      "text": "la",
+      "start": 26.52,
+      "end": 26.64
+    },
+    {
+      "text": "tienda",
+      "start": 26.64,
+      "end": 26.86
+    },
+    {
+      "text": "comparta",
+      "start": 26.86,
+      "end": 27.42
+    },
+    {
+      "text": "sus",
+      "start": 27.42,
+      "end": 27.6
+    },
+    {
+      "text": "ventas",
+      "start": 27.6,
+      "end": 27.96
+    },
+    {
+      "text": "reales.",
+      "start": 27.96,
+      "end": 28.46
+    },
+    {
+      "text": "Y",
+      "start": 28.719,
+      "end": 28.82
+    },
+    {
+      "text": "cuando",
+      "start": 28.82,
+      "end": 29.02
+    },
+    {
+      "text": "no",
+      "start": 29.02,
+      "end": 29.24
+    },
+    {
+      "text": "lo",
+      "start": 29.24,
+      "end": 29.36
+    },
+    {
+      "text": "hace,",
+      "start": 29.36,
+      "end": 29.62
+    },
+    {
+      "text": "vuelve",
+      "start": 29.98,
+      "end": 30.22
+    },
+    {
+      "text": "la",
+      "start": 30.22,
+      "end": 30.3
+    },
+    {
+      "text": "pregunta:",
+      "start": 30.3,
+      "end": 30.64
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
