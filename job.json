@@ -1,0 +1,579 @@
+{
+  "id": "nf27c",
+  "title": "¿Gillette empezó regalando la rasuradora?",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c0"
+      },
+      "start": 0.0,
+      "duration": 5.132,
+      "overlay": [],
+      "frames": 124,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c1"
+      },
+      "start": 5.132,
+      "duration": 2.364,
+      "overlay": [],
+      "frames": 58,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c2"
+      },
+      "start": 7.496,
+      "duration": 1.845,
+      "overlay": [],
+      "frames": 45,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c3"
+      },
+      "start": 9.341,
+      "duration": 3.967,
+      "overlay": [],
+      "frames": 96,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c4"
+      },
+      "start": 13.308,
+      "duration": 4.265,
+      "overlay": [],
+      "frames": 103,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c5"
+      },
+      "start": 17.573,
+      "duration": 2.4,
+      "overlay": [],
+      "frames": 59,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c6"
+      },
+      "start": 19.973,
+      "duration": 2.071,
+      "overlay": [],
+      "frames": 51,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c7"
+      },
+      "start": 22.044,
+      "duration": 4.053,
+      "overlay": [],
+      "frames": 98,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "c8"
+      },
+      "start": 26.097,
+      "duration": 2.745,
+      "overlay": [],
+      "frames": 67,
+      "sfx": "ding"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "nf27c",
+        "scene": "bucle"
+      },
+      "start": 28.842,
+      "duration": 3.194,
+      "overlay": [],
+      "frames": 78,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "¿Gillette",
+      "start": 0.08,
+      "end": 0.46
+    },
+    {
+      "text": "empezó",
+      "start": 0.46,
+      "end": 0.86
+    },
+    {
+      "text": "regalando",
+      "start": 0.86,
+      "end": 1.32
+    },
+    {
+      "text": "la",
+      "start": 1.32,
+      "end": 1.5
+    },
+    {
+      "text": "rasuradora?",
+      "start": 1.5,
+      "end": 2.02
+    },
+    {
+      "text": "No:",
+      "start": 2.92,
+      "end": 3.18
+    },
+    {
+      "text": "la",
+      "start": 3.54,
+      "end": 3.68
+    },
+    {
+      "text": "cobraba",
+      "start": 3.68,
+      "end": 4.04
+    },
+    {
+      "text": "en",
+      "start": 4.04,
+      "end": 4.14
+    },
+    {
+      "text": "5",
+      "start": 4.14,
+      "end": 4.48
+    },
+    {
+      "text": "dólares.",
+      "start": 4.48,
+      "end": 4.84
+    },
+    {
+      "text": "Eso",
+      "start": 5.32,
+      "end": 5.52
+    },
+    {
+      "text": "era",
+      "start": 5.52,
+      "end": 5.7
+    },
+    {
+      "text": "un",
+      "start": 5.7,
+      "end": 5.86
+    },
+    {
+      "text": "tercio",
+      "start": 5.86,
+      "end": 6.16
+    },
+    {
+      "text": "del",
+      "start": 6.16,
+      "end": 6.34
+    },
+    {
+      "text": "sueldo",
+      "start": 6.34,
+      "end": 6.62
+    },
+    {
+      "text": "de",
+      "start": 6.62,
+      "end": 6.76
+    },
+    {
+      "text": "una",
+      "start": 6.76,
+      "end": 6.96
+    },
+    {
+      "text": "semana.",
+      "start": 6.96,
+      "end": 7.36
+    },
+    {
+      "text": "Un",
+      "start": 7.66,
+      "end": 7.78
+    },
+    {
+      "text": "rival",
+      "start": 7.78,
+      "end": 7.96
+    },
+    {
+      "text": "vendía",
+      "start": 7.96,
+      "end": 8.42
+    },
+    {
+      "text": "la",
+      "start": 8.42,
+      "end": 8.56
+    },
+    {
+      "text": "suya",
+      "start": 8.56,
+      "end": 8.84
+    },
+    {
+      "text": "en",
+      "start": 8.84,
+      "end": 9.0
+    },
+    {
+      "text": "1.",
+      "start": 9.0,
+      "end": 9.12
+    },
+    {
+      "text": "Pero",
+      "start": 9.5,
+      "end": 9.64
+    },
+    {
+      "text": "tenía",
+      "start": 9.64,
+      "end": 9.94
+    },
+    {
+      "text": "la",
+      "start": 9.94,
+      "end": 10.08
+    },
+    {
+      "text": "patente:",
+      "start": 10.08,
+      "end": 10.52
+    },
+    {
+      "text": "por",
+      "start": 10.9,
+      "end": 11.0
+    },
+    {
+      "text": "17",
+      "start": 11.0,
+      "end": 11.42
+    },
+    {
+      "text": "años",
+      "start": 11.42,
+      "end": 11.8
+    },
+    {
+      "text": "pudo",
+      "start": 11.8,
+      "end": 12.16
+    },
+    {
+      "text": "bloquear",
+      "start": 12.16,
+      "end": 12.56
+    },
+    {
+      "text": "las",
+      "start": 12.56,
+      "end": 12.74
+    },
+    {
+      "text": "copias.",
+      "start": 12.74,
+      "end": 13.1
+    },
+    {
+      "text": "En",
+      "start": 13.48,
+      "end": 13.58
+    },
+    {
+      "text": "1921",
+      "start": 13.58,
+      "end": 14.48
+    },
+    {
+      "text": "venció,",
+      "start": 14.48,
+      "end": 15.08
+    },
+    {
+      "text": "y",
+      "start": 15.3,
+      "end": 15.5
+    },
+    {
+      "text": "cualquiera",
+      "start": 15.5,
+      "end": 15.9
+    },
+    {
+      "text": "pudo",
+      "start": 15.9,
+      "end": 16.2
+    },
+    {
+      "text": "fabricar",
+      "start": 16.2,
+      "end": 16.64
+    },
+    {
+      "text": "esas",
+      "start": 16.64,
+      "end": 16.88
+    },
+    {
+      "text": "navajas.",
+      "start": 16.88,
+      "end": 17.42
+    },
+    {
+      "text": "Entonces",
+      "start": 17.76,
+      "end": 18.16
+    },
+    {
+      "text": "bajó",
+      "start": 18.16,
+      "end": 18.46
+    },
+    {
+      "text": "su",
+      "start": 18.46,
+      "end": 18.64
+    },
+    {
+      "text": "modelo",
+      "start": 18.64,
+      "end": 18.88
+    },
+    {
+      "text": "viejo",
+      "start": 18.88,
+      "end": 19.34
+    },
+    {
+      "text": "a",
+      "start": 19.34,
+      "end": 19.4
+    },
+    {
+      "text": "1",
+      "start": 19.4,
+      "end": 19.52
+    },
+    {
+      "text": "dólar,",
+      "start": 19.52,
+      "end": 19.88
+    },
+    {
+      "text": "y",
+      "start": 20.16,
+      "end": 20.24
+    },
+    {
+      "text": "vendió",
+      "start": 20.24,
+      "end": 20.58
+    },
+    {
+      "text": "el",
+      "start": 20.58,
+      "end": 20.7
+    },
+    {
+      "text": "doble",
+      "start": 20.7,
+      "end": 20.96
+    },
+    {
+      "text": "que",
+      "start": 20.96,
+      "end": 21.14
+    },
+    {
+      "text": "el",
+      "start": 21.14,
+      "end": 21.3
+    },
+    {
+      "text": "año",
+      "start": 21.3,
+      "end": 21.44
+    },
+    {
+      "text": "anterior.",
+      "start": 21.44,
+      "end": 21.82
+    },
+    {
+      "text": "En",
+      "start": 22.22,
+      "end": 22.32
+    },
+    {
+      "text": "1922,",
+      "start": 22.32,
+      "end": 23.46
+    },
+    {
+      "text": "ahora",
+      "start": 23.82,
+      "end": 24.06
+    },
+    {
+      "text": "sí:",
+      "start": 24.06,
+      "end": 24.36
+    },
+    {
+      "text": "la",
+      "start": 24.68,
+      "end": 24.76
+    },
+    {
+      "text": "regalaban",
+      "start": 24.76,
+      "end": 25.24
+    },
+    {
+      "text": "con",
+      "start": 25.24,
+      "end": 25.46
+    },
+    {
+      "text": "chicles.",
+      "start": 25.46,
+      "end": 25.8
+    },
+    {
+      "text": "No",
+      "start": 26.32,
+      "end": 26.42
+    },
+    {
+      "text": "fue",
+      "start": 26.42,
+      "end": 26.56
+    },
+    {
+      "text": "un",
+      "start": 26.56,
+      "end": 26.68
+    },
+    {
+      "text": "plan",
+      "start": 26.68,
+      "end": 26.84
+    },
+    {
+      "text": "genial:",
+      "start": 26.84,
+      "end": 27.22
+    },
+    {
+      "text": "la",
+      "start": 27.58,
+      "end": 27.7
+    },
+    {
+      "text": "obligó",
+      "start": 27.7,
+      "end": 27.98
+    },
+    {
+      "text": "la",
+      "start": 27.98,
+      "end": 28.12
+    },
+    {
+      "text": "competencia.",
+      "start": 28.12,
+      "end": 28.7
+    },
+    {
+      "text": "Por",
+      "start": 29.0,
+      "end": 29.12
+    },
+    {
+      "text": "eso,",
+      "start": 29.12,
+      "end": 29.4
+    },
+    {
+      "text": "si",
+      "start": 29.54,
+      "end": 29.78
+    },
+    {
+      "text": "te",
+      "start": 29.78,
+      "end": 29.92
+    },
+    {
+      "text": "cuentan",
+      "start": 29.98,
+      "end": 30.26
+    },
+    {
+      "text": "que",
+      "start": 30.26,
+      "end": 30.42
+    },
+    {
+      "text": "la",
+      "start": 30.42,
+      "end": 30.54
+    },
+    {
+      "text": "regalaba,",
+      "start": 30.54,
+      "end": 31.02
+    },
+    {
+      "text": "pregunta:",
+      "start": 31.36,
+      "end": 31.7
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
