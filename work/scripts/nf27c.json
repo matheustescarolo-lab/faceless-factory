@@ -1,0 +1,201 @@
+{
+  "id": "nf27c",
+  "category": "negocios",
+  "script_type": "factual_verified",
+  "topic": "Gillette no empezó regalando la rasuradora: la cobraba carísima",
+  "angle_hint": "Investigación de Randal Picker (U. Chicago): 5 dólares durante la patente, 1 dólar al vencer, y gratis con chicles en 1922",
+  "title": "¿Gillette empezó regalando la rasuradora?",
+  "caption": "El truco más famoso de los negocios no empezó como te lo contaron 🪒💵",
+  "hashtags": [
+    "#dinero",
+    "#negocios",
+    "#historia",
+    "#marketing",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "El juego costaba 5 dólares, cerca de un tercio del sueldo industrial semanal promedio",
+      "value": "5 dólares, un tercio",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "En 1906 un rival (Ever-Ready) vendía su rasuradora con 7 navajas en 1 dólar",
+      "value": "1 dólar",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Durante 17 años, de 1904 a 1921, Gillette pudo bloquear a otras empresas del mercado de sus navajas",
+      "value": "17 años, 1921",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Al vencer la patente bajó su modelo antiguo a 1 dólar; vendió 2,090,616 juegos en 1920 y 4,248,069 en 1921",
+      "value": "1 dólar, el doble",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Las primeras rasuradoras de regalo llegaron con chicles en 1922, ya vencidas las patentes de 1904",
+      "value": "1922, chicles",
+      "source_url": "https://lawreview.uchicago.edu/sites/default/files/78-1-Razors-and-Blades%20Myth%28s%29-Picker.pdf"
+    },
+    {
+      "claim": "Cambió de estrategia solo después de vencer las patentes y solo para igualar al mercado",
+      "value": "competencia",
+      "source_url": "https://chicagounbound.uchicago.edu/journal_articles/1717"
+    }
+  ],
+  "format": "corto",
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO: $5",
+      "narration": "¿Gillette empezó regalando la rasuradora? No: la cobraba en 5 dólares.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN TERCIO",
+      "narration": "Eso era un tercio del sueldo de una semana.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL RIVAL",
+      "narration": "Un rival vendía la suya en 1.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "17 AÑOS",
+      "narration": "Pero tenía la patente: por 17 años pudo bloquear las copias.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VENCE LA PATENTE",
+      "narration": "En 1921 venció, y cualquiera pudo fabricar esas navajas.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BAJA A $1",
+      "narration": "Entonces bajó su modelo viejo a 1 dólar,",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DOBLE",
+      "narration": "y vendió el doble que el año anterior.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CON CHICLES",
+      "narration": "En 1922, ahora sí: la regalaban con chicles.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA COMPETENCIA",
+      "narration": "No fue un plan genial: la obligó la competencia.",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Por eso, si te cuentan que la regalaba, pregunta:",
+      "image_prompt": "Low poly 3D symbolic visual for rasuradora antigua",
+      "visual_tags": [
+        "dinero",
+        "negocios",
+        "rasuradora"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ]
+}

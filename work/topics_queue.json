@@ -3013,6 +3013,26 @@
       "priority": true,
       "added_at": "2026-12-27",
       "attempts": 0
+    },
+    {
+      "id": "nf25c",
+      "topic": "El efecto látigo: por qué un producto desaparece de todas las tiendas",
+      "category": "economia",
+      "angle_hint": "Procter & Gamble lo descubrió con pañales: los bebés gastaban lo mismo y los pedidos enloquecían",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "added_at": "2026-12-28",
+      "attempts": 0
+    },
+    {
+      "id": "nf27c",
+      "topic": "Gillette no empezó regalando la rasuradora: la cobraba carísima",
+      "category": "negocios",
+      "angle_hint": "Investigación de Randal Picker (U. Chicago): 5 dólares durante la patente, 1 dólar al vencer, y gratis con chicles en 1922",
+      "script_type": "factual_verified",
+      "status": "idea",
+      "added_at": "2026-12-28",
+      "attempts": 0
     }
   ]
 }

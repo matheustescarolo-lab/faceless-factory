@@ -1,0 +1,38 @@
+{
+ "mod": "nf27c",
+ "question": {
+  "caption_hook": "🪒 ¿Qué repuesto te sale más caro que el aparato?"
+ },
+ "scenes": [
+  {
+   "scene": "c0"
+  },
+  {
+   "scene": "c1"
+  },
+  {
+   "scene": "c2"
+  },
+  {
+   "scene": "c3"
+  },
+  {
+   "scene": "c4"
+  },
+  {
+   "scene": "c5"
+  },
+  {
+   "scene": "c6"
+  },
+  {
+   "scene": "c7"
+  },
+  {
+   "scene": "c8"
+  },
+  {
+   "scene": "bucle"
+  }
+ ]
+}
