@@ -1297,6 +1297,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-28T00:16:24+00:00",
+      "topic": "En cuántos años se duplica tu dinero: la regla del 72",
+      "title": "¿En cuántos años se duplica tu dinero?",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "wDEG6d8ufNE",
+          "facebook": "1786558042439708",
+          "instagram_pending": "18093660236418963"
+        },
+        "errors": {}
+      }
     }
   ]
 }
