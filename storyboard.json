@@ -1,0 +1,330 @@
+{
+  "topic": "Cómo una bengala engaña a un misil",
+  "topic_id": "cine-bengalas",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "corto",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "Así engaña un caza a un misil",
+  "caption": "✈️ ¿Confiarías tu vida a una bengala?\n\nEl misil no ve el avión: ve su calor 🔥",
+  "hashtags": [
+    "#aviones",
+    "#ciencia",
+    "#comofunciona",
+    "#ingenieria",
+    "#curiosidades"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "neon_midnight_cyan",
+    "name": "Neon Midnight Cyan",
+    "bgTop": "#090D16",
+    "bgBottom": "#111827",
+    "surface": "#111827",
+    "gridColor": "rgba(6,182,212,0.28)",
+    "glowColor": "rgba(139,92,246,0.22)",
+    "cubeColors": [
+      "#06B6D4",
+      "#8B5CF6",
+      "#22D3EE",
+      "#A78BFA"
+    ],
+    "accent": "#8B5CF6",
+    "win": "#06B6D4",
+    "lose": "#F43F5E",
+    "neutral": "#8B5CF6",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#05080f",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#06B6D4",
+    "subtitleBg": "rgba(9,13,22,0.64)",
+    "subtitleStyle": "pill",
+    "transition": "rise"
+  },
+  "facts": [
+    {
+      "claim": "Una bengala señuelo es una contramedida contra misiles que buscan calor",
+      "value": "calor, bengala",
+      "source_url": "https://en.wikipedia.org/wiki/Flare_(countermeasure)"
+    },
+    {
+      "claim": "Suelen ser de magnesio u otro metal que arde igual o más caliente que el escape del motor",
+      "value": "magnesio",
+      "source_url": "https://en.wikipedia.org/wiki/Flare_(countermeasure)"
+    },
+    {
+      "claim": "Se queman por menos de 10 segundos y son más calientes que el escape",
+      "value": "menos de 10 segundos",
+      "source_url": "https://www.globalsecurity.org/military/systems/aircraft/systems/flares.htm"
+    },
+    {
+      "claim": "Tras soltarlas, el avión gira en ángulo cerrado y reduce potencia para bajar su calor",
+      "value": "gira y baja la potencia",
+      "source_url": "https://en.wikipedia.org/wiki/Flare_(countermeasure)"
+    },
+    {
+      "claim": "Los buscadores modernos forman una imagen: un avión y una bengala no se ven igual",
+      "value": "forma",
+      "source_url": "https://migflug.com/afterburner/how-heat-seeking-missile-infrared-seeker-works/"
+    },
+    {
+      "claim": "Las bengalas de magnesio y teflón son cada vez menos efectivas contra misiles modernos",
+      "value": "menos efectivas",
+      "source_url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5834680"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "ENGAÑA AL MISIL",
+      "narration": "Este misil persigue calor, y una bengala lo puede engañar.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.08,
+      "audio_dur": 3.191,
+      "start": 0.0,
+      "duration": 3.307
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "VE CALOR",
+      "narration": "No ve el avión: ve sus motores encendidos.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 3.457,
+      "audio_dur": 2.515,
+      "start": 3.307,
+      "duration": 2.7
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SEGUNDOS",
+      "narration": "El piloto tiene segundos para reaccionar.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 6.157,
+      "audio_dur": 2.104,
+      "start": 6.007,
+      "duration": 2.29
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BENGALAS",
+      "narration": "Suelta las bengalas.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 8.447,
+      "audio_dur": 1.22,
+      "start": 8.297,
+      "duration": 1.405
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MAGNESIO",
+      "narration": "Son de magnesio, y arden más calientes que el escape del avión.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 9.852,
+      "audio_dur": 3.515,
+      "start": 9.702,
+      "duration": 3.701
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "GIRA",
+      "narration": "Mientras caen, el caza gira con todo y baja la potencia.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 13.553,
+      "audio_dur": 3.266,
+      "start": 13.403,
+      "duration": 3.452
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "MUCHOS SOLES",
+      "narration": "Para el misil, de pronto hay muchos soles en el cielo.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 17.005,
+      "audio_dur": 2.771,
+      "start": 16.855,
+      "duration": 2.956
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE EQUIVOCA",
+      "narration": "Y se va tras el equivocado.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 19.961,
+      "audio_dur": 1.384,
+      "start": 19.811,
+      "duration": 1.569
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "VE LA FORMA",
+      "narration": "Pero los misiles modernos ya reconocen la forma del avión.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 21.53,
+      "audio_dur": 2.865,
+      "start": 21.38,
+      "duration": 3.051
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "YA NO BASTA",
+      "narration": "Por eso, una sola bengala ya no basta.",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 24.581,
+      "audio_dur": 2.257,
+      "start": 24.431,
+      "duration": 2.443
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Sobre todo, cuando",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "3D cinematic",
+      "visual_tags": [
+        "avion",
+        "misil",
+        "ciencia"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 27.024,
+      "audio_dur": 1.336,
+      "start": 26.874,
+      "duration": 1.626
+    }
+  ],
+  "tts_engine": "edge-tts",
+  "duration": 28.5
+}

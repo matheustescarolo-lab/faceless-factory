@@ -1,0 +1,586 @@
+{
+  "id": "cine-bengalas",
+  "title": "Así engaña un caza a un misil",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c0"
+      },
+      "start": 0.0,
+      "duration": 3.307,
+      "overlay": [],
+      "frames": 80,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c1"
+      },
+      "start": 3.307,
+      "duration": 2.7,
+      "overlay": [],
+      "frames": 66,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c2"
+      },
+      "start": 6.007,
+      "duration": 2.29,
+      "overlay": [],
+      "frames": 56,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c3"
+      },
+      "start": 8.297,
+      "duration": 1.405,
+      "overlay": [],
+      "frames": 35,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c4"
+      },
+      "start": 9.702,
+      "duration": 3.701,
+      "overlay": [],
+      "frames": 90,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c5"
+      },
+      "start": 13.403,
+      "duration": 3.452,
+      "overlay": [],
+      "frames": 84,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c6"
+      },
+      "start": 16.855,
+      "duration": 2.956,
+      "overlay": [],
+      "frames": 72,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c7"
+      },
+      "start": 19.811,
+      "duration": 1.569,
+      "overlay": [],
+      "frames": 39,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c8"
+      },
+      "start": 21.38,
+      "duration": 3.051,
+      "overlay": [],
+      "frames": 74,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "c9"
+      },
+      "start": 24.431,
+      "duration": 2.443,
+      "overlay": [],
+      "frames": 60,
+      "sfx": "none"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "cine_bengalas",
+        "scene": "bucle"
+      },
+      "start": 26.874,
+      "duration": 1.626,
+      "overlay": [],
+      "frames": 40,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "Este",
+      "start": 0.08,
+      "end": 0.35
+    },
+    {
+      "text": "misil",
+      "start": 0.35,
+      "end": 0.675
+    },
+    {
+      "text": "persigue",
+      "start": 0.675,
+      "end": 1.162
+    },
+    {
+      "text": "calor,",
+      "start": 1.162,
+      "end": 1.54
+    },
+    {
+      "text": "y",
+      "start": 1.54,
+      "end": 1.648
+    },
+    {
+      "text": "una",
+      "start": 1.648,
+      "end": 1.865
+    },
+    {
+      "text": "bengala",
+      "start": 1.865,
+      "end": 2.297
+    },
+    {
+      "text": "lo",
+      "start": 2.297,
+      "end": 2.46
+    },
+    {
+      "text": "puede",
+      "start": 2.46,
+      "end": 2.784
+    },
+    {
+      "text": "engañar.",
+      "start": 2.784,
+      "end": 3.271
+    },
+    {
+      "text": "No",
+      "start": 3.457,
+      "end": 3.632
+    },
+    {
+      "text": "ve",
+      "start": 3.632,
+      "end": 3.808
+    },
+    {
+      "text": "el",
+      "start": 3.808,
+      "end": 3.983
+    },
+    {
+      "text": "avión:",
+      "start": 3.983,
+      "end": 4.393
+    },
+    {
+      "text": "ve",
+      "start": 4.393,
+      "end": 4.568
+    },
+    {
+      "text": "sus",
+      "start": 4.568,
+      "end": 4.802
+    },
+    {
+      "text": "motores",
+      "start": 4.802,
+      "end": 5.27
+    },
+    {
+      "text": "encendidos.",
+      "start": 5.27,
+      "end": 5.972
+    },
+    {
+      "text": "El",
+      "start": 6.157,
+      "end": 6.307
+    },
+    {
+      "text": "piloto",
+      "start": 6.307,
+      "end": 6.658
+    },
+    {
+      "text": "tiene",
+      "start": 6.658,
+      "end": 6.959
+    },
+    {
+      "text": "segundos",
+      "start": 6.959,
+      "end": 7.409
+    },
+    {
+      "text": "para",
+      "start": 7.409,
+      "end": 7.66
+    },
+    {
+      "text": "reaccionar.",
+      "start": 7.66,
+      "end": 8.261
+    },
+    {
+      "text": "Suelta",
+      "start": 8.447,
+      "end": 8.854
+    },
+    {
+      "text": "las",
+      "start": 8.854,
+      "end": 9.086
+    },
+    {
+      "text": "bengalas.",
+      "start": 9.086,
+      "end": 9.667
+    },
+    {
+      "text": "Son",
+      "start": 9.852,
+      "end": 10.072
+    },
+    {
+      "text": "de",
+      "start": 10.072,
+      "end": 10.236
+    },
+    {
+      "text": "magnesio,",
+      "start": 10.236,
+      "end": 10.786
+    },
+    {
+      "text": "y",
+      "start": 10.786,
+      "end": 10.896
+    },
+    {
+      "text": "arden",
+      "start": 10.896,
+      "end": 11.225
+    },
+    {
+      "text": "más",
+      "start": 11.225,
+      "end": 11.445
+    },
+    {
+      "text": "calientes",
+      "start": 11.445,
+      "end": 11.994
+    },
+    {
+      "text": "que",
+      "start": 11.994,
+      "end": 12.214
+    },
+    {
+      "text": "el",
+      "start": 12.214,
+      "end": 12.378
+    },
+    {
+      "text": "escape",
+      "start": 12.378,
+      "end": 12.763
+    },
+    {
+      "text": "del",
+      "start": 12.763,
+      "end": 12.983
+    },
+    {
+      "text": "avión.",
+      "start": 12.983,
+      "end": 13.367
+    },
+    {
+      "text": "Mientras",
+      "start": 13.553,
+      "end": 14.069
+    },
+    {
+      "text": "caen,",
+      "start": 14.069,
+      "end": 14.412
+    },
+    {
+      "text": "el",
+      "start": 14.412,
+      "end": 14.584
+    },
+    {
+      "text": "caza",
+      "start": 14.584,
+      "end": 14.871
+    },
+    {
+      "text": "gira",
+      "start": 14.871,
+      "end": 15.157
+    },
+    {
+      "text": "con",
+      "start": 15.157,
+      "end": 15.387
+    },
+    {
+      "text": "todo",
+      "start": 15.387,
+      "end": 15.673
+    },
+    {
+      "text": "y",
+      "start": 15.673,
+      "end": 15.788
+    },
+    {
+      "text": "baja",
+      "start": 15.788,
+      "end": 16.074
+    },
+    {
+      "text": "la",
+      "start": 16.074,
+      "end": 16.246
+    },
+    {
+      "text": "potencia.",
+      "start": 16.246,
+      "end": 16.819
+    },
+    {
+      "text": "Para",
+      "start": 17.005,
+      "end": 17.257
+    },
+    {
+      "text": "el",
+      "start": 17.257,
+      "end": 17.408
+    },
+    {
+      "text": "misil,",
+      "start": 17.408,
+      "end": 17.761
+    },
+    {
+      "text": "de",
+      "start": 17.761,
+      "end": 17.912
+    },
+    {
+      "text": "pronto",
+      "start": 17.912,
+      "end": 18.265
+    },
+    {
+      "text": "hay",
+      "start": 18.265,
+      "end": 18.466
+    },
+    {
+      "text": "muchos",
+      "start": 18.466,
+      "end": 18.819
+    },
+    {
+      "text": "soles",
+      "start": 18.819,
+      "end": 19.121
+    },
+    {
+      "text": "en",
+      "start": 19.121,
+      "end": 19.272
+    },
+    {
+      "text": "el",
+      "start": 19.272,
+      "end": 19.423
+    },
+    {
+      "text": "cielo.",
+      "start": 19.423,
+      "end": 19.776
+    },
+    {
+      "text": "Y",
+      "start": 19.961,
+      "end": 20.06
+    },
+    {
+      "text": "se",
+      "start": 20.06,
+      "end": 20.208
+    },
+    {
+      "text": "va",
+      "start": 20.208,
+      "end": 20.356
+    },
+    {
+      "text": "tras",
+      "start": 20.356,
+      "end": 20.604
+    },
+    {
+      "text": "el",
+      "start": 20.604,
+      "end": 20.752
+    },
+    {
+      "text": "equivocado.",
+      "start": 20.752,
+      "end": 21.345
+    },
+    {
+      "text": "Pero",
+      "start": 21.53,
+      "end": 21.773
+    },
+    {
+      "text": "los",
+      "start": 21.773,
+      "end": 21.967
+    },
+    {
+      "text": "misiles",
+      "start": 21.967,
+      "end": 22.356
+    },
+    {
+      "text": "modernos",
+      "start": 22.356,
+      "end": 22.793
+    },
+    {
+      "text": "ya",
+      "start": 22.793,
+      "end": 22.938
+    },
+    {
+      "text": "reconocen",
+      "start": 22.938,
+      "end": 23.424
+    },
+    {
+      "text": "la",
+      "start": 23.424,
+      "end": 23.569
+    },
+    {
+      "text": "forma",
+      "start": 23.569,
+      "end": 23.861
+    },
+    {
+      "text": "del",
+      "start": 23.861,
+      "end": 24.055
+    },
+    {
+      "text": "avión.",
+      "start": 24.055,
+      "end": 24.395
+    },
+    {
+      "text": "Por",
+      "start": 24.581,
+      "end": 24.812
+    },
+    {
+      "text": "eso,",
+      "start": 24.812,
+      "end": 25.102
+    },
+    {
+      "text": "una",
+      "start": 25.102,
+      "end": 25.333
+    },
+    {
+      "text": "sola",
+      "start": 25.333,
+      "end": 25.623
+    },
+    {
+      "text": "bengala",
+      "start": 25.623,
+      "end": 26.086
+    },
+    {
+      "text": "ya",
+      "start": 26.086,
+      "end": 26.259
+    },
+    {
+      "text": "no",
+      "start": 26.259,
+      "end": 26.433
+    },
+    {
+      "text": "basta.",
+      "start": 26.433,
+      "end": 26.838
+    },
+    {
+      "text": "Sobre",
+      "start": 27.024,
+      "end": 27.446
+    },
+    {
+      "text": "todo,",
+      "start": 27.446,
+      "end": 27.868
+    },
+    {
+      "text": "cuando",
+      "start": 27.868,
+      "end": 28.36
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
