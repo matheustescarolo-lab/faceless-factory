@@ -175,7 +175,7 @@ Reglas: 1,450-1,700 palabras en total (8.5 a 10 minutos narrados; ni una mas). C
 al inicio. Si es hipotetico, dilo claramente ("probablemente", "segun historiadores"). Sin contenido grafico ni odio.
 Devuelve SOLO JSON:
 {{"title": "titulo de YouTube (max 70 caracteres, curiosidad, sin clickbait falso)",
-"thumbnail_text": "2 a 4 palabras para la miniatura", "thumbnail_prompt": "escena visual EN INGLES para la miniatura",
+"thumbnail_text": "2 a 4 palabras para la miniatura", "thumbnail_prompt": "escena visual EN INGLES para la miniatura: UN objeto o momento impactante del tema, grande y nitido en el tercio DERECHO, con el lado izquierdo mas oscuro y despejado (ahi va el texto)",
 "topic_en": "tema y lugar principal EN INGLES en 3-6 palabras (ej. 'Iceland 2008 banking collapse')",
 "description": "2 parrafos para la descripcion", "tags": ["10 etiquetas"],
 "cold_open": ["frase", "frase", "frase"],
@@ -984,7 +984,8 @@ def fill_missing(names: list[str], n: int, need_n: int, item: dict, script: dict
 def illustrate(scenes: list[dict], script: dict, item: dict | None = None) -> None:
     (JOB / "img").mkdir(parents=True, exist_ok=True)
     n = 0
-    jobs = [("thumb", script.get("thumbnail_prompt") or scenes[0]["narration"])]
+    jobs = [("thumb", (script.get("thumbnail_prompt") or scenes[0]["narration"])
+             + ", main subject large and sharp on the right third of the frame, darker empty left side, high contrast")]
     jobs += [(f"s{i:03d}", s["visual"]["params"].get("prompt") or s["narration"]) for i, s in enumerate(scenes)
              if s["visual"]["template"] == "L_illustration"]
     for name, prompt in (jobs[:MAX_IMAGES + 1] if MAX_IMAGES > 0 else []):
