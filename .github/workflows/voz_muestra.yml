@@ -18,12 +18,16 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install -q -U edge-tts
       - run: |
-          mkdir /tmp/m && python - <<'PY'
+          mkdir /tmp/m && timeout 400 python - <<'PY'
           import asyncio, json, os, edge_tts
           sg=lambda x:f"{int(x):+d}"
+          SEM=asyncio.Semaphore(5)
           async def one(v,n,k,s,base):
-              for q in range(4):
+              for q in range(5):
                   try:
+                      async with SEM: return await asyncio.wait_for(una(v,n,k,s,base),25)
+                  except Exception as e: print(v,k,type(e).__name__,str(e)[:90],flush=True); await asyncio.sleep(2*q+1)
+          async def una(v,n,k,s,base):
                       W=[];o=open(f"/tmp/m/{n}__{v}__{k:02d}.mp3","wb")
                       kw=dict(rate=sg(base+s["r"])+"%",pitch=sg(s["p"])+"Hz",volume=sg(s["v"])+"%")
                       try: c=edge_tts.Communicate(s["t"],v,boundary="WordBoundary",**kw)
@@ -32,14 +36,12 @@ jobs:
                           if x["type"]=="audio": o.write(x["data"])
                           elif x["type"]=="WordBoundary": W.append([x["text"],x["offset"]/1e7,(x["offset"]+x["duration"])/1e7])
                       o.close(); return W
-                  except Exception as e: print(v,k,e); await asyncio.sleep(2*q+1)
           async def main():
               for v in os.environ["VOICES"].split():
                   for n in os.environ["TEXT"].split():
-                      S=json.load(open(f"work/voz/{n}.json"));b=int(os.environ["RATE"]);R=[]
-                      for k,s in enumerate(S): R.append(await one(v,n,k,s,b))
+                      S=json.load(open(f"work/voz/{n}.json"));b=int(os.environ["RATE"]);R=await asyncio.gather(*[one(v,n,k,s,b) for k,s in enumerate(S)]);print(v,n,sum(x is not None for x in R),len(S),flush=True)
                       json.dump(R,open(f"/tmp/m/{n}__{v}.json","w"),ensure_ascii=False)
-              V=await edge_tts.list_voices();print([x["ShortName"] for x in V if "Multilingual" in x["ShortName"] or x["Locale"] in("es-MX","es-CO","es-US","es-AR")])
+              V=await asyncio.wait_for(edge_tts.list_voices(),20);print([x["ShortName"] for x in V if "Multilingual" in x["ShortName"] or x["Locale"] in("es-MX","es-CO","es-US","es-AR")])
           asyncio.run(main())
           PY
           cd /tmp/m && ls | wc -l && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"
