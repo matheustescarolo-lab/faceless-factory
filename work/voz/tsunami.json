@@ -1,0 +1,186 @@
+[
+{
+"e": 0,
+"t": "¿Qué tan rápido corre un tsunami?",
+"r": 2,
+"p": 8,
+"v": 0,
+"g": 0.5
+},
+{
+"e": 0,
+"t": "Como un avión.",
+"r": -10,
+"p": -8,
+"v": 6,
+"g": 0.55
+},
+{
+"e": 1,
+"t": "En mar profundo,",
+"r": 4,
+"p": 2,
+"v": 0,
+"g": 0.12
+},
+{
+"e": 1,
+"t": "pasa de los ochocientos kilómetros por hora.",
+"r": -4,
+"p": 4,
+"v": 4,
+"g": 0.5
+},
+{
+"e": 2,
+"t": "Y si vas en un barco...",
+"r": 3,
+"p": 6,
+"v": 0,
+"g": 0.42
+},
+{
+"e": 2,
+"t": "casi ni lo notas.",
+"r": -9,
+"p": -8,
+"v": -6,
+"g": 0.55
+},
+{
+"e": 3,
+"t": "Porque ahí, casi nunca mide más de un metro.",
+"r": 4,
+"p": 0,
+"v": 0,
+"g": 0.48
+},
+{
+"e": 4,
+"t": "Mientras más hondo es el mar,",
+"r": 2,
+"p": 7,
+"v": 0,
+"g": 0.14
+},
+{
+"e": 4,
+"t": "más rápido corre.",
+"r": -3,
+"p": -4,
+"v": 4,
+"g": 0.5
+},
+{
+"e": 5,
+"t": "Pero al llegar a la costa,",
+"r": 0,
+"p": 5,
+"v": 0,
+"g": 0.22
+},
+{
+"e": 5,
+"t": "frena.",
+"r": -14,
+"p": -8,
+"v": 4,
+"g": 0.4
+},
+{
+"e": 5,
+"t": "A unos cincuenta kilómetros por hora.",
+"r": 2,
+"p": -2,
+"v": 0,
+"g": 0.55
+},
+{
+"e": 6,
+"t": "Y ahí está el problema.",
+"r": -6,
+"p": -6,
+"v": 2,
+"g": 0.55
+},
+{
+"e": 6,
+"t": "Atrás sigue llegando agua,",
+"r": 6,
+"p": 6,
+"v": 2,
+"g": 0.18
+},
+{
+"e": 6,
+"t": "y la ola... crece.",
+"r": -10,
+"p": 2,
+"v": 6,
+"g": 0.62
+},
+{
+"e": 7,
+"t": "Casi todos miden menos de tres metros.",
+"r": 4,
+"p": 2,
+"v": 0,
+"g": 0.55
+},
+{
+"e": 11,
+"t": "Los peores...",
+"r": -10,
+"p": -4,
+"v": 4,
+"g": 0.45
+},
+{
+"e": 11,
+"t": "más de treinta.",
+"r": -14,
+"p": -12,
+"v": 10,
+"g": 0.75
+},
+{
+"e": 8,
+"t": "A veces, antes de llegar,",
+"r": 0,
+"p": 4,
+"v": -4,
+"g": 0.2
+},
+{
+"e": 8,
+"t": "el mar se retira.",
+"r": -10,
+"p": -6,
+"v": -4,
+"g": 0.62
+},
+{
+"e": 9,
+"t": "Si lo ves, no te quedes mirando.",
+"r": 7,
+"p": 8,
+"v": 6,
+"g": 0.38
+},
+{
+"e": 9,
+"t": "Sube a un lugar alto.",
+"r": -5,
+"p": -3,
+"v": 8,
+"g": 0.6
+},
+{
+"e": 10,
+"t": "Y no: no le ganas corriendo.",
+"r": 0,
+"p": 0,
+"v": 2,
+"g": 0.42
+}
+]

@@ -1,0 +1,146 @@
+[
+{
+"e": 0,
+"t": "¿Cómo engañas a un misil?",
+"r": 0,
+"p": 8,
+"v": 0,
+"g": 0.5
+},
+{
+"e": 0,
+"t": "Con fuego.",
+"r": -14,
+"p": -10,
+"v": 8,
+"g": 0.6
+},
+{
+"e": 1,
+"t": "El misil no ve el avión.",
+"r": 4,
+"p": 5,
+"v": 0,
+"g": 0.42
+},
+{
+"e": 1,
+"t": "Ve su calor.",
+"r": -10,
+"p": -8,
+"v": 4,
+"g": 0.55
+},
+{
+"e": 2,
+"t": "El piloto tiene segundos.",
+"r": 4,
+"p": 6,
+"v": 4,
+"g": 0.6
+},
+{
+"e": 3,
+"t": "Suelta las bengalas.",
+"r": -6,
+"p": -4,
+"v": 8,
+"g": 0.55
+},
+{
+"e": 4,
+"t": "Son de magnesio,",
+"r": 0,
+"p": 4,
+"v": 0,
+"g": 0.22
+},
+{
+"e": 4,
+"t": "y arden más calientes que el escape del avión.",
+"r": 2,
+"p": -2,
+"v": 2,
+"g": 0.52
+},
+{
+"e": 5,
+"t": "Mientras caen, el caza gira con todo,",
+"r": 7,
+"p": 7,
+"v": 4,
+"g": 0.18
+},
+{
+"e": 5,
+"t": "y baja la potencia.",
+"r": -7,
+"p": -6,
+"v": -2,
+"g": 0.55
+},
+{
+"e": 6,
+"t": "Y de pronto, el misil ve muchos soles en el cielo.",
+"r": 0,
+"p": 4,
+"v": 0,
+"g": 0.55
+},
+{
+"e": 7,
+"t": "¿Cuál es el avión?",
+"r": 2,
+"p": 10,
+"v": 0,
+"g": 0.55
+},
+{
+"e": 7,
+"t": "Se equivoca.",
+"r": -12,
+"p": -10,
+"v": 6,
+"g": 0.85
+},
+{
+"e": 8,
+"t": "Pero ojo:",
+"r": -4,
+"p": 4,
+"v": 4,
+"g": 0.35
+},
+{
+"e": 8,
+"t": "los misiles modernos ya reconocen la forma.",
+"r": 3,
+"p": -1,
+"v": 0,
+"g": 0.55
+},
+{
+"e": 9,
+"t": "Así que una sola bengala...",
+"r": 0,
+"p": 5,
+"v": 0,
+"g": 0.42
+},
+{
+"e": 9,
+"t": "ya no basta.",
+"r": -12,
+"p": -9,
+"v": 4,
+"g": 0.6
+},
+{
+"e": 10,
+"t": "Entonces, dime...",
+"r": -4,
+"p": 4,
+"v": -2,
+"g": 0.4
+}
+]

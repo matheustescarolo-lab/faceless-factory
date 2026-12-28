@@ -1,29 +1,45 @@
 name: voz-muestra
-# Muestras de voz para que Matheus escuche antes de cambiarla. No toca la voz oficial ni publica: deja MP3 en la rama voz-muestra-<corrida>.
+# Voz DIRIGIDA frase por frase (velocidad, tono, volumen por fragmento). Solo muestras, no publica ni cambia la voz oficial.
 on:
   workflow_dispatch:
     inputs:
       voices: {description: "voces separadas por espacio", required: true}
-      text: {description: "texto", required: true}
-      rate: {description: "velocidad", required: false, default: "+4%"}
+      text: {description: "archivos de work/voz", required: true}
+      rate: {description: "velocidad base %", required: false, default: "0"}
 permissions: {contents: write}
 jobs:
   voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env: {VOICES: "${{ inputs.voices }}", TEXT: "${{ inputs.text }}", RATE: "${{ inputs.rate }}", PYTHONIOENCODING: utf-8}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: {python-version: "3.12", cache: pip}
-      - run: sudo apt-get update -q -y && sudo apt-get install -y -q --no-install-recommends ffmpeg && pip install -q -r requirements.txt
+        with: {python-version: "3.12"}
+      - run: pip install -q -U edge-tts
       - run: |
-          mkdir /tmp/m && cd pipeline && python - <<'PY'
-          import importlib, os, sys, subprocess
-          from pathlib import Path
-          sys.path.insert(0, "."); T = importlib.import_module("3_tts_subs")
-          for v in os.environ["VOICES"].split():
-              os.environ["EDGE_TTS_VOICE"] = v; p = Path(f"/tmp/m/{v}.mp3"); T.tts_edge(T.tts_text(os.environ["TEXT"]), p, os.environ["RATE"])
-              d = T.to_pcm(p); w = Path(f"/tmp/m/{v}.wav"); T.write_wav(w, d); T.voice_fx(w); print(v, round(len(d) / T.SR, 2), "s"); p.unlink()
+          mkdir /tmp/m && python - <<'PY'
+          import asyncio, json, os, edge_tts
+          sg=lambda x:f"{int(x):+d}"
+          async def one(v,n,k,s,base):
+              for q in range(4):
+                  try:
+                      W=[];o=open(f"/tmp/m/{n}__{v}__{k:02d}.mp3","wb")
+                      kw=dict(rate=sg(base+s["r"])+"%",pitch=sg(s["p"])+"Hz",volume=sg(s["v"])+"%")
+                      try: c=edge_tts.Communicate(s["t"],v,boundary="WordBoundary",**kw)
+                      except TypeError: c=edge_tts.Communicate(s["t"],v,**kw)
+                      async for x in c.stream():
+                          if x["type"]=="audio": o.write(x["data"])
+                          elif x["type"]=="WordBoundary": W.append([x["text"],x["offset"]/1e7,(x["offset"]+x["duration"])/1e7])
+                      o.close(); return W
+                  except Exception as e: print(v,k,e); await asyncio.sleep(2*q+1)
+          async def main():
+              for v in os.environ["VOICES"].split():
+                  for n in os.environ["TEXT"].split():
+                      S=json.load(open(f"work/voz/{n}.json"));b=int(os.environ["RATE"]);R=[]
+                      for k,s in enumerate(S): R.append(await one(v,n,k,s,b))
+                      json.dump(R,open(f"/tmp/m/{n}__{v}.json","w"),ensure_ascii=False)
+              V=await edge_tts.list_voices();print([x["ShortName"] for x in V if "Multilingual" in x["ShortName"] or x["Locale"] in("es-MX","es-CO","es-US","es-AR")])
+          asyncio.run(main())
           PY
-          cd /tmp/m && ls -la && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"
+          cd /tmp/m && ls | wc -l && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"
