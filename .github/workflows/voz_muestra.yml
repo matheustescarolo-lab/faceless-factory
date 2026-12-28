@@ -1,47 +1,52 @@
 name: voz-muestra
-# Voz DIRIGIDA frase por frase (velocidad, tono, volumen por fragmento). Solo muestras, no publica ni cambia la voz oficial.
+# Tomas completas para que Matheus escuche. Solo muestras: no publica ni cambia la voz oficial.
 on:
   workflow_dispatch:
     inputs:
-      voices: {description: "voces separadas por espacio", required: true}
-      text: {description: "archivos de work/voz", required: true}
-      rate: {description: "velocidad base %", required: false, default: "0"}
+      voices: {description: "voces Gemini", required: true}
+      text: {description: "archivo toma_*.json de work/voz", required: true}
+      rate: {description: "velocidad de las voces edge", required: false, default: "+8%"}
 permissions: {contents: write}
 jobs:
   voz:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    env: {VOICES: "${{ inputs.voices }}", TEXT: "${{ inputs.text }}", RATE: "${{ inputs.rate }}", PYTHONIOENCODING: utf-8}
+    timeout-minutes: 20
+    env: {VOICES: "${{ inputs.voices }}", TEXT: "${{ inputs.text }}", RATE: "${{ inputs.rate }}", GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}", PYTHONIOENCODING: utf-8}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q -U edge-tts
+      - run: pip install -q -U edge-tts google-genai
       - run: |
-          mkdir /tmp/m && timeout 400 python - <<'PY'
-          import asyncio, json, os, edge_tts
-          sg=lambda x:f"{int(x):+d}"
-          SEM=asyncio.Semaphore(5)
-          async def one(v,n,k,s,base):
-              for q in range(5):
-                  try:
-                      async with SEM: return await asyncio.wait_for(una(v,n,k,s,base),25)
-                  except Exception as e: print(v,k,type(e).__name__,str(e)[:90],flush=True); await asyncio.sleep(2*q+1)
-          async def una(v,n,k,s,base):
-                      W=[];o=open(f"/tmp/m/{n}__{v}__{k:02d}.mp3","wb")
-                      kw=dict(rate=sg(base+s["r"])+"%",pitch=sg(s["p"])+"Hz",volume=sg(s["v"])+"%")
-                      try: c=edge_tts.Communicate(s["t"],v,boundary="WordBoundary",**kw)
-                      except TypeError: c=edge_tts.Communicate(s["t"],v,**kw)
-                      async for x in c.stream():
-                          if x["type"]=="audio": o.write(x["data"])
-                          elif x["type"]=="WordBoundary": W.append([x["text"],x["offset"]/1e7,(x["offset"]+x["duration"])/1e7])
-                      o.close(); return W
-          async def main():
-              for v in os.environ["VOICES"].split():
-                  for n in os.environ["TEXT"].split():
-                      S=json.load(open(f"work/voz/{n}.json"));b=int(os.environ["RATE"]);R=await asyncio.gather(*[one(v,n,k,s,b) for k,s in enumerate(S)]);print(v,n,sum(x is not None for x in R),len(S),flush=True)
-                      json.dump(R,open(f"/tmp/m/{n}__{v}.json","w"),ensure_ascii=False)
-              V=await asyncio.wait_for(edge_tts.list_voices(),20);print([x["ShortName"] for x in V if "Multilingual" in x["ShortName"] or x["Locale"] in("es-MX","es-CO","es-US","es-AR")])
-          asyncio.run(main())
+          mkdir /tmp/m && timeout 900 python - <<'PY'
+          import asyncio, json, os, re, time, wave, edge_tts
+          from google import genai
+          from google.genai import types
+          D=json.load(open(f"work/voz/{os.environ['TEXT']}.json"))
+          async def ed(v,k,l):
+              for q in range(4):
+                  try: await asyncio.wait_for(edge_tts.Communicate(l,v,rate=os.environ["RATE"]).save(f"/tmp/m/{v}__{k:02d}.mp3"),25);return
+                  except Exception as e: print(v,k,type(e).__name__,flush=True);await asyncio.sleep(2)
+          async def al():
+              for v in ("es-MX-JorgeNeural","es-MX-DaliaNeural"):
+                  for k,l in enumerate(D["lineas"]): await ed(v,k,l)
+          asyncio.run(al())
+          c=genai.Client(api_key=os.environ["GEMINI_API_KEY"],http_options=types.HttpOptions(timeout=120000))
+          M=[m.name.removeprefix("models/") for m in c.models.list() if "tts" in m.name];print("modelos",M,flush=True)
+          M.sort(key=lambda n:(float((re.findall(r"gemini-(\d+(?:\.\d+)?)",n) or ["0"])[0]),"pro" in n,"lite" not in n),reverse=True);mal=set()
+          for v in os.environ["VOICES"].split():
+              ok=False
+              for n in M:
+                  if n in mal or ok: continue
+                  for q in range(2):
+                      try:
+                          r=c.models.generate_content(model=n,contents=D["estilo"]+"\n\n"+"\n\n".join(D["lineas"]),config=types.GenerateContentConfig(response_modalities=["AUDIO"],speech_config=types.SpeechConfig(language_code="es-MX",voice_config=types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=v)))))
+                          b=r.candidates[0].content.parts[0].inline_data;sr=int((re.findall(r"rate=(\d+)",b.mime_type or "") or ["24000"])[0])
+                          w=wave.open(f"/tmp/m/G_{v}.wav","wb");w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes(b.data);w.close();print(v,n,round(len(b.data)/2/sr,1),"s",flush=True);ok=True;break
+                      except Exception as e:
+                          s=str(e);print(v,n,s[:230].replace("\n"," "),flush=True)
+                          if "429" in s or "404" in s: mal.add(n);break
+                          time.sleep(8)
+              time.sleep(7)
           PY
-          cd /tmp/m && ls | wc -l && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"
+          cd /tmp/m && ls && git init -q && git checkout -q -b b && git add . && git -c user.name=faceless-bot -c user.email=faceless-bot@users.noreply.github.com commit -qm muestras && git push -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "HEAD:refs/heads/voz-muestra-${{ github.run_id }}"
