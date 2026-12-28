@@ -1329,6 +1329,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-28T16:17:50+00:00",
+      "topic": "El efecto látigo: por qué un producto desaparece de todas las tiendas",
+      "title": "¿Por qué desaparece un producto de todas las tiendas?",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "Dgyo8C-rtUo",
+          "facebook": "996074886701680",
+          "instagram": "18182525677454155"
+        },
+        "errors": {}
+      }
     }
   ]
 }

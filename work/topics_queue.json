@@ -3022,11 +3022,16 @@
       "category": "economia",
       "angle_hint": "Procter & Gamble lo descubrió con pañales: los bebés gastaban lo mismo y los pedidos enloquecían",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-12-28",
       "attempts": 1,
       "rendering_at": "2026-12-28T16:08:17+00:00",
-      "render_job": "final-nf25c-211221-r52292365150-1"
+      "render_job": "final-nf25c-211221-r52292365150-1",
+      "finished_at": "2026-12-28T16:17:50+00:00",
+      "error": null,
+      "title": "¿Por qué desaparece un producto de todas las tiendas?",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "nf27c",
