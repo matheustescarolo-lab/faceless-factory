@@ -911,9 +911,10 @@
       "script_type": "factual_verified",
       "topic": "El efecto látigo: cómo un pequeño cambio dispara la escasez global",
       "angle_hint": "Modelado por Jay Forrester (MIT, 1958), bautizado por P&G con pañales Pampers y formalizado por Hau Lee en 1997",
-      "status": "pending",
+      "status": "rejected",
       "attempts": 0,
-      "created_at": "2026-11-27T20:19:19+00:00"
+      "created_at": "2026-11-27T20:19:19+00:00",
+      "reason": "sale la version corta nf25c"
     },
     {
       "id": "cr16",
@@ -3020,7 +3021,7 @@
       "category": "economia",
       "angle_hint": "Procter & Gamble lo descubrió con pañales: los bebés gastaban lo mismo y los pedidos enloquecían",
       "script_type": "factual_verified",
-      "status": "idea",
+      "status": "pending",
       "added_at": "2026-12-28",
       "attempts": 0
     },
