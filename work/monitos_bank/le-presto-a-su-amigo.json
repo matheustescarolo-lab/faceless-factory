@@ -1,0 +1,609 @@
+{
+ "id": "le-presto-a-su-amigo",
+ "tema": "dinero",
+ "forma": "un error comun y su solucion",
+ "idea": "Le presta dinero a su mejor amigo sin acordar nada; el amigo se esconde de el, hasta que hablan, hacen un trato de pagos chiquitos y salvan la amistad.",
+ "title": "Le prestó dinero a su mejor amigo",
+ "caption": "No perdió al amigo por el dinero, sino por no hablarlo. ¿Tú le prestas a tus amigos?",
+ "hashtags": [
+  "#dinero",
+  "#amistad",
+  "#deudas",
+  "#decisiones",
+  "#monitos"
+ ],
+ "order": 11,
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Su mejor amigo le pidió *dinero*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.65,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "wave"
+       },
+       {
+        "at": 0.5,
+        "act": "think"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "face": "left"
+     },
+     {
+      "id": "b",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.38
+       },
+       {
+        "at": 0.55,
+        "act": "kneel"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Se lo dio *sin* poner fecha",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.65,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "give"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "money",
+      "face": "left"
+     },
+     {
+      "id": "b",
+      "x": 0.35,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       },
+       {
+        "at": 0.4,
+        "act": "jump"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Pasó un mes, y *nada*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.45
+       },
+       {
+        "at": 0.5,
+        "act": "think"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "calendar"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Le escribió y no *contestó*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "phone"
+       },
+       {
+        "at": 0.55,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Un día lo vio de *compras*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.15,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.35
+       },
+       {
+        "at": 0.5,
+        "act": "look_up"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.72,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "dance"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue",
+      "hold": "bag"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Y el amigo salió *corriendo*",
+    "fx": "dust",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.5,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run",
+        "to": 0.92
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue"
+     },
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "wave"
+       },
+       {
+        "at": 0.5,
+        "act": "shrug"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "rain",
+    "mood": "low",
+    "camera": "static",
+    "text": "Perdió el dinero y al *amigo*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired",
+        "to": 0.5
+       },
+       {
+        "at": 0.65,
+        "act": "kneel"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "rain",
+    "mood": "low",
+    "camera": "static",
+    "text": "Hasta que el amigo *volvió*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.1,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.4
+       },
+       {
+        "at": 0.6,
+        "act": "sad"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue",
+      "chain": "DEUDA"
+     },
+     {
+      "id": "a",
+      "x": 0.72,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "sad"
+       },
+       {
+        "at": 0.6,
+        "act": "look_up"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "face": "left"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Le daba *pena* no poder pagar",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.35,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "stress"
+       },
+       {
+        "at": 0.5,
+        "act": "shrug"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue",
+      "chain": "DEUDA"
+     },
+     {
+      "id": "a",
+      "x": 0.7,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "think"
+       },
+       {
+        "at": 0.6,
+        "act": "wave"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "face": "left"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "mug-hot",
+       "x": 0.12,
+       "size": 0.9,
+       "layer": "back",
+       "color": "orange"
+      },
+      {
+       "icon": "utensils",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back",
+       "color": "white"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 5.0,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Hicieron un *trato*: poquito cada semana",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.25,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "give"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue",
+      "hold": "coins",
+      "chain": "DEUDA"
+     },
+     {
+      "id": "a",
+      "x": 0.52,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "point"
+       },
+       {
+        "at": 0.5,
+        "act": "count"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "face": "left"
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.82,
+      "size": 0.9
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "mug-hot",
+       "x": 0.12,
+       "size": 0.9,
+       "layer": "back",
+       "color": "orange"
+      },
+      {
+       "icon": "utensils",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back",
+       "color": "white"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Y semana a semana *cumplió*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.35
+       },
+       {
+        "at": 0.45,
+        "act": "give"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue",
+      "hold": "coins"
+     },
+     {
+      "id": "a",
+      "x": 0.6,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "celebrate"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "face": "left"
+     }
+    ],
+    "props": [
+     {
+      "kind": "coins",
+      "x": 0.85,
+      "size": 1.0,
+      "count": 1.3
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "mug-hot",
+       "x": 0.12,
+       "size": 0.9,
+       "layer": "back",
+       "color": "orange"
+      },
+      {
+       "icon": "utensils",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back",
+       "color": "white"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.9,
+   "params": {
+    "scene": "city",
+    "mood": "high",
+    "camera": "static",
+    "text": "Pagó todo y siguieron *amigos*",
+    "fx": "confetti",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.65,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "jump"
+       },
+       {
+        "at": 0.4,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "face": "left"
+     },
+     {
+      "id": "b",
+      "x": 0.32,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "celebrate"
+       },
+       {
+        "at": 0.5,
+        "act": "dance"
+       }
+      ],
+      "label": "AMIGO",
+      "color": "blue"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.2,
+   "params": {
+    "text": "Habla del dinero *antes* de prestarlo",
+    "sub": "Cuentas claras, amistades largas",
+    "act": "idle"
+   }
+  }
+ ]
+}

@@ -1,0 +1,522 @@
+{
+ "id": "todo-en-oferta",
+ "tema": "consumo y deudas",
+ "forma": "la trampa (parece buena idea y no lo es)",
+ "idea": "Compra todo lo que ve en oferta y cree que ahorra, hasta que va por su dinero y ya no hay; aprende a preguntarse si lo necesita.",
+ "title": "Compraba todo en oferta y se quedó sin dinero",
+ "caption": "Una oferta de algo que no necesitas no es ahorro. ¿Qué compraste y nunca usaste?",
+ "hashtags": [
+  "#dinero",
+  "#consumo",
+  "#ofertas",
+  "#mentalidad",
+  "#monitos"
+ ],
+ "order": 10,
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Vio un letrero: *oferta*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.5
+       },
+       {
+        "at": 0.6,
+        "act": "point"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "store",
+       "x": 0.86,
+       "size": 1.25,
+       "layer": "back"
+      },
+      {
+       "icon": "percent",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Compró *dos*, por si acaso",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.5,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "jump"
+       },
+       {
+        "at": 0.45,
+        "act": "walk",
+        "to": 0.25
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "bag"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "store",
+       "x": 0.86,
+       "size": 1.25,
+       "layer": "back"
+      },
+      {
+       "icon": "percent",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "build",
+    "camera": "static",
+    "text": "Y otra bolsa, y *otra* más",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.15,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.55
+       },
+       {
+        "at": 0.7,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "bag"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "low",
+    "camera": "static",
+    "text": "En su cuarto ya no *cabía* nada",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired",
+        "to": 0.5
+       },
+       {
+        "at": 0.6,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "box"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Y ni *abrió* las cajas",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       },
+       {
+        "at": 0.4,
+        "act": "walk",
+        "to": 0.8
+       },
+       {
+        "at": 0.72,
+        "act": "sleep"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Pero vio otra *oferta*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.15,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "push",
+        "to": 0.55
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "cart",
+      "bubble": "gift"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "store",
+       "x": 0.86,
+       "size": 1.25,
+       "layer": "back"
+      },
+      {
+       "icon": "percent",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Un día fue por su *dinero*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.15,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.45
+       },
+       {
+        "at": 0.6,
+        "act": "point"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Y ya no quedaba *nada*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "stress"
+       },
+       {
+        "at": 0.55,
+        "act": "kneel"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [
+     {
+      "kind": "piggy",
+      "x": 0.72,
+      "size": 1.1,
+      "dir": "down"
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Volvió a ver una *oferta*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.48
+       },
+       {
+        "at": 0.55,
+        "act": "point"
+       },
+       {
+        "at": 0.8,
+        "act": "think"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "store",
+       "x": 0.86,
+       "size": 1.25,
+       "layer": "back"
+      },
+      {
+       "icon": "percent",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Y se preguntó: ¿lo *necesito*?",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.48,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "think"
+       },
+       {
+        "at": 0.6,
+        "act": "shrug"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "question"
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.2,
+      "size": 0.9
+     }
+    ],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "store",
+       "x": 0.86,
+       "size": 1.25,
+       "layer": "back"
+      },
+      {
+       "icon": "percent",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "build",
+    "camera": "static",
+    "text": "Esta vez *siguió* de largo",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.8
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.9,
+   "params": {
+    "scene": "bank",
+    "mood": "high",
+    "camera": "static",
+    "text": "Y su dinero empezó a *crecer*",
+    "fx": "confetti",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.28,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "celebrate"
+       },
+       {
+        "at": 0.5,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [
+     {
+      "kind": "coins",
+      "x": 0.72,
+      "size": 1.2,
+      "count": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.2,
+   "params": {
+    "text": "Una oferta no es *ahorro*",
+    "sub": "Si no lo necesitas, sale caro",
+    "act": "idle"
+   }
+  }
+ ]
+}
