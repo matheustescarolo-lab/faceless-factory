@@ -458,6 +458,47 @@
         "bpm": 104,
         "mel": 192480
       }
+    },
+    {
+      "id": "le-dio-pena-preguntar",
+      "idea": "En su primer trabajo no entiende nada y le da pena preguntar; cuando por fin pregunta aprende, sube, y luego ayuda al que llega nuevo.",
+      "tema": "trabajo y carrera",
+      "forma": "antes y despues",
+      "added": "2026-12-29",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-29T02:59:37+00:00",
+      "upload": {
+        "published": {
+          "youtube": "yzurwhP8xbs",
+          "facebook": "1156571917357611",
+          "instagram": "18135387214884832"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "lofi",
+        "esc": "dorico",
+        "prog": [
+          0,
+          3,
+          0,
+          6
+        ],
+        "pat": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1
+        ],
+        "root": 58,
+        "bpm": 85,
+        "mel": 900521
+      }
     }
   ]
 }

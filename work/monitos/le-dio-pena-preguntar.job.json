@@ -1,0 +1,588 @@
+{
+  "id": "le-dio-pena-preguntar",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Su primer día no entendía *nada*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.12,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.36
+              },
+              {
+                "at": 0.45,
+                "act": "type",
+                "to": 0.36
+              },
+              {
+                "at": 0.75,
+                "act": "stress"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Pero le dio *pena* preguntar",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.36,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "think"
+              }
+            ],
+            "bubble": "question"
+          },
+          {
+            "id": "b",
+            "label": "EXPERTA",
+            "x": 0.85,
+            "color": "purple",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.68
+              },
+              {
+                "at": 0.5,
+                "act": "read"
+              }
+            ],
+            "hold": "book"
+          }
+        ],
+        "props": []
+      },
+      "start": 4.8,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Lo hizo mal y se quedó hasta *tarde*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.3,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "stress"
+              },
+              {
+                "at": 0.45,
+                "act": "read"
+              }
+            ],
+            "hold": "book"
+          }
+        ],
+        "props": [
+          {
+            "kind": "hourglass",
+            "x": 0.62,
+            "size": 1.0,
+            "at": 0,
+            "count": 1.0
+          }
+        ],
+        "set": {
+          "look": "night",
+          "objects": [
+            {
+              "icon": "desktop",
+              "x": 0.85,
+              "size": 1.1,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.13,
+              "size": 0.9,
+              "layer": "back"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        }
+      },
+      "start": 9.6,
+      "duration": 5.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Cargó con todo él *solo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.15,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "tired",
+                "to": 0.6
+              },
+              {
+                "at": 0.75,
+                "act": "kneel"
+              }
+            ],
+            "hold": "box"
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "night",
+          "objects": [
+            {
+              "icon": "desktop",
+              "x": 0.85,
+              "size": 1.1,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.13,
+              "size": 0.9,
+              "layer": "back"
+            }
+          ],
+          "skyline": "none",
+          "light": "lamp"
+        }
+      },
+      "start": 14.6,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "En la noche no pudo *dormir*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.8,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sleep"
+              },
+              {
+                "at": 0.4,
+                "act": "stress"
+              },
+              {
+                "at": 0.6,
+                "act": "walk",
+                "to": 0.45
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 19.4,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y decidió hacer algo *difícil*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.45,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "look_up"
+              },
+              {
+                "at": 0.5,
+                "act": "jump"
+              },
+              {
+                "at": 0.7,
+                "act": "walk",
+                "to": 0.2
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 24.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Se acercó y por fin *preguntó*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.12,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.42
+              },
+              {
+                "at": 0.5,
+                "act": "point"
+              }
+            ],
+            "bubble": "question"
+          },
+          {
+            "id": "b",
+            "label": "EXPERTA",
+            "x": 0.72,
+            "color": "purple",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "read"
+              },
+              {
+                "at": 0.6,
+                "act": "look_up"
+              }
+            ],
+            "face": "left",
+            "hold": "book"
+          }
+        ],
+        "props": []
+      },
+      "start": 28.8,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Nadie se burló: le *explicaron*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "b",
+            "label": "EXPERTA",
+            "x": 0.66,
+            "color": "purple",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "point"
+              },
+              {
+                "at": 0.5,
+                "act": "give"
+              }
+            ],
+            "face": "left",
+            "hold": "book"
+          },
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.34,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "read"
+              },
+              {
+                "at": 0.6,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 33.6,
+      "duration": 5.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Siguió preguntando y fue *subiendo*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.2,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.6
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 38.6,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "stairs",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Hasta llegar *arriba*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.45,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "climb",
+                "to": 0.8
+              },
+              {
+                "at": 0.6,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 43.4,
+      "duration": 4.8
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Un día llegó alguien *nuevo*, con pena",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "c",
+            "label": "NUEVO",
+            "x": 0.1,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.36
+              },
+              {
+                "at": 0.55,
+                "act": "stress"
+              }
+            ]
+          },
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.78,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "look_up"
+              },
+              {
+                "at": 0.5,
+                "act": "point"
+              }
+            ],
+            "face": "left"
+          }
+        ],
+        "props": []
+      },
+      "start": 48.2,
+      "duration": 5.0
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y él le dijo: *pregunta*, yo te ayudo",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "APRENDIZ",
+            "x": 0.78,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.62
+              },
+              {
+                "at": 0.4,
+                "act": "give"
+              }
+            ],
+            "hold": "book"
+          },
+          {
+            "id": "c",
+            "label": "NUEVO",
+            "x": 0.34,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "wave"
+              },
+              {
+                "at": 0.5,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 53.2,
+      "duration": 5.0
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Preguntar no da *pena*",
+        "sub": "Quedarse con la duda, sí",
+        "act": "idle"
+      },
+      "start": 58.2,
+      "duration": 4.0
+    }
+  ]
+}
