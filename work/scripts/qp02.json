@@ -1,0 +1,246 @@
+{
+  "id": "qp02",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "¿Qué pasa si la Tierra deja de girar de golpe?",
+  "angle_hint": "El suelo se detiene pero tú, el aire y el mar siguen a 1,670 km/h hacia el este",
+  "title": "¿Qué pasa si la Tierra frena de golpe?",
+  "caption": "El suelo se detiene. Tú, el aire y el mar, no 🌍💨",
+  "hashtags": [
+    "#tierra",
+    "#ciencia",
+    "#quepasasi",
+    "#fisica",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "En el ecuador la superficie gira a unos 1,670 km/h hacia el este",
+      "value": "1,670",
+      "source_url": "https://www.iflscience.com/what-would-happen-if-the-earth-suddenly-stopped-spinning-45340"
+    },
+    {
+      "claim": "Si se detiene de golpe, todo lo que no está anclado sigue a la velocidad de su latitud: personas, edificios, aire y océanos salen hacia el este",
+      "value": "este",
+      "source_url": "https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/"
+    },
+    {
+      "claim": "Un avión de pasajeros vuela a unos 900 km/h; 1,670 km/h es más rápido",
+      "value": "más rápido que un avión",
+      "source_url": "https://hypertextbook.com/facts/2002/JobyJosekutty.shtml"
+    },
+    {
+      "claim": "Los vientos serían 4 veces más rápidos que el récord medido (408 km/h)",
+      "value": "4 veces",
+      "source_url": "https://www.iflscience.com/what-would-happen-if-the-earth-suddenly-stopped-spinning-45340"
+    },
+    {
+      "claim": "Los océanos seguirían moviéndose: un tsunami enorme destruiría lo que dejó el viento",
+      "value": "tsunami",
+      "source_url": "https://www.iflscience.com/what-would-happen-if-the-earth-suddenly-stopped-spinning-45340"
+    },
+    {
+      "claim": "En los polos la velocidad de giro es cero",
+      "value": "polos",
+      "source_url": "https://www.astronomy.com/science/what-happens-if-earth-stops-rotating/"
+    },
+    {
+      "claim": "Sin giro los océanos migran a los polos y queda un megacontinente alrededor del ecuador",
+      "value": "un solo continente",
+      "source_url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning"
+    },
+    {
+      "claim": "Un día duraría lo mismo que un año",
+      "value": "un año",
+      "source_url": "https://www.esri.com/about/newsroom/arcuser/what-would-happen-if-earth-stopped-spinning"
+    },
+    {
+      "claim": "El giro real frena muy poco: el día se alarga unas 2 milésimas de segundo por siglo",
+      "value": "2 milésimas",
+      "source_url": "https://cordis.europa.eu/article/id/120604-trending-science-earths-days-are-getting-longer-by-two-milliseconds-a-century"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SALES VOLANDO",
+      "narration": "¿Qué pasa si la Tierra frena de golpe? Sales volando, más rápido que un avión.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "1,670 KM/H",
+      "narration": "En el ecuador, el suelo gira a 1,670 kilómetros por hora, contigo encima.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HACIA EL ESTE",
+      "narration": "Si se detiene, tú no: sales disparado hacia el este.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TODO SE VA",
+      "narration": "También los edificios, el aire y el mar.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "4 VECES EL RÉCORD",
+      "narration": "El viento sopla 4 veces más fuerte que el récord,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MAR",
+      "narration": "y detrás llega un tsunami gigante.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EN EL POLO",
+      "narration": "Solo en los polos casi no te mueves.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL MAR SE VA",
+      "narration": "Sin giro, el mar se va hacia los polos,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN CONTINENTE",
+      "narration": "y en medio queda un solo continente gigante.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN DÍA = UN AÑO",
+      "narration": "Y un día dura un año.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TRANQUILO",
+      "narration": "Tranquilo: hoy el día se alarga 2 milésimas de segundo por siglo.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Pero imagínalo otra vez:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "tierra",
+        "fisica",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}

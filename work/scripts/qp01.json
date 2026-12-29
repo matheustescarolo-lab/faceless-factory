@@ -1,0 +1,221 @@
+{
+  "id": "qp01",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "¿Qué le pasa a tu cuerpo en el espacio sin traje?",
+  "angle_hint": "No explotas ni te congelas al instante: te hinchas y te desmayas en unos 10 segundos",
+  "title": "¿Explotas en el espacio sin traje?",
+  "caption": "A un técnico de la NASA le pasó en una cámara de vacío, y contó lo último que sintió 👅🫧",
+  "hashtags": [
+    "#espacio",
+    "#ciencia",
+    "#cuerpohumano",
+    "#nasa",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "El cuerpo no explota: la piel y los huesos aguantan la presión de los fluidos. Se hincha quizá hasta el doble de su volumen normal si no lo aprieta un traje",
+      "value": "el doble",
+      "source_url": "https://aerospaceweb.org/question/atmosphere/q0291.shtml"
+    },
+    {
+      "claim": "Sin presión, el agua de los tejidos se convierte en vapor bajo la piel (ebulismo)",
+      "value": "vapor",
+      "source_url": "https://www.livescience.com/human-body-no-spacesuit"
+    },
+    {
+      "claim": "La persona se desmaya por falta de oxígeno en cuestión de 10 a 15 segundos (ESA); una revisión de 2013 dice unos 10 segundos",
+      "value": "10 segundos",
+      "source_url": "https://www.space.com/how-long-could-you-survive-in-space-without-spacesuit"
+    },
+    {
+      "claim": "Lo peor es aguantar la respiración: el aire atrapado se expande y rompe los pulmones",
+      "value": "pulmones",
+      "source_url": "https://aerospaceweb.org/question/atmosphere/q0291.shtml"
+    },
+    {
+      "claim": "No te congelas al instante: en el vacío no hay medio que se lleve el calor del cuerpo y se enfría despacio",
+      "value": "calor",
+      "source_url": "https://aerospaceweb.org/question/atmosphere/q0291.shtml"
+    },
+    {
+      "claim": "A mediados de los años 60 (1965 según Scientific American, 1966 según Live Science) un técnico de la NASA quedó casi al vacío en una cámara de Houston, perdió el conocimiento a los 12-15 segundos y salió ileso; recordaba la saliva hirviendo en su lengua",
+      "value": "años 60",
+      "source_url": "https://www.scientificamerican.com/article/survival-in-space-unprotected-possible/"
+    },
+    {
+      "claim": "Si la presión vuelve en 60 a 90 segundos, por lo general se sobrevive con recuperación completa",
+      "value": "1 minuto",
+      "source_url": "https://aerospaceweb.org/question/atmosphere/q0291.shtml"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO EXPLOTAS",
+      "narration": "¿Explotas en el espacio sin traje? No, pero te inflas.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE VUELVE VAPOR",
+      "narration": "Sin presión, el agua de tu cuerpo se vuelve vapor,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HASTA EL DOBLE",
+      "narration": "y puedes hincharte hasta el doble.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA PIEL AGUANTA",
+      "narration": "Pero tu piel aguanta, y no revientas.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO TE CONGELAS",
+      "narration": "Tampoco te congelas al instante: el vacío casi no te roba calor.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SUELTA EL AIRE",
+      "narration": "¿Lo peor? Aguantar la respiración: el aire se expande y rompe tus pulmones.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "10 SEGUNDOS",
+      "narration": "Sin oxígeno, te desmayas en unos 10 segundos.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LE PASÓ A UNO",
+      "narration": "A un técnico de la NASA le pasó, en una cámara de vacío.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SU LENGUA",
+      "narration": "Lo último que sintió: la saliva hirviendo en su lengua.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SOBREVIVIÓ",
+      "narration": "Le regresaron el aire en segundos, y salió ileso.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Así que ya sabes qué contestar:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "espacio",
+        "cuerpo",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}
