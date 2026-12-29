@@ -3039,11 +3039,16 @@
       "category": "negocios",
       "angle_hint": "Investigación de Randal Picker (U. Chicago): 5 dólares durante la patente, 1 dólar al vencer, y gratis con chicles en 1922",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "added_at": "2026-12-28",
       "attempts": 1,
       "rendering_at": "2026-12-29T00:08:18+00:00",
-      "render_job": "final-nf27c-211234-r52292401458-1"
+      "render_job": "final-nf27c-211234-r52292401458-1",
+      "finished_at": "2026-12-29T00:15:29+00:00",
+      "error": null,
+      "title": "¿Gillette empezó regalando la rasuradora?",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "cine-bengalas",

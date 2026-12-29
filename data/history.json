@@ -1345,6 +1345,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-29T00:15:29+00:00",
+      "topic": "Gillette no empezó regalando la rasuradora: la cobraba carísima",
+      "title": "¿Gillette empezó regalando la rasuradora?",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "MNC3OmFL7-M",
+          "facebook": "1947305973104008",
+          "instagram": "18078233351608785"
+        },
+        "errors": {}
+      }
     }
   ]
 }
