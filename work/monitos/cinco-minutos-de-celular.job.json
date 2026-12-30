@@ -1,0 +1,519 @@
+{
+  "id": "cinco-minutos-de-celular",
+  "fps": 30,
+  "style": "monitos",
+  "watermark": "@facelessfactorytv",
+  "scenes": [
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Despertó y agarró el *celular*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.8,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "sleep"
+              },
+              {
+                "at": 0.4,
+                "act": "phone"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 0.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "calm",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Solo *cinco* minutos, dijo",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.7,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "phone"
+              },
+              {
+                "at": 0.5,
+                "act": "walk",
+                "to": 0.35
+              },
+              {
+                "at": 0.8,
+                "act": "phone"
+              }
+            ],
+            "hold": "phone"
+          }
+        ],
+        "props": []
+      },
+      "start": 4.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "En el trabajo, otros *cinco*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.36,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type"
+              },
+              {
+                "at": 0.45,
+                "act": "phone"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 9.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y el trabajo no *avanzaba*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.36,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "phone"
+              },
+              {
+                "at": 0.4,
+                "act": "stress"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 13.8,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "En la calle, *también*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.15,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.8
+              }
+            ],
+            "hold": "phone"
+          }
+        ],
+        "props": []
+      },
+      "start": 18.4,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "city",
+        "mood": "tense",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Hasta que se *cayó*",
+        "fx": "dust",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.2,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.5
+              },
+              {
+                "at": 0.4,
+                "act": "fall"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 23.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Esa noche sumó las *horas*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.35,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "count"
+              },
+              {
+                "at": 0.6,
+                "act": "think"
+              }
+            ],
+            "bubble": "clock"
+          }
+        ],
+        "props": []
+      },
+      "start": 27.6,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "bedroom",
+        "mood": "low",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Se le iba *media* tarde, cada día",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.4,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "stress"
+              },
+              {
+                "at": 0.55,
+                "act": "walk",
+                "to": 0.25
+              },
+              {
+                "at": 0.8,
+                "act": "sad"
+              }
+            ],
+            "bubble": "calendar"
+          }
+        ],
+        "props": []
+      },
+      "start": 32.2,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Al otro día llegó *sin* celular",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.8,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "walk",
+                "to": 0.36
+              },
+              {
+                "at": 0.5,
+                "act": "type",
+                "to": 0.36
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 36.8,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "office",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y terminó *temprano*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.36,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "type"
+              },
+              {
+                "at": 0.6,
+                "act": "celebrate"
+              }
+            ]
+          }
+        ],
+        "props": []
+      },
+      "start": 41.4,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "build",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Con ese tiempo salió a *correr*",
+        "fx": "none",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.12,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "run",
+                "to": 0.85
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "tree",
+              "x": 0.1,
+              "size": 1.2,
+              "layer": "back"
+            },
+            {
+              "icon": "tree-city",
+              "x": 0.9,
+              "size": 1.1,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.5,
+              "size": 0.7,
+              "layer": "back"
+            }
+          ],
+          "skyline": "trees",
+          "light": "sun"
+        }
+      },
+      "start": 46.0,
+      "duration": 4.6
+    },
+    {
+      "template": "S_beat",
+      "params": {
+        "scene": "custom",
+        "mood": "high",
+        "camera": "static",
+        "scroll": 0,
+        "text": "Y volvió a ver a sus *amigos*",
+        "fx": "confetti",
+        "actors": [
+          {
+            "id": "a",
+            "label": "ÉL",
+            "x": 0.5,
+            "color": "orange",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "jump"
+              },
+              {
+                "at": 0.5,
+                "act": "dance"
+              }
+            ]
+          },
+          {
+            "id": "b",
+            "label": "AMIGO",
+            "x": 0.22,
+            "color": "blue",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "dance"
+              }
+            ]
+          },
+          {
+            "id": "c",
+            "label": "AMIGA",
+            "x": 0.78,
+            "color": "green",
+            "size": 1.0,
+            "speed": 1.0,
+            "timeline": [
+              {
+                "at": 0,
+                "act": "wave"
+              },
+              {
+                "at": 0.4,
+                "act": "dance"
+              }
+            ]
+          }
+        ],
+        "props": [],
+        "set": {
+          "look": "day",
+          "objects": [
+            {
+              "icon": "tree",
+              "x": 0.1,
+              "size": 1.2,
+              "layer": "back"
+            },
+            {
+              "icon": "tree-city",
+              "x": 0.9,
+              "size": 1.1,
+              "layer": "back"
+            },
+            {
+              "icon": "clock",
+              "x": 0.5,
+              "size": 0.7,
+              "layer": "back"
+            }
+          ],
+          "skyline": "trees",
+          "light": "sun"
+        }
+      },
+      "start": 50.6,
+      "duration": 4.8
+    },
+    {
+      "template": "S_title",
+      "params": {
+        "text": "Nunca son *cinco* minutos",
+        "sub": "Déjalo lejos y recupera tu tarde",
+        "act": "idle"
+      },
+      "start": 55.4,
+      "duration": 4.0
+    }
+  ]
+}

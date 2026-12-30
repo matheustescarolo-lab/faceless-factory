@@ -499,6 +499,47 @@
         "bpm": 85,
         "mel": 900521
       }
+    },
+    {
+      "id": "cinco-minutos-de-celular",
+      "idea": "Siempre dice que son cinco minutos de celular; una noche suma las horas, lo deja lejos y recupera la tarde.",
+      "tema": "productividad",
+      "forma": "cuenta regresiva / el tiempo",
+      "added": "2026-12-30",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-30T01:27:52+00:00",
+      "upload": {
+        "published": {
+          "youtube": "IHmSoFvdh4I",
+          "facebook": "4622891414706326",
+          "instagram": "18127553368972927"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "sinte",
+        "esc": "dorico",
+        "prog": [
+          0,
+          3,
+          6,
+          2
+        ],
+        "pat": [
+          3,
+          2,
+          0,
+          2,
+          4,
+          2,
+          1,
+          2
+        ],
+        "root": 55,
+        "bpm": 100,
+        "mel": 447581
+      }
     }
   ]
 }
