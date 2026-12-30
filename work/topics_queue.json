@@ -2873,11 +2873,16 @@
       "topic": "¿Qué pasa si la Tierra deja de girar de golpe?",
       "category": "ciencia",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "added_at": "2026-12-25",
       "rendering_at": "2026-12-30T00:08:16+00:00",
-      "render_job": "final-qp02-205955-r52437436485-1"
+      "render_job": "final-qp02-205955-r52437436485-1",
+      "finished_at": "2026-12-30T00:09:46+00:00",
+      "error": null,
+      "title": "¿Qué pasa si la Tierra frena de golpe?",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "qp03",
