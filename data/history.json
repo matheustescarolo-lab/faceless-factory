@@ -1425,6 +1425,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-30T16:20:05+00:00",
+      "topic": "¿Qué pasa si alguien intenta abrir la puerta del avión en pleno vuelo?",
+      "title": "¿Puedes abrir la puerta del avión en vuelo?",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "wHPvsRbc80U",
+          "facebook": "2684996325285549",
+          "instagram": "18145883023657361"
+        },
+        "errors": {}
+      }
     }
   ]
 }
