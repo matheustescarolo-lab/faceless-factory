@@ -3078,6 +3078,17 @@
       "title": "Así engaña un caza a un misil",
       "published": true,
       "style": "3d"
+    },
+    {
+      "id": "lt-como-se-hace-conclave-papa",
+      "topic": "Historia Secreta y Evolución del Cónclave Papal",
+      "category": "historia",
+      "angle_hint": "Avance del video largo: Lo que pasa dentro de la Capilla Sixtina en un cónclave",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2026-12-30",
+      "attempts": 0
     }
   ]
 }

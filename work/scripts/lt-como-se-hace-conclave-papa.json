@@ -1,0 +1,243 @@
+{
+  "id": "lt-como-se-hace-conclave-papa",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "Historia Secreta y Evolución del Cónclave Papal",
+  "angle_hint": "Avance del video largo: Lo que pasa dentro de la Capilla Sixtina en un cónclave",
+  "title": "¡Hambre y Secretos dentro del Cónclave Papal!",
+  "caption": "Descubre los oscuros origenes y las reglas extremas de la elección del papa en la Capilla Sixtina. 🇻🇦📜",
+  "hashtags": [
+    "#Vaticano",
+    "#Conclave",
+    "#Historia",
+    "#CapillaSixtina",
+    "#Curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Paralización política en Viterbo que obligó al encierro forzoso",
+      "value": "3 años",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    },
+    {
+      "claim": "Racionamiento progresivo de alimentos al cuarto y noveno día de cónclave",
+      "value": "4 a 9 días",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    },
+    {
+      "claim": "Año de suspensión de las severas normas de encierro por Adriano V",
+      "value": "1276",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    },
+    {
+      "claim": "Asedio violento de mercenarios armados a los cardenales en Carpentras",
+      "value": "1314-1316",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    },
+    {
+      "claim": "Mínimo histórico de cardenales en activo durante la elección papal",
+      "value": "7 cardenales",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    },
+    {
+      "claim": "Promulgación de la bula Aeterni Patris Filius que prohibió el autovoto",
+      "value": "1621",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    },
+    {
+      "claim": "Tope teórico máximo de cardenales electores fijado en el siglo XX",
+      "value": "120 electores",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    },
+    {
+      "claim": "Número total de cardenales electores participantes en el cónclave de 2025",
+      "value": "133 cardenales",
+      "source_url": "https://es.wikipedia.org/wiki/C%C3%B3nclave"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HAMBRE EN EL VATICANO",
+      "narration": "¿Sabías que el Vaticano racionaba la comida a los cardenales para obligarlos a votar?",
+      "_raw": "¿Sabías que el Vaticano racionaba la comida a los cardenales para obligarlos a votar?",
+      "visual_tags": [
+        "vaticano",
+        "cardinales",
+        "estufa"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for HAMBRE EN EL VATICANO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "HAMBRE EN EL VATICANO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NACIMIENTO DEL CÓNCLAVE",
+      "narration": "En 1274, tras casi tres años de paralización en Viterbo, nació formalmente el cónclave.",
+      "_raw": "En 1274, tras casi tres años de paralización en Viterbo, nació formalmente el cónclave.",
+      "visual_tags": [
+        "viterbo",
+        "manuscrito",
+        "historia"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for NACIMIENTO DEL CÓNCLAVE",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "NACIMIENTO DEL CÓNCLAVE"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CASTIGO EXTREMO",
+      "narration": "Al cuarto día reducían su alimento, y al noveno la restricción era aún más severa.",
+      "_raw": "Al cuarto día reducían su alimento, y al noveno la restricción era aún más severa.",
+      "visual_tags": [
+        "pan",
+        "puerta cerrada",
+        "oscuridad"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for CASTIGO EXTREMO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "CASTIGO EXTREMO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "REBELIÓN CARDENALICIA",
+      "narration": "Disgustados por este castigo, los purpurados suspendieron las reglas en 1276.",
+      "_raw": "Disgustados por este castigo, los purpurados suspendieron las reglas en 1276.",
+      "visual_tags": [
+        "papa",
+        "documento",
+        "cardenales"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for REBELIÓN CARDENALICIA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "REBELIÓN CARDENALICIA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ASEDIO ARMADO",
+      "narration": "Tiempo después, mercenarios armados asediaron a los cardenales durante el papado de Aviñón.",
+      "_raw": "Tiempo después, mercenarios armados asediaron a los cardenales durante el papado de Aviñón.",
+      "visual_tags": [
+        "mercenarios",
+        "aviñon",
+        "batalla"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for ASEDIO ARMADO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "ASEDIO ARMADO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PODER Y CORRUPCIÓN",
+      "narration": "Con apenas siete cardenales activos, cada voto era crítico y permeable a presiones dinásticas.",
+      "_raw": "Con apenas siete cardenales activos, cada voto era crítico y permeable a presiones dinásticas.",
+      "visual_tags": [
+        "oro",
+        "voto",
+        "edad media"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for PODER Y CORRUPCIÓN",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PODER Y CORRUPCIÓN"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "PROHIBIDO AUTOVOTARSE",
+      "narration": "Por ello, en 1621 se prohibió de forma terminante que un cardenal se votara a sí mismo.",
+      "_raw": "Por ello, en 1621 se prohibió de forma terminante que un cardenal se votara a sí mismo.",
+      "visual_tags": [
+        "papeleta",
+        "urna",
+        "bula"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for PROHIBIDO AUTOVOTARSE",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "PROHIBIDO AUTOVOTARSE"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RECORD HISTÓRICO",
+      "narration": "Aunque el límite eran 120 electores, en 2025 votaron 133 cardenales.",
+      "_raw": "Aunque el límite eran 120 electores, en 2025 votaron 133 cardenales.",
+      "visual_tags": [
+        "multitud",
+        "capilla sixtina",
+        "asamblea"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for RECORD HISTÓRICO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "RECORD HISTÓRICO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL NUEVO PAPA",
+      "narration": "De ese cónclave surgió el papa León XIV, pero el ritual guarda secretos fascinantes.",
+      "_raw": "De ese cónclave surgió el papa León XIV, pero el ritual guarda secretos fascinantes.",
+      "visual_tags": [
+        "humo blanco",
+        "balcon",
+        "vaticano"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL NUEVO PAPA",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL NUEVO PAPA"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISTERIO SIN RESOLVER",
+      "narration": "Y lo que ocurrió realmente detrás del humo blanco cambió al Vaticano para siempre.",
+      "_raw": "Y lo que ocurrió realmente detrás del humo blanco cambió al Vaticano para siempre.",
+      "visual_tags": [
+        "humo",
+        "capilla sixtina",
+        "misterio"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MISTERIO SIN RESOLVER",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MISTERIO SIN RESOLVER"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=lr6uNLKKS38",
+  "channel_url": "",
+  "long_title": "Lo que pasa dentro de la Capilla Sixtina en un cónclave"
+}
