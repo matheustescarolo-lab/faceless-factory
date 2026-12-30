@@ -1,0 +1,221 @@
+{
+  "id": "qp03",
+  "category": "curiosidades",
+  "script_type": "factual_verified",
+  "topic": "¿Qué pasa si alguien intenta abrir la puerta del avión en pleno vuelo?",
+  "angle_hint": "A 11 mil metros es imposible: la presión de la cabina la aplasta con más de 10 toneladas; cerca del suelo sí se puede",
+  "title": "¿Puedes abrir la puerta del avión en vuelo?",
+  "caption": "En Corea alguien sí la abrió, pero a 213 metros del suelo ✈️🚪",
+  "hashtags": [
+    "#aviones",
+    "#ciencia",
+    "#vuelo",
+    "#comofunciona",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "En un Boeing 767 a crucero, la diferencia de presion aplasta la puerta con mas de 23,700 libras (10,700 kg) de fuerza, casi dos elefantes africanos (John-Paul Clarke, Georgia Tech)",
+      "value": "10,700 kg",
+      "source_url": "https://www.livescience.com/59750-can-you-open-plane-door-midflight.html"
+    },
+    {
+      "claim": "Altitud de crucero del calculo: 36,000 pies (11,000 m). Afuera hay 3.3 psi y adentro 10.92 psi",
+      "value": "11 mil metros",
+      "source_url": "https://www.livescience.com/59750-can-you-open-plane-door-midflight.html"
+    },
+    {
+      "claim": "Las puertas son mas chicas del lado de afuera que del de adentro: hay que jalarlas hacia adentro, girarlas y luego empujarlas",
+      "value": "tapon",
+      "source_url": "https://www.livescience.com/59750-can-you-open-plane-door-midflight.html"
+    },
+    {
+      "claim": "Por debajo de 8,000 pies la presion se iguala con la de afuera y la puerta es mucho mas facil de abrir",
+      "value": "casi desaparece",
+      "source_url": "https://www.livescience.com/59750-can-you-open-plane-door-midflight.html"
+    },
+    {
+      "claim": "26 de mayo de 2023, Asiana Airlines (Jeju-Daegu, Corea del Sur): un pasajero abrio una puerta a unos 700 pies (213 m)",
+      "value": "213 metros",
+      "source_url": "https://www.pbs.org/newshour/world/passenger-opens-exit-door-during-flight-in-south-korea"
+    },
+    {
+      "claim": "194 personas a bordo segun AP; 194 pasajeros y 6 tripulantes segun AFAR",
+      "value": "unas 200 personas",
+      "source_url": "https://www.afar.com/magazine/is-it-possible-to-open-an-airplane-door-mid-flight"
+    },
+    {
+      "claim": "El avion aterrizo con la salida abierta; todos sobrevivieron, 12 con lesiones leves",
+      "value": "todos sobrevivieron",
+      "source_url": "https://www.afar.com/magazine/is-it-possible-to-open-an-airplane-door-mid-flight"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "IMPOSIBLE",
+      "narration": "¿Abrir la puerta del avión a 11 mil metros? Imposible: la aplastan casi dos elefantes.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL AIRE EMPUJA",
+      "narration": "El aire de la cabina empuja mucho más que el de afuera.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "10 TONELADAS",
+      "narration": "En un Boeing 767, son más de 10 toneladas contra la puerta.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO CABE",
+      "narration": "Y la puerta es más grande que su hueco:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMO UN TAPÓN",
+      "narration": "como el tapón de una tina, la presión la cierra más.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HACIA ADENTRO",
+      "narration": "Para abrirla, tendrías que jalarla primero hacia adentro.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CERCA DEL SUELO",
+      "narration": "Pero cerca del suelo, esa presión casi desaparece.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA ABRIÓ",
+      "narration": "En 2023, en Corea, un pasajero la abrió a 213 metros de altura.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "200 PERSONAS",
+      "narration": "El viento azotó a unas 200 personas.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TODOS VIVOS",
+      "narration": "Aterrizaron con la puerta abierta, y todos sobrevivieron.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "ding",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Pero allá arriba, la respuesta no cambia:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "avion",
+        "ciencia",
+        "presion"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}

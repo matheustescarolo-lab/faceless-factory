@@ -1,0 +1,226 @@
+{
+  "id": "qp04",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "¿Qué pasa si se rompe el cable de un elevador?",
+  "angle_hint": "No te caes: hay de 4 a 8 cables, uno solo aguanta la cabina y unas cuñas muerden los rieles",
+  "title": "¿Y si se rompe el cable del elevador?",
+  "caption": "La caída más larga que alguien ha sobrevivido fue de 75 pisos 🛗😱",
+  "hashtags": [
+    "#elevador",
+    "#comofunciona",
+    "#ingenieria",
+    "#ciencia",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Casi todos los elevadores de polea tienen entre 4 y 8 cables, y por lo general uno solo basta",
+      "value": "4 a 8",
+      "source_url": "https://science.howstuffworks.com/science-vs-myth/everyday-myths/question730.htm"
+    },
+    {
+      "claim": "Cualquiera de los 4 a 8 cables de acero puede sostener solo la cabina",
+      "value": "uno solo",
+      "source_url": "https://www.scienceabc.com/innovation/how-safe-are-you-in-an-elevator"
+    },
+    {
+      "claim": "Si la cabina va demasiado rapido, el regulador (governor) gira de mas, sus pesas se abren y detiene su cable, que jala los frenos de emergencia",
+      "value": "regulador",
+      "source_url": "https://elevatorworld.com/?p=77825"
+    },
+    {
+      "claim": "Los frenos de emergencia se acuñan contra los rieles y los aprietan como una prensa",
+      "value": "cuñas",
+      "source_url": "https://www.scienceabc.com/innovation/how-safe-are-you-in-an-elevator"
+    },
+    {
+      "claim": "El contrapeso equilibra la cabina vacia mas un 40 a 50 % de la carga: pesa mas que la cabina vacia; con una sola persona y todo fallando, la cabina se va hacia arriba",
+      "value": "hacia arriba",
+      "source_url": "https://www.scienceabc.com/innovation/how-safe-are-you-in-an-elevator"
+    },
+    {
+      "claim": "28 de julio de 1945: un bombardero B-25 choco con el Empire State; se cortaron los 6 cables del elevador y el del freno automatico",
+      "value": "1945",
+      "source_url": "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670"
+    },
+    {
+      "claim": "La elevadorista Betty Lou Oliver cayo 75 pisos (unos 300 m) y sobrevivio: es el record Guinness de la caida mas larga sobrevivida en elevador",
+      "value": "75 pisos",
+      "source_url": "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670"
+    },
+    {
+      "claim": "Lo que probablemente la salvo: la presion del aire en el cubo casi hermetico y los cables amontonados como resorte en el fondo",
+      "value": "aire y cables",
+      "source_url": "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO TE CAES",
+      "narration": "¿Se rompe el cable del elevador? No te caes: hay de 4 a 8.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UNO BASTA",
+      "narration": "Y uno solo aguanta toda la cabina.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "¿Y TODOS?",
+      "narration": "¿Y si se rompen todos? La cabina acelera,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL REGULADOR",
+      "narration": "un regulador detecta la velocidad y se traba,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CUÑAS",
+      "narration": "y unas cuñas muerden los rieles hasta detenerla.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CONTRAPESO",
+      "narration": "Además, el contrapeso pesa más que la cabina vacía:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HACIA ARRIBA",
+      "narration": "si vas solo y fallan los frenos, te vas hacia arriba.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "1945",
+      "narration": "En 1945, un bombardero chocó con el Empire State y cortó todos los cables, hasta el del freno.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "75 PISOS",
+      "narration": "La elevadorista cayó 75 pisos, y sobrevivió:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL COLCHÓN",
+      "narration": "quizá la salvaron el aire atrapado y los cables amontonados.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Así que la próxima vez que subas, tranquilo:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "elevador",
+        "maquina",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}
