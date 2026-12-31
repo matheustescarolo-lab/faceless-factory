@@ -540,6 +540,47 @@
         "bpm": 100,
         "mel": 447581
       }
+    },
+    {
+      "id": "el-coche-del-vecino",
+      "idea": "Uno se endeuda por un coche como el del vecino, y descubre que el vecino tambien lo debe todo; lo vende, paga y vive ligero.",
+      "tema": "decisiones",
+      "forma": "mito vs realidad",
+      "added": "2026-12-31",
+      "status": "done",
+      "bank": true,
+      "published_at": "2026-12-31T01:04:45+00:00",
+      "upload": {
+        "published": {
+          "youtube": "i90dztdAYaM",
+          "facebook": "2243841112867603",
+          "instagram": "18004438047107425"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "pizzicato",
+        "esc": "mayor",
+        "prog": [
+          3,
+          4,
+          5,
+          0
+        ],
+        "pat": [
+          0,
+          2,
+          3,
+          5,
+          4,
+          3,
+          2,
+          3
+        ],
+        "root": 50,
+        "bpm": 114,
+        "mel": 907995
+      }
     }
   ]
 }

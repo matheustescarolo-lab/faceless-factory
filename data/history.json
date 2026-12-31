@@ -1457,6 +1457,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2026-12-31T01:04:45+00:00",
+      "topic": "Uno se endeuda por un coche como el del vecino, y descubre que el vecino tambien lo debe todo; lo vende, paga y vive ligero.",
+      "title": "Quiso un coche como el de su vecino",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "i90dztdAYaM",
+          "facebook": "2243841112867603",
+          "instagram": "18004438047107425"
+        },
+        "errors": {}
+      }
     }
   ]
 }
