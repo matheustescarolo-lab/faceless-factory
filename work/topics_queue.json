@@ -2921,11 +2921,16 @@
       "topic": "¿Qué pasa si caes en arena movediza?",
       "category": "ciencia",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "added_at": "2026-12-25",
       "rendering_at": "2026-12-31T16:08:16+00:00",
-      "render_job": "final-qp05-204724-r52888927065-1"
+      "render_job": "final-qp05-204724-r52888927065-1",
+      "finished_at": "2026-12-31T16:17:11+00:00",
+      "error": null,
+      "title": "¿Y si caes en arena movediza?",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "qp06",
