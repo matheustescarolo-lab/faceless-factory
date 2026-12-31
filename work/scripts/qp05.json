@@ -1,0 +1,226 @@
+{
+  "id": "qp05",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "topic": "¿Qué pasa si caes en arena movediza?",
+  "angle_hint": "No te traga: flotas hasta la cintura porque la arena es el doble de densa que tu cuerpo; el peligro es la marea",
+  "title": "¿Y si caes en arena movediza?",
+  "caption": "Las películas mintieron: no te traga. Lo peligroso es otra cosa 🏜️😱",
+  "hashtags": [
+    "#arenamovediza",
+    "#quepasasi",
+    "#ciencia",
+    "#fisica",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "La arena movediza tiene densidad de unos 2 g/ml y el cuerpo humano de cerca de 1 g/ml: te hundes mas o menos hasta la cintura y no mas",
+      "value": "2 contra 1",
+      "source_url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/"
+    },
+    {
+      "claim": "Daniel Bonn (Universidad de Amsterdam), Nature 437, 635 (2005): una persona no se puede hundir por completo",
+      "value": "no te traga",
+      "source_url": "https://www.nature.com/news/2005/050926/full/news050926-9.html"
+    },
+    {
+      "claim": "Al moverte aumenta la tension y la arena se vuelve mas fluida: el cuerpo atrapado se hunde cuando se mueve; 1 % mas de tension multiplica por un millon la velocidad con que fluye",
+      "value": "se vuelve liquida",
+      "source_url": "https://www.nature.com/news/2005/050926/full/news050926-9.html"
+    },
+    {
+      "claim": "Despues se separa: arena muy compacta en el fondo y agua arriba; por eso es tan dificil salir",
+      "value": "se compacta",
+      "source_url": "https://www.livescience.com/9373-quicksand-myth-debunked-float-free.html"
+    },
+    {
+      "claim": "Sacar un pie a 1 cm por segundo pide la misma fuerza que levantar un coche mediano",
+      "value": "un coche",
+      "source_url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/"
+    },
+    {
+      "claim": "Bonn: que no te jalen; hay que mover las piernas despacio para que el agua entre por ese espacio y afloje la arena",
+      "value": "no jalar",
+      "source_url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/"
+    },
+    {
+      "claim": "Recostarse de espaldas y mover las piernas en circulo, con calma, para flotar",
+      "value": "de espaldas",
+      "source_url": "https://www.livescience.com/9373-quicksand-myth-debunked-float-free.html"
+    },
+    {
+      "claim": "El peligro real es quedar atrapado cerca del mar cuando sube la marea: te puedes ahogar",
+      "value": "la marea",
+      "source_url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO TE TRAGA",
+      "narration": "¿Caes en arena movediza? No te traga: flotas hasta la cintura.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DOBLE DE DENSA",
+      "narration": "Es el doble de densa que tu cuerpo,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO TE HUNDES MÁS",
+      "narration": "así que no puedes hundirte completo.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SI PATALEAS",
+      "narration": "El problema es moverte: si pataleas, la arena se vuelve líquida y bajas.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE COMPACTA",
+      "narration": "Después se compacta alrededor de tus piernas.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMO UN COCHE",
+      "narration": "Sacar un pie a un centímetro por segundo pide la fuerza de levantar un coche.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "QUE NO TE JALEN",
+      "narration": "Por eso, que nadie te jale.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ACUÉSTATE",
+      "narration": "Mejor acuéstate de espaldas y mueve las piernas despacito:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ENTRA AGUA",
+      "narration": "entra agua, la arena se afloja y sales flotando.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA MAREA",
+      "narration": "El peligro real es la marea: si sube y sigues atorado, te ahogas.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Así que si un día el suelo se mueve, recuerda:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "arena",
+        "persona",
+        "ciencia"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}

@@ -1,0 +1,41 @@
+{
+ "mod": "qp05",
+ "question": {
+  "caption_hook": "🏜️ ¿Qué otro mito de película revisamos?"
+ },
+ "scenes": [
+  {
+   "scene": "e0"
+  },
+  {
+   "scene": "e1"
+  },
+  {
+   "scene": "e2"
+  },
+  {
+   "scene": "e3"
+  },
+  {
+   "scene": "e4"
+  },
+  {
+   "scene": "e5"
+  },
+  {
+   "scene": "e6"
+  },
+  {
+   "scene": "e7"
+  },
+  {
+   "scene": "e8"
+  },
+  {
+   "scene": "e9"
+  },
+  {
+   "scene": "bucle"
+  }
+ ]
+}

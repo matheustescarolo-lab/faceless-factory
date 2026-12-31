@@ -1,0 +1,241 @@
+{
+  "id": "qp06",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "¿Cómo sabe una máquina que un billete es falso?",
+  "angle_hint": "Lo ilumina con luz que no ves (ultravioleta e infrarroja), mide su grosor y lee su tinta magnética en unos 2 segundos",
+  "title": "¿Cómo sabe la máquina que es falso?",
+  "caption": "Tu billete pasa un examen completo en 2 segundos 💵🔦",
+  "hashtags": [
+    "#billetes",
+    "#comofunciona",
+    "#dinero",
+    "#tecnologia",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Un validador JCM iVIZION tarda unos 2 segundos desde que entra el billete hasta que lo acepta; trae sensor de imagen por los dos lados y sensor UV",
+      "value": "2 segundos",
+      "source_url": "https://jcmglobal.com/wpglobal/wp-content/uploads/productsheet-bill-validator-ivizion.pdf"
+    },
+    {
+      "claim": "El JCM UBA valida en unos 2 segundos con sensores magneticos y opticos",
+      "value": "2 segundos",
+      "source_url": "https://jcmglobal.com/wpglobal/wp-content/uploads/JCM-Global_UBA.pdf"
+    },
+    {
+      "claim": "Los sensores opticos revisan rasgos visibles, ultravioleta e infrarrojos, y una cabeza de cinta detecta tinta magnetica",
+      "value": "luz invisible",
+      "source_url": "https://hackaday.com/2025/05/11/reading-the-color-of-money"
+    },
+    {
+      "claim": "El billete pasa entre rodillos y el voltaje cambia segun su grosor",
+      "value": "grosor",
+      "source_url": "https://en.wikipedia.org/wiki/Currency_detector"
+    },
+    {
+      "claim": "El papel de un billete de euro no brilla con luz ultravioleta; solo sus fibras y algunos dibujos",
+      "value": "no brilla",
+      "source_url": "https://www.ecb.europa.eu/euro/pdf/material/quick_guide_specimen_en.pdf"
+    },
+    {
+      "claim": "Los papeles con pulpa de madera y blanqueadores si brillan con luz ultravioleta",
+      "value": "brilla",
+      "source_url": "https://patents.google.com/patent/US5607040"
+    },
+    {
+      "claim": "Con luz infrarroja, en el billete de 100 euros se lee el numero de arriba a la derecha y el resto del dibujo casi no se ve",
+      "value": "casi desaparece",
+      "source_url": "https://www.bundesbank.de/content/761170"
+    },
+    {
+      "claim": "La tinta de los billetes de muchos paises tiene particulas ferromagneticas que un sensor lee",
+      "value": "tinta magnetica",
+      "source_url": "https://en.wikipedia.org/wiki/Currency_detector"
+    },
+    {
+      "claim": "Si los datos caen dentro de un rango de aceptacion lo autentica; si no, lo rechaza",
+      "value": "rango",
+      "source_url": "https://hackaday.com/2025/05/11/reading-the-color-of-money"
+    },
+    {
+      "claim": "Los billetes arrugados o doblados pueden ser rechazados",
+      "value": "arrugados",
+      "source_url": "https://en.wikipedia.org/wiki/Currency_detector"
+    },
+    {
+      "claim": "En 2025 se detectaron 291,650 billetes falsos en Mexico; el mas falsificado es el de 500 pesos (148,641)",
+      "value": "casi 300 mil",
+      "source_url": "https://expansion.mx/economia/2026/08/07/billetes-monedas-mas-falsificados-mexico-banxico"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LUZ INVISIBLE",
+      "narration": "¿Billete falso? La máquina lo descubre con luz invisible, en unos 2 segundos.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL GROSOR",
+      "narration": "Unos rodillos lo jalan y miden su grosor.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ULTRAVIOLETA",
+      "narration": "Con luz ultravioleta, el papel común brilla; el de un billete, no.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "INFRARROJA",
+      "narration": "Con luz infrarroja, casi todo el dibujo de un billete de euro desaparece.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TINTA MAGNÉTICA",
+      "narration": "Muchas también leen la tinta magnética, como una grabadora.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL PATRÓN",
+      "narration": "Comparan todo con el patrón guardado de cada billete,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "RECHAZADO",
+      "narration": "y si algo no cuadra, te lo escupen.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CASI 300 MIL",
+      "narration": "En 2025, en México detectaron casi 300 mil billetes falsos,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL DE 500",
+      "narration": "y el más copiado es el de 500 pesos.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ARRUGADO",
+      "narration": "Pero también rechazan billetes buenos si están muy arrugados.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Así que si te regresan el tuyo, la duda es:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "maquina",
+        "dinero"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}
