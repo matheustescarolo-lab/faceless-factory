@@ -2905,11 +2905,16 @@
       "topic": "¿Qué pasa si se rompe el cable de un elevador?",
       "category": "tecnologia",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "added_at": "2026-12-25",
       "rendering_at": "2026-12-31T00:08:07+00:00",
-      "render_job": "final-qp04-210028-r52667374820-re52675356266"
+      "render_job": "final-qp04-210028-r52667374820-re52675356266",
+      "finished_at": "2026-12-31T00:09:44+00:00",
+      "error": null,
+      "title": "¿Y si se rompe el cable del elevador?",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "qp05",
