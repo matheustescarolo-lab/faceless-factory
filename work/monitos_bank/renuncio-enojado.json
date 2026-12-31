@@ -1,0 +1,577 @@
+{
+ "id": "renuncio-enojado",
+ "tema": "trabajo y carrera",
+ "forma": "cuenta regresiva / el tiempo",
+ "idea": "Renuncia enojado y sin plan; se le acaba el ahorro y acepta un trabajo igual de malo. La segunda vez busca primero, guarda y se va cuando ya tiene a dónde.",
+ "title": "Renunció enojado… y sin un plan",
+ "caption": "Irte puede estar bien; irte sin plan sale caro. ¿Has renunciado así?",
+ "hashtags": [
+  "#trabajo",
+  "#renuncia",
+  "#decisiones",
+  "#mentalidad",
+  "#monitos"
+ ],
+ "order": 13,
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "office",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Su jefe le *gritó* otra vez",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "type"
+       },
+       {
+        "at": 0.5,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.9,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.68
+       },
+       {
+        "at": 0.35,
+        "act": "point"
+       }
+      ],
+      "label": "JEFE",
+      "color": "blue",
+      "face": "left"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "office",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Y *renunció*, sin tener un plan",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "jump"
+       },
+       {
+        "at": 0.35,
+        "act": "walk",
+        "to": 0.62
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "box"
+     },
+     {
+      "id": "b",
+      "x": 0.9,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       }
+      ],
+      "label": "JEFE",
+      "color": "blue",
+      "face": "left"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Durmió hasta *tarde* un mes",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.8,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "sleep"
+       },
+       {
+        "at": 0.78,
+        "act": "walk",
+        "to": 0.5
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Se sentía *libre*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.6,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "jump"
+       },
+       {
+        "at": 0.3,
+        "act": "dance"
+       },
+       {
+        "at": 0.7,
+        "act": "walk",
+        "to": 0.3
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "low",
+    "camera": "static",
+    "text": "Pero cada mes sacaba su *ahorro*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.42
+       },
+       {
+        "at": 0.5,
+        "act": "count"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "money"
+     }
+    ],
+    "props": [
+     {
+      "kind": "piggy",
+      "x": 0.76,
+      "size": 1.0,
+      "dir": "down"
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "low",
+    "camera": "static",
+    "text": "Hasta que se *acabó*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.5,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       },
+       {
+        "at": 0.35,
+        "act": "kneel"
+       },
+       {
+        "at": 0.7,
+        "act": "sad"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.8,
+      "size": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Buscó trabajo con *prisa*",
+    "fx": "dust",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.1,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run",
+        "to": 0.75
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "briefcase"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Y aceptó el *primero* que salió",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.25,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.45
+       },
+       {
+        "at": 0.4,
+        "act": "give"
+       },
+       {
+        "at": 0.7,
+        "act": "shrug"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "c",
+      "x": 0.75,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "wave"
+       },
+       {
+        "at": 0.5,
+        "act": "point"
+       }
+      ],
+      "label": "OTRO JEFE",
+      "color": "red",
+      "face": "left"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "office",
+    "mood": "low",
+    "camera": "static",
+    "text": "Este jefe gritaba *más*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "type"
+       },
+       {
+        "at": 0.4,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "c",
+      "x": 0.88,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.64
+       },
+       {
+        "at": 0.3,
+        "act": "point"
+       },
+       {
+        "at": 0.6,
+        "act": "jump"
+       }
+      ],
+      "label": "OTRO JEFE",
+      "color": "red",
+      "face": "left"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "office",
+    "mood": "build",
+    "camera": "static",
+    "text": "Esta vez *respiró* y se quedó",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "sit"
+       },
+       {
+        "at": 0.4,
+        "act": "think"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "calendar"
+     },
+     {
+      "id": "c",
+      "x": 0.62,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.9
+       }
+      ],
+      "label": "OTRO JEFE",
+      "color": "red"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "build",
+    "camera": "static",
+    "text": "De noche buscaba algo *mejor*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.45
+       },
+       {
+        "at": 0.4,
+        "act": "phone"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "briefcase"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Y *guardaba* un poco, por si acaso",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "count"
+       },
+       {
+        "at": 0.6,
+        "act": "celebrate"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "coins"
+     }
+    ],
+    "props": [
+     {
+      "kind": "coins",
+      "x": 0.2,
+      "size": 0.9,
+      "count": 1.3
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "build",
+    "camera": "static",
+    "text": "Un día le dijeron que *sí*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.4,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "phone"
+       },
+       {
+        "at": 0.5,
+        "act": "jump"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 5.0,
+   "params": {
+    "scene": "city",
+    "mood": "high",
+    "camera": "static",
+    "text": "Y ahora sí se fue, con *plan*",
+    "fx": "confetti",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.55
+       },
+       {
+        "at": 0.5,
+        "act": "celebrate"
+       },
+       {
+        "at": 0.75,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "trophy"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.2,
+   "params": {
+    "text": "Primero el plan, *luego* el salto",
+    "sub": "Enojado se decide mal",
+    "act": "idle"
+   }
+  }
+ ]
+}

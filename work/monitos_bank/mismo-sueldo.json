@@ -1,0 +1,594 @@
+{
+ "id": "mismo-sueldo",
+ "tema": "habitos",
+ "forma": "dos vidas comparadas",
+ "idea": "Dos amigos ganan lo mismo; uno guarda primero y el otro guarda lo que sobre. Una lluvia daña sus casas: uno paga con su alcancía y el otro se endeuda, hasta que copia el truco.",
+ "title": "Ganaban lo mismo… hasta que llovió",
+ "caption": "Lo que sobra casi nunca sobra. ¿Tú guardas primero o al final?",
+ "hashtags": [
+  "#ahorro",
+  "#habitos",
+  "#dinero",
+  "#quincena",
+  "#monitos"
+ ],
+ "order": 12,
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "office",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Beto y Raúl ganaban lo *mismo*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "type"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.9,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.7
+       },
+       {
+        "at": 0.5,
+        "act": "wave"
+       }
+      ],
+      "label": "RAÚL",
+      "color": "blue"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Llegó la *quincena*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.1,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.3
+       },
+       {
+        "at": 0.5,
+        "act": "jump"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "hold": "money"
+     },
+     {
+      "id": "b",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.7
+       },
+       {
+        "at": 0.6,
+        "act": "celebrate"
+       }
+      ],
+      "label": "RAÚL",
+      "color": "blue",
+      "hold": "money"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "build",
+    "camera": "static",
+    "text": "Raúl *guardó* un poco primero",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.25,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.45
+       },
+       {
+        "at": 0.4,
+        "act": "give"
+       }
+      ],
+      "label": "RAÚL",
+      "color": "blue",
+      "hold": "coins"
+     }
+    ],
+    "props": [
+     {
+      "kind": "piggy",
+      "x": 0.76,
+      "size": 1.1,
+      "count": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Beto: yo guardo lo que *sobre*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.45
+       },
+       {
+        "at": 0.55,
+        "act": "point"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "bubble": "gift"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "store",
+       "x": 0.88,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "percent",
+       "x": 0.1,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Pero nunca *sobraba* nada",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.6,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "dance"
+       },
+       {
+        "at": 0.4,
+        "act": "walk",
+        "to": 0.3
+       },
+       {
+        "at": 0.7,
+        "act": "shrug"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "hold": "bag"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "store",
+       "x": 0.88,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "percent",
+       "x": 0.1,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "rain",
+    "mood": "low",
+    "camera": "static",
+    "text": "Un día, la lluvia *dañó* sus casas",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.08,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "run",
+        "to": 0.24
+       },
+       {
+        "at": 0.5,
+        "act": "stress"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.62,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       },
+       {
+        "at": 0.5,
+        "act": "sad"
+       }
+      ],
+      "label": "RAÚL",
+      "color": "blue",
+      "bubble": "house-chimney"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "rain",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Raúl pagó con su *alcancía*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "b",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "kneel"
+       },
+       {
+        "at": 0.35,
+        "act": "give"
+       }
+      ],
+      "label": "RAÚL",
+      "color": "blue",
+      "hold": "money"
+     }
+    ],
+    "props": [
+     {
+      "kind": "piggy",
+      "x": 0.72,
+      "size": 1.0,
+      "dir": "down"
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "rain",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Beto pagó con *tarjeta*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.25,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.5
+       },
+       {
+        "at": 0.5,
+        "act": "give"
+       },
+       {
+        "at": 0.75,
+        "act": "sad"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "hold": "card"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "office",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Y trabajó *meses* para pagarla",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "type"
+       },
+       {
+        "at": 0.6,
+        "act": "stress"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "chain": "DEUDA",
+      "bubble": "calendar"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "office",
+    "mood": "build",
+    "camera": "static",
+    "text": "Raúl le contó su *truco*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.36,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "sit"
+       },
+       {
+        "at": 0.5,
+        "act": "look_up"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "chain": "DEUDA"
+     },
+     {
+      "id": "b",
+      "x": 0.9,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.65
+       },
+       {
+        "at": 0.4,
+        "act": "point"
+       }
+      ],
+      "label": "RAÚL",
+      "color": "blue",
+      "bubble": "piggy-bank"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "build",
+    "camera": "static",
+    "text": "Guardar *primero*, gastar después",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.42
+       },
+       {
+        "at": 0.4,
+        "act": "give"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "hold": "coins"
+     }
+    ],
+    "props": [
+     {
+      "kind": "piggy",
+      "x": 0.76,
+      "size": 1.1,
+      "count": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "build",
+    "camera": "static",
+    "text": "*Poquito*, pero cada quincena",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "count"
+       },
+       {
+        "at": 0.6,
+        "act": "celebrate"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange",
+      "hold": "coins"
+     }
+    ],
+    "props": [
+     {
+      "kind": "coins",
+      "x": 0.7,
+      "size": 1.1,
+      "count": 1.4
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 5.0,
+   "params": {
+    "scene": "rain",
+    "mood": "high",
+    "camera": "static",
+    "text": "La siguiente lluvia ya no *asustó*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.35,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "jump"
+       },
+       {
+        "at": 0.4,
+        "act": "dance"
+       }
+      ],
+      "label": "BETO",
+      "color": "orange"
+     },
+     {
+      "id": "b",
+      "x": 0.68,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "celebrate"
+       },
+       {
+        "at": 0.4,
+        "act": "dance"
+       }
+      ],
+      "label": "RAÚL",
+      "color": "blue",
+      "face": "left"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.2,
+   "params": {
+    "text": "Primero guarda, *luego* gasta",
+    "sub": "Lo que sobra casi nunca sobra",
+    "act": "idle"
+   }
+  }
+ ]
+}
