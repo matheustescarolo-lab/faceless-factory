@@ -2937,9 +2937,11 @@
       "topic": "¿Cómo sabe una máquina que un billete es falso?",
       "category": "tecnologia",
       "script_type": "factual_verified",
-      "status": "pending",
-      "attempts": 0,
-      "added_at": "2026-12-25"
+      "status": "rendering",
+      "attempts": 1,
+      "added_at": "2026-12-25",
+      "rendering_at": "2027-01-01T00:08:10+00:00",
+      "render_job": "final-qp06-205400-r52889746143-1"
     },
     {
       "id": "qp07",
