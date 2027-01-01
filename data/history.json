@@ -1521,6 +1521,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2027-01-01T16:16:48+00:00",
+      "topic": "¿Qué pasa si rompes un billete a la mitad?",
+      "title": "¿Y si rompes un billete a la mitad?",
+      "source": "queue",
+      "style": "3d",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "zplK_5OsH1w",
+          "facebook": "1843671246687049",
+          "instagram": "17936862114425556"
+        },
+        "errors": {}
+      }
     }
   ]
 }

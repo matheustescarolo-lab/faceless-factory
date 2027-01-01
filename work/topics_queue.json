@@ -2953,11 +2953,16 @@
       "topic": "¿Qué pasa si rompes un billete a la mitad?",
       "category": "economia",
       "script_type": "factual_verified",
-      "status": "rendering",
+      "status": "done",
       "attempts": 1,
       "added_at": "2026-12-25",
       "rendering_at": "2027-01-01T16:08:07+00:00",
-      "render_job": "final-qp07-204656-r53077951810-re53082367710"
+      "render_job": "final-qp07-204656-r53077951810-re53082367710",
+      "finished_at": "2027-01-01T16:16:48+00:00",
+      "error": null,
+      "title": "¿Y si rompes un billete a la mitad?",
+      "published": true,
+      "style": "3d"
     },
     {
       "id": "qp08",
