@@ -1,0 +1,206 @@
+{
+  "id": "qp08",
+  "category": "tecnologia",
+  "script_type": "factual_verified",
+  "topic": "¿Cómo flota un barco de acero que pesa miles de toneladas?",
+  "angle_hint": "Va lleno de aire: flota cuando el agua que aparta pesa lo mismo que él; al Titanic le bastó un metro cuadrado de huecos",
+  "title": "¿Cómo flota un barco de acero?",
+  "caption": "Una bola de acero se hunde; un barco de acero, no 🚢🌊",
+  "hashtags": [
+    "#barcos",
+    "#comofunciona",
+    "#ciencia",
+    "#titanic",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Gran parte del interior de un barco es aire; con ese aire su densidad media queda por debajo de la del agua",
+      "value": "aire",
+      "source_url": "https://gard.no/en/insights/why-do-ships-float"
+    },
+    {
+      "claim": "Densidad del acero 7.8x10^3 kg/m3, del agua 1.0x10^3 kg/m3",
+      "value": "casi ocho veces",
+      "source_url": "https://openstax.org/books/college-physics/pages/11-7-archimedes-principle"
+    },
+    {
+      "claim": "El empuje es igual al peso del agua desplazada; una masa de acero maciza se hunde y con forma de barco flota",
+      "value": "mismo peso",
+      "source_url": "https://openstax.org/books/college-physics/pages/11-7-archimedes-principle"
+    },
+    {
+      "claim": "El Titanic desplazaba 52,310 toneladas (largas), unas 53 mil métricas",
+      "value": "más de 50 mil toneladas",
+      "source_url": "https://www.titanicofficers.com/titanic.html"
+    },
+    {
+      "claim": "El iceberg abrió seis rajadas delgadas con un área total de un metro cuadrado (12 pies cuadrados)",
+      "value": "un metro cuadrado",
+      "source_url": "https://www.nist.gov/pao/nist-reveals-how-tiny-rivets-doomed-titanic-vessel"
+    },
+    {
+      "claim": "Al entrar, el agua ocupa el lugar del aire del casco y el barco puede hundirse",
+      "value": "agua por aire",
+      "source_url": "https://gard.no/en/insights/why-do-ships-float"
+    },
+    {
+      "claim": "La línea Plimsoll marca hasta dónde puede hundirse un barco cargado; si queda bajo el agua, va sobrecargado",
+      "value": "marca",
+      "source_url": "https://oceanservice.noaa.gov/facts/plimsoll-line.html"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LLENO DE AIRE",
+      "narration": "¿Cómo flota un barco de acero? Porque por dentro va lleno de aire.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "8 VECES",
+      "narration": "El acero es casi ocho veces más denso que el agua,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "SE HUNDE",
+      "narration": "por eso una bola de acero se hunde.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "HUECO, FLOTA",
+      "narration": "Pero con ese mismo acero haz un casco hueco, y flota.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EMPUJE",
+      "narration": "El casco empuja agua hacia los lados, y el agua lo empuja hacia arriba.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MISMO PESO",
+      "narration": "Deja de bajar cuando el agua que apartó pesa lo mismo que él.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "50 MIL TONELADAS",
+      "narration": "El Titanic pesaba más de 50 mil toneladas, y flotaba.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "1 METRO CUADRADO",
+      "narration": "Bastó un metro cuadrado de huecos para que el agua sacara al aire.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "LA MARCA",
+      "narration": "Y esta marca avisa: si el agua la tapa, el barco va sobrecargado.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Y si alguien te pregunta:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "barco",
+        "mar",
+        "acero"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}

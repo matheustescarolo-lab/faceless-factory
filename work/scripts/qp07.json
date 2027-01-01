@@ -1,0 +1,201 @@
+{
+  "id": "qp07",
+  "category": "economia",
+  "script_type": "factual_verified",
+  "topic": "¿Qué pasa si rompes un billete a la mitad?",
+  "angle_hint": "En México un pedazo solo vale si es más de la mitad: con dos mitades exactas, ninguna vale; juntas y con cinta transparente, el banco las cambia",
+  "title": "¿Y si rompes un billete a la mitad?",
+  "caption": "Un centímetro decide si vale todo o nada 💵✂️",
+  "hashtags": [
+    "#billetes",
+    "#dinero",
+    "#quepasasi",
+    "#mexico",
+    "#curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "En México una fracción conserva su valor solo si es más de la mitad de la superficie de un billete completo de la misma denominación y tipo (Circular 3/2025, Anexo 5)",
+      "value": "más de la mitad",
+      "source_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-3-2025/{094EEA83-2535-88A2-4A38-09B287F7B2C0}.pdf"
+    },
+    {
+      "claim": "Si la fracción pasa de la mitad se paga el 100 % de la denominación (Anexo 5)",
+      "value": "completo",
+      "source_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-3-2025/{094EEA83-2535-88A2-4A38-09B287F7B2C0}.pdf"
+    },
+    {
+      "claim": "Una pieza formada por fracciones de diferentes billetes es una Pieza Alterada y no tiene valor (Anexo 5 y Art. 1)",
+      "value": "no vale",
+      "source_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-3-2025/{094EEA83-2535-88A2-4A38-09B287F7B2C0}.pdf"
+    },
+    {
+      "claim": "Los bancos deben aceptar y canjear los billetes reparados con cinta adhesiva transparente (Art. 131)",
+      "value": "cinta transparente",
+      "source_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-3-2025/{094EEA83-2535-88A2-4A38-09B287F7B2C0}.pdf"
+    },
+    {
+      "claim": "Pierden su valor los reparados con cinta adhesiva no transparente (Art. 131)",
+      "value": "cinta de color",
+      "source_url": "https://www.banxico.org.mx/marco-normativo/normativa-emitida-por-el-banco-de-mexico/circular-3-2025/{094EEA83-2535-88A2-4A38-09B287F7B2C0}.pdf"
+    },
+    {
+      "claim": "La oficina de billetes de EUA recibe en promedio más de 22,000 solicitudes al año de billetes mutilados, con un valor estimado de más de 35 millones de dólares",
+      "value": "22 mil / 35 millones",
+      "source_url": "https://www.bep.gov/services/mutilated-currency-redemption"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NINGUNA VALE",
+      "narration": "¿Billete roto justo a la mitad? En México, ninguna de las dos mitades vale.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MÁS DE LA MITAD",
+      "narration": "Un pedazo solo vale si es más de la mitad,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "COMPLETO",
+      "narration": "y entonces te pagan el billete completo.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "NO HAY TRUCO",
+      "narration": "Y como solo un pedazo puede pasar de la mitad, nadie saca dos billetes de uno.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "ALTERADO",
+      "narration": "¿Y pegar pedazos de dos billetes distintos? Cuenta como alterado: no vale nada.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CINTA TRANSPARENTE",
+      "narration": "Pero si guardaste las dos partes, únelas con cinta transparente: el banco debe cambiarlo.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "CINTA DE COLOR",
+      "narration": "Con cinta de color, pierde su valor.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "22 MIL AL AÑO",
+      "narration": "En Estados Unidos reciben más de 22 mil solicitudes al año por billetes dañados,",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "whoosh",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "35 MILLONES",
+      "narration": "y suman más de 35 millones de dólares.",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "pop",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Así que, antes de jalarlo, recuerda:",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "billete",
+        "mitad",
+        "dinero"
+      ],
+      "sfx": "none",
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {}
+    }
+  ],
+  "format": "corto"
+}
