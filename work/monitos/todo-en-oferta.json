@@ -1,0 +1,19 @@
+{
+  "id": "todo-en-oferta",
+  "title": "Compraba todo en oferta y se quedó sin dinero",
+  "caption": "Una oferta de algo que no necesitas no es ahorro. ¿Qué compraste y nunca usaste?",
+  "hashtags": [
+    "#dinero",
+    "#consumo",
+    "#ofertas",
+    "#mentalidad",
+    "#monitos",
+    "#shorts"
+  ],
+  "seconds": 60.8,
+  "beats": 13,
+  "sanity": {
+    "score": null,
+    "note": "historia del banco, revisada a mano"
+  }
+}

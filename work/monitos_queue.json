@@ -581,6 +581,47 @@
         "bpm": 114,
         "mel": 907995
       }
+    },
+    {
+      "id": "todo-en-oferta",
+      "idea": "Compra todo lo que ve en oferta y cree que ahorra, hasta que va por su dinero y ya no hay; aprende a preguntarse si lo necesita.",
+      "tema": "consumo y deudas",
+      "forma": "la trampa (parece buena idea y no lo es)",
+      "added": "2027-01-01",
+      "status": "done",
+      "bank": true,
+      "published_at": "2027-01-01T01:25:55+00:00",
+      "upload": {
+        "published": {
+          "youtube": "Ua5fHZpQZww",
+          "facebook": "1221964500500739",
+          "instagram": "18044749568888888"
+        },
+        "errors": {}
+      },
+      "music": {
+        "style": "epico",
+        "esc": "dorico",
+        "prog": [
+          0,
+          6,
+          3,
+          0
+        ],
+        "pat": [
+          0,
+          4,
+          3,
+          null,
+          2,
+          4,
+          3,
+          null
+        ],
+        "root": 53,
+        "bpm": 100,
+        "mel": 246949
+      }
     }
   ]
 }

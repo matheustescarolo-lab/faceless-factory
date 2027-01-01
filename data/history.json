@@ -1505,6 +1505,22 @@
         },
         "errors": {}
       }
+    },
+    {
+      "date": "2027-01-01T01:25:55+00:00",
+      "topic": "Compra todo lo que ve en oferta y cree que ahorra, hasta que va por su dinero y ya no hay; aprende a preguntarse si lo necesita.",
+      "title": "Compraba todo en oferta y se quedó sin dinero",
+      "source": "monitos",
+      "style": "monitos",
+      "published": true,
+      "upload": {
+        "published": {
+          "youtube": "Ua5fHZpQZww",
+          "facebook": "1221964500500739",
+          "instagram": "18044749568888888"
+        },
+        "errors": {}
+      }
     }
   ]
 }
