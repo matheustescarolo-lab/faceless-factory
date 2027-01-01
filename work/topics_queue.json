@@ -3117,6 +3117,17 @@
       "priority": true,
       "added_at": "2026-12-30",
       "attempts": 0
+    },
+    {
+      "id": "lt-que-paso-sabana-santa-turin",
+      "topic": "Análisis científico e histórico de la Sábana Santa de Turín",
+      "category": "historia",
+      "angle_hint": "Avance del video largo: ¿Qué dice la ciencia sobre la Sábana Santa de Turín?",
+      "script_type": "factual_verified",
+      "status": "pending",
+      "priority": true,
+      "added_at": "2027-01-01",
+      "attempts": 0
     }
   ]
 }

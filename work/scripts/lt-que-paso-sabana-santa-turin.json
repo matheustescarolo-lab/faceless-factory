@@ -1,0 +1,182 @@
+{
+  "id": "lt-que-paso-sabana-santa-turin",
+  "category": "historia",
+  "script_type": "factual_verified",
+  "topic": "Análisis científico e histórico de la Sábana Santa de Turín",
+  "angle_hint": "Avance del video largo: ¿Qué dice la ciencia sobre la Sábana Santa de Turín?",
+  "title": "¿Milagro o fraude medieval? El misterio de la Sábana Santa",
+  "caption": "La ciencia analizó el lienzo más famoso del mundo y el resultado desató un debate histórico. 🔍✨",
+  "hashtags": [
+    "#Sabanasantan",
+    "#Misterios",
+    "#Ciencia",
+    "#Historia",
+    "#Curiosidades"
+  ],
+  "facts": [
+    {
+      "claim": "Segundo Pia tomó la primera fotografía de la tela el 28 de mayo de 1898",
+      "value": "1898",
+      "source_url": "Wikipedia (es): Sudario de Turín"
+    },
+    {
+      "claim": "La tela sufrió graves quemaduras durante un incendio en la capilla ducal de Chambéry",
+      "value": "1532",
+      "source_url": "Wikipedia (en): Shroud of Turin"
+    },
+    {
+      "claim": "Los resultados de radiocarbono concluyeron que el lino fue fabricado entre mil doscientos sesenta y mil trescientos noventa",
+      "value": "1260 y 1390",
+      "source_url": "Wikipedia (en): Shroud of Turin"
+    }
+  ],
+  "scenes": [
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN ROSTRO OCULTO",
+      "narration": "En mil ochocientos noventa y ocho una fotografía reveló un rostro humano con sorprendente nitidez.",
+      "_raw": "En mil ochocientos noventa y ocho una fotografía reveló un rostro humano con sorprendente nitidez.",
+      "visual_tags": [
+        "fotografia antigua",
+        "negativo",
+        "rostro"
+      ],
+      "sfx": "impact",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for UN ROSTRO OCULTO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "UN ROSTRO OCULTO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MEDIDAS EXACTAS",
+      "narration": "La Sábana Santa de Turín es una tela rectangular de cuatro metros con cuarenta y cuatro centímetros.",
+      "_raw": "La Sábana Santa de Turín es una tela rectangular de cuatro metros con cuarenta y cuatro centímetros.",
+      "visual_tags": [
+        "lienzo",
+        "medidas",
+        "tela"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MEDIDAS EXACTAS",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MEDIDAS EXACTAS"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "MARCAS VISIBLES",
+      "narration": "Su superficie conserva la tenue figura de un hombre barbudo con marcas evidentes de crucifixión.",
+      "_raw": "Su superficie conserva la tenue figura de un hombre barbudo con marcas evidentes de crucifixión.",
+      "visual_tags": [
+        "figura",
+        "marcas",
+        "crucifixion"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for MARCAS VISIBLES",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "MARCAS VISIBLES"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "TECNOLOGÍA TRIDIMENSIONAL",
+      "narration": "Décadas después la tecnología aeroespacial detectó información tridimensional única en el tejido.",
+      "_raw": "Décadas después la tecnología aeroespacial detectó información tridimensional única en el tejido.",
+      "visual_tags": [
+        "tecnologia",
+        "analisis",
+        "3D"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for TECNOLOGÍA TRIDIMENSIONAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "TECNOLOGÍA TRIDIMENSIONAL"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "FUEGO Y DAÑOS",
+      "narration": "En mil quinientos treinta y dos un incendio en Chambéry atravesó el lienzo doblado provocando graves quemaduras.",
+      "_raw": "En mil quinientos treinta y dos un incendio en Chambéry atravesó el lienzo doblado provocando graves quemaduras.",
+      "visual_tags": [
+        "fuego",
+        "incendio",
+        "quemaduras"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for FUEGO Y DAÑOS",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "FUEGO Y DAÑOS"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "VEREDICTO DE CARBONO",
+      "narration": "En mil novecientos ochenta y ocho tres laboratorios dictaminaron que el lino es de origen medieval.",
+      "_raw": "En mil novecientos ochenta y ocho tres laboratorios dictaminaron que el lino es de origen medieval.",
+      "visual_tags": [
+        "laboratorio",
+        "radiocarbono",
+        "cientificos"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for VEREDICTO DE CARBONO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "VEREDICTO DE CARBONO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "DUDAS Y MISTERIO",
+      "narration": "Diversos defensores formularon hipótesis alternativas para cuestionar los análisis del laboratorio.",
+      "_raw": "Diversos defensores formularon hipótesis alternativas para cuestionar los análisis del laboratorio.",
+      "visual_tags": [
+        "debate",
+        "investigacion",
+        "dudas"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for DUDAS Y MISTERIO",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "DUDAS Y MISTERIO"
+      }
+    },
+    {
+      "visual_mode": "ai_3d_scene",
+      "headline": "EL CAMBIO TOTAL",
+      "narration": "Esta es la historia del lienzo más investigado del mundo y lo que encontraron después lo cambió todo.",
+      "_raw": "Esta es la historia del lienzo más investigado del mundo y lo que encontraron después lo cambió todo.",
+      "visual_tags": [
+        "manto",
+        "catedral",
+        "misterio"
+      ],
+      "sfx": "whoosh_soft",
+      "camera_motion": "zoom_in",
+      "image_prompt": "symbolic visual for EL CAMBIO TOTAL",
+      "overlay_type": "text",
+      "overlay_data": {
+        "text": "EL CAMBIO TOTAL"
+      }
+    }
+  ],
+  "long_url": "https://youtube.com/watch?v=P3izy0JA5ZY",
+  "channel_url": "",
+  "long_title": "¿Qué dice la ciencia sobre la Sábana Santa de Turín?"
+}
