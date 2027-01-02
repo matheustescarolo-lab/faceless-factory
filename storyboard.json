@@ -1,0 +1,340 @@
+{
+  "topic": "¿Qué te pasa si caes en un hoyo negro?",
+  "topic_id": "qp10",
+  "category": "ciencia",
+  "script_type": "factual_verified",
+  "disclaimer": "",
+  "format": "corto",
+  "language": "es",
+  "case_study": "",
+  "angle": "",
+  "title": "¿Qué te pasa si caes en un hoyo negro?",
+  "caption": "🕳️ ¿Te asomarías a uno?\n\nTe estira como espagueti y nadie te ve caer 🕳️🍝",
+  "hashtags": [
+    "#hoyonegro",
+    "#espacio",
+    "#quepasasi",
+    "#ciencia",
+    "#curiosidades"
+  ],
+  "brand_handle": "@faceless.factory",
+  "palette": {
+    "id": "arctic_cobalt",
+    "name": "Arctic Cobalt",
+    "bgTop": "#0b193d",
+    "bgBottom": "#1e3a8a",
+    "surface": "#122554",
+    "gridColor": "rgba(147,197,253,0.32)",
+    "glowColor": "rgba(56,189,248,0.22)",
+    "cubeColors": [
+      "#FDE047",
+      "#34D399",
+      "#FB7185",
+      "#60A5FA"
+    ],
+    "accent": "#FDE047",
+    "win": "#34D399",
+    "lose": "#FB7185",
+    "neutral": "#60A5FA",
+    "crash": "#F43F5E",
+    "white": "#FFFFFF",
+    "muted": "#94A3B8",
+    "ink": "#071029",
+    "subtitleActive": "#FFFFFF",
+    "subtitleKeyword": "#FDE047",
+    "subtitleBg": "rgba(7,16,41,0.52)",
+    "subtitleStyle": "sharp",
+    "transition": "slide"
+  },
+  "facts": [
+    {
+      "claim": "Lo que cae se estira como fideo: espaguetización",
+      "value": "espagueti",
+      "source_url": "https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
+    },
+    {
+      "claim": "El jalón en el extremo más cercano al hoyo negro es mucho más fuerte que en el otro",
+      "value": "pies más que cabeza",
+      "source_url": "https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
+    },
+    {
+      "claim": "Las mareas te aplastan en unas direcciones y te estiran en otra",
+      "value": "hilo",
+      "source_url": "https://math.ucr.edu/home/baez/physics/Relativity/BlackHoles/fall_in.html"
+    },
+    {
+      "claim": "Los hoyos negros de masa estelar rompen los objetos antes de llegar al horizonte; con 8 soles, a unos 400 km, y su horizonte mide 24 km",
+      "value": "antes de la orilla",
+      "source_url": "https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/ ; https://math.ucr.edu/home/baez/physics/Relativity/BlackHoles/fall_in.html"
+    },
+    {
+      "claim": "En uno de más de mil soles se puede cruzar vivo; al cruzar no se nota nada especial",
+      "value": "entero",
+      "source_url": "https://math.ucr.edu/home/baez/physics/Relativity/BlackHoles/fall_in.html"
+    },
+    {
+      "claim": "El del centro de la galaxia tiene 4.3 millones de veces la masa del Sol",
+      "value": "más de cuatro millones",
+      "source_url": "https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
+    },
+    {
+      "claim": "Del horizonte no sale ni la luz; tras cruzarlo faltan 12.8 segundos para la espaguetización",
+      "value": "unos 13 segundos",
+      "source_url": "https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
+    },
+    {
+      "claim": "Desde fuera se te ve cada vez más lento, más rojo y más tenue, y nunca se te ve cruzar",
+      "value": "nunca",
+      "source_url": "https://www.astronomy.com/science/ask-astro-can-an-observer-ever-see-something-fall-into-a-black-hole/"
+    }
+  ],
+  "long_url": "",
+  "channel_url": "",
+  "datasets": [],
+  "scenes": [
+    {
+      "id": "s1",
+      "visual_mode": "ai_3d_scene",
+      "headline": "TE ESTIRA",
+      "narration": "¿Qué te pasa si caes en un hoyo negro? Te estira como espagueti.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 0.08,
+      "audio_dur": 4.08,
+      "start": 0.0,
+      "duration": 4.39
+    },
+    {
+      "id": "s2",
+      "visual_mode": "ai_3d_scene",
+      "headline": "PIES Y CABEZA",
+      "narration": "Caes de pie, y el hoyo jala tus pies mucho más que tu cabeza,",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 4.54,
+      "audio_dur": 3.46,
+      "start": 4.39,
+      "duration": 3.84
+    },
+    {
+      "id": "s3",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UN HILO",
+      "narration": "y te aprieta de los lados hasta hacerte un hilo.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 8.38,
+      "audio_dur": 2.61,
+      "start": 8.23,
+      "duration": 2.99
+    },
+    {
+      "id": "s4",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UNO CHICO",
+      "narration": "Uno chico te rompe antes de llegar a la orilla.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 11.37,
+      "audio_dur": 2.36,
+      "start": 11.22,
+      "duration": 2.74
+    },
+    {
+      "id": "s5",
+      "visual_mode": "ai_3d_scene",
+      "headline": "UNO GIGANTE",
+      "narration": "En uno gigante cruzas la orilla entero, y ni lo notas.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 14.11,
+      "audio_dur": 3.74,
+      "start": 13.96,
+      "duration": 4.12
+    },
+    {
+      "id": "s6",
+      "visual_mode": "ai_3d_scene",
+      "headline": "4 MILLONES",
+      "narration": "El del centro de la galaxia pesa más de cuatro millones de soles.",
+      "sfx": "impact",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 18.23,
+      "audio_dur": 3.51,
+      "start": 18.08,
+      "duration": 3.89
+    },
+    {
+      "id": "s7",
+      "visual_mode": "ai_3d_scene",
+      "headline": "NI LA LUZ",
+      "narration": "Pero de ahí ya no sale ni la luz,",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 22.12,
+      "audio_dur": 1.78,
+      "start": 21.97,
+      "duration": 2.16
+    },
+    {
+      "id": "s8",
+      "visual_mode": "ai_3d_scene",
+      "headline": "13 SEGUNDOS",
+      "narration": "y en unos 13 segundos te vuelves espagueti.",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 24.28,
+      "audio_dur": 2.56,
+      "start": 24.13,
+      "duration": 2.94
+    },
+    {
+      "id": "s9",
+      "visual_mode": "ai_3d_scene",
+      "headline": "TU AMIGO",
+      "narration": "Tu amigo, desde lejos, nunca te ve cruzar:",
+      "sfx": "pop",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 27.22,
+      "audio_dur": 2.33,
+      "start": 27.07,
+      "duration": 2.71
+    },
+    {
+      "id": "s10",
+      "visual_mode": "ai_3d_scene",
+      "headline": "LENTO Y ROJO",
+      "narration": "te ve más lento, más rojo, hasta que te apagas.",
+      "sfx": "whoosh",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 29.93,
+      "audio_dur": 3.05,
+      "start": 29.78,
+      "duration": 3.43
+    },
+    {
+      "id": "s11",
+      "visual_mode": "ai_3d_scene",
+      "headline": "BUCLE",
+      "narration": "Para él, nunca caíste. ¿Y a ti?",
+      "sfx": "none",
+      "type": "scene3d",
+      "image_prompt": "Low poly 3D symbolic visual",
+      "visual_tags": [
+        "hoyo negro",
+        "espacio",
+        "astronauta"
+      ],
+      "camera_motion": "zoom_in",
+      "overlay_type": "none",
+      "overlay_data": {},
+      "data": {},
+      "audio_start": 33.36,
+      "audio_dur": 2.37,
+      "start": 33.21,
+      "duration": 2.82
+    }
+  ],
+  "tts_engine": "gemini Fenrir",
+  "duration": 36.03
+}

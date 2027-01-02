@@ -1,0 +1,711 @@
+{
+  "id": "qp10",
+  "title": "¿Qué te pasa si caes en un hoyo negro?",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.39,
+      "overlay": [],
+      "frames": 106,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e1"
+      },
+      "start": 4.39,
+      "duration": 3.84,
+      "overlay": [],
+      "frames": 93,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e2"
+      },
+      "start": 8.23,
+      "duration": 2.99,
+      "overlay": [],
+      "frames": 73,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e3"
+      },
+      "start": 11.22,
+      "duration": 2.74,
+      "overlay": [],
+      "frames": 67,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e4"
+      },
+      "start": 13.96,
+      "duration": 4.12,
+      "overlay": [],
+      "frames": 100,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e5"
+      },
+      "start": 18.08,
+      "duration": 3.89,
+      "overlay": [],
+      "frames": 94,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e6"
+      },
+      "start": 21.97,
+      "duration": 2.16,
+      "overlay": [],
+      "frames": 53,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e7"
+      },
+      "start": 24.13,
+      "duration": 2.94,
+      "overlay": [],
+      "frames": 72,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e8"
+      },
+      "start": 27.07,
+      "duration": 2.71,
+      "overlay": [],
+      "frames": 66,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "e9"
+      },
+      "start": 29.78,
+      "duration": 3.43,
+      "overlay": [],
+      "frames": 83,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp10",
+        "scene": "bucle"
+      },
+      "start": 33.21,
+      "duration": 2.82,
+      "overlay": [],
+      "frames": 69,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "¿Qué",
+      "start": 0.08,
+      "end": 0.18
+    },
+    {
+      "text": "te",
+      "start": 0.18,
+      "end": 0.32
+    },
+    {
+      "text": "pasa",
+      "start": 0.32,
+      "end": 0.7
+    },
+    {
+      "text": "si",
+      "start": 0.7,
+      "end": 1.0
+    },
+    {
+      "text": "caes",
+      "start": 1.0,
+      "end": 1.26
+    },
+    {
+      "text": "en",
+      "start": 1.26,
+      "end": 1.42
+    },
+    {
+      "text": "un",
+      "start": 1.42,
+      "end": 1.52
+    },
+    {
+      "text": "hoyo",
+      "start": 1.52,
+      "end": 1.76
+    },
+    {
+      "text": "negro?",
+      "start": 1.76,
+      "end": 1.98
+    },
+    {
+      "text": "Te",
+      "start": 2.6,
+      "end": 2.7
+    },
+    {
+      "text": "estira",
+      "start": 2.7,
+      "end": 3.12
+    },
+    {
+      "text": "como",
+      "start": 3.12,
+      "end": 3.4
+    },
+    {
+      "text": "espagueti.",
+      "start": 3.4,
+      "end": 4.1
+    },
+    {
+      "text": "Caes",
+      "start": 4.54,
+      "end": 4.8
+    },
+    {
+      "text": "de",
+      "start": 4.8,
+      "end": 4.92
+    },
+    {
+      "text": "pie,",
+      "start": 4.92,
+      "end": 5.12
+    },
+    {
+      "text": "y",
+      "start": 5.48,
+      "end": 5.52
+    },
+    {
+      "text": "el",
+      "start": 5.52,
+      "end": 5.64
+    },
+    {
+      "text": "hoyo",
+      "start": 5.64,
+      "end": 5.86
+    },
+    {
+      "text": "jala",
+      "start": 5.86,
+      "end": 6.18
+    },
+    {
+      "text": "tus",
+      "start": 6.18,
+      "end": 6.42
+    },
+    {
+      "text": "pies",
+      "start": 6.42,
+      "end": 6.58
+    },
+    {
+      "text": "mucho",
+      "start": 6.58,
+      "end": 7.08
+    },
+    {
+      "text": "más",
+      "start": 7.08,
+      "end": 7.32
+    },
+    {
+      "text": "que",
+      "start": 7.32,
+      "end": 7.42
+    },
+    {
+      "text": "tu",
+      "start": 7.42,
+      "end": 7.54
+    },
+    {
+      "text": "cabeza,",
+      "start": 7.54,
+      "end": 7.78
+    },
+    {
+      "text": "y",
+      "start": 8.65,
+      "end": 8.71
+    },
+    {
+      "text": "te",
+      "start": 8.71,
+      "end": 8.79
+    },
+    {
+      "text": "aprieta",
+      "start": 8.79,
+      "end": 9.09
+    },
+    {
+      "text": "de",
+      "start": 9.09,
+      "end": 9.17
+    },
+    {
+      "text": "los",
+      "start": 9.17,
+      "end": 9.31
+    },
+    {
+      "text": "lados",
+      "start": 9.31,
+      "end": 9.55
+    },
+    {
+      "text": "hasta",
+      "start": 9.55,
+      "end": 9.83
+    },
+    {
+      "text": "hacerte",
+      "start": 9.83,
+      "end": 10.11
+    },
+    {
+      "text": "un",
+      "start": 10.11,
+      "end": 10.31
+    },
+    {
+      "text": "hilo.",
+      "start": 10.31,
+      "end": 10.47
+    },
+    {
+      "text": "Uno",
+      "start": 11.37,
+      "end": 11.55
+    },
+    {
+      "text": "chico",
+      "start": 11.55,
+      "end": 11.91
+    },
+    {
+      "text": "te",
+      "start": 11.91,
+      "end": 12.19
+    },
+    {
+      "text": "rompe",
+      "start": 12.19,
+      "end": 12.67
+    },
+    {
+      "text": "antes",
+      "start": 12.67,
+      "end": 12.87
+    },
+    {
+      "text": "de",
+      "start": 12.87,
+      "end": 13.01
+    },
+    {
+      "text": "llegar",
+      "start": 13.01,
+      "end": 13.19
+    },
+    {
+      "text": "a",
+      "start": 13.19,
+      "end": 13.31
+    },
+    {
+      "text": "la",
+      "start": 13.31,
+      "end": 13.37
+    },
+    {
+      "text": "orilla.",
+      "start": 13.37,
+      "end": 13.63
+    },
+    {
+      "text": "En",
+      "start": 14.22,
+      "end": 14.4
+    },
+    {
+      "text": "uno",
+      "start": 14.4,
+      "end": 14.52
+    },
+    {
+      "text": "gigante",
+      "start": 14.52,
+      "end": 15.0
+    },
+    {
+      "text": "cruzas",
+      "start": 15.0,
+      "end": 15.36
+    },
+    {
+      "text": "la",
+      "start": 15.36,
+      "end": 15.52
+    },
+    {
+      "text": "orilla",
+      "start": 15.52,
+      "end": 15.8
+    },
+    {
+      "text": "entero,",
+      "start": 15.8,
+      "end": 16.16
+    },
+    {
+      "text": "y",
+      "start": 16.44,
+      "end": 16.52
+    },
+    {
+      "text": "ni",
+      "start": 16.52,
+      "end": 16.66
+    },
+    {
+      "text": "lo",
+      "start": 16.66,
+      "end": 16.84
+    },
+    {
+      "text": "notas.",
+      "start": 16.84,
+      "end": 17.22
+    },
+    {
+      "text": "El",
+      "start": 18.24,
+      "end": 18.36
+    },
+    {
+      "text": "del",
+      "start": 18.36,
+      "end": 18.46
+    },
+    {
+      "text": "centro",
+      "start": 18.46,
+      "end": 18.7
+    },
+    {
+      "text": "de",
+      "start": 18.7,
+      "end": 18.84
+    },
+    {
+      "text": "la",
+      "start": 18.84,
+      "end": 18.96
+    },
+    {
+      "text": "galaxia",
+      "start": 18.96,
+      "end": 19.38
+    },
+    {
+      "text": "pesa",
+      "start": 19.38,
+      "end": 19.76
+    },
+    {
+      "text": "más",
+      "start": 19.76,
+      "end": 19.92
+    },
+    {
+      "text": "de",
+      "start": 19.92,
+      "end": 20.1
+    },
+    {
+      "text": "cuatro",
+      "start": 20.1,
+      "end": 20.64
+    },
+    {
+      "text": "millones",
+      "start": 20.64,
+      "end": 20.96
+    },
+    {
+      "text": "de",
+      "start": 20.96,
+      "end": 21.3
+    },
+    {
+      "text": "soles.",
+      "start": 21.3,
+      "end": 21.58
+    },
+    {
+      "text": "Pero",
+      "start": 22.12,
+      "end": 22.26
+    },
+    {
+      "text": "de",
+      "start": 22.26,
+      "end": 22.4
+    },
+    {
+      "text": "ahí",
+      "start": 22.4,
+      "end": 22.58
+    },
+    {
+      "text": "ya",
+      "start": 22.58,
+      "end": 22.88
+    },
+    {
+      "text": "no",
+      "start": 22.88,
+      "end": 22.98
+    },
+    {
+      "text": "sale",
+      "start": 22.98,
+      "end": 23.18
+    },
+    {
+      "text": "ni",
+      "start": 23.18,
+      "end": 23.36
+    },
+    {
+      "text": "la",
+      "start": 23.36,
+      "end": 23.5
+    },
+    {
+      "text": "luz,",
+      "start": 23.5,
+      "end": 23.7
+    },
+    {
+      "text": "y",
+      "start": 24.34,
+      "end": 24.44
+    },
+    {
+      "text": "en",
+      "start": 24.44,
+      "end": 24.58
+    },
+    {
+      "text": "unos",
+      "start": 24.58,
+      "end": 24.78
+    },
+    {
+      "text": "13",
+      "start": 24.78,
+      "end": 25.28
+    },
+    {
+      "text": "segundos",
+      "start": 25.28,
+      "end": 25.74
+    },
+    {
+      "text": "te",
+      "start": 25.74,
+      "end": 25.98
+    },
+    {
+      "text": "vuelves",
+      "start": 25.98,
+      "end": 26.26
+    },
+    {
+      "text": "espagueti.",
+      "start": 26.26,
+      "end": 26.82
+    },
+    {
+      "text": "Tu",
+      "start": 27.22,
+      "end": 27.29
+    },
+    {
+      "text": "amigo,",
+      "start": 27.29,
+      "end": 27.61
+    },
+    {
+      "text": "desde",
+      "start": 27.85,
+      "end": 27.95
+    },
+    {
+      "text": "lejos,",
+      "start": 27.95,
+      "end": 28.33
+    },
+    {
+      "text": "nunca",
+      "start": 28.33,
+      "end": 28.87
+    },
+    {
+      "text": "te",
+      "start": 28.87,
+      "end": 29.07
+    },
+    {
+      "text": "ve",
+      "start": 29.07,
+      "end": 29.19
+    },
+    {
+      "text": "cruzar:",
+      "start": 29.19,
+      "end": 29.51
+    },
+    {
+      "text": "te",
+      "start": 29.96,
+      "end": 30.02
+    },
+    {
+      "text": "ve",
+      "start": 30.02,
+      "end": 30.16
+    },
+    {
+      "text": "más",
+      "start": 30.16,
+      "end": 30.44
+    },
+    {
+      "text": "lento,",
+      "start": 30.44,
+      "end": 30.84
+    },
+    {
+      "text": "más",
+      "start": 31.1,
+      "end": 31.24
+    },
+    {
+      "text": "rojo,",
+      "start": 31.24,
+      "end": 31.74
+    },
+    {
+      "text": "hasta",
+      "start": 32.04,
+      "end": 32.26
+    },
+    {
+      "text": "que",
+      "start": 32.26,
+      "end": 32.4
+    },
+    {
+      "text": "te",
+      "start": 32.4,
+      "end": 32.5
+    },
+    {
+      "text": "apagas.",
+      "start": 32.5,
+      "end": 32.88
+    },
+    {
+      "text": "Para",
+      "start": 33.36,
+      "end": 33.54
+    },
+    {
+      "text": "él,",
+      "start": 33.54,
+      "end": 33.76
+    },
+    {
+      "text": "nunca",
+      "start": 34.08,
+      "end": 34.3
+    },
+    {
+      "text": "caíste.",
+      "start": 34.3,
+      "end": 34.78
+    },
+    {
+      "text": "¿Y",
+      "start": 35.24,
+      "end": 35.46
+    },
+    {
+      "text": "a",
+      "start": 35.46,
+      "end": 35.58
+    },
+    {
+      "text": "ti?",
+      "start": 35.58,
+      "end": 35.7
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
