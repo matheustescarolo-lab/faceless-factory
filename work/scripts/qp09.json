@@ -1,0 +1,226 @@
+{
+ "id": "qp09",
+ "category": "salud",
+ "script_type": "factual_verified",
+ "topic": "¿Qué le pasa a tu cerebro si no duermes en toda la noche?",
+ "angle_hint": "Se duerme por pedazos: unas zonas se apagan mientras las demás siguen despiertas",
+ "title": "¿Qué pasa si no duermes en toda la noche?",
+ "caption": "Tu cerebro se duerme por pedazos 🧠🌙",
+ "hashtags": [
+  "#cerebro",
+  "#dormir",
+  "#quepasasi",
+  "#ciencia",
+  "#curiosidades"
+ ],
+ "facts": [
+  {
+   "claim": "Zonas del cerebro dormitaban mientras el resto seguía despierto y funcionando",
+   "value": "por pedazos",
+   "source_url": "https://newsroom.ucla.edu/releases/spacing-out-after-staying-up-late"
+  },
+  {
+   "claim": "17 horas despierto se parece a 0.05 % de alcohol en la sangre",
+   "value": "17 horas",
+   "source_url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html"
+  },
+  {
+   "claim": "24 horas despierto se parece a 0.10 % de alcohol en la sangre; el límite para manejar en EUA es 0.08 %",
+   "value": "24 horas",
+   "source_url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/08.html"
+  },
+  {
+   "claim": "Casi 1,500 neuronas de 12 pacientes en vela: respondían más lento y más débil",
+   "value": "lento y débil",
+   "source_url": "https://newsroom.ucla.edu/releases/spacing-out-after-staying-up-late"
+  },
+  {
+   "claim": "Tras 35 horas sin dormir la amígdala fue más de 60 % más reactiva y la corteza prefrontal, que razona, perdió el control",
+   "value": "60 por ciento",
+   "source_url": "https://newsarchive.berkeley.edu/news/media/releases/2007/10/22_sleeploss.shtml"
+  },
+  {
+   "claim": "Microsueños: episodios involuntarios de unos segundos; con los ojos abiertos y muchas veces sin darse cuenta",
+   "value": "unos segundos",
+   "source_url": "https://archive.cdc.gov/www_cdc_gov/niosh/work-hour-training-for-nurses/longhours/mod3/03.html"
+  },
+  {
+   "claim": "A 100 km/h se avanzan 27.8 metros por segundo: 111 metros en 4 segundos",
+   "value": "más de cien metros",
+   "source_url": "cálculo: 100/3.6*4"
+  },
+  {
+   "claim": "Perder una sola noche de sueño aumentó de inmediato la beta-amiloide en el cerebro, un desecho que queda entre las neuronas",
+   "value": "una noche",
+   "source_url": "https://nihrecord.nih.gov/node/996"
+  }
+ ],
+ "scenes": [
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "SE DUERME POR PEDAZOS",
+   "narration": "¿Qué pasa si no duermes en toda la noche? Tu cerebro se duerme por pedazos.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "impact",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "17 HORAS",
+   "narration": "Con 17 horas despierto, ya fallas como si hubieras bebido;",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "24 HORAS",
+   "narration": "con 24, como alguien que no debe manejar.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "impact",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "LENTO Y DÉBIL",
+   "narration": "Las neuronas de gente desvelada responden más lento y más débil.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "pop",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "UNAS DUERMEN",
+   "narration": "Unas zonas del cerebro dormían mientras las demás seguían trabajando.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "pop",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "60 % MÁS",
+   "narration": "La alarma de tus emociones reacciona 60 por ciento más,",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "impact",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "SIN MANDO",
+   "narration": "y la parte que razona pierde el mando.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "OJOS ABIERTOS",
+   "narration": "Y te duermes unos segundos con los ojos abiertos, sin enterarte.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "whoosh",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "100 METROS",
+   "narration": "En carretera, cuatro segundos así son más de cien metros a ciegas.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "impact",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "MÁS DESECHO",
+   "narration": "Y una sola noche junta más desecho entre tus neuronas.",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "pop",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  },
+  {
+   "visual_mode": "ai_3d_scene",
+   "headline": "BUCLE",
+   "narration": "Así que antes de desvelarte, pregúntate:",
+   "image_prompt": "Low poly 3D symbolic visual",
+   "visual_tags": [
+    "cerebro",
+    "noche",
+    "dormir"
+   ],
+   "sfx": "none",
+   "camera_motion": "zoom_in",
+   "overlay_type": "none",
+   "overlay_data": {}
+  }
+ ],
+ "format": "corto"
+}
