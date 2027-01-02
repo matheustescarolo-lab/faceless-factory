@@ -2985,7 +2985,7 @@
       "topic": "¿Qué le pasa a tu cerebro si no duermes en toda la noche?",
       "category": "salud",
       "script_type": "factual_verified",
-      "status": "idea",
+      "status": "pending",
       "attempts": 0,
       "added_at": "2026-12-25"
     },
@@ -2994,7 +2994,7 @@
       "topic": "¿Qué te pasa si caes en un hoyo negro?",
       "category": "ciencia",
       "script_type": "factual_verified",
-      "status": "idea",
+      "status": "pending",
       "attempts": 0,
       "added_at": "2026-12-25"
     },
