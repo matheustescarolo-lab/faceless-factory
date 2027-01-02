@@ -1,0 +1,634 @@
+{
+ "id": "el-mes-gratis",
+ "tema": "consumo y deudas",
+ "forma": "la trampa (parece buena idea y no lo es)",
+ "idea": "Firma un mes gratis de gimnasio sin leer; va dos veces y le siguen cobrando todo el año. Cuando quiere salir hay una multa. La siguiente oferta la lee completa y dice que no.",
+ "title": "El mes gratis que le salió carísimo",
+ "caption": "Gratis también se firma. ¿Qué pagas cada mes y ya no usas?",
+ "hashtags": [
+  "#dinero",
+  "#suscripciones",
+  "#consumo",
+  "#ahorro",
+  "#monitos"
+ ],
+ "order": 15,
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Un letrero decía: mes *gratis*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.12,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.42
+       },
+       {
+        "at": 0.5,
+        "act": "point"
+       },
+       {
+        "at": 0.75,
+        "act": "jump"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue"
+     },
+     {
+      "id": "v",
+      "x": 0.68,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "wave"
+       }
+      ],
+      "label": "VENDEDOR",
+      "color": "red"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "dumbbell",
+       "x": 0.88,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "gift",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Firmó sin *leer* nada",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.4,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "give"
+       },
+       {
+        "at": 0.5,
+        "act": "celebrate"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue"
+     },
+     {
+      "id": "v",
+      "x": 0.66,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "give"
+       },
+       {
+        "at": 0.5,
+        "act": "dance"
+       }
+      ],
+      "label": "VENDEDOR",
+      "color": "red",
+      "bubble": "file-signature"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "dumbbell",
+       "x": 0.88,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "gift",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "gym",
+    "mood": "build",
+    "camera": "static",
+    "text": "El primer día entrenó *fuerte*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.35,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "lift"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "gym",
+    "mood": "low",
+    "camera": "static",
+    "text": "El segundo ya no *pudo*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired",
+        "to": 0.5
+       },
+       {
+        "at": 0.5,
+        "act": "kneel"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Y ya no *regresó*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       },
+       {
+        "at": 0.35,
+        "act": "walk",
+        "to": 0.8
+       },
+       {
+        "at": 0.65,
+        "act": "sleep"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue",
+      "bubble": "dumbbell"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Pero le cobraban *cada* mes",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.28,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       },
+       {
+        "at": 0.5,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue",
+      "chain": "CUOTA"
+     }
+    ],
+    "props": [
+     {
+      "kind": "piggy",
+      "x": 0.74,
+      "size": 1.0,
+      "dir": "down"
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Se dio cuenta *un año* después",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "count"
+       },
+       {
+        "at": 0.4,
+        "act": "jump"
+       },
+       {
+        "at": 0.65,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue",
+      "chain": "CUOTA",
+      "bubble": "calendar"
+     }
+    ],
+    "props": [
+     {
+      "kind": "hourglass",
+      "x": 0.74,
+      "size": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Quiso salirse: había una *multa*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.42
+       },
+       {
+        "at": 0.45,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue",
+      "chain": "CUOTA"
+     },
+     {
+      "id": "v",
+      "x": 0.68,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "point"
+       }
+      ],
+      "label": "VENDEDOR",
+      "color": "red",
+      "bubble": "file-invoice-dollar"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "dumbbell",
+       "x": 0.88,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "gift",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Estaba en las letras *chiquitas*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.4,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "kneel"
+       },
+       {
+        "at": 0.5,
+        "act": "sad"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue",
+      "chain": "CUOTA"
+     },
+     {
+      "id": "v",
+      "x": 0.68,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       },
+       {
+        "at": 0.5,
+        "act": "walk",
+        "to": 0.9
+       }
+      ],
+      "label": "VENDEDOR",
+      "color": "red",
+      "bubble": "magnifying-glass"
+     }
+    ],
+    "props": [],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "dumbbell",
+       "x": 0.88,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "gift",
+       "x": 0.12,
+       "size": 0.8,
+       "layer": "back",
+       "color": "red"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bank",
+    "mood": "build",
+    "camera": "static",
+    "text": "Pagó la multa y se *soltó*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.18,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.5
+       },
+       {
+        "at": 0.45,
+        "act": "give"
+       },
+       {
+        "at": 0.75,
+        "act": "jump"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue",
+      "hold": "money"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "build",
+    "camera": "static",
+    "text": "Otro le ofreció algo *gratis*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       },
+       {
+        "at": 0.5,
+        "act": "think"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue"
+     },
+     {
+      "id": "o",
+      "x": 0.9,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.66
+       },
+       {
+        "at": 0.4,
+        "act": "wave"
+       },
+       {
+        "at": 0.65,
+        "act": "give"
+       }
+      ],
+      "label": "AMABLE",
+      "color": "purple",
+      "bubble": "gift"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "build",
+    "camera": "static",
+    "text": "Esta vez lo leyó *completo*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.32,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "read"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue",
+      "hold": "book"
+     },
+     {
+      "id": "o",
+      "x": 0.68,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "stress"
+       },
+       {
+        "at": 0.6,
+        "act": "walk",
+        "to": 0.9
+       }
+      ],
+      "label": "AMABLE",
+      "color": "purple"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 5.0,
+   "params": {
+    "scene": "gym",
+    "mood": "high",
+    "camera": "static",
+    "text": "Y entrenó, pagando *por día*",
+    "fx": "confetti",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "lift"
+       },
+       {
+        "at": 0.6,
+        "act": "celebrate"
+       },
+       {
+        "at": 0.8,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "blue"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.2,
+   "params": {
+    "text": "Lo gratis también se *firma*",
+    "sub": "Lee antes de decir que sí",
+    "act": "idle"
+   }
+  }
+ ]
+}

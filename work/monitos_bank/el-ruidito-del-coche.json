@@ -1,0 +1,775 @@
+{
+ "id": "el-ruidito-del-coche",
+ "tema": "decisiones",
+ "forma": "un error comun y su solucion",
+ "idea": "Su coche hace un ruidito y no le hace caso; el arreglo era barato, pero lo deja meses hasta que el coche lo deja tirado y paga diez veces más. La siguiente vez va el mismo día.",
+ "title": "Su coche hacía un ruidito… y lo ignoró",
+ "caption": "Lo chiquito de hoy sale caro mañana. ¿Qué estás dejando para después?",
+ "hashtags": [
+  "#decisiones",
+  "#dinero",
+  "#habitos",
+  "#coche",
+  "#monitos"
+ ],
+ "order": 14,
+ "beats": [
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Su coche hacía un *ruidito*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.3,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.38
+       },
+       {
+        "at": 0.45,
+        "act": "look_up"
+       },
+       {
+        "at": 0.7,
+        "act": "shrug"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "question"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.72,
+      "size": 1.0,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.1,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.92,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "El mecánico dijo: es *barato*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       },
+       {
+        "at": 0.5,
+        "act": "think"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "m",
+      "x": 0.46,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "point"
+       },
+       {
+        "at": 0.5,
+        "act": "wave"
+       }
+      ],
+      "label": "MECÁNICO",
+      "color": "green"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.76,
+      "size": 0.85,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "toolbox",
+       "x": 0.1,
+       "size": 0.9,
+       "layer": "back",
+       "color": "red"
+      },
+      {
+       "icon": "wrench",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "calm",
+    "camera": "static",
+    "text": "Él dijo: luego lo *arreglo*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.22,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       },
+       {
+        "at": 0.4,
+        "act": "walk",
+        "to": 0.08
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "m",
+      "x": 0.46,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "sad"
+       }
+      ],
+      "label": "MECÁNICO",
+      "color": "green"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.76,
+      "size": 0.85,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "toolbox",
+       "x": 0.1,
+       "size": 0.9,
+       "layer": "back",
+       "color": "red"
+      },
+      {
+       "icon": "wrench",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Mejor se compró otra *cosa*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.45
+       },
+       {
+        "at": 0.5,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "bag"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "bedroom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Pasó un mes, y *otro* más",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.45,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "phone"
+       },
+       {
+        "at": 0.5,
+        "act": "walk",
+        "to": 0.8
+       },
+       {
+        "at": 0.75,
+        "act": "sleep"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "calendar"
+     }
+    ],
+    "props": []
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "tense",
+    "camera": "static",
+    "text": "El ruidito ya era un *ruidote*",
+    "fx": "sparks",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.28,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "stress"
+       },
+       {
+        "at": 0.5,
+        "act": "jump"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "triangle-exclamation"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.72,
+      "size": 1.0,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "day",
+     "skyline": "city",
+     "light": "sun",
+     "objects": [
+      {
+       "icon": "house",
+       "x": 0.1,
+       "size": 1.2,
+       "layer": "back"
+      },
+      {
+       "icon": "tree",
+       "x": 0.92,
+       "size": 1.1,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "rain",
+    "mood": "low",
+    "camera": "static",
+    "text": "Un día el coche se *murió*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.25,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "kneel"
+       },
+       {
+        "at": 0.5,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.7,
+      "size": 1.0,
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "rain",
+    "mood": "low",
+    "camera": "static",
+    "text": "Y se fue caminando, *empapado*",
+    "fx": "rain",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.34,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired",
+        "to": 0.1
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.72,
+      "size": 0.9,
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "tense",
+    "camera": "static",
+    "text": "Ahora costaba *diez* veces más",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.17,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "look_up"
+       },
+       {
+        "at": 0.4,
+        "act": "stress"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "sack-dollar"
+     },
+     {
+      "id": "m",
+      "x": 0.46,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "shrug"
+       },
+       {
+        "at": 0.5,
+        "act": "point"
+       }
+      ],
+      "label": "MECÁNICO",
+      "color": "green"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.76,
+      "size": 0.85,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "toolbox",
+       "x": 0.1,
+       "size": 0.9,
+       "layer": "back",
+       "color": "red"
+      },
+      {
+       "icon": "wrench",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "low",
+    "camera": "static",
+    "text": "Pagó con todo su *ahorro*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.14,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "tired",
+        "to": 0.22
+       },
+       {
+        "at": 0.5,
+        "act": "give"
+       },
+       {
+        "at": 0.75,
+        "act": "sad"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "money"
+     },
+     {
+      "id": "m",
+      "x": 0.5,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "kneel"
+       },
+       {
+        "at": 0.6,
+        "act": "point"
+       }
+      ],
+      "label": "MECÁNICO",
+      "color": "green"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.76,
+      "size": 0.85,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "toolbox",
+       "x": 0.1,
+       "size": 0.9,
+       "layer": "back",
+       "color": "red"
+      },
+      {
+       "icon": "wrench",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "city",
+    "mood": "build",
+    "camera": "static",
+    "text": "Meses después, otro *ruidito*",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.28,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "walk",
+        "to": 0.36
+       },
+       {
+        "at": 0.45,
+        "act": "jump"
+       },
+       {
+        "at": 0.7,
+        "act": "point"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "bubble": "wrench"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.72,
+      "size": 1.0,
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 4.7,
+   "params": {
+    "scene": "custom",
+    "mood": "build",
+    "camera": "static",
+    "text": "Esta vez fue el *mismo* día",
+    "fx": "none",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "give"
+       },
+       {
+        "at": 0.55,
+        "act": "celebrate"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange",
+      "hold": "coins"
+     },
+     {
+      "id": "m",
+      "x": 0.46,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "wave"
+       },
+       {
+        "at": 0.5,
+        "act": "kneel"
+       }
+      ],
+      "label": "MECÁNICO",
+      "color": "green"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.76,
+      "size": 0.85,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "toolbox",
+       "x": 0.1,
+       "size": 0.9,
+       "layer": "back",
+       "color": "red"
+      },
+      {
+       "icon": "wrench",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_beat",
+   "duration": 5.0,
+   "params": {
+    "scene": "custom",
+    "mood": "high",
+    "camera": "static",
+    "text": "Y salió barato, como *debía* ser",
+    "fx": "confetti",
+    "actors": [
+     {
+      "id": "a",
+      "x": 0.2,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "jump"
+       },
+       {
+        "at": 0.35,
+        "act": "celebrate"
+       },
+       {
+        "at": 0.7,
+        "act": "dance"
+       }
+      ],
+      "label": "ÉL",
+      "color": "orange"
+     },
+     {
+      "id": "m",
+      "x": 0.46,
+      "timeline": [
+       {
+        "at": 0,
+        "act": "celebrate"
+       },
+       {
+        "at": 0.5,
+        "act": "dance"
+       }
+      ],
+      "label": "MECÁNICO",
+      "color": "green"
+     }
+    ],
+    "props": [
+     {
+      "kind": "car",
+      "x": 0.76,
+      "size": 0.85,
+      "color": "blue"
+     }
+    ],
+    "set": {
+     "look": "indoor_warm",
+     "skyline": "none",
+     "light": "none",
+     "objects": [
+      {
+       "icon": "toolbox",
+       "x": 0.1,
+       "size": 0.9,
+       "layer": "back",
+       "color": "red"
+      },
+      {
+       "icon": "wrench",
+       "x": 0.9,
+       "size": 0.9,
+       "layer": "back"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "template": "S_title",
+   "duration": 4.2,
+   "params": {
+    "text": "Lo chiquito *hoy*, lo caro mañana",
+    "sub": "Arréglalo cuando todavía es un ruidito",
+    "act": "idle"
+   }
+  }
+ ]
+}
