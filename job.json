@@ -1,0 +1,701 @@
+{
+  "id": "qp09",
+  "title": "¿Qué pasa si no duermes en toda la noche?",
+  "fps": 24,
+  "style": "2d",
+  "cta_question": null,
+  "scenes": [
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e0"
+      },
+      "start": 0.0,
+      "duration": 4.36,
+      "overlay": [],
+      "frames": 106,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e1"
+      },
+      "start": 4.36,
+      "duration": 3.66,
+      "overlay": [],
+      "frames": 89,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e2"
+      },
+      "start": 8.02,
+      "duration": 2.83,
+      "overlay": [],
+      "frames": 69,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e3"
+      },
+      "start": 10.85,
+      "duration": 3.72,
+      "overlay": [],
+      "frames": 90,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e4"
+      },
+      "start": 14.57,
+      "duration": 3.61,
+      "overlay": [],
+      "frames": 88,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e5"
+      },
+      "start": 18.18,
+      "duration": 3.71,
+      "overlay": [],
+      "frames": 90,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e6"
+      },
+      "start": 21.89,
+      "duration": 2.18,
+      "overlay": [],
+      "frames": 53,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e7"
+      },
+      "start": 24.07,
+      "duration": 3.65,
+      "overlay": [],
+      "frames": 89,
+      "sfx": "whoosh"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e8"
+      },
+      "start": 27.72,
+      "duration": 4.09,
+      "overlay": [],
+      "frames": 99,
+      "sfx": "impact"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "e9"
+      },
+      "start": 31.81,
+      "duration": 3.13,
+      "overlay": [],
+      "frames": 76,
+      "sfx": "pop"
+    },
+    {
+      "template": "V_3d",
+      "params": {
+        "mod": "qp09",
+        "scene": "bucle"
+      },
+      "start": 34.94,
+      "duration": 2.9,
+      "overlay": [],
+      "frames": 71,
+      "sfx": "none"
+    }
+  ],
+  "words": [
+    {
+      "text": "¿Qué",
+      "start": 0.08,
+      "end": 0.13
+    },
+    {
+      "text": "pasa",
+      "start": 0.08,
+      "end": 0.42
+    },
+    {
+      "text": "si",
+      "start": 0.42,
+      "end": 0.64
+    },
+    {
+      "text": "no",
+      "start": 0.64,
+      "end": 0.76
+    },
+    {
+      "text": "duermes",
+      "start": 0.76,
+      "end": 1.06
+    },
+    {
+      "text": "en",
+      "start": 1.06,
+      "end": 1.24
+    },
+    {
+      "text": "toda",
+      "start": 1.24,
+      "end": 1.46
+    },
+    {
+      "text": "la",
+      "start": 1.46,
+      "end": 1.62
+    },
+    {
+      "text": "noche?",
+      "start": 1.62,
+      "end": 1.88
+    },
+    {
+      "text": "Tu",
+      "start": 2.48,
+      "end": 2.58
+    },
+    {
+      "text": "cerebro",
+      "start": 2.58,
+      "end": 2.92
+    },
+    {
+      "text": "se",
+      "start": 2.92,
+      "end": 3.08
+    },
+    {
+      "text": "duerme",
+      "start": 3.08,
+      "end": 3.3
+    },
+    {
+      "text": "por",
+      "start": 3.3,
+      "end": 3.52
+    },
+    {
+      "text": "pedazos.",
+      "start": 3.52,
+      "end": 4.04
+    },
+    {
+      "text": "Con",
+      "start": 4.51,
+      "end": 4.63
+    },
+    {
+      "text": "17",
+      "start": 4.63,
+      "end": 4.99
+    },
+    {
+      "text": "horas",
+      "start": 4.99,
+      "end": 5.27
+    },
+    {
+      "text": "despierto,",
+      "start": 5.27,
+      "end": 5.71
+    },
+    {
+      "text": "ya",
+      "start": 6.09,
+      "end": 6.21
+    },
+    {
+      "text": "fallas",
+      "start": 6.21,
+      "end": 6.67
+    },
+    {
+      "text": "como",
+      "start": 6.67,
+      "end": 6.87
+    },
+    {
+      "text": "si",
+      "start": 6.87,
+      "end": 7.03
+    },
+    {
+      "text": "hubieras",
+      "start": 7.03,
+      "end": 7.37
+    },
+    {
+      "text": "bebido;",
+      "start": 7.37,
+      "end": 7.71
+    },
+    {
+      "text": "con",
+      "start": 8.17,
+      "end": 8.3
+    },
+    {
+      "text": "24,",
+      "start": 8.3,
+      "end": 8.76
+    },
+    {
+      "text": "como",
+      "start": 9.12,
+      "end": 9.32
+    },
+    {
+      "text": "alguien",
+      "start": 9.32,
+      "end": 9.58
+    },
+    {
+      "text": "que",
+      "start": 9.58,
+      "end": 9.76
+    },
+    {
+      "text": "no",
+      "start": 9.76,
+      "end": 9.96
+    },
+    {
+      "text": "debe",
+      "start": 9.96,
+      "end": 10.14
+    },
+    {
+      "text": "manejar.",
+      "start": 10.14,
+      "end": 10.56
+    },
+    {
+      "text": "Las",
+      "start": 11.01,
+      "end": 11.15
+    },
+    {
+      "text": "neuronas",
+      "start": 11.15,
+      "end": 11.57
+    },
+    {
+      "text": "de",
+      "start": 11.57,
+      "end": 11.69
+    },
+    {
+      "text": "gente",
+      "start": 11.69,
+      "end": 11.85
+    },
+    {
+      "text": "desvelada",
+      "start": 11.85,
+      "end": 12.41
+    },
+    {
+      "text": "responden",
+      "start": 12.41,
+      "end": 12.99
+    },
+    {
+      "text": "más",
+      "start": 12.99,
+      "end": 13.19
+    },
+    {
+      "text": "lento",
+      "start": 13.19,
+      "end": 13.53
+    },
+    {
+      "text": "y",
+      "start": 13.53,
+      "end": 13.77
+    },
+    {
+      "text": "más",
+      "start": 13.77,
+      "end": 13.99
+    },
+    {
+      "text": "débil.",
+      "start": 13.99,
+      "end": 14.31
+    },
+    {
+      "text": "Unas",
+      "start": 14.72,
+      "end": 14.831
+    },
+    {
+      "text": "zonas",
+      "start": 14.831,
+      "end": 15.3
+    },
+    {
+      "text": "del",
+      "start": 15.3,
+      "end": 15.54
+    },
+    {
+      "text": "cerebro",
+      "start": 15.54,
+      "end": 15.86
+    },
+    {
+      "text": "dormían",
+      "start": 15.86,
+      "end": 16.32
+    },
+    {
+      "text": "mientras",
+      "start": 16.32,
+      "end": 16.62
+    },
+    {
+      "text": "las",
+      "start": 16.62,
+      "end": 16.82
+    },
+    {
+      "text": "demás",
+      "start": 16.82,
+      "end": 17.06
+    },
+    {
+      "text": "seguían",
+      "start": 17.06,
+      "end": 17.38
+    },
+    {
+      "text": "trabajando.",
+      "start": 17.38,
+      "end": 17.86
+    },
+    {
+      "text": "La",
+      "start": 18.33,
+      "end": 18.45
+    },
+    {
+      "text": "alarma",
+      "start": 18.45,
+      "end": 18.75
+    },
+    {
+      "text": "de",
+      "start": 18.75,
+      "end": 18.87
+    },
+    {
+      "text": "tus",
+      "start": 18.87,
+      "end": 19.01
+    },
+    {
+      "text": "emociones",
+      "start": 19.01,
+      "end": 19.45
+    },
+    {
+      "text": "reacciona",
+      "start": 19.45,
+      "end": 20.01
+    },
+    {
+      "text": "60",
+      "start": 20.01,
+      "end": 20.67
+    },
+    {
+      "text": "por",
+      "start": 20.67,
+      "end": 20.89
+    },
+    {
+      "text": "ciento",
+      "start": 20.89,
+      "end": 21.17
+    },
+    {
+      "text": "más,",
+      "start": 21.17,
+      "end": 21.55
+    },
+    {
+      "text": "y",
+      "start": 22.04,
+      "end": 22.14
+    },
+    {
+      "text": "la",
+      "start": 22.14,
+      "end": 22.22
+    },
+    {
+      "text": "parte",
+      "start": 22.22,
+      "end": 22.44
+    },
+    {
+      "text": "que",
+      "start": 22.44,
+      "end": 22.6
+    },
+    {
+      "text": "razona",
+      "start": 22.6,
+      "end": 22.96
+    },
+    {
+      "text": "pierde",
+      "start": 22.96,
+      "end": 23.48
+    },
+    {
+      "text": "el",
+      "start": 23.48,
+      "end": 23.58
+    },
+    {
+      "text": "mando.",
+      "start": 23.58,
+      "end": 23.84
+    },
+    {
+      "text": "Y",
+      "start": 24.24,
+      "end": 24.32
+    },
+    {
+      "text": "te",
+      "start": 24.32,
+      "end": 24.42
+    },
+    {
+      "text": "duermes",
+      "start": 24.42,
+      "end": 24.72
+    },
+    {
+      "text": "unos",
+      "start": 24.72,
+      "end": 24.9
+    },
+    {
+      "text": "segundos",
+      "start": 24.9,
+      "end": 25.26
+    },
+    {
+      "text": "con",
+      "start": 25.26,
+      "end": 25.52
+    },
+    {
+      "text": "los",
+      "start": 25.52,
+      "end": 25.64
+    },
+    {
+      "text": "ojos",
+      "start": 25.64,
+      "end": 25.84
+    },
+    {
+      "text": "abiertos,",
+      "start": 25.84,
+      "end": 26.54
+    },
+    {
+      "text": "sin",
+      "start": 26.78,
+      "end": 26.9
+    },
+    {
+      "text": "enterarte.",
+      "start": 26.9,
+      "end": 27.36
+    },
+    {
+      "text": "En",
+      "start": 27.88,
+      "end": 27.98
+    },
+    {
+      "text": "carretera,",
+      "start": 27.98,
+      "end": 28.4
+    },
+    {
+      "text": "cuatro",
+      "start": 28.66,
+      "end": 28.88
+    },
+    {
+      "text": "segundos",
+      "start": 28.88,
+      "end": 29.32
+    },
+    {
+      "text": "así",
+      "start": 29.32,
+      "end": 29.64
+    },
+    {
+      "text": "son",
+      "start": 29.64,
+      "end": 30.04
+    },
+    {
+      "text": "más",
+      "start": 30.04,
+      "end": 30.08
+    },
+    {
+      "text": "de",
+      "start": 30.22,
+      "end": 30.38
+    },
+    {
+      "text": "cien",
+      "start": 30.38,
+      "end": 30.64
+    },
+    {
+      "text": "metros",
+      "start": 30.64,
+      "end": 30.96
+    },
+    {
+      "text": "a",
+      "start": 30.96,
+      "end": 31.16
+    },
+    {
+      "text": "ciegas.",
+      "start": 31.16,
+      "end": 31.48
+    },
+    {
+      "text": "Y",
+      "start": 31.96,
+      "end": 32.06
+    },
+    {
+      "text": "una",
+      "start": 32.06,
+      "end": 32.2
+    },
+    {
+      "text": "sola",
+      "start": 32.2,
+      "end": 32.44
+    },
+    {
+      "text": "noche",
+      "start": 32.44,
+      "end": 32.76
+    },
+    {
+      "text": "junta",
+      "start": 32.76,
+      "end": 33.18
+    },
+    {
+      "text": "más",
+      "start": 33.18,
+      "end": 33.38
+    },
+    {
+      "text": "desecho",
+      "start": 33.38,
+      "end": 33.78
+    },
+    {
+      "text": "entre",
+      "start": 33.78,
+      "end": 33.98
+    },
+    {
+      "text": "tus",
+      "start": 33.98,
+      "end": 34.16
+    },
+    {
+      "text": "neuronas.",
+      "start": 34.16,
+      "end": 34.64
+    },
+    {
+      "text": "Así",
+      "start": 35.11,
+      "end": 35.31
+    },
+    {
+      "text": "que",
+      "start": 35.31,
+      "end": 35.49
+    },
+    {
+      "text": "antes",
+      "start": 35.49,
+      "end": 35.95
+    },
+    {
+      "text": "de",
+      "start": 35.95,
+      "end": 36.15
+    },
+    {
+      "text": "desvelarte,",
+      "start": 36.15,
+      "end": 36.69
+    },
+    {
+      "text": "pregúntate:",
+      "start": 36.69,
+      "end": 37.51
+    }
+  ],
+  "end": "like",
+  "samples": 10,
+  "loop": true
+}
